@@ -192,3 +192,4 @@ El túnel muestra la dirección pública y la guarda en
 No compartas el enlace ni la contraseña del panel. Consulta el
 [manual del panel](bot_control_panel/README.md) para ajustes y solución de errores.
 # bot_fayetteville_the_people_Voice
+# bot_fayetteville_the_people_Voice
