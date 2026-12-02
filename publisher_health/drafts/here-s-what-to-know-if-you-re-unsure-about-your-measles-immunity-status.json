@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T19:22:19.059296+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Here's what to know if you're unsure about your measles immunity status",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/12/nx-s1-5991904/measles-vaccination-status-outbreak-extra-dose"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/12/nx-s1-5991904/measles-vaccination-status-outbreak-extra-dose",
+      "title": "Here's what to know if you're unsure about your measles immunity status",
+      "text": "Published: 2026-10-12T05:00:00-04:00. Feed description: Vaccination is the best way to protect yourself against measles. For most adults, one shot of the MMR is considered enough protection. But there are certain situations that call for a second dose.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Here%27s+what+to+know+if+you%27re+unsure+about+your+measles+immunity+status&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/12/nx-s1-5991904/measles-vaccination-status-outbreak-extra-dose",
+      "title": "Here's what to know if you're unsure about your measles immunity status",
+      "text": "Published: 2026-10-12T05:00:00-04:00. Feed description: Vaccination is the best way to protect yourself against measles. For most adults, one shot of the MMR is considered enough protection. But there are certain situations that call for a second dose.",
+      "image_url": "news-image:0af97e723a350c27e4ed362325b69ae0a87d91a66ed03dd2828a4d08e5daeb02"
+    }
+  ],
+  "draft": {
+    "title": "Here's what to know if you're unsure about your measles immunity status",
+    "title_2": "Understanding Measles Immunity and Vaccination",
+    "subtitle": "Vaccination remains the most effective defense against measles, with one MMR shot typically sufficient for adults, though some may need an additional dose.",
+    "tag_1": "#MeaslesAwareness",
+    "tag_2": "#Vaccination",
+    "content_html": "<p>Measles is a highly contagious viral infection, and vaccination is the most effective way to protect against it. For most adults, receiving one dose of the MMR (measles, mumps, rubella) vaccine is generally considered adequate for immunity. However, there are specific circumstances where an additional dose may be recommended.</p><p>Individuals who are unsure about their immunity status should consider their vaccination history and any potential exposure to the virus. In some cases, healthcare providers may advise an extra dose of the MMR vaccine to ensure adequate protection, especially during outbreaks or for those traveling to areas with higher risks of measles.</p><p>Staying informed about vaccination guidelines is crucial for personal health and community safety, particularly as measles remains a public health concern.</p><p>Sources: <a href=\"https://www.npr.org/2026/10/12/nx-s1-5991904/measles-vaccination-status-outbreak-extra-dose\">NPR</a></p>",
+    "fact_check_notes": "The article emphasizes the importance of vaccination against measles and clarifies that while one MMR shot is usually sufficient for adults, certain situations may necessitate a second dose."
+  }
+}

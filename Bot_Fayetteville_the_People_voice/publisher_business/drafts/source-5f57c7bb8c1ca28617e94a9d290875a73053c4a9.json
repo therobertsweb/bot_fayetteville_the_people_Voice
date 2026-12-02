@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-17T11:08:44.179382+00:00",
+  "category": "business",
+  "trend": {
+    "query": "She went to college to become a social worker. Now she's joined the skilled trades",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/17/nx-s1-6012818/skilled-trades-apprenticeship-college-data-centers-jobs"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6012818/skilled-trades-apprenticeship-college-data-centers-jobs",
+      "title": "She went to college to become a social worker. Now she's joined the skilled trades",
+      "text": "Published: 2026-11-17T05:00:00-05:00. Feed description: While the rise of AI continues to fuel the debate over whether college is worth the cost, apprenticeships in the skilled trades are having a moment, drawing in people of all backgrounds including college graduates.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=She+went+to+college+to+become+a+social+worker.+Now+she%27s+joined+the+skilled+trades&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6012818/skilled-trades-apprenticeship-college-data-centers-jobs",
+      "title": "She went to college to become a social worker. Now she's joined the skilled trades",
+      "text": "Published: 2026-11-17T05:00:00-05:00. Feed description: While the rise of AI continues to fuel the debate over whether college is worth the cost, apprenticeships in the skilled trades are having a moment, drawing in people of all backgrounds including college graduates.",
+      "image_url": "news-image:5f57c7bb8c1ca28617e94a9d290875a73053c4a92bbab6e91eaa931c58ef4374"
+    }
+  ],
+  "draft": {
+    "title": "She went to college to become a social worker. Now she's joined the skilled trades",
+    "title_2": "From Social Work to Skilled Trades: A Career Shift",
+    "subtitle": "Amid rising discussions about the value of college, skilled trades apprenticeships attract individuals, including those with college degrees.",
+    "tag_1": "#SkilledTrades",
+    "tag_2": "#CareerChange",
+    "content_html": "<p>The ongoing debate about the value of a college education is intensifying, particularly as artificial intelligence reshapes job markets. Many are questioning whether the financial investment in college is justified, especially when lucrative opportunities in skilled trades are becoming more accessible.</p><p>Apprenticeships in skilled trades are gaining popularity, attracting a diverse range of participants, including those who have completed college degrees. This trend highlights a shift in career paths, as individuals seek practical and rewarding employment options that may not require a traditional four-year degree.</p><p>As the demand for skilled labor continues to grow, these programs offer a viable alternative for those reconsidering their career trajectories.</p>",
+    "fact_check_notes": "The article discusses the increasing interest in skilled trades apprenticeships, particularly among college graduates, amid ongoing debates about the value of higher education.",
+    "_url": "source-5f57c7bb8c1ca28617e94a9d290875a73053c4a9"
+  }
+}

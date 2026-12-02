@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-12-02T01:46:19.895626+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Here's how to safely store and eat your holiday leftovers",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers",
+      "title": "Here's how to safely store and eat your holiday leftovers",
+      "text": "Published: 2026-11-29T08:31:12-05:00. Feed description: NPR's Emily Feng talks to Donald Schaffner, chair of the Department of Food Science at Rutgers University, about the safest way to store and cook your holiday leftovers.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Here%27s+how+to+safely+store+and+eat+your+holiday+leftovers&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers",
+      "title": "Here's how to safely store and eat your holiday leftovers",
+      "text": "Published: 2026-11-29T08:31:12-05:00. Feed description: NPR's Emily Feng talks to Donald Schaffner, chair of the Department of Food Science at Rutgers University, about the safest way to store and cook your holiday leftovers.",
+      "image_url": "news-image:53048acd9f86b9e9df30e37ddad579dfc6375d07e4b586f0b8afeadc8c9edae9"
+    }
+  ],
+  "draft": {
+    "title": "Holiday leftovers: What food safety experts want you to know",
+    "title_2": "Holiday leftovers: safe storage and reheating tips",
+    "subtitle": "NPR spoke with Rutgers food science chair Donald Schaffner about the safest ways to store and reheat holiday leftovers.",
+    "tag_1": "#FoodSafety",
+    "tag_2": "#HolidayLeftovers",
+    "content_html": "<p>NPR's Emily Feng interviewed Donald Schaffner, chair of the Department of Food Science at Rutgers University, about the safest way to store and cook holiday leftovers. The segment, published on November 29, 2026, focuses on practical guidance for handling the food that remains after holiday meals.</p><p>The source material does not include specific recommendations from Schaffner, such as temperature limits, storage times, or reheating methods. As a result, this brief cannot confirm those details. Readers seeking precise food-safety instructions should consult the original NPR segment or official guidance from food-safety authorities.</p><p>What is confirmed is the topic and the expert involved: Schaffner, who leads Rutgers' food science department, discussed leftover storage and cooking with NPR. The conversation is part of NPR's health coverage and is available at the link below.</p><h3>Sources</h3><ul><li><a href=\"https://www.npr.org/2026/11/29/nx-s1-6054082/heres-how-to-safely-store-and-eat-your-holiday-leftovers\">NPR: Here's how to safely store and eat your holiday leftovers</a></li></ul>",
+    "fact_check_notes": "Confirmed from source: NPR published the segment on 2026-11-29; Emily Feng interviewed Donald Schaffner, chair of the Department of Food Science at Rutgers University; the topic is safe storage and cooking of holiday leftovers. Not confirmed: any specific food-safety recommendations, temperature thresholds, storage durations, or reheating instructions, as the source text does not include them. No quotes or statistics were available. The article avoids inventing details and directs readers to the original source for specifics.",
+    "_url": "source-53048acd9f86b9e9df30e37ddad579dfc6375d07"
+  }
+}

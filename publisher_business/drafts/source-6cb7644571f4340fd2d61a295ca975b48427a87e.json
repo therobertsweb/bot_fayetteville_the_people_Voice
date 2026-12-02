@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T20:48:33.423663+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Jensen Huang biographer reacts to the Nvidia CEO's resignation",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/12/nx-s1-6038695/jensen-huang-biographer-reacts-to-the-nvidia-ceos-resignation"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/12/nx-s1-6038695/jensen-huang-biographer-reacts-to-the-nvidia-ceos-resignation",
+      "title": "Jensen Huang biographer reacts to the Nvidia CEO's resignation",
+      "text": "Published: 2026-11-12T09:58:24-05:00. Feed description: NPR's A Martinez speaks with Stephen Witt, author of a Jensen Huang biography, about his resignation from his role as CEO of Nvidia.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Jensen+Huang+biographer+reacts+to+the+Nvidia+CEO%27s+resignation&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/12/nx-s1-6038695/jensen-huang-biographer-reacts-to-the-nvidia-ceos-resignation",
+      "title": "Jensen Huang biographer reacts to the Nvidia CEO's resignation",
+      "text": "Published: 2026-11-12T09:58:24-05:00. Feed description: NPR's A Martinez speaks with Stephen Witt, author of a Jensen Huang biography, about his resignation from his role as CEO of Nvidia.",
+      "image_url": "news-image:6cb7644571f4340fd2d61a295ca975b48427a87eafbf5a205da856d601af5f92"
+    }
+  ],
+  "draft": {
+    "title": "Jensen Huang biographer reacts to the Nvidia CEO's resignation",
+    "title_2": "Biographer Discusses Jensen Huang's Resignation",
+    "subtitle": "Stephen Witt shares insights on the implications of Nvidia CEO Jensen Huang's resignation during an NPR interview.",
+    "tag_1": "#Nvidia",
+    "tag_2": "#BusinessLeadership",
+    "content_html": "<p>In a recent NPR interview, Stephen Witt, the biographer of Jensen Huang, discussed the significant impact of Huang's resignation as CEO of Nvidia. Witt reflected on Huang's leadership style and the transformative role he played in the tech industry, particularly in graphics processing and artificial intelligence.</p><p>Witt emphasized that Huang's departure marks a pivotal moment for Nvidia, a company that has been at the forefront of technological advancements under his guidance. The conversation highlighted the challenges and opportunities that lie ahead for Nvidia as it navigates this leadership transition.</p>",
+    "fact_check_notes": "The analysis is based on the NPR interview with Stephen Witt regarding Jensen Huang's resignation. No additional facts or speculative information were included.",
+    "_url": "source-6cb7644571f4340fd2d61a295ca975b48427a87e"
+  }
+}

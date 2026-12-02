@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-27T09:24:01.014787+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Polymarket has investigated 'dozens' of election-related cases",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/27/nx-s1-6012304/polymarket-election-betting-surveillance"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/27/nx-s1-6012304/polymarket-election-betting-surveillance",
+      "title": "Polymarket has investigated 'dozens' of election-related cases",
+      "text": "Published: 2026-10-27T05:00:00-04:00. Feed description: The prediction market has hired a former FBI official to make sure political insiders don't use the platform for profit from confidential election information.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Polymarket+has+investigated+%27dozens%27+of+election-related+cases&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/27/nx-s1-6012304/polymarket-election-betting-surveillance",
+      "title": "Polymarket has investigated 'dozens' of election-related cases",
+      "text": "Published: 2026-10-27T05:00:00-04:00. Feed description: The prediction market has hired a former FBI official to make sure political insiders don't use the platform for profit from confidential election information.",
+      "image_url": "news-image:8f2b046c3d1a5146b1554863669c0fd0de7ba881bdc30991a8baa97ca7e7c454"
+    }
+  ],
+  "draft": {
+    "title": "Polymarket has investigated 'dozens' of election-related cases",
+    "title_2": "Polymarket Investigates Election-Related Cases",
+    "subtitle": "Polymarket has engaged a former FBI official to oversee election-related betting and prevent insider trading on its platform.",
+    "tag_1": "#ElectionBetting",
+    "tag_2": "#Polymarket",
+    "content_html": "<p>Polymarket, a prediction market platform, has taken significant steps to ensure the integrity of its election-related betting activities. The company has investigated numerous cases linked to the potential misuse of its platform by political insiders. To bolster its efforts, Polymarket has enlisted the expertise of a former FBI official, aiming to prevent any exploitation of confidential election information for profit.</p><p>This move highlights the growing concern over the intersection of betting markets and political events, as well as the need for regulatory oversight to maintain fair practices in the industry.</p><p>For more details, visit the source: <a href=\"https://www.npr.org/2026/10/27/nx-s1-6012304/polymarket-election-betting-surveillance\">NPR</a>.</p>",
+    "fact_check_notes": "The article confirms Polymarket's investigation into election-related cases and the hiring of a former FBI official for oversight.",
+    "_url": "source-8f2b046c3d1a5146b1554863669c0fd0de7ba881"
+  }
+}

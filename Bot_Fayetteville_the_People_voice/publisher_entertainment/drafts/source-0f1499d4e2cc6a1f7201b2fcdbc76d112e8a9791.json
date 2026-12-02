@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-21T14:55:07.235305+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "Route 66 is an American icon. That's why international tourists love it",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/21/nx-s1-5984988/route-66-100-years-international-tourism"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/21/nx-s1-5984988/route-66-100-years-international-tourism",
+      "title": "Route 66 is an American icon. That's why international tourists love it",
+      "text": "Published: 2026-11-21T07:00:00-05:00. Feed description: International tour groups drive the length of Route 66 every year. NPR joined one from New Zealand and Australia as they visited for the road's 100th anniversary.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Route+66+is+an+American+icon.+That%27s+why+international+tourists+love+it&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/21/nx-s1-5984988/route-66-100-years-international-tourism",
+      "title": "Route 66 is an American icon. That's why international tourists love it",
+      "text": "Published: 2026-11-21T07:00:00-05:00. Feed description: International tour groups drive the length of Route 66 every year. NPR joined one from New Zealand and Australia as they visited for the road's 100th anniversary.",
+      "image_url": "news-image:0f1499d4e2cc6a1f7201b2fcdbc76d112e8a9791aa457e24ea7973f7986a4de4"
+    }
+  ],
+  "draft": {
+    "title": "Route 66 is an American icon. That's why international tourists love it",
+    "title_2": "International Tourists Flock to Iconic Route 66",
+    "subtitle": "International tourists are drawn to Route 66, celebrating its 100th anniversary with tours from countries like New Zealand and Australia.",
+    "tag_1": "#Route66",
+    "tag_2": "#Tourism",
+    "content_html": "<p>Route 66, often referred to as the 'Main Street of America,' has become a significant attraction for international tourists, particularly as it marks its 100th anniversary. Tour groups from countries such as New Zealand and Australia are increasingly traveling the historic highway, eager to experience its cultural and historical significance.</p><p>The allure of Route 66 lies not only in its picturesque landscapes and nostalgic Americana but also in the stories and experiences it offers. Tourists are drawn to the unique roadside attractions, diners, and the sense of adventure that the route embodies. This trend highlights the road's enduring legacy as a symbol of freedom and exploration.</p><p>As international interest in Route 66 continues to grow, it underscores the road's role in promoting cultural exchange and tourism in the United States.</p>",
+    "fact_check_notes": "The article discusses the international tourism trends related to Route 66, particularly focusing on tours from New Zealand and Australia for its 100th anniversary.",
+    "_url": "source-0f1499d4e2cc6a1f7201b2fcdbc76d112e8a9791"
+  }
+}

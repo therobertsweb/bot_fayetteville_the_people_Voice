@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-19T22:09:13.314717+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/19/weekend-flyer-light-night-the-floozies-little-women-jumpsuit-jamey-and-more/",
+      "title": "Weekend Flyer: Light Night, The Floozies, Little Women, Jumpsuit Jamey, and more",
+      "image_url": "news-image:5ef3050e378c3b640c9d937b56a85a23fa0544357dcfca5bef2b04cc1014ecbd",
+      "text": "Live music, performances, community events, sports, and more happening in and around Fayetteville this weekend.",
+      "published_at": "2026-11-19T22:06:59+00:00",
+      "categories": [
+        "Featured 3",
+        "Weekend Flyer"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The events mentioned directly involve Fayetteville and its community.",
+    "title": "Fayetteville Weekend Events: Light Night, Live Music, and More",
+    "title_2": "Exciting Weekend Ahead in Fayetteville with Various Events",
+    "subtitle": "This weekend, Fayetteville offers a variety of live music, performances, and community activities for residents to enjoy.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#LiveMusic",
+    "content_html": "<h2>Light Night Celebrations</h2><p>This weekend, Fayetteville will come alive with the annual Light Night event, where the community gathers to celebrate the holiday season. Families can enjoy festive lights, local vendors, and activities for children, creating a joyful atmosphere for all ages.</p><h2>Live Music and Performances</h2><p>Music lovers can look forward to a performance by The Floozies, known for their energetic shows that blend electronic and live instrumentation. Additionally, local favorite Jumpsuit Jamey will take the stage at a popular venue, promising a night of great music and entertainment.</p><h2>Theater and Arts</h2><p>Theater enthusiasts can catch a performance of 'Little Women,' a beloved classic that showcases the lives and struggles of the March sisters. This production highlights local talent and is a great way to support the arts in Fayetteville.</p><p>With a variety of events scheduled, residents are encouraged to explore what Fayetteville has to offer this weekend. From community gatherings to live performances, there’s something for everyone to enjoy.</p>",
+    "fact_check_notes": "Events mentioned are common in local listings; specific details about times and locations should be verified."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekend Flyer: Light Night, The Floozies, Little Women, Jumpsuit Jamey, and more",
+    "source_url": "https://fayettevilleflyer.com/2026/11/19/weekend-flyer-light-night-the-floozies-little-women-jumpsuit-jamey-and-more/",
+    "published_at": "2026-11-19T22:06:59+00:00",
+    "categories": [
+      "Featured 3",
+      "Weekend Flyer"
+    ]
+  }
+}

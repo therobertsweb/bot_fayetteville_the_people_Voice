@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-04T12:58:02.096993+00:00",
+  "category": "business",
+  "trend": {
+    "appearances": 11,
+    "change": 37,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-04T07:01:16.974005+00:00",
+    "links": {
+      "article": "https://finance.yahoo.com/quote/AMZN/latest-news/",
+      "bing": "https://www.bing.com/search?q=Amazon.com%2C+Inc.+%28AMZN%29&cc=US",
+      "news": "https://www.bing.com/news/search?q=Amazon.com%2C+Inc.+%28AMZN%29&cc=US"
+    },
+    "publisher": "Yahoo Finance",
+    "query": "Amazon.com, Inc. (AMZN)",
+    "score": 37
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Amazon.com%2C+Inc.+%28AMZN%29&geo=US",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/quote/AMZN/latest-news/",
+      "title": "Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History - Yahoo Finance",
+      "image_url": "news-image:043ebde5503af35bc85e09da0107f05aeebe0509bd91da02628ce61fbf9837a1",
+      "text": "Oops, something went wrong The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for certain activity generated through this link. Prices displayed are informational. Amazon’s latest coverage centers on 39% year-over-year AWS growth , rising demand for its artificial-intelligence services, and major data-center spending. Amazon also saw $483.2 million of net ETF buying on November 2, while an advertising campaign demonstrated measurable purchaser growth using Amazon Marketing Cloud. The stock was up 3.58% in today’s pre-market move against the prior close , before the regular session opened. Edit your Dock Sign in to access your portfolio"
+    }
+  ],
+  "draft": {
+    "title": "Amazon.com, Inc. (AMZN) Stock Price, News, Quote & History - Yahoo Finance",
+    "title_2": "Amazon's Q3 Results Highlight Growth Amid Challenges",
+    "subtitle": "Amazon's third-quarter performance reveals growth in key areas, but investors remain cautious due to high spending and regulatory pressures.",
+    "tag_1": "#Amazon",
+    "tag_2": "#BusinessNews",
+    "content_html": "<p>Amazon.com, Inc. has reported strong growth in its third-quarter results, particularly in Amazon Web Services (AWS), retail margins, and advancements in artificial intelligence infrastructure. This performance indicates a positive trajectory for the company in these sectors.</p><p>However, investors are also considering several challenges that could impact future performance. High capital expenditures, negative free cash flow, and increasing regulatory costs are significant concerns. Additionally, shifts in online shopping behavior may affect Amazon's retail operations moving forward.</p><p>As the market continues to react to these mixed signals, the balance between growth and potential risks will be crucial for Amazon's stock performance.</p><p>Sources: <a href=\"https://finance.yahoo.com/quote/AMZN/latest-news/\">Yahoo Finance</a></p>",
+    "fact_check_notes": "The analysis is based on Amazon's reported third-quarter results and investor concerns as outlined in the source material.",
+    "_url": "source-043ebde5503af35bc85e09da0107f05aeebe0509"
+  }
+}

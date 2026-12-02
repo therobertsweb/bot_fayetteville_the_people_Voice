@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-21T18:43:09.622339+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/21/sawyer-hill-cancels-tour-dates-including-fayetteville-stop-after-bus-crash/",
+      "title": "Sawyer Hill cancels tour dates, including Fayetteville stop, after bus crash",
+      "image_url": "news-image:49c52e417a80f732ac09baaf820f1156704a09124faeacec29fe0136d52e807d",
+      "text": "A touring musician from NWA has cancelled a string of dates, including a homecoming stop in Fayetteville planned for later this month.",
+      "published_at": "2026-10-21T18:39:25+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a musician with ties to Fayetteville canceling a local performance.",
+    "title": "Sawyer Hill Cancels Fayetteville Concert Following Bus Accident",
+    "title_2": "Local Musician's Tour Dates Affected by Incident",
+    "subtitle": "Sawyer Hill, a musician from Northwest Arkansas, has canceled upcoming performances, including a highly anticipated show in Fayetteville, due to a recent bus crash.",
+    "tag_1": "#FayettevilleMusic",
+    "tag_2": "#LocalEvents",
+    "content_html": "<h2>Impact of the Cancellation</h2><p>Northwest Arkansas musician Sawyer Hill has announced the cancellation of several tour dates, including a scheduled performance in Fayetteville. This decision comes in the wake of a bus crash that has left the artist unable to continue with the planned shows.</p><p>The Fayetteville concert was particularly significant for Hill, as it was set to be a homecoming event, drawing fans from the local community eager to support the artist. The cancellation has disappointed many who were looking forward to the performance.</p><h2>Community Response</h2><p>Fans and local music enthusiasts have expressed their concern for Hill's well-being following the accident. Social media platforms have been flooded with messages of support, with many hoping for a swift recovery and a chance to see Hill perform in the future.</p><p>As the situation develops, updates regarding rescheduled dates or future performances will be closely monitored by fans and local media alike. The Fayetteville community remains hopeful for Hill's return to the stage.</p>",
+    "fact_check_notes": "The article is based on the cancellation of a concert by Sawyer Hill due to a bus crash, which directly affects Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Sawyer Hill cancels tour dates, including Fayetteville stop, after bus crash",
+    "source_url": "https://fayettevilleflyer.com/2026/10/21/sawyer-hill-cancels-tour-dates-including-fayetteville-stop-after-bus-crash/",
+    "published_at": "2026-10-21T18:39:25+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

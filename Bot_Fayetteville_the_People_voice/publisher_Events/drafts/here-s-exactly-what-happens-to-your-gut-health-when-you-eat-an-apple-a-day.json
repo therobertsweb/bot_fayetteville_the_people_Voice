@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-02T23:09:30.003513+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 2,
+    "change": 20,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-02T22:20:33.427598+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/health/diseases-and-conditions/here-s-exactly-what-happens-to-your-gut-health-when-you-eat-an-apple-a-day/ar-AA2drx5Q?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Here%27s+exactly+what+happens+to+your+gut+health+when+you+eat+an+apple+a+day&cc=US",
+      "news": "https://www.bing.com/news/search?q=Here%27s+exactly+what+happens+to+your+gut+health+when+you+eat+an+apple+a+day&cc=US"
+    },
+    "publisher": "Parade on MSN",
+    "query": "Here's exactly what happens to your gut health when you eat an apple a day",
+    "score": 20
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Here%27s+exactly+what+happens+to+your+gut+health+when+you+eat+an+apple+a+day&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/health/diseases-and-conditions/here-s-exactly-what-happens-to-your-gut-health-when-you-eat-an-apple-a-day/ar-AA2drx5Q?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Here's exactly what happens to your gut health when you eat an apple a day",
+    "title_2": "The Impact of Daily Apple Consumption on Gut Health",
+    "subtitle": "Eating an apple daily can significantly benefit gut health, promoting digestion and overall wellness.",
+    "tag_1": "#GutHealth",
+    "tag_2": "#HealthyEating",
+    "content_html": "<h2>Introduction to Gut Health</h2><p>Gut health plays a crucial role in overall well-being, influencing digestion, immunity, and even mood. Recent discussions highlight the benefits of incorporating apples into daily diets.</p><h2>Benefits of Apples</h2><p>Apples are rich in dietary fiber, particularly pectin, which is known to support gut health. This fiber acts as a prebiotic, feeding beneficial gut bacteria and promoting a balanced microbiome.</p><p>Regular consumption of apples may also aid in digestion. The fiber content helps regulate bowel movements and can alleviate issues such as constipation.</p><h2>Impact on Gut Bacteria</h2><p>Research indicates that the polyphenols found in apples can positively influence gut bacteria. These compounds may enhance the growth of beneficial bacteria while inhibiting harmful strains, contributing to a healthier gut environment.</p><h2>Conclusion</h2><p>Incorporating an apple into your daily routine could be a simple yet effective strategy for improving gut health. While individual results may vary, the potential benefits of apples are supported by their nutritional profile.</p>",
+    "fact_check_notes": "The analysis is based on the nutritional benefits of apples as discussed in the source material, focusing on their impact on gut health without introducing unverified claims."
+  }
+}

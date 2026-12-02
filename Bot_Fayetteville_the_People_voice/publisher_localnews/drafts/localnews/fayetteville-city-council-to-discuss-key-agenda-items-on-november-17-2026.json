@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-11-17T15:39:46.287040+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/17/fayetteville-city-council-recap-for-nov-17-2026/",
+      "title": "Fayetteville City Council preview for Nov. 17, 2026",
+      "image_url": "news-image:3f0b4cd663425a2142f279ee2b3cc92255f92d5e38e6a76eee46e778181cd70b",
+      "text": "(File photo) On the agenda: Rezoning about 4 acres of land east of 3096 N. Blessing Circle. Vacating street right-of-way across from the new Woodland Junior High School. Changes to a previously approved plan for land near Wedington and Michael Cole drives. Appealing a denial of a permit for a short-term rental at 1275 N.",
+      "published_at": "2026-11-17T15:39:06+00:00",
+      "categories": [
+        "City Hall",
+        "Featured 2",
+        "Featured 3",
+        "City Council recaps"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses specific agenda items for the Fayetteville City Council meeting.",
+    "title": "Fayetteville City Council to Discuss Key Agenda Items on November 17, 2026",
+    "title_2": "City Council Meeting Agenda for November 17, 2026",
+    "subtitle": "The Fayetteville City Council will address several important issues, including land rezoning and street right-of-way vacating.",
+    "tag_1": "#FayettevilleCityCouncil",
+    "tag_2": "#LocalGovernment",
+    "content_html": "<h2>Upcoming City Council Meeting</h2><p>The Fayetteville City Council is set to convene on November 17, 2026, with a packed agenda that includes several significant items affecting the community.</p><h2>Key Agenda Items</h2><p>One of the primary topics for discussion is the rezoning of approximately four acres of land located east of 3096 North Blessing Circle. This change could have implications for future development in the area.</p><p>Additionally, the council will consider vacating a street right-of-way across from the newly constructed Woodland Junior High School. This decision may impact traffic patterns and accessibility for residents and students alike.</p><p>Another item on the agenda involves proposed changes to a previously approved plan for land situated near the intersection of Wedington Drive and Michael Cole Drive. These modifications could alter the intended use of the property and its integration into the surrounding neighborhood.</p><p>Lastly, the council will review an appeal regarding a denied permit for a short-term rental at 1275 North. This case highlights ongoing discussions about short-term rental regulations in Fayetteville.</p><p>Residents are encouraged to attend the meeting to stay informed about these developments and to voice their opinions on the matters at hand.</p>",
+    "fact_check_notes": "All details are based on the provided RSS metadata regarding the City Council agenda."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville City Council preview for Nov. 17, 2026",
+    "source_url": "https://fayettevilleflyer.com/2026/11/17/fayetteville-city-council-recap-for-nov-17-2026/",
+    "published_at": "2026-11-17T15:39:06+00:00",
+    "categories": [
+      "City Hall",
+      "Featured 2",
+      "Featured 3",
+      "City Council recaps"
+    ]
+  }
+}

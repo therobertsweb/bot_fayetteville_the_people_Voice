@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-05T21:26:42.083875+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 4,
+    "change": 39,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-05T21:24:14.598990+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/money/general/nevada-health-link-opens-window-shopping-ahead-of-2027-enrollment/ar-AA2dCLjJ?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Nevada+Health+Link+opens+window-shopping+ahead+of+2027+enrollment&cc=US",
+      "news": "https://www.bing.com/news/search?q=Nevada+Health+Link+opens+window-shopping+ahead+of+2027+enrollment&cc=US"
+    },
+    "publisher": "KOLO-TV on MSN",
+    "query": "Nevada Health Link opens window-shopping ahead of 2027 enrollment",
+    "score": 39
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Nevada+Health+Link+opens+window-shopping+ahead+of+2027+enrollment&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/money/general/nevada-health-link-opens-window-shopping-ahead-of-2027-enrollment/ar-AA2dCLjJ?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Nevada Health Link Opens Window-Shopping Ahead of 2027 Enrollment",
+    "title_2": "Nevada Health Link Prepares for 2027 Enrollment",
+    "subtitle": "Nevada Health Link has initiated a window-shopping period for potential enrollees ahead of the 2027 health insurance enrollment season.",
+    "tag_1": "#HealthInsurance",
+    "tag_2": "#NevadaHealthLink",
+    "content_html": "<h2>Introduction to Window-Shopping</h2><p>Nevada Health Link has launched a window-shopping period, allowing residents to explore health insurance options before the upcoming 2027 enrollment season. This initiative aims to provide individuals with the opportunity to review available plans and make informed decisions regarding their healthcare coverage.</p><h2>Purpose of the Initiative</h2><p>The window-shopping phase is designed to familiarize potential enrollees with the various health insurance plans that will be available. By allowing residents to browse options ahead of time, Nevada Health Link seeks to enhance understanding of the marketplace and encourage proactive engagement with health insurance choices.</p><h2>Enrollment Timeline</h2><p>The official enrollment period for 2027 will commence later this year. The window-shopping initiative serves as a precursor, giving individuals a chance to assess their needs and preferences in advance. This approach is expected to streamline the enrollment process when it officially opens.</p><h2>Benefits of Early Exploration</h2><p>By participating in the window-shopping phase, residents can compare different plans, including premiums, coverage options, and provider networks. This early exploration is crucial for making well-informed decisions that align with personal health needs and financial situations.</p><h2>Encouraging Participation</h2><p>Nevada Health Link is encouraging all eligible residents to take advantage of this window-shopping opportunity. The initiative aims to increase awareness about the importance of health insurance and the resources available to assist individuals in navigating their options.</p><h2>Conclusion</h2><p>As the 2027 enrollment period approaches, the window-shopping initiative by Nevada Health Link represents a proactive step towards ensuring that residents are well-prepared to select the health insurance plans that best suit their needs.</p>",
+    "fact_check_notes": "The article discusses the launch of a window-shopping period by Nevada Health Link for the 2027 enrollment season, emphasizing its purpose and benefits for residents."
+  }
+}

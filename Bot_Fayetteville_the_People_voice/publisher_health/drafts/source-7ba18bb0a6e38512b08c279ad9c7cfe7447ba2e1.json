@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-29T09:49:03.997689+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Ahead of midterms, Missourians defend transgender healthcare",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/29/nx-s1-6017986/election-midterm-healthcare-transgender"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/29/nx-s1-6017986/election-midterm-healthcare-transgender",
+      "title": "Ahead of midterms, Missourians defend transgender healthcare",
+      "text": "Published: 2026-10-29T05:00:00-04:00. Feed description: The campaign to defend access to transgender healthcare for young people in Missouri is taking an unhurried approach to talking with voters about the proposed ban.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Ahead+of+midterms%2C+Missourians+defend+transgender+healthcare&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/29/nx-s1-6017986/election-midterm-healthcare-transgender",
+      "title": "Ahead of midterms, Missourians defend transgender healthcare",
+      "text": "Published: 2026-10-29T05:00:00-04:00. Feed description: The campaign to defend access to transgender healthcare for young people in Missouri is taking an unhurried approach to talking with voters about the proposed ban.",
+      "image_url": "news-image:7ba18bb0a6e38512b08c279ad9c7cfe7447ba2e19f713f7128fb1d38f1f06f51"
+    }
+  ],
+  "draft": {
+    "title": "Ahead of midterms, Missourians defend transgender healthcare",
+    "title_2": "Missourians Advocate for Transgender Healthcare Access",
+    "subtitle": "As midterm elections approach, advocates in Missouri are engaging voters on the importance of transgender healthcare access for youth amid proposed bans.",
+    "tag_1": "#TransgenderHealthcare",
+    "tag_2": "#MidtermElections",
+    "content_html": "<p>With the midterm elections on the horizon, advocates in Missouri are actively working to protect access to transgender healthcare for young people. The campaign is characterized by a deliberate and thoughtful approach to engaging voters about the implications of a proposed ban on such healthcare services.</p><p>Supporters emphasize the importance of these healthcare options for the well-being of transgender youth, aiming to raise awareness and foster understanding among the electorate. The discussions are intended to clarify the potential consequences of restricting access to necessary medical care for this vulnerable population.</p>",
+    "fact_check_notes": "The analysis is based on confirmed facts regarding advocacy efforts in Missouri related to transgender healthcare access ahead of the midterm elections.",
+    "_url": "source-7ba18bb0a6e38512b08c279ad9c7cfe7447ba2e1"
+  }
+}

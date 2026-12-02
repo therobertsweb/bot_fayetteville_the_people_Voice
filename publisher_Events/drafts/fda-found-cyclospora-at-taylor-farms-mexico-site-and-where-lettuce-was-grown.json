@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-03T08:14:22.367230+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 10,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-03T01:09:29.588800+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/money/general/fda-found-cyclospora-at-taylor-farms-mexico-site-and-where-lettuce-was-grown/ar-AA2drLfX?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=FDA+found+cyclospora+at+Taylor+Farms+Mexico+site+and+where+lettuce+was+grown&cc=US",
+      "news": "https://www.bing.com/news/search?q=FDA+found+cyclospora+at+Taylor+Farms+Mexico+site+and+where+lettuce+was+grown&cc=US"
+    },
+    "publisher": "The Washington Post on MSN",
+    "query": "FDA found cyclospora at Taylor Farms Mexico site and where lettuce was grown",
+    "score": 10
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=FDA+found+cyclospora+at+Taylor+Farms+Mexico+site+and+where+lettuce+was+grown&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/money/general/fda-found-cyclospora-at-taylor-farms-mexico-site-and-where-lettuce-was-grown/ar-AA2drLfX?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "FDA Found Cyclospora at Taylor Farms Mexico Site and Where Lettuce Was Grown",
+    "title_2": "FDA Identifies Cyclospora at Taylor Farms Site in Mexico",
+    "subtitle": "The FDA's recent findings of cyclospora at a Taylor Farms facility raise concerns about food safety and public health.",
+    "tag_1": "#FoodSafety",
+    "tag_2": "#Health",
+    "content_html": "<h2>Overview of the FDA's Findings</h2><p>The U.S. Food and Drug Administration (FDA) has reported the discovery of cyclospora at a facility operated by Taylor Farms in Mexico. This finding is significant as cyclospora is a parasite that can cause gastrointestinal illness in humans.</p><h2>Implications for Food Safety</h2><p>The presence of cyclospora at the Taylor Farms site raises serious questions about food safety protocols in place at the facility. Cyclospora is often associated with contaminated fresh produce, particularly leafy greens, which are widely consumed in the United States.</p><h2>Potential Impact on Consumers</h2><p>Consumers may be at risk of exposure to cyclospora through contaminated lettuce and other produce sourced from the affected site. Symptoms of cyclospora infection can include diarrhea, stomach cramps, and nausea, leading to concerns about public health and safety.</p><h2>Response from Taylor Farms</h2><p>As of now, it remains unclear how Taylor Farms plans to address these findings. The company has not publicly detailed any immediate actions or changes to their operations in response to the FDA's report.</p><h2>Future Considerations</h2><p>Moving forward, it will be crucial for both the FDA and Taylor Farms to ensure that stringent food safety measures are implemented to prevent future contamination. The situation underscores the importance of rigorous testing and monitoring of food products before they reach consumers.</p>",
+    "fact_check_notes": "The FDA has confirmed the presence of cyclospora at a Taylor Farms facility in Mexico, which raises concerns about food safety related to lettuce and other produce."
+  }
+}

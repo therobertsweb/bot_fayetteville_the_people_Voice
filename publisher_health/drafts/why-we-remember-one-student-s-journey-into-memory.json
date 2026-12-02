@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T20:23:51.555314+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Why we remember: One student's journey into memory",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/09/nx-s1-5986352/memory-family-burger-king-grandfather"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5986352/memory-family-burger-king-grandfather",
+      "title": "Why we remember: One student's journey into memory",
+      "text": "Published: 2026-10-09T05:00:00-04:00. Feed description: Why one teen can't let go of the time he ate fries with his great-grandpa.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Why+we+remember%3A+One+student%27s+journey+into+memory&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5986352/memory-family-burger-king-grandfather",
+      "title": "Why we remember: One student's journey into memory",
+      "text": "Published: 2026-10-09T05:00:00-04:00. Feed description: Why one teen can't let go of the time he ate fries with his great-grandpa.",
+      "image_url": "news-image:faa349d4e3525a37094d0557d5ab660b51a024be70d32694d56c6bb29b85174d"
+    }
+  ],
+  "draft": {
+    "title": "Why we remember: One student's journey into memory",
+    "title_2": "Exploring Memory Through a Personal Lens",
+    "subtitle": "A student's reflection on cherished moments with his great-grandfather highlights the significance of memory in shaping our identities.",
+    "tag_1": "#Memory",
+    "tag_2": "#Health",
+    "content_html": "<p>A recent NPR piece delves into the poignant memories of a student who reflects on a simple yet meaningful experience shared with his great-grandfather. The narrative centers around a moment spent together at a fast-food restaurant, where the act of eating fries becomes a symbol of connection and nostalgia.</p><p>This exploration of memory underscores its role in personal identity and emotional well-being. The student’s journey illustrates how specific memories can resonate deeply, influencing our understanding of family and the past. Such reflections serve as a reminder of the importance of cherishing moments that shape our lives.</p>",
+    "fact_check_notes": "The article discusses a student's memories related to his great-grandfather, emphasizing the emotional significance of these recollections."
+  }
+}

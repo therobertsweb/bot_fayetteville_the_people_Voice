@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-09T20:59:09.065488+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/09/arsagas-on-the-mountain-coming-soon-to-mount-sequoyah-campus/",
+      "title": "Arsaga’s on the Mountain coming soon to Mount Sequoyah campus",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/arsagasft.jpg",
+      "text": "The king of creating beloved spaces in Fayetteville has a new project in the works. Cary Arsaga, founder of the Arsaga’s coffee shops and restaurants around Fayetteville, is working to open a new space on the campus of Mount Sequoyah Center, located at 150 N. Skyline Drive in Fayetteville. Arsaga is currently working to transform",
+      "published_at": "2026-10-09T20:55:53+00:00",
+      "categories": [
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a new project by a local business owner in Fayetteville.",
+    "title": "New Arsaga’s Coffee Shop Set to Open at Mount Sequoyah Center",
+    "title_2": "Arsaga’s Expands with New Location at Mount Sequoyah",
+    "subtitle": "Cary Arsaga is developing a new coffee shop and restaurant on the Mount Sequoyah campus in Fayetteville.",
+    "tag_1": "#FayettevilleEats",
+    "tag_2": "#LocalBusiness",
+    "content_html": "<h2>Exciting New Development</h2><p>Cary Arsaga, well-known for his popular coffee shops and restaurants throughout Fayetteville, is embarking on a new venture. He is in the process of establishing a new location at the Mount Sequoyah Center, situated at 150 N. Skyline Drive.</p><p>This new project aims to create a welcoming space that aligns with Arsaga's vision of community-oriented dining and coffee experiences. The Mount Sequoyah Center, known for its scenic views and community events, will soon feature this new addition, further enhancing its appeal.</p><h2>Community Impact</h2><p>The opening of Arsaga’s on the Mountain is expected to attract both locals and visitors, providing a new spot for social gatherings, meetings, and relaxation. As Fayetteville continues to grow, the addition of this new establishment highlights the city's vibrant food and drink scene.</p><p>Arsaga's commitment to quality and community engagement has made his establishments beloved by many. The new coffee shop is anticipated to reflect these values, offering a menu that caters to a variety of tastes while fostering a sense of belonging among patrons.</p>",
+    "fact_check_notes": "Information is based on the provided RSS metadata regarding Cary Arsaga's new project."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Arsaga’s on the Mountain coming soon to Mount Sequoyah campus",
+    "source_url": "https://fayettevilleflyer.com/2026/10/09/arsagas-on-the-mountain-coming-soon-to-mount-sequoyah-campus/",
+    "published_at": "2026-10-09T20:55:53+00:00",
+    "categories": [
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

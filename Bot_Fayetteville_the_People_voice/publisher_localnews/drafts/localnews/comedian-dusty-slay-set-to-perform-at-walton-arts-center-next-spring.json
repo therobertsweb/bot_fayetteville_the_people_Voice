@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-14T19:24:51.716930+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/14/comedian-dusty-slay-to-return-to-walton-arts-center/",
+      "title": "Comedian Dusty Slay to return to Walton Arts Center",
+      "image_url": "news-image:402b9bcd949a925145d9e1fedafc28853d0017c27003fdba42f8b406d9ce63a9",
+      "text": "The comedian this week announced plans to return Walton Arts Center for a show next spring on Friday, April 23.",
+      "published_at": "2026-10-14T19:19:50+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event involves a performance at the Walton Arts Center in Fayetteville.",
+    "title": "Comedian Dusty Slay Set to Perform at Walton Arts Center Next Spring",
+    "title_2": "Dusty Slay to Return to Walton Arts Center in April",
+    "subtitle": "Dusty Slay will bring his comedic talents back to Fayetteville for a show on April 23, 2026.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#Comedy",
+    "content_html": "<h2>Comedian Dusty Slay to Return to Fayetteville</h2><p>Fayetteville's Walton Arts Center will welcome comedian Dusty Slay for a performance on Friday, April 23, 2026. Known for his unique blend of storytelling and observational humor, Slay has garnered a loyal following and is expected to draw a crowd eager for laughter.</p><p>Slay's return to the Walton Arts Center comes after previous successful shows, where audiences have enjoyed his relatable comedic style. His performances often touch on everyday life, making them accessible and enjoyable for a wide range of attendees.</p><h2>Tickets and Show Details</h2><p>Tickets for the show will be available for purchase through the Walton Arts Center's website. Fans are encouraged to secure their seats early, as Slay's shows tend to sell out quickly. This performance is part of a broader lineup of events at the Walton Arts Center, which continues to be a hub for arts and entertainment in Fayetteville.</p><p>As the date approaches, more details about the show and any special guests will likely be announced, adding to the excitement surrounding Slay's return. Residents of Fayetteville and surrounding areas can look forward to an evening filled with humor and entertainment.</p>",
+    "fact_check_notes": "The article is based on the announcement of Dusty Slay's performance at the Walton Arts Center, which is a local venue in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Comedian Dusty Slay to return to Walton Arts Center",
+    "source_url": "https://fayettevilleflyer.com/2026/10/14/comedian-dusty-slay-to-return-to-walton-arts-center/",
+    "published_at": "2026-10-14T19:19:50+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

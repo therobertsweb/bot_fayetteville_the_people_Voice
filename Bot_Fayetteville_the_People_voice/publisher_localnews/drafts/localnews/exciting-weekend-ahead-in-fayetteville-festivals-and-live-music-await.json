@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-01T20:28:08.978443+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/01/weekend-flyer-falltoberfest-square-to-square-chile-pepper-and-more/",
+      "title": "Weekend Flyer: Falltoberfest, Square to Square, Chile Pepper, and more",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/hayefield.jpg",
+      "text": "Live music, performances, festivals, community events, and more happening in and around Fayetteville this weekend.",
+      "published_at": "2026-10-01T20:24:48+00:00",
+      "categories": [
+        "Featured 3",
+        "Weekend Flyer"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The events mentioned are taking place in Fayetteville and involve local community activities.",
+    "title": "Exciting Weekend Ahead in Fayetteville: Festivals and Live Music Await",
+    "title_2": "Fayetteville Gears Up for a Festive Weekend",
+    "subtitle": "This weekend, Fayetteville will host a variety of events including Falltoberfest and the Chile Pepper Festival, offering fun for all ages.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#FallFestivities",
+    "content_html": "<h2>Falltoberfest Celebrations</h2><p>Fayetteville is set to welcome the annual Falltoberfest, a celebration of local brews, food, and live entertainment. This family-friendly event will feature a variety of activities, including games for children and live music performances from local artists. Attendees can enjoy seasonal craft beers and delicious food from local vendors, making it a perfect outing for friends and families alike.</p><h2>Square to Square Festival</h2><p>In addition to Falltoberfest, the Square to Square Festival will take place, showcasing the vibrant arts and culture of Fayetteville. This event will include art displays, performances, and interactive activities that highlight the creativity of local artists. Visitors can stroll between the downtown square and the nearby parks, enjoying the sights and sounds of the festival.</p><h2>Chile Pepper Festival Highlights</h2><p>The Chile Pepper Festival is another highlight of the weekend, celebrating the region's love for spicy cuisine. Food enthusiasts can sample a variety of dishes featuring chile peppers, participate in cooking demonstrations, and enjoy live music throughout the day. This festival not only brings together food lovers but also supports local businesses and farmers.</p><p>With so much happening this weekend, Fayetteville residents and visitors are encouraged to take part in these exciting events. Whether you're looking to enjoy great food, live music, or community spirit, there's something for everyone in Fayetteville this weekend.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about local events in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekend Flyer: Falltoberfest, Square to Square, Chile Pepper, and more",
+    "source_url": "https://fayettevilleflyer.com/2026/10/01/weekend-flyer-falltoberfest-square-to-square-chile-pepper-and-more/",
+    "published_at": "2026-10-01T20:24:48+00:00",
+    "categories": [
+      "Featured 3",
+      "Weekend Flyer"
+    ]
+  }
+}

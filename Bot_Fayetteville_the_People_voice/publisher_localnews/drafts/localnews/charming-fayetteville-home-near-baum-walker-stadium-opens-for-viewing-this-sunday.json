@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-20T14:26:42.955217+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/20/flyer-homes-presents-a-fayetteville-home-near-baum-walker-stadium-opens-its-doors-sunday/",
+      "title": "Sponsored Flyer Homes presents: A Fayetteville home near Baum-Walker Stadium opens its doors Sunday",
+      "image_url": "news-image:6a91a95b18b76533080ba521dbaf4d69c3fed9439c910af4937c8a466e13e797",
+      "text": "This three-bedroom home on South Custer Lane offers easy access to campus and downtown, thoughtful updates and plenty of outdoor charm.",
+      "published_at": "2026-11-20T13:22:00+00:00",
+      "categories": [
+        "Featured 3",
+        "Paid posts"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a Fayetteville home for sale, which is directly relevant to local real estate.",
+    "title": "Charming Fayetteville Home Near Baum-Walker Stadium Opens for Viewing This Sunday",
+    "title_2": "Explore a Beautiful Home Close to Campus and Downtown",
+    "subtitle": "A three-bedroom residence on South Custer Lane features modern updates and outdoor appeal.",
+    "tag_1": "#FayettevilleRealEstate",
+    "tag_2": "#OpenHouse",
+    "content_html": "<h2>Discover Your New Home</h2><p>This Sunday, prospective buyers will have the opportunity to tour a delightful three-bedroom home located on South Custer Lane in Fayetteville. Situated conveniently near Baum-Walker Stadium, this property is ideal for those who want to be close to the excitement of campus life and the vibrant downtown area.</p><p>The home boasts thoughtful updates that enhance its charm while maintaining a welcoming atmosphere. With spacious living areas and a well-appointed kitchen, it is designed for both comfort and functionality. The outdoor space is equally inviting, offering plenty of room for relaxation and entertaining.</p><h2>Perfect Location for Fayetteville Residents</h2><p>Living in this neighborhood means easy access to local amenities, parks, and dining options, making it a prime spot for families, students, and professionals alike. The proximity to the University of Arkansas adds to its appeal, providing a lively community atmosphere.</p><p>Whether you are looking to settle down or invest in a property with great potential, this home is worth a visit. Open house attendees will have the chance to explore the features that make this residence a standout choice in Fayetteville's competitive real estate market.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about a home opening for viewing in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Sponsored Flyer Homes presents: A Fayetteville home near Baum-Walker Stadium opens its doors Sunday",
+    "source_url": "https://fayettevilleflyer.com/2026/11/20/flyer-homes-presents-a-fayetteville-home-near-baum-walker-stadium-opens-its-doors-sunday/",
+    "published_at": "2026-11-20T13:22:00+00:00",
+    "categories": [
+      "Featured 3",
+      "Paid posts"
+    ]
+  }
+}

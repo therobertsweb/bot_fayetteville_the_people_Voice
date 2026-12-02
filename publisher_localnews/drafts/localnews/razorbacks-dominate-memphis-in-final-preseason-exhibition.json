@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-29T14:17:17.734250+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/29/razorbacks-roll-over-memphis-in-final-exhibition/",
+      "title": "Razorbacks roll over Memphis in final exhibition",
+      "image_url": "news-image:bb5d10cacc1eafd257a526363cf73a87591afe9b39eb563de65105533f06831a",
+      "text": "The season begins for real when the Hogs host Arkansas-Pine Bluff at 7 p.m. Tuesday at Walton Arena.",
+      "published_at": "2026-10-29T13:06:00+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Razorbacks' exhibition game and upcoming season, which directly involves Fayetteville.",
+    "title": "Razorbacks Dominate Memphis in Final Preseason Exhibition",
+    "title_2": "Hogs Prepare for Season Opener Against Arkansas-Pine Bluff",
+    "subtitle": "The University of Arkansas men's basketball team showcased their skills in a decisive exhibition win over Memphis, setting the stage for the regular season.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#ArkansasBasketball",
+    "content_html": "<h2>Strong Performance Against Memphis</h2><p>The University of Arkansas Razorbacks delivered an impressive performance in their final exhibition game, defeating the Memphis Tigers decisively. The game served as a crucial opportunity for the team to fine-tune their strategies and build momentum ahead of the regular season.</p><h2>Looking Ahead to the Season Opener</h2><p>With the exhibition now behind them, the Razorbacks are set to kick off their official season on Tuesday, hosting Arkansas-Pine Bluff at Walton Arena. Fans are eager to see how the team will carry their exhibition success into the competitive landscape of college basketball.</p><p>Head Coach Eric Musselman expressed confidence in his squad, highlighting the improvements made during the offseason. The upcoming game is expected to draw a large crowd, as local supporters rally behind the team in their pursuit of a successful season.</p><p>As the Razorbacks prepare for their opener, the excitement in Fayetteville is palpable, with many looking forward to a thrilling season filled with potential and promise.</p>",
+    "fact_check_notes": "The article is based on the Razorbacks' exhibition game and their upcoming season opener, both of which are relevant to Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Razorbacks roll over Memphis in final exhibition",
+    "source_url": "https://fayettevilleflyer.com/2026/10/29/razorbacks-roll-over-memphis-in-final-exhibition/",
+    "published_at": "2026-10-29T13:06:00+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

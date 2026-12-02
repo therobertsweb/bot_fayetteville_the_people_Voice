@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-06T15:54:49.779651+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/06/thai-diner-closes-ny-style-pizza-chain-to-open-in-its-place/",
+      "title": "Thai Diner closes, NY-style pizza chain to open in its place",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/thaidiner.jpg",
+      "text": "A longtime Thai food restaurant on College Avenue has closed its doors, and a pizza restaurant chain plans to open in its place.",
+      "published_at": "2026-10-06T15:51:58+00:00",
+      "categories": [
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The closure of a Thai restaurant and the opening of a pizza chain on College Avenue directly impacts Fayetteville's dining scene.",
+    "title": "Thai Diner Closes, New Pizza Chain Set to Open on College Avenue",
+    "title_2": "New Pizza Restaurant to Replace Closed Thai Diner",
+    "subtitle": "A popular Thai restaurant on College Avenue has shut down, making way for a new pizza chain to join Fayetteville's vibrant food scene.",
+    "tag_1": "#FayettevilleEats",
+    "tag_2": "#LocalDining",
+    "content_html": "<h2>Changes on College Avenue</h2><p>Fayetteville's culinary landscape is shifting as a longtime Thai restaurant has officially closed its doors. The establishment, known for its authentic dishes and loyal customer base, has been a staple on College Avenue for many years.</p><p>In its place, a new pizza chain is preparing to open, promising to bring a fresh dining option to the area. This transition reflects the ongoing evolution of Fayetteville's food scene, which continues to attract diverse culinary offerings.</p><h2>Community Reactions</h2><p>Local residents have expressed mixed feelings about the closure of the Thai diner. While many are saddened to see a beloved restaurant go, there is also excitement about the prospect of a new pizza option. The chain is expected to cater to both families and students, providing a casual dining experience.</p><p>As the new restaurant prepares for its opening, Fayetteville's food enthusiasts are eager to see how it will fit into the local dining culture. The area has seen a surge in new eateries, and this latest addition is anticipated to contribute to the vibrant atmosphere of College Avenue.</p>",
+    "fact_check_notes": "The article is based on the closure of a Thai restaurant and the opening of a pizza chain, both of which are located on College Avenue in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Thai Diner closes, NY-style pizza chain to open in its place",
+    "source_url": "https://fayettevilleflyer.com/2026/10/06/thai-diner-closes-ny-style-pizza-chain-to-open-in-its-place/",
+    "published_at": "2026-10-06T15:51:58+00:00",
+    "categories": [
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

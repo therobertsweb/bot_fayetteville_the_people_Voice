@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-26T09:39:13.171950+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Special ed diaries: Teachers tell NPR about their most joyous, most difficult moments",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/26/nx-s1-6000653/special-education-teacher-shortage"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/26/nx-s1-6000653/special-education-teacher-shortage",
+      "title": "Special ed diaries: Teachers tell NPR about their most joyous, most difficult moments",
+      "text": "Published: 2026-10-26T05:00:00-04:00. Feed description: What makes special education teaching jobs so hard to fill? NPR set out to find some answers by talking to more than a dozen teachers who do this work every day.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Special+ed+diaries%3A+Teachers+tell+NPR+about+their+most+joyous%2C+most+difficult+moments&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/26/nx-s1-6000653/special-education-teacher-shortage",
+      "title": "Special ed diaries: Teachers tell NPR about their most joyous, most difficult moments",
+      "text": "Published: 2026-10-26T05:00:00-04:00. Feed description: What makes special education teaching jobs so hard to fill? NPR set out to find some answers by talking to more than a dozen teachers who do this work every day.",
+      "image_url": "news-image:de0db3fd94eba7f5e1e6918ddebe9867d9ecee018fed41df6ff8ea837a182363"
+    }
+  ],
+  "draft": {
+    "title": "Special ed diaries: Teachers tell NPR about their most joyous, most difficult moments",
+    "title_2": "Insights from Special Education Teachers on Their Challenges and Joys",
+    "subtitle": "NPR explores the experiences of special education teachers, revealing the challenges and rewards they face in their vital roles.",
+    "tag_1": "#SpecialEducation",
+    "tag_2": "#TeacherChallenges",
+    "content_html": "<p>NPR recently highlighted the experiences of special education teachers, shedding light on the unique challenges they encounter in their profession. Through interviews with over a dozen educators, the report delves into the emotional highs and lows of teaching students with special needs.</p><p>Teachers shared their most joyous moments, such as witnessing student breakthroughs and personal growth, alongside the difficulties they face, including high turnover rates and the emotional toll of the job. The insights provided by these educators underscore the critical need for support and resources in special education.</p>",
+    "fact_check_notes": "The article is based on interviews with special education teachers and discusses the challenges of filling these teaching positions.",
+    "_url": "source-de0db3fd94eba7f5e1e6918ddebe9867d9ecee01"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T22:25:13.077029+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Rise in accidents involving kids and e-bikes sparks debate about regulation",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/12/nx-s1-5969944/rise-in-accidents-involving-kids-and-e-bikes-sparks-debate-about-regulation"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/12/nx-s1-5969944/rise-in-accidents-involving-kids-and-e-bikes-sparks-debate-about-regulation",
+      "title": "Rise in accidents involving kids and e-bikes sparks debate about regulation",
+      "text": "Published: 2026-10-12T18:08:45-04:00. Feed description: Emergency room departments are reporting soaring numbers of pediatric trauma accidents associated with micromobility devices. Experts and advocates agree that the federal government needs to step in.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Rise+in+accidents+involving+kids+and+e-bikes+sparks+debate+about+regulation&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/12/nx-s1-5969944/rise-in-accidents-involving-kids-and-e-bikes-sparks-debate-about-regulation",
+      "title": "Rise in accidents involving kids and e-bikes sparks debate about regulation",
+      "text": "Published: 2026-10-12T18:08:45-04:00. Feed description: Emergency room departments are reporting soaring numbers of pediatric trauma accidents associated with micromobility devices. Experts and advocates agree that the federal government needs to step in.",
+      "image_url": "news-image:c4a5d77cf7711614c4603ddb120384441b59e8c082dda29dc523ac24e74d4d36"
+    }
+  ],
+  "draft": {
+    "title": "Rise in accidents involving kids and e-bikes sparks debate about regulation",
+    "title_2": "Debate on E-Bike Regulations Intensifies Amid Rising Child Accidents",
+    "subtitle": "Emergency rooms are seeing a sharp increase in pediatric injuries linked to e-bikes, prompting calls for federal regulation.",
+    "tag_1": "#Health",
+    "tag_2": "#EBikes",
+    "content_html": "<p>Emergency room data indicates a significant rise in pediatric trauma cases related to e-bikes and other micromobility devices. This alarming trend has raised concerns among health experts and advocates, who are urging the federal government to implement regulations to enhance safety.</p><p>The increase in accidents involving children and e-bikes has sparked a broader discussion about the need for oversight in the rapidly growing micromobility sector. Stakeholders are emphasizing the importance of establishing guidelines to protect young riders and ensure safer usage of these devices.</p><p>As the debate unfolds, the focus remains on finding effective solutions to mitigate risks while promoting the benefits of e-bikes as a sustainable transportation option.</p>",
+    "fact_check_notes": "The article reports on the rise in pediatric injuries linked to e-bikes and calls for federal regulation, highlighting the need for safety measures."
+  }
+}

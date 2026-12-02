@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-25T10:10:04.150367+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "When a teen posts a selfie, how much filter is 'too much' filter?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/25/nx-s1-6011190/meta-facebook-settlement-beauty-filters-ai"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/25/nx-s1-6011190/meta-facebook-settlement-beauty-filters-ai",
+      "title": "When a teen posts a selfie, how much filter is 'too much' filter?",
+      "text": "Published: 2026-10-25T06:00:00-04:00. Feed description: The recent Meta settlement includes a clause banning \"cosmetic procedure filters\" for teens. But defining what constitutes an extreme makeover isn't easy.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=When+a+teen+posts+a+selfie%2C+how+much+filter+is+%27too+much%27+filter%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/25/nx-s1-6011190/meta-facebook-settlement-beauty-filters-ai",
+      "title": "When a teen posts a selfie, how much filter is 'too much' filter?",
+      "text": "Published: 2026-10-25T06:00:00-04:00. Feed description: The recent Meta settlement includes a clause banning \"cosmetic procedure filters\" for teens. But defining what constitutes an extreme makeover isn't easy.",
+      "image_url": "news-image:517d1048cb110599df40a54f2ec125dd1337b580d035307851caa2afaa590140"
+    }
+  ],
+  "draft": {
+    "title": "When a teen posts a selfie, how much filter is 'too much' filter?",
+    "title_2": "Debate Over Filters in Teen Selfies Intensifies",
+    "subtitle": "A recent settlement involving Meta restricts cosmetic filters for teens, raising questions about the definition of excessive digital alteration.",
+    "tag_1": "#SocialMedia",
+    "tag_2": "#TeenCulture",
+    "content_html": "<p>The conversation around the use of filters in selfies has gained traction following a recent settlement involving Meta, the parent company of Facebook. This settlement includes a provision that prohibits the use of 'cosmetic procedure filters' for users under the age of 18. The move aims to protect young users from the potential negative impacts of unrealistic beauty standards perpetuated by heavily filtered images.</p><p>However, the challenge lies in defining what constitutes an extreme filter. The line between acceptable enhancement and excessive alteration is often subjective, leading to varied opinions among teens and parents alike. As social media continues to evolve, the implications of this settlement may influence how young people perceive beauty and self-image in the digital age.</p>",
+    "fact_check_notes": "The article discusses a Meta settlement that bans cosmetic filters for teens but does not provide specific definitions for what constitutes excessive filtering.",
+    "_url": "source-517d1048cb110599df40a54f2ec125dd1337b580"
+  }
+}

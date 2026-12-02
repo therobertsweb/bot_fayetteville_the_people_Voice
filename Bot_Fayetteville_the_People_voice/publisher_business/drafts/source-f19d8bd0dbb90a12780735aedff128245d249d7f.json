@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-23T11:56:42.062084+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Why Meta is charging to post more hyperlinks",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/sections/planet-money/2026/10/23/nx-s1-6012726/why-meta-is-charging-to-post-more-hyperlinks"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/sections/planet-money/2026/10/23/nx-s1-6012726/why-meta-is-charging-to-post-more-hyperlinks",
+      "title": "Why Meta is charging to post more hyperlinks",
+      "text": "Published: 2026-10-23T07:00:00-04:00. Feed description: Social media sites aren't the biggest fans of people leaving via hyperlinks. In fact, Meta has made it subscription-worthy for a Facebook Page to post more than two hyperlinks per month. What's the rationale for companies want to keep you on their site?",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Why+Meta+is+charging+to+post+more+hyperlinks&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/sections/planet-money/2026/10/23/nx-s1-6012726/why-meta-is-charging-to-post-more-hyperlinks",
+      "title": "Why Meta is charging to post more hyperlinks",
+      "text": "Published: 2026-10-23T07:00:00-04:00. Feed description: Social media sites aren't the biggest fans of people leaving via hyperlinks. In fact, Meta has made it subscription-worthy for a Facebook Page to post more than two hyperlinks per month. What's the rationale for companies want to keep you on their site?",
+      "image_url": "news-image:f19d8bd0dbb90a12780735aedff128245d249d7f5a966e65243809b8f36a0d3a"
+    }
+  ],
+  "draft": {
+    "title": "Why Meta is charging to post more hyperlinks",
+    "title_2": "Meta introduces charges for hyperlink posts",
+    "subtitle": "Meta has implemented a new policy requiring a subscription for Facebook Pages to post more than two hyperlinks monthly, aiming to retain user engagement on its platform.",
+    "tag_1": "#Meta",
+    "tag_2": "#SocialMedia",
+    "content_html": "<p>Meta has recently announced a significant change to its policy regarding hyperlinks on Facebook Pages. Under the new guidelines, Pages will be charged a subscription fee if they wish to post more than two hyperlinks each month. This move is part of a broader strategy to encourage users to remain on the platform rather than navigate away to external sites.</p><p>The rationale behind this decision stems from social media companies' ongoing efforts to maximize user engagement. By limiting the number of outbound links, Meta aims to keep users interacting with content on its platform, thereby increasing ad revenue and overall user retention.</p><p>This policy shift reflects a growing trend among social media platforms to prioritize in-house content and reduce the traffic directed to external websites. As companies like Meta seek to enhance their business models, users and content creators may need to adapt to these new constraints.</p><p>For more details, visit the original article on NPR: <a href='https://www.npr.org/sections/planet-money/2026/10/23/nx-s1-6012726/why-meta-is-charging-to-post-more-hyperlinks'>NPR</a>.</p>",
+    "fact_check_notes": "The analysis is based on confirmed facts from the NPR article regarding Meta's new hyperlink policy.",
+    "_url": "source-f19d8bd0dbb90a12780735aedff128245d249d7f"
+  }
+}

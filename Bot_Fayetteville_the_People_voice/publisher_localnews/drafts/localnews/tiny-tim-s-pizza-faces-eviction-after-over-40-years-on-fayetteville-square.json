@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-05T20:33:48.978047+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/05/tiny-tims-pizza-could-face-eviction-after-more-than-40-years-on-fayetteville-square/",
+      "title": "Tiny Tim’s Pizza could face eviction after more than 40 years on Fayetteville square",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/tinytims.jpg",
+      "text": "A restaurant that has served pizza on the Fayetteville square for more than 40 years could face eviction this week.",
+      "published_at": "2026-10-05T20:30:40+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses Tiny Tim's Pizza, a long-standing establishment on the Fayetteville square, which is facing eviction.",
+    "title": "Tiny Tim’s Pizza Faces Eviction After Over 40 Years on Fayetteville Square",
+    "title_2": "Longtime Fayetteville Pizza Spot at Risk of Closure",
+    "subtitle": "Tiny Tim's Pizza, a beloved fixture on the Fayetteville square for over four decades, may be evicted this week, raising concerns among loyal customers and the local community.",
+    "tag_1": "#FayettevilleEats",
+    "tag_2": "#SupportLocal",
+    "content_html": "<h2>Concerns Over Tiny Tim's Future</h2><p>Tiny Tim's Pizza, a cherished restaurant that has been serving the Fayetteville community for more than 40 years, is facing potential eviction this week. The establishment, known for its iconic pizza and vibrant atmosphere, has become a staple for both locals and visitors to the Fayetteville square.</p><p>As news of the eviction spread, many patrons expressed their dismay, highlighting the restaurant's role in the community. Regular customers have shared fond memories of family gatherings and celebrations held at Tiny Tim's, emphasizing the emotional connection many have with the establishment.</p><h2>Community Response</h2><p>The potential eviction has sparked discussions among residents about the importance of supporting local businesses. Many are rallying to show their support for Tiny Tim's, with social media campaigns encouraging people to visit the restaurant and share their experiences.</p><p>Local officials have also been made aware of the situation, and some community members are hopeful that efforts can be made to help Tiny Tim's remain a part of the Fayetteville landscape. As the deadline approaches, the fate of this beloved pizza spot hangs in the balance, leaving many in the community anxious about the outcome.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which indicates that Tiny Tim's Pizza is facing eviction after over 40 years in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Tiny Tim’s Pizza could face eviction after more than 40 years on Fayetteville square",
+    "source_url": "https://fayettevilleflyer.com/2026/10/05/tiny-tims-pizza-could-face-eviction-after-more-than-40-years-on-fayetteville-square/",
+    "published_at": "2026-10-05T20:30:40+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T19:46:15.258999+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Is there an opening for Nvidia's competitors, now that Jensen Huang is out?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/13/nx-s1-6040264/is-there-an-opening-for-nvidias-competitors-now-that-jensen-huang-is-out"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/13/nx-s1-6040264/is-there-an-opening-for-nvidias-competitors-now-that-jensen-huang-is-out",
+      "title": "Is there an opening for Nvidia's competitors, now that Jensen Huang is out?",
+      "text": "Published: 2026-11-13T16:06:10-05:00. Feed description: NPR's Scott Detrow talks with Dylan Patel of the AI and semiconductor research firm SemiAnalysis about Jensen Huang's departure from Nvidia, and whether it opens up the field for Nvidia's competitors.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Is+there+an+opening+for+Nvidia%27s+competitors%2C+now+that+Jensen+Huang+is+out%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/13/nx-s1-6040264/is-there-an-opening-for-nvidias-competitors-now-that-jensen-huang-is-out",
+      "title": "Is there an opening for Nvidia's competitors, now that Jensen Huang is out?",
+      "text": "Published: 2026-11-13T16:06:10-05:00. Feed description: NPR's Scott Detrow talks with Dylan Patel of the AI and semiconductor research firm SemiAnalysis about Jensen Huang's departure from Nvidia, and whether it opens up the field for Nvidia's competitors.",
+      "image_url": "news-image:fdc68fc73f84ad9975282815331b293a15b6a5a9ff67f31d9dab02386012d5be"
+    }
+  ],
+  "draft": {
+    "title": "Is there an opening for Nvidia's competitors, now that Jensen Huang is out?",
+    "title_2": "Nvidia Faces Competition After Jensen Huang's Departure",
+    "subtitle": "NPR discusses the implications of Jensen Huang's exit from Nvidia and its potential impact on competitors in the AI and semiconductor sectors.",
+    "tag_1": "#Nvidia",
+    "tag_2": "#Semiconductors",
+    "content_html": "<p>Jensen Huang's recent departure from Nvidia has raised questions about the future competitive landscape in the AI and semiconductor industries. Analysts are examining whether this shift could provide opportunities for rival companies to gain market share.</p><p>In a discussion with Dylan Patel from SemiAnalysis, NPR explored the potential ramifications of Huang's exit. The conversation highlighted the strategic challenges Nvidia may face without its long-time leader, and how competitors might leverage this moment to strengthen their positions in the market.</p>",
+    "fact_check_notes": "The analysis is based on NPR's coverage of Jensen Huang's departure and its implications for Nvidia's competitors.",
+    "_url": "source-fdc68fc73f84ad9975282815331b293a15b6a5a9"
+  }
+}

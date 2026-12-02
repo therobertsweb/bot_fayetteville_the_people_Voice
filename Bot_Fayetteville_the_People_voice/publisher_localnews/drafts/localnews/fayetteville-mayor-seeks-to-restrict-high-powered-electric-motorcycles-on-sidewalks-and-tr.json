@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-28T14:12:39.821301+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/28/fayetteville-mayor-proposes-new-restrictions-on-high-powered-electric-motorcycles/",
+      "title": "Fayetteville mayor proposes new restrictions on high-powered electric motorcycles",
+      "image_url": "news-image:ef2d536a8226f8b6fb74039eb33b80484b6dd9a90104ea32a08bf64f508611b0",
+      "text": "High-powered electric motorcycles that resemble dirt bikes would be prohibited from Fayetteville sidewalks and city trails.",
+      "published_at": "2026-10-28T14:10:13+00:00",
+      "categories": [
+        "City Hall",
+        "Featured",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a proposal by the Fayetteville mayor that directly affects local regulations regarding electric motorcycles.",
+    "title": "Fayetteville Mayor Seeks to Restrict High-Powered Electric Motorcycles on Sidewalks and Trails",
+    "title_2": "New proposal targets electric motorcycle use in Fayetteville",
+    "subtitle": "The mayor's proposal aims to prohibit high-powered electric motorcycles from sidewalks and city trails to enhance safety for pedestrians and cyclists.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#ElectricMotorcycles",
+    "content_html": "<h2>Proposed Restrictions on Electric Motorcycles</h2><p>The mayor of Fayetteville has introduced a proposal aimed at regulating the use of high-powered electric motorcycles, particularly those that resemble dirt bikes. This initiative seeks to prohibit these vehicles from being used on sidewalks and city trails, a move that is expected to enhance safety for pedestrians and cyclists.</p><p>Concerns have been raised about the increasing popularity of these electric motorcycles, which can reach high speeds and pose risks to individuals using public walkways. The mayor's office has received feedback from community members advocating for safer environments in urban areas, particularly in spaces shared by various modes of transportation.</p><h2>Community Response and Next Steps</h2><p>As the proposal moves forward, city officials plan to hold public meetings to gather input from residents. This engagement will allow Fayetteville citizens to voice their opinions and concerns regarding the proposed restrictions. The city aims to strike a balance between accommodating new transportation technologies and ensuring public safety.</p><p>Should the proposal pass, it could set a precedent for how Fayetteville manages emerging transportation trends while prioritizing the safety of its residents. The city is committed to fostering a safe and accessible environment for all users of public spaces.</p>",
+    "fact_check_notes": "The article is based on the mayor's proposal regarding electric motorcycles, which is a relevant local issue."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville mayor proposes new restrictions on high-powered electric motorcycles",
+    "source_url": "https://fayettevilleflyer.com/2026/10/28/fayetteville-mayor-proposes-new-restrictions-on-high-powered-electric-motorcycles/",
+    "published_at": "2026-10-28T14:10:13+00:00",
+    "categories": [
+      "City Hall",
+      "Featured",
+      "Featured 3"
+    ]
+  }
+}

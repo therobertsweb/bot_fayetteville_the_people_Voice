@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-08T11:02:38.157539+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 2,
+    "change": 18,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-08T08:42:38.983870+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/bronze-bust-of-robert-f-kennedy-is-reported-stolen-from-dc-stadium-site/ar-AA2dLBxc?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Bronze+bust+of+Robert+F+Kennedy+is+reported+stolen+from+DC+stadium+site&cc=US",
+      "news": "https://www.bing.com/news/search?q=Bronze+bust+of+Robert+F+Kennedy+is+reported+stolen+from+DC+stadium+site&cc=US"
+    },
+    "publisher": "The Washington Post on MSN",
+    "query": "Bronze bust of Robert F Kennedy is reported stolen from DC stadium site",
+    "score": 18
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Bronze+bust+of+Robert+F+Kennedy+is+reported+stolen+from+DC+stadium+site&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/bronze-bust-of-robert-f-kennedy-is-reported-stolen-from-dc-stadium-site/ar-AA2dLBxc?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Bronze Bust of Robert F. Kennedy Reported Stolen from D.C. Stadium Site",
+    "title_2": "Robert F. Kennedy Bust Stolen from D.C. Site",
+    "subtitle": "A bronze bust of Robert F. Kennedy has been reported stolen from a construction site in Washington, D.C.",
+    "tag_1": "#RobertFKennedy",
+    "tag_2": "#StolenArt",
+    "content_html": "<h2>Incident Overview</h2><p>A bronze bust of Robert F. Kennedy has been reported stolen from a construction site in Washington, D.C. The bust was part of a project intended to honor the late senator and presidential candidate.</p><h2>Details of the Theft</h2><p>The theft was discovered recently, prompting an investigation by local authorities. The bust, which holds significant historical value, was reportedly taken from the site where it was being prepared for installation.</p><h2>Community Reaction</h2><p>The news of the theft has sparked concern among community members and historians alike. Many view the bust as an important tribute to Kennedy's legacy and contributions to American society.</p><h2>Ongoing Investigation</h2><p>Authorities are currently investigating the circumstances surrounding the theft. They are seeking any information that could lead to the recovery of the bust and the identification of those responsible.</p><p>The incident raises questions about the security of public art installations and the measures in place to protect such valuable pieces.</p>",
+    "fact_check_notes": "The article confirms the theft of a bronze bust of Robert F. Kennedy from a D.C. construction site. Further details about the investigation and community reactions are included."
+  }
+}

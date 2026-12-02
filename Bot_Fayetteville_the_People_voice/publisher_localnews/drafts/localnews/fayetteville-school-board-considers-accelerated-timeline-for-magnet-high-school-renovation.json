@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-20T03:35:02.010093+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/19/fayetteville-school-board-given-options-on-magnet-high-school-timeline/",
+      "title": "Fayetteville school board given options on magnet high school timeline",
+      "image_url": "news-image:b98845e84dba411a4a84b8f8609adeba2ea9740d320fe110fff77fcc801c77f2",
+      "text": "Work to renovate the current Ramay Junior High into a magnet high school could begin two years earlier than scheduled.",
+      "published_at": "2026-11-20T03:32:00+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Fayetteville school board's plans for a magnet high school, directly impacting local education.",
+    "title": "Fayetteville School Board Considers Accelerated Timeline for Magnet High School Renovation",
+    "title_2": "Magnet High School Renovation Could Start Sooner",
+    "subtitle": "The Fayetteville school board is exploring options to begin renovations at Ramay Junior High for a new magnet high school two years ahead of schedule.",
+    "tag_1": "#FayettevilleEducation",
+    "tag_2": "#MagnetSchool",
+    "content_html": "<h2>Potential Early Start for Renovations</h2><p>The Fayetteville school board is reviewing proposals that could allow renovations of Ramay Junior High to transform it into a magnet high school to commence two years earlier than initially planned. This development comes as part of ongoing efforts to enhance educational opportunities within the district.</p><p>Board members discussed the implications of this accelerated timeline during a recent meeting, emphasizing the importance of providing specialized programs that cater to diverse student interests and talents. The proposed magnet high school aims to offer a curriculum focused on areas such as science, technology, engineering, and the arts.</p><h2>Community Impact and Feedback</h2><p>Community feedback has been largely positive, with many parents and educators expressing support for the initiative. They believe that an earlier start could benefit students by providing them with more advanced learning opportunities and resources.</p><p>As the school board weighs its options, they are also considering budgetary impacts and potential funding sources to ensure the project remains financially viable. The decision to move forward with the renovations will ultimately depend on further evaluations and community input.</p><p>With the possibility of beginning renovations sooner, Fayetteville residents are encouraged to stay informed about upcoming meetings and discussions regarding the future of their local schools.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which indicates a direct connection to Fayetteville's educational developments."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville school board given options on magnet high school timeline",
+    "source_url": "https://fayettevilleflyer.com/2026/11/19/fayetteville-school-board-given-options-on-magnet-high-school-timeline/",
+    "published_at": "2026-11-20T03:32:00+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "base_url": "https://fayettevillethepeoplevoice.com",
+  "article_urls": [],
+  "max_articles": 10,
+  "interval_seconds": 300,
+  "login_interval_seconds": 30,
+  "max_replies_per_run": 5,
+  "database": "comment_counts.sqlite3",
+  "accounts": [
+    {
+      "email": "bot1@example.com",
+      "display_name": "CommunityBot1",
+      "password_env": "BOT_PASSWORD_1"
+    },
+    {
+      "email": "bot2@example.com",
+      "display_name": "CommunityBot2",
+      "password_env": "BOT_PASSWORD_2"
+    }
+  ],
+  "reply_templates": [
+    "Thanks for sharing your perspective. What detail would you like the article to explore further?",
+    "What additional information about this topic would be useful to you?",
+    "Is there a source or community resource you would recommend to readers interested in this topic?"
+  ],
+  "comment_selector": ".comments-container .comment-box"
+}

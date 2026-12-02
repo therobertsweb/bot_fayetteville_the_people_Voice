@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-09T18:27:37.561377+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/09/documentary-about-arkansas-teen-mothers-to-screen-for-free-in-fayetteville-springdale-and-rogers/",
+      "title": "Documentary about Arkansas teen mothers to screen for free in Fayetteville, Springdale and Rogers",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/bg-ft.jpg",
+      "text": "An Arkansas-based documentary following three teenage mothers as they navigate pregnancy, childbirth and early parenthood will be shown at three free screenings.",
+      "published_at": "2026-10-09T16:43:57+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The documentary screening directly involves Fayetteville and is relevant to local residents.",
+    "title": "Free Screenings of Documentary on Teen Mothers to Take Place in Fayetteville",
+    "title_2": "Documentary on Teen Mothers to Screen for Free in Fayetteville",
+    "subtitle": "A documentary highlighting the experiences of Arkansas teen mothers will be screened for free in Fayetteville, along with other local cities.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#TeenMothers",
+    "content_html": "<h2>Documentary Overview</h2><p>A new documentary focusing on the lives of three teenage mothers in Arkansas is set to be screened for free in Fayetteville, as well as in Springdale and Rogers. This film aims to shed light on the challenges and triumphs these young women face as they navigate pregnancy, childbirth, and the early stages of parenthood.</p><h2>Screening Details</h2><p>The screenings are part of an initiative to raise awareness about the realities of teen motherhood and to foster community discussions around the topic. Local residents are encouraged to attend and engage with the film's themes, which resonate with many families in the area.</p><p>Each screening will provide an opportunity for viewers to reflect on the stories presented and to consider the support systems available for young parents in the community. The documentary not only highlights personal journeys but also aims to inspire dialogue about resources and education for teen mothers.</p><h2>Community Impact</h2><p>By hosting these screenings, Fayetteville and surrounding cities are taking a proactive approach to address the needs of young families. Community leaders hope that the film will encourage local organizations to collaborate on initiatives that support teen mothers and their children.</p><p>Residents interested in attending the screenings are advised to check local listings for specific dates and locations. This event promises to be both informative and impactful for the Fayetteville community.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which includes details about the documentary and its screenings in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Documentary about Arkansas teen mothers to screen for free in Fayetteville, Springdale and Rogers",
+    "source_url": "https://fayettevilleflyer.com/2026/10/09/documentary-about-arkansas-teen-mothers-to-screen-for-free-in-fayetteville-springdale-and-rogers/",
+    "published_at": "2026-10-09T16:43:57+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

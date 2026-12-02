@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-03T22:09:27.310856+00:00",
+  "category": "business",
+  "trend": {
+    "query": "When caring for aging family members becomes cost prohibitive",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/03/nx-s1-6026479/when-caring-for-aging-family-members-becomes-cost-prohibitive"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/03/nx-s1-6026479/when-caring-for-aging-family-members-becomes-cost-prohibitive",
+      "title": "When caring for aging family members becomes cost prohibitive",
+      "text": "Published: 2026-11-03T12:09:56-05:00. Feed description: AARP reports family caregivers are spending 60% more than they were five years ago. Journalist Paula Span discusses the rising costs of caregiving and senior living, and the options available to us.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=When+caring+for+aging+family+members+becomes+cost+prohibitive&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/03/nx-s1-6026479/when-caring-for-aging-family-members-becomes-cost-prohibitive",
+      "title": "When caring for aging family members becomes cost prohibitive",
+      "text": "Published: 2026-11-03T12:09:56-05:00. Feed description: AARP reports family caregivers are spending 60% more than they were five years ago. Journalist Paula Span discusses the rising costs of caregiving and senior living, and the options available to us.",
+      "image_url": "news-image:cb6bf998e46838c1ca959e2497bd738a9f3d1e19067ed0d0f5d32d66a41aa64c"
+    }
+  ],
+  "draft": {
+    "title": "When caring for aging family members becomes cost prohibitive",
+    "title_2": "Rising Costs of Caregiving Strain Family Budgets",
+    "subtitle": "AARP highlights a significant increase in caregiving expenses, with family caregivers now spending 60% more than five years ago.",
+    "tag_1": "#Caregiving",
+    "tag_2": "#Aging",
+    "content_html": "<p>Recent findings from AARP indicate that family caregivers are facing escalating financial burdens, with expenses rising by 60% over the past five years. This trend raises concerns about the sustainability of family caregiving as a viable option for many households.</p><p>Journalist Paula Span discusses the implications of these rising costs, emphasizing the challenges families encounter when balancing caregiving responsibilities with financial realities. As senior living expenses also climb, families are urged to explore available options to manage these increasing demands.</p><p>For further details, visit the full article on NPR's website.</p>",
+    "fact_check_notes": "The analysis is based on AARP's report regarding the increase in caregiving costs and insights from journalist Paula Span.",
+    "_url": "source-cb6bf998e46838c1ca959e2497bd738a9f3d1e19"
+  }
+}

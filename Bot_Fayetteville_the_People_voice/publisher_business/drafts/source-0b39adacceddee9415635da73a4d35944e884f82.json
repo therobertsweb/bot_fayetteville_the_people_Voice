@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-21T06:43:50.126715+00:00",
+  "category": "business",
+  "trend": {
+    "appearances": 1,
+    "change": 5,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-21T06:20:22.356736+00:00",
+    "links": {
+      "article": "https://finance.yahoo.com/technology/ai/articles/rigetti-computing-rgti-powered-quantum-152322158.html",
+      "bing": "https://www.bing.com/search?q=Rigetti+Computing+%28RGTI%29+Powered+A+Quantum+Forecasting+Breakthrough+In+Finance&cc=US",
+      "news": "https://www.bing.com/news/search?q=Rigetti+Computing+%28RGTI%29+Powered+A+Quantum+Forecasting+Breakthrough+In+Finance&cc=US"
+    },
+    "publisher": "Yahoo Finance",
+    "query": "Rigetti Computing (RGTI) Powered A Quantum Forecasting Breakthrough In Finance",
+    "score": 5
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Rigetti+Computing+%28RGTI%29+Powered+A+Quantum+Forecasting+Breakthrough+In+Finance&geo=US",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/technology/ai/articles/rigetti-computing-rgti-powered-quantum-152322158.html",
+      "title": "Rigetti Computing (RGTI) Powered A Quantum Forecasting Breakthrough In Finance",
+      "image_url": "news-image:0b39adacceddee9415635da73a4d35944e884f8285a323af9d86d0078fb80314",
+      "text": "Oops, something went wrong Rigetti Computing (NasdaqCM:RGTI) hardware powered FirstQFM's new quantum reservoir computing system for financial forecasting, announced in early November 2026. FirstQFM reported that its quantum forecasting setup outperformed classical financial models on select real market data test cases. The project used Rigetti's quantum platform as the core processing layer, with FirstQFM supplying proprietary reservoir computing algorithms. FirstQFM's quantum reservoir computing results on Rigetti hardware tell only part of the story on this stock's risk profile. Check out 2 warning signs that Rigetti Computing investors should know about. This is far from the only business tied to quantum computing adoption, so it is worth comparing it with the wider peer group 25 quantum computing stocks . Rigetti Computing, a US based semiconductor player with a market cap of about $3.7b, focuses on building and operating superconducting quantum processors that outside developers such as FirstQFM can access for specialized applications. This positioning places the group in the hardware layer of the quantum stack, where it supplies infrastructure rather than end user financial software. 1 thing going right for Rigetti Computing that this headline doesn't cover. The FirstQFM pilot shows that Rigetti Computing's hardware can support a real financial use case where quantum methods beat classical benchmarks on directional accuracy and portfolio metrics. That gives Rigetti a reference point in the financial services arena, which is a large pool of potential customers that already pay for forecasting tools. This result lines up with the existing Narrative that expects Rigetti to monetize higher fidelity systems and government backed R&D by moving into broader commercial workloads. It leans on catalysts such as multi year public sector contracts and the CHIPS Act funding, which are intended to support the technology roadmap that partners like FirstQFM are now tapping. See how these catalysts shape Rigetti Computing's path to a $28.52 fair value . The cleanest signal is whether Rigetti reports additional commercial or research contracts that reference quantum reservoir computing or similar finance workloads over the next few earnings updates. Concrete mentions of new paying users building on Cepheus 1 or Novera systems would show that this is moving beyond a single pilot. Add Rigetti Computing to your Watchlist and get alerts as these catalysts play out. This article is general in nature and was produced with the assistance of AI automation, based on data and analysis from Simply Wall St. We provide commentary based on historical data and analyst forecasts only using an unbiased methodology and our articles are not intended to be financial advice. It does not constitute a recommendation to buy or sell any stock, and does not take account of your objectives, or your financial situation. We aim to bring you long-term focused analysis driven by fundamental data. Note that our analysis may not factor in the latest price-sensitive company announcements or qualitative material. Simply Wall St has no position in any stocks mentioned. Companies discussed in this article include RGTI . Have feedback on this article? Concerned about the content? Get in touch with us directly. Alternatively, email editorial-team@simplywallst.com Edit your Dock Sign in to access your portfolio"
+    }
+  ],
+  "draft": {
+    "title": "Rigetti Computing (RGTI) Powered A Quantum Forecasting Breakthrough In Finance",
+    "title_2": "Rigetti Computing Achieves Quantum Breakthrough in Financial Forecasting",
+    "subtitle": "Rigetti Computing's quantum hardware has enabled FirstQFM to outperform traditional financial models in forecasting, marking a significant advancement in quantum technology applications.",
+    "tag_1": "#QuantumComputing",
+    "tag_2": "#Finance",
+    "content_html": "<p>Rigetti Computing, a semiconductor company specializing in quantum processors, has recently collaborated with FirstQFM to develop a quantum reservoir computing system aimed at financial forecasting. Announced in early November 2026, this system reportedly surpassed classical financial models in specific real market data tests.</p><p>The project utilizes Rigetti's quantum platform as its core processing unit, while FirstQFM contributes proprietary algorithms. This partnership highlights Rigetti's role in the quantum computing landscape, focusing on providing infrastructure rather than end-user software solutions.</p><p>Despite the promising results from the pilot project, investors should remain cautious. Analysts suggest monitoring Rigetti's future earnings reports for additional contracts related to quantum reservoir computing, which could indicate the company's growth potential in the financial sector.</p><p>For further details, visit the original article on Yahoo Finance: <a href=\"https://finance.yahoo.com/technology/ai/articles/rigetti-computing-rgti-powered-quantum-152322158.html\">Yahoo Finance</a>.</p>",
+    "fact_check_notes": "The article discusses Rigetti Computing's partnership with FirstQFM and the performance of their quantum forecasting system. It emphasizes the importance of future contracts and earnings reports for assessing Rigetti's market position.",
+    "_url": "source-0b39adacceddee9415635da73a4d35944e884f82"
+  }
+}

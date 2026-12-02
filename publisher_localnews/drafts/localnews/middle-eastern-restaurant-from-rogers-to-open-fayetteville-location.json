@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-12-02T02:11:46.317630+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/30/middle-eastern-restaurant-coming-soon-to-fayetteville/",
+      "title": "Middle Eastern restaurant coming soon to Fayetteville",
+      "image_url": "news-image:a54f48c9ca5facf14a20e03efe602e1cb56bc5b128c485b780416302545e0cec",
+      "text": "A Middle Eastern restaurant that got its start in Rogers is planning to expand to Fayetteville soon.",
+      "published_at": "2026-11-30T20:39:27+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The story is directly about a new restaurant opening in Fayetteville, establishing a concrete local business development.",
+    "title": "Middle Eastern Restaurant from Rogers to Open Fayetteville Location",
+    "title_2": "Rogers-based Middle Eastern restaurant plans Fayetteville expansion",
+    "subtitle": "A Middle Eastern restaurant that began in Rogers is expanding to Fayetteville, according to a report.",
+    "tag_1": "#FayettevilleFood",
+    "tag_2": "#FayettevilleBusiness",
+    "content_html": "<h2>Expansion from Rogers</h2><p>A Middle Eastern restaurant that got its start in Rogers is planning to expand to Fayetteville soon, the Fayetteville Flyer reported. The restaurant will bring its menu to the city, though the exact location and opening date were not specified in the report.</p><p>The move marks a growth step for the business, which first established itself in Rogers before setting its sights on Fayetteville.</p><h2>What It Means for Fayetteville</h2><p>For Fayetteville diners, the addition offers another option for Middle Eastern cuisine. The restaurant’s Rogers location has built a following, and the Fayetteville spot aims to serve the local community.</p><p>Further details about the new restaurant, including its address and timeline, have not been released. The Fayetteville Flyer will provide updates as more information becomes available.</p>",
+    "fact_check_notes": "Verified facts from RSS metadata: restaurant started in Rogers, plans to expand to Fayetteville soon. No other details (name, address, opening date, menu) were provided; article avoids inventing them."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Middle Eastern restaurant coming soon to Fayetteville",
+    "source_url": "https://fayettevilleflyer.com/2026/11/30/middle-eastern-restaurant-coming-soon-to-fayetteville/",
+    "published_at": "2026-11-30T20:39:27+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

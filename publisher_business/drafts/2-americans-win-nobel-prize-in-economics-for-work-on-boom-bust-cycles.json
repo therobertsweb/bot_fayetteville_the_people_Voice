@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T19:18:19.218614+00:00",
+  "category": "business",
+  "trend": {
+    "query": "2 Americans win Nobel Prize in economics for work on boom-bust cycles",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/09/nx-s1-5996634/nobel-prize-in-economics"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5996634/nobel-prize-in-economics",
+      "title": "2 Americans win Nobel Prize in economics for work on boom-bust cycles",
+      "text": "Published: 2026-10-12T04:35:16-04:00. Feed description: Two Americans have won the Nobel Prize in economics for their work on how to smooth boom-and-bust cycles to limit unemployment and inflation.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=2+Americans+win+Nobel+Prize+in+economics+for+work+on+boom-bust+cycles&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5996634/nobel-prize-in-economics",
+      "title": "2 Americans win Nobel Prize in economics for work on boom-bust cycles",
+      "text": "Published: 2026-10-12T04:35:16-04:00. Feed description: Two Americans have won the Nobel Prize in economics for their work on how to smooth boom-and-bust cycles to limit unemployment and inflation.",
+      "image_url": "news-image:d12c58ccf8cbb8b17d3f5d30a7e93cae26672578493cab913866af853bcf89ae"
+    }
+  ],
+  "draft": {
+    "title": "2 Americans win Nobel Prize in economics for work on boom-bust cycles",
+    "title_2": "Americans awarded Nobel Prize for economic research",
+    "subtitle": "Two American economists have been recognized with the Nobel Prize for their contributions to understanding and managing economic fluctuations, particularly boom-bust cycles.",
+    "tag_1": "#Economics",
+    "tag_2": "#NobelPrize",
+    "content_html": "<p>Two American economists have been awarded the Nobel Prize in economics for their significant research on boom-bust cycles. Their work focuses on strategies to mitigate the adverse effects of these economic fluctuations, which can lead to increased unemployment and inflation.</p><p>Their findings aim to provide insights into how policymakers can better manage economic stability, ultimately benefiting the broader economy and society.</p><p>For more details, visit the source: <a href=\"https://www.npr.org/2026/10/09/nx-s1-5996634/nobel-prize-in-economics\">NPR</a>.</p>",
+    "fact_check_notes": "The article confirms the awarding of the Nobel Prize to two American economists for their research on boom-bust cycles, focusing on economic stability and its implications."
+  }
+}

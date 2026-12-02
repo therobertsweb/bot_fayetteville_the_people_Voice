@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-30T20:43:14.436841+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/30/artist-brittany-phillips-to-host-art-show-and-sale-this-weekend-at-iris-art-haus/",
+      "title": "Artist Brittany Phillips to host art show and sale this weekend at Iris Art Haus",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/BRITT.jpg",
+      "text": "A longtime local artist will host an art show and sale in Fayetteville this weekend.",
+      "published_at": "2026-09-30T20:40:41+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event involves a local artist hosting an art show and sale in Fayetteville.",
+    "title": "Local Artist Brittany Phillips to Showcase Work at Iris Art Haus This Weekend",
+    "title_2": "Brittany Phillips Hosts Art Show at Iris Art Haus",
+    "subtitle": "Fayetteville's own Brittany Phillips will present her latest creations at an art show and sale at Iris Art Haus this weekend.",
+    "tag_1": "#FayettevilleArts",
+    "tag_2": "#LocalEvents",
+    "content_html": "<h2>Art Show Details</h2><p>This weekend, Fayetteville residents will have the opportunity to explore the vibrant works of local artist Brittany Phillips at the Iris Art Haus. The event promises to be a celebration of creativity, showcasing Phillips' unique artistic style and vision.</p><h2>Supporting Local Talent</h2><p>Phillips, a well-known figure in the Fayetteville art community, has been creating and exhibiting her work for several years. Her art often reflects the beauty of the natural surroundings in Northwest Arkansas, making it a fitting representation of the local culture.</p><p>The art show and sale will not only provide attendees with a chance to purchase original pieces but also to engage with the artist herself. Phillips is excited to share her latest creations and connect with fellow art enthusiasts.</p><h2>Event Information</h2><p>The event at Iris Art Haus will take place over the weekend, offering a perfect opportunity for families and art lovers to enjoy a day out in Fayetteville. Visitors can expect a welcoming atmosphere filled with creativity and inspiration.</p><p>As the local art scene continues to thrive, events like this highlight the importance of supporting homegrown talent and fostering a sense of community through the arts.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about an art show by a local artist in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Artist Brittany Phillips to host art show and sale this weekend at Iris Art Haus",
+    "source_url": "https://fayettevilleflyer.com/2026/09/30/artist-brittany-phillips-to-host-art-show-and-sale-this-weekend-at-iris-art-haus/",
+    "published_at": "2026-09-30T20:40:41+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

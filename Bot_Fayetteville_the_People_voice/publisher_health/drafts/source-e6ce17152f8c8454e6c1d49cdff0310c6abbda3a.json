@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-29T15:51:07.263569+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Eleven states cut Medicaid coverage for refugees who are pregnant or children",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/29/nx-s1-5995636/refugees-in-11-states-are-losing-medicaid-coverage"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/29/nx-s1-5995636/refugees-in-11-states-are-losing-medicaid-coverage",
+      "title": "Eleven states cut Medicaid coverage for refugees who are pregnant or children",
+      "text": "Published: 2026-10-29T04:44:45-04:00. Feed description: When Congress cut Medicaid benefits for refugees who are in the U.S. legally, most states allowed them to continue for children and pregnant women. Arizona and 10 others did not.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Eleven+states+cut+Medicaid+coverage+for+refugees+who+are+pregnant+or+children&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/29/nx-s1-5995636/refugees-in-11-states-are-losing-medicaid-coverage",
+      "title": "Eleven states cut Medicaid coverage for refugees who are pregnant or children",
+      "text": "Published: 2026-10-29T04:44:45-04:00. Feed description: When Congress cut Medicaid benefits for refugees who are in the U.S. legally, most states allowed them to continue for children and pregnant women. Arizona and 10 others did not.",
+      "image_url": "news-image:e6ce17152f8c8454e6c1d49cdff0310c6abbda3a7ba4e73ef85af308a6ddd860"
+    }
+  ],
+  "draft": {
+    "title": "Eleven States Cut Medicaid Coverage for Refugees Who Are Pregnant or Children",
+    "title_2": "Medicaid Cuts Impact Refugees in Eleven States",
+    "subtitle": "Eleven states, including Arizona, have eliminated Medicaid coverage for pregnant refugees and children, following recent federal changes.",
+    "tag_1": "#HealthPolicy",
+    "tag_2": "#RefugeeSupport",
+    "content_html": "<p>In a significant policy shift, eleven states have decided to terminate Medicaid coverage for refugees who are pregnant or have children. This decision follows a recent change in federal guidelines that reduced Medicaid benefits for legally residing refugees. While most states opted to maintain coverage for these vulnerable groups, Arizona and ten others chose to cut these essential services.</p><p>The implications of this decision are profound, as it affects the health and well-being of many families who rely on Medicaid for necessary medical care. The states involved are now facing scrutiny over their choices, particularly regarding the potential impact on maternal and child health outcomes.</p><p>As the situation develops, advocates for refugee rights and health care access are raising concerns about the long-term effects of these cuts on communities already facing significant challenges.</p>",
+    "fact_check_notes": "Confirmed facts include the number of states cutting Medicaid and the groups affected. Context includes the implications of these cuts.",
+    "_url": "source-e6ce17152f8c8454e6c1d49cdff0310c6abbda3a"
+  }
+}

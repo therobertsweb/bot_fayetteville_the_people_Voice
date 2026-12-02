@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-19T18:31:50.393071+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/19/some-ways-to-shop-local-for-the-holidays-in-and-around-fayetteville/",
+      "title": "Sponsored Some ways to shop local for the holidays in and around Fayetteville",
+      "image_url": "news-image:240712066278150bf2717da33bd1a99e2c8670623a4de225ac12b355603045b7",
+      "text": "There are so many great local places worth supporting in and around Fayetteville. Here’s a good place to start.",
+      "published_at": "2026-11-19T18:29:16+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Paid posts"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses local shopping options in Fayetteville for the holidays.",
+    "title": "Explore Local Shopping Options This Holiday Season in Fayetteville",
+    "title_2": "Support Fayetteville Businesses This Holiday Season",
+    "subtitle": "Discover unique local shops and services to support during the holiday season in Fayetteville.",
+    "tag_1": "#ShopLocal",
+    "tag_2": "#FayettevilleHolidays",
+    "content_html": "<h2>Embrace the Spirit of Local Shopping</h2><p>As the holiday season approaches, Fayetteville residents are encouraged to support local businesses by shopping in their own community. With a variety of unique shops and services available, there are plenty of opportunities to find the perfect gifts while also contributing to the local economy.</p><h2>Local Shops to Consider</h2><p>Fayetteville is home to a diverse array of retailers, from charming boutiques to specialty stores. Many of these establishments offer handmade goods, locally sourced products, and one-of-a-kind items that you won't find in larger chain stores. By choosing to shop local, you not only find unique gifts but also help sustain the vibrant character of our community.</p><h2>Community Events and Markets</h2><p>In addition to traditional retail options, Fayetteville hosts various holiday markets and community events that showcase local artisans and vendors. These gatherings provide a festive atmosphere where residents can enjoy shopping, live entertainment, and delicious food while supporting their neighbors. Participating in these events is a great way to connect with the community and discover new local favorites.</p><p>This holiday season, make a commitment to shop local in Fayetteville. By doing so, you contribute to the growth and sustainability of our local businesses, ensuring that our community remains a thriving place for years to come.</p>",
+    "fact_check_notes": "The article is based on the theme of local shopping for the holidays, which is relevant to Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Sponsored Some ways to shop local for the holidays in and around Fayetteville",
+    "source_url": "https://fayettevilleflyer.com/2026/11/19/some-ways-to-shop-local-for-the-holidays-in-and-around-fayetteville/",
+    "published_at": "2026-11-19T18:29:16+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Paid posts"
+    ]
+  }
+}

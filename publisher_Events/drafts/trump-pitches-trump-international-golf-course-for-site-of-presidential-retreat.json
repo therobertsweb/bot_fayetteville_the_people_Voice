@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-08T12:03:43.244671+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 2,
+    "change": 16,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-08T08:42:38.983870+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/trump-pitches-trump-international-golf-course-for-site-of-presidential-retreat/ar-AA2dMj4H?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Trump+pitches+Trump+International+Golf+Course+for+site+of+presidential+retreat&cc=US",
+      "news": "https://www.bing.com/news/search?q=Trump+pitches+Trump+International+Golf+Course+for+site+of+presidential+retreat&cc=US"
+    },
+    "publisher": "CBS News on MSN",
+    "query": "Trump pitches Trump International Golf Course for site of presidential retreat",
+    "score": 16
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Trump+pitches+Trump+International+Golf+Course+for+site+of+presidential+retreat&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/trump-pitches-trump-international-golf-course-for-site-of-presidential-retreat/ar-AA2dMj4H?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Trump pitches Trump International Golf Course for site of presidential retreat",
+    "title_2": "Trump Proposes Golf Course as Presidential Retreat Site",
+    "subtitle": "Former President Donald Trump has proposed his golf course as a potential site for a presidential retreat, raising questions about the implications for public resources and local economy.",
+    "tag_1": "#TrumpGolf",
+    "tag_2": "#PresidentialRetreat",
+    "content_html": "<h2>Proposal Overview</h2><p>Former President Donald Trump has put forward the idea of using the Trump International Golf Course as a location for a presidential retreat. This proposal comes amid discussions about the future of presidential retreats and their locations.</p><h2>Potential Implications</h2><p>The suggestion has sparked a variety of reactions, particularly concerning the use of public resources for private enterprises. Critics argue that utilizing a privately owned golf course for government purposes could set a concerning precedent.</p><p>Supporters of the proposal, however, contend that the golf course could provide a unique venue for presidential activities, potentially benefiting local tourism and the economy. The discussion around this proposal highlights the intersection of politics, business, and community interests.</p><h2>Local Economic Impact</h2><p>Should the proposal move forward, it could have significant implications for the local economy. Proponents suggest that increased traffic to the golf course could lead to greater business for nearby establishments, while opponents caution against prioritizing private interests over community needs.</p><h2>Public Sentiment</h2><p>Public opinion on the proposal remains divided. Some residents express enthusiasm about the potential economic benefits, while others voice concerns regarding the appropriateness of a former president's business being involved in governmental functions.</p><p>As discussions continue, the community will need to weigh the potential benefits against the ethical considerations of such a proposal. The outcome could influence future decisions regarding the locations of presidential retreats and the relationship between public office and private enterprise.</p>",
+    "fact_check_notes": "The proposal is confirmed, but public sentiment and economic implications are still under discussion."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-07T19:07:05.162155+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/07/pottery-on-the-patio-set-for-october-17-at-community-creative-center/",
+      "title": "Pottery on the Patio set for October. 17 at Community Creative Center",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/ccc.jpg",
+      "text": "A free event featuring a host of hands-on art making activities is coming up in Fayetteville this month.",
+      "published_at": "2026-10-07T19:03:52+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is taking place in Fayetteville and is relevant to the local community.",
+    "title": "Community Creative Center to Host Pottery on the Patio Event",
+    "title_2": "Join the Fun at Pottery on the Patio in Fayetteville",
+    "subtitle": "The Community Creative Center invites residents to a free art-making event on October 17.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#CommunityArt",
+    "content_html": "<h2>Engage in Art at the Community Creative Center</h2><p>Fayetteville residents are invited to participate in a delightful event, Pottery on the Patio, scheduled for October 17 at the Community Creative Center. This free event promises a variety of hands-on art-making activities, allowing attendees to explore their creativity in a welcoming environment.</p><p>The Community Creative Center aims to foster artistic expression and community engagement through events like this. Participants of all ages will have the opportunity to create their own pottery pieces, guided by local artists and instructors.</p><h2>A Day of Creativity and Connection</h2><p>Pottery on the Patio is designed not only to showcase the art of pottery but also to encourage social interaction among community members. Families, friends, and art enthusiasts can come together to enjoy a day filled with creativity, learning, and fun.</p><p>As Fayetteville continues to embrace the arts, events like Pottery on the Patio highlight the importance of community involvement in cultural activities. Residents are encouraged to mark their calendars and join in on this exciting artistic experience.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about the event at the Community Creative Center."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Pottery on the Patio set for October. 17 at Community Creative Center",
+    "source_url": "https://fayettevilleflyer.com/2026/10/07/pottery-on-the-patio-set-for-october-17-at-community-creative-center/",
+    "published_at": "2026-10-07T19:03:52+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

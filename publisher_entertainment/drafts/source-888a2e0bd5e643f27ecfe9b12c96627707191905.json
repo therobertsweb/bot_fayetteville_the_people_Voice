@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-21T02:45:42.709774+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "appearances": 36,
+    "change": 209,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-21T02:20:38.384705+00:00",
+    "links": {
+      "article": "https://www.hollywoodreporter.com/tv/tv-news/cma-awards-2026-tv-ratings-1236760246/",
+      "bing": "https://www.bing.com/search?q=TV+Ratings%3A+CMA+Awards+Score+Seven-Year+High&cc=US",
+      "news": "https://www.bing.com/news/search?q=TV+Ratings%3A+CMA+Awards+Score+Seven-Year+High&cc=US"
+    },
+    "publisher": "The Hollywood Reporter",
+    "query": "TV Ratings: CMA Awards Score Seven-Year High",
+    "score": 209
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=TV+Ratings%3A+CMA+Awards+Score+Seven-Year+High&geo=US",
+  "sources": [
+    {
+      "url": "https://www.hollywoodreporter.com/tv/tv-news/cma-awards-2026-tv-ratings-1236760246/",
+      "title": "TV Ratings: CMA Awards Score Seven-Year High",
+      "image_url": "news-image:888a2e0bd5e643f27ecfe9b12c96627707191905f619845184371cfb21f2d589",
+      "text": "Subscribe for full access to The Hollywood Reporter Subscribe for full access to The Hollywood Reporter The show delivers its biggest audience of the 2020s so far. By Rick Porter Television Business Editor The 60th CMA Awards delivered their largest TV audience of the decade. The Nov. 18 awards averaged 7.62 million viewers on ABC and Disney+, the best same-day total for the awards since 2019 (when it brought in more than 11 million viewers). Wednesday’s show finished just ahead of the 7.57 million viewers for the 2022 awards — with the caveat that Nielsen has made several changes to the way it measures ratings in the years since then. The CMA Awards drew a 1.01 rating among adults 18-49 (equivalent to about 1.37 million people in the demographic), the first time the show has cleared a 1.0 rating since 2022. The telecast grew by 26 percent in viewers and 55 percent in adults 18-49 from a year ago (6.04 million viewers, 0.65 rating in the 18-49 demo). Related Stories TV Streaming Ratings: Rough Week for Original Series, 'From' Remains No. 1 Overall Music Taylor Swift Performs \"Our Song\" and \"I Knew It, I Knew You\" at the CMAs Ella Langley set a record with six wins at the awards, including entertainer of the year. Her long-running No. 1 hit “Choosin’ Texas” won CMA Awards for song, single and music video of the year. Along with Langley’s big night, the CMA Awards featured a performance by Taylor Swift — her first at the ceremony since 2013 — and a tribute to Dolly Parton that featured Vince Gill and host Lainey Wilson performing a duet of “I Will Always Love You.” Several other artists paid tribute to Parton during the show and on the red carpet beforehand. ABC’s annual Countdown to the CMAs special on Tuesday also earned multi-year ratings highs. Hosted by Robin Roberts, the show drew just under 3 million viewers, its best showing since 2023. Sign up for THR news straight to your inbox every day Inside the business of TV with breaking news, expert analysis and showrunner interviews Subscribe for full access to The Hollywood Reporter"
+    }
+  ],
+  "draft": {
+    "title": "TV Ratings: CMA Awards Score Seven-Year High",
+    "title_2": "CMA Awards Achieve Highest Ratings in Seven Years",
+    "subtitle": "The 60th CMA Awards attracted 7.62 million viewers, marking the largest audience of the decade and a significant increase from last year.",
+    "tag_1": "#CMAAwards",
+    "tag_2": "#TVRatings",
+    "content_html": "<p>The 60th CMA Awards, held on November 18, achieved a remarkable milestone by drawing an average of 7.62 million viewers across ABC and Disney+. This figure represents the highest same-day audience for the awards since 2019, when viewership exceeded 11 million. The latest ratings reflect a 26% increase in total viewers and a 55% rise among adults aged 18-49 compared to the previous year.</p><p>Notably, the awards show recorded a 1.01 rating in the 18-49 demographic, the first time it surpassed a 1.0 rating since 2022. This surge in viewership coincided with standout performances, including Taylor Swift's return to the CMA stage after a decade and Ella Langley's historic six wins, including entertainer of the year.</p><p>Additionally, ABC's Countdown to the CMAs special garnered nearly 3 million viewers, marking its best performance since 2023. These ratings indicate a renewed interest in country music programming and the CMA Awards, despite changes in Nielsen's measurement methods over the years.</p>",
+    "fact_check_notes": "The article confirms the CMA Awards' viewership numbers and ratings, noting significant increases from previous years. It also highlights key performances and awards without speculation.",
+    "_url": "source-888a2e0bd5e643f27ecfe9b12c96627707191905"
+  }
+}

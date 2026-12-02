@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-06T00:46:14.138199+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/05/fayetteville-panel-recommends-buying-land-on-west-side-of-town-for-park-space/",
+      "title": "Fayetteville panel recommends buying land on west side of town for park space",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/Screenshot-2026-10-05-at-7.30.50-PM.png",
+      "text": "The asking price for more than 40 acres southwest of Wedington Drive and Broyles Avenue is about $7.6 million.",
+      "published_at": "2026-10-06T00:40:11+00:00",
+      "categories": [
+        "City Hall",
+        "Featured 2",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a Fayetteville panel's recommendation regarding land acquisition for park space, directly impacting the community.",
+    "title": "Fayetteville Panel Advocates for New Park Space Acquisition",
+    "title_2": "Panel Supports Purchase of Land for Future Park Development",
+    "subtitle": "A Fayetteville advisory panel has recommended the city purchase over 40 acres of land for park development, aiming to enhance recreational space in the area.",
+    "tag_1": "#FayettevilleParks",
+    "tag_2": "#CommunityDevelopment",
+    "content_html": "<h2>Panel's Recommendation for Land Purchase</h2><p>A Fayetteville advisory panel has put forth a recommendation for the city to acquire more than 40 acres of land located southwest of Wedington Drive and Broyles Avenue. The proposed purchase price for this land is approximately $7.6 million.</p><p>The initiative aims to expand the city's park space, providing residents with additional recreational opportunities and green areas. The panel believes that investing in parkland is crucial for enhancing the quality of life in Fayetteville.</p><h2>Community Impact and Future Plans</h2><p>City officials have expressed support for the recommendation, highlighting the importance of accessible parks for community well-being. If approved, the acquisition will contribute to the city's ongoing efforts to improve public spaces and promote outdoor activities.</p><p>As Fayetteville continues to grow, the need for more recreational areas becomes increasingly vital. This potential purchase reflects the city's commitment to fostering a vibrant community through enhanced park facilities.</p>",
+    "fact_check_notes": "The article is based on the panel's recommendation regarding land acquisition for park space in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville panel recommends buying land on west side of town for park space",
+    "source_url": "https://fayettevilleflyer.com/2026/10/05/fayetteville-panel-recommends-buying-land-on-west-side-of-town-for-park-space/",
+    "published_at": "2026-10-06T00:40:11+00:00",
+    "categories": [
+      "City Hall",
+      "Featured 2",
+      "Featured 3"
+    ]
+  }
+}

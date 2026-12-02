@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-07T19:22:23.015948+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/07/jude-brotherss-explorations-of-nature-and-self-manifest-in-new-album-inspired-by-return-to-nwa/",
+      "title": "Jude Brothers’s explorations of nature and self manifest in new album inspired by return to NWA",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/judebrothers.jpg",
+      "text": "Artist Jude Brothers will celebrate the release of 'Dogwood Maiden Voyage Oct. 10 at George's.",
+      "published_at": "2026-10-07T19:20:59+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a local artist's album release event in Fayetteville.",
+    "title": "Local Artist Jude Brothers to Celebrate Album Release at George's",
+    "title_2": "Jude Brothers to Host Album Release Event at George's",
+    "subtitle": "Jude Brothers will unveil his new album 'Dogwood Maiden Voyage' on October 10 at George's in Fayetteville.",
+    "tag_1": "#FayettevilleMusic",
+    "tag_2": "#LocalArtists",
+    "content_html": "<h2>Celebrating Local Talent</h2><p>Fayetteville's own Jude Brothers is set to celebrate the release of his latest album, 'Dogwood Maiden Voyage,' on October 10 at George's Majestic Lounge. This event promises to be a significant moment for both the artist and his fans, showcasing his unique blend of music inspired by the natural beauty of Northwest Arkansas.</p><h2>Inspired by Nature</h2><p>The album reflects Brothers' deep connection to the landscapes and experiences of his home region. Drawing from the rich tapestry of the Ozarks, his music encapsulates themes of exploration and self-discovery, resonating with listeners who appreciate the interplay between nature and artistry.</p><h2>Event Details</h2><p>Fans and music lovers are encouraged to attend the album release event at George's, where Brothers will perform tracks from 'Dogwood Maiden Voyage.' This gathering not only highlights local talent but also fosters a sense of community among Fayetteville residents who share a passion for music and the arts.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about Jude Brothers' album release event."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Jude Brothers’s explorations of nature and self manifest in new album inspired by return to NWA",
+    "source_url": "https://fayettevilleflyer.com/2026/10/07/jude-brotherss-explorations-of-nature-and-self-manifest-in-new-album-inspired-by-return-to-nwa/",
+    "published_at": "2026-10-07T19:20:59+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

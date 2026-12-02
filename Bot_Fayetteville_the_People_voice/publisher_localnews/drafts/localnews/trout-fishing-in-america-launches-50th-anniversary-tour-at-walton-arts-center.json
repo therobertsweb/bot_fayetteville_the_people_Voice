@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-25T21:17:55.677115+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/22/trout-fishing-in-america-celebrates-50-years-of-making-music-together-by-making-more-music-together/",
+      "title": "Trout Fishing in America celebrates 50 years of making music together by … making more music together",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/troutfishinginamerica.jpg",
+      "text": "Trout Fishing in America will kick off their 50th anniversary tour at Walton Arts Center on Thursday.",
+      "published_at": "2026-09-23T00:35:22+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is taking place in Fayetteville and involves a local venue.",
+    "title": "Trout Fishing in America Launches 50th Anniversary Tour at Walton Arts Center",
+    "title_2": "Celebrating 50 Years of Music at Walton Arts Center",
+    "subtitle": "The beloved duo will begin their milestone tour in Fayetteville, showcasing their enduring musical legacy.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#TroutFishingInAmerica",
+    "content_html": "<h2>Milestone Celebration in Fayetteville</h2><p>Trout Fishing in America, the iconic folk duo known for their engaging performances and family-friendly music, is set to celebrate a remarkable 50 years of making music together. The duo will kick off their anniversary tour at the Walton Arts Center in Fayetteville this Thursday, marking a significant milestone in their storied career.</p><h2>A Legacy of Music</h2><p>Since their formation, Trout Fishing in America has captivated audiences with their unique blend of folk, pop, and children's music. Their songs often reflect themes of family, nature, and the joys of childhood, making them a favorite among listeners of all ages. The upcoming concert promises to be a special event, featuring a mix of classic hits and new material that showcases their evolution as artists.</p><h2>Community Engagement</h2><p>Fayetteville residents are encouraged to attend this celebratory concert, which not only highlights the duo's impressive career but also supports the local arts scene. The Walton Arts Center has long been a hub for cultural events in the region, and hosting such a significant performance underscores its role in promoting live music and community engagement.</p><p>As Trout Fishing in America embarks on this anniversary tour, fans can look forward to an evening filled with nostalgia, laughter, and the timeless melodies that have defined their music for half a century.</p>",
+    "fact_check_notes": "The article is based on the event details provided in the RSS metadata."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Trout Fishing in America celebrates 50 years of making music together by … making more music together",
+    "source_url": "https://fayettevilleflyer.com/2026/09/22/trout-fishing-in-america-celebrates-50-years-of-making-music-together-by-making-more-music-together/",
+    "published_at": "2026-09-23T00:35:22+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

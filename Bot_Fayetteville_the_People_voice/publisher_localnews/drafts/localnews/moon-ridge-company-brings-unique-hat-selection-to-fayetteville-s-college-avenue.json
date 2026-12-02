@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-22T18:18:31.523091+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/22/new-hat-store-moon-ridge-company-opens-on-college-ave/",
+      "title": "New hat store Moon Ridge Company opens on College Ave",
+      "image_url": "news-image:40c33afce9a058117fb302eec8eef3a39252fb4bdad2192bf7ccf5dfa13017fc",
+      "text": "A new hat store called Moon Ridge Hats and Heritage opened recently at 2852 N. College, in the space next to Basecamp Coffee on Oct. 9.",
+      "published_at": "2026-10-22T18:18:08+00:00",
+      "categories": [
+        "Featured 3",
+        "Retail News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the opening of a new retail store in Fayetteville.",
+    "title": "Moon Ridge Company Brings Unique Hat Selection to Fayetteville's College Avenue",
+    "title_2": "New Hat Store Opens on College Avenue",
+    "subtitle": "Moon Ridge Hats and Heritage opened its doors on October 9, offering a variety of hats.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#RetailNews",
+    "content_html": "<h2>New Retail Addition to College Avenue</h2><p>A new hat store, Moon Ridge Hats and Heritage, has officially opened in Fayetteville, located at 2852 North College Avenue, right next to Basecamp Coffee. The store opened its doors on October 9, 2026, and aims to provide a diverse selection of hats for all occasions.</p><p>Moon Ridge Company is designed to cater to both locals and visitors, featuring a range of styles from casual to formal. The store's unique offerings are expected to attract hat enthusiasts and those looking for a stylish accessory.</p><h2>Community Engagement and Local Impact</h2><p>As part of its launch, Moon Ridge Company is committed to engaging with the Fayetteville community. The store plans to host events and collaborate with local artists and businesses, fostering a sense of community and supporting the local economy.</p><p>With the growing retail scene in Fayetteville, the addition of Moon Ridge Hats and Heritage is seen as a positive step towards enhancing the shopping experience on College Avenue. Residents are encouraged to visit and explore the new offerings.</p>",
+    "fact_check_notes": "The article is based on the opening of a new store in Fayetteville, providing relevant local news."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "New hat store Moon Ridge Company opens on College Ave",
+    "source_url": "https://fayettevilleflyer.com/2026/10/22/new-hat-store-moon-ridge-company-opens-on-college-ave/",
+    "published_at": "2026-10-22T18:18:08+00:00",
+    "categories": [
+      "Featured 3",
+      "Retail News"
+    ]
+  }
+}

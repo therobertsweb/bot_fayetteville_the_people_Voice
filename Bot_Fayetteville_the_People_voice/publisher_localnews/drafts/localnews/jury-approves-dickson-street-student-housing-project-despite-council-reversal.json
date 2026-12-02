@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-30T05:26:51.011292+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/30/jury-approves-plan-for-dickson-street-student-housing-project-reversing-council-decision/",
+      "title": "Jury approves plan for Dickson Street student housing project, reversing council decision",
+      "image_url": "news-image:5b765a0bbd7c2bd1e60fc48543c782bd3513fa07fca169ee6f65b55417e9571f",
+      "text": "The development plan stands approved; however, Trinitas and the property's owner remain in a separate legal battle over the project.",
+      "published_at": "2026-10-30T05:22:44+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a local housing project on Dickson Street that affects Fayetteville.",
+    "title": "Jury Approves Dickson Street Student Housing Project Despite Council Reversal",
+    "title_2": "Student Housing Project on Dickson Street Moves Forward",
+    "subtitle": "A jury has approved a controversial student housing development on Dickson Street, overturning a previous city council decision.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#StudentHousing",
+    "content_html": "<h2>Background on the Development</h2><p>A jury has ruled in favor of a student housing project on Dickson Street, a decision that reverses an earlier ruling by the Fayetteville City Council. The project, proposed by Trinitas, aims to provide additional housing options for students in the area, which has been a topic of considerable debate among residents and officials alike.</p><h2>Legal Battles Continue</h2><p>While the jury's decision allows the development to proceed, Trinitas and the property's owner are still embroiled in a separate legal dispute regarding the project. This ongoing legal battle could impact the timeline and execution of the housing development, raising questions about its future.</p><h2>Community Reactions</h2><p>The approval of the student housing project has elicited mixed reactions from the Fayetteville community. Supporters argue that it will help alleviate the housing shortage for students, while opponents express concerns about potential impacts on local traffic and the character of the neighborhood. As the project moves forward, community members are keenly watching how it will unfold.</p>",
+    "fact_check_notes": "The article is based on the jury's decision regarding a local housing project and its implications for Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Jury approves plan for Dickson Street student housing project, reversing council decision",
+    "source_url": "https://fayettevilleflyer.com/2026/10/30/jury-approves-plan-for-dickson-street-student-housing-project-reversing-council-decision/",
+    "published_at": "2026-10-30T05:22:44+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

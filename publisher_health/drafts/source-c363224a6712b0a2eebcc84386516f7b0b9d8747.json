@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-27T19:58:19.559164+00:00",
+  "category": "health",
+  "trend": {
+    "query": "The Ebola outbreak is breaking records -- and just marked a grim milestone",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/27/g-s1-150136/ebola-outbreak-milestone-democratic-republic-congo-vaccine"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/27/g-s1-150136/ebola-outbreak-milestone-democratic-republic-congo-vaccine",
+      "title": "The Ebola outbreak is breaking records -- and just marked a grim milestone",
+      "text": "Published: 2026-10-27T15:53:12-04:00. Feed description: The current outbreak, first identified in the Democratic Republic of Congo, has now counted 10,000 patients and has spread with great speed. How can it be stopped?",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=The+Ebola+outbreak+is+breaking+records+--+and+just+marked+a+grim+milestone&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/27/g-s1-150136/ebola-outbreak-milestone-democratic-republic-congo-vaccine",
+      "title": "The Ebola outbreak is breaking records -- and just marked a grim milestone",
+      "text": "Published: 2026-10-27T15:53:12-04:00. Feed description: The current outbreak, first identified in the Democratic Republic of Congo, has now counted 10,000 patients and has spread with great speed. How can it be stopped?",
+      "image_url": "news-image:c363224a6712b0a2eebcc84386516f7b0b9d8747f0c2be929c190ea8ad666121"
+    }
+  ],
+  "draft": {
+    "title": "The Ebola outbreak is breaking records -- and just marked a grim milestone",
+    "title_2": "Ebola Outbreak Reaches 10,000 Cases in DRC",
+    "subtitle": "The ongoing Ebola outbreak in the Democratic Republic of Congo has surpassed 10,000 cases, raising urgent concerns about containment and response efforts.",
+    "tag_1": "#EbolaOutbreak",
+    "tag_2": "#PublicHealth",
+    "content_html": "<p>The current Ebola outbreak, which originated in the Democratic Republic of Congo, has reached a staggering milestone of 10,000 reported cases. This rapid spread of the virus has prompted significant alarm among health officials and the global community.</p><p>Efforts to contain the outbreak are underway, but the increasing number of infections raises questions about the effectiveness of current strategies. Health experts are calling for enhanced measures to prevent further transmission and protect vulnerable populations.</p><p>As the situation develops, the focus remains on finding effective solutions to halt the outbreak and safeguard public health.</p><p>Sources: <a href=\"https://www.npr.org/2026/10/27/g-s1-150136/ebola-outbreak-milestone-democratic-republic-congo-vaccine\">NPR</a></p>",
+    "fact_check_notes": "The article reports confirmed cases of Ebola in the Democratic Republic of Congo, emphasizing the urgency of the outbreak response.",
+    "_url": "source-c363224a6712b0a2eebcc84386516f7b0b9d8747"
+  }
+}

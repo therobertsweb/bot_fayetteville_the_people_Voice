@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-05T19:17:54.136615+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/05/fayetteville-public-meetings-oct-5-9-2026/",
+      "title": "Fayetteville public meetings: Oct. 5-9, 2026",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2014/08/cityhall.jpg",
+      "text": "City Council, Parks and Recreation Advisory Board, Urban Forestry Advisory Board and more.",
+      "published_at": "2026-10-05T13:00:51+00:00",
+      "categories": [
+        "Featured 3",
+        "Public Meetings"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses upcoming public meetings in Fayetteville, which directly affects local residents.",
+    "title": "Upcoming Public Meetings in Fayetteville: October 5-9, 2026",
+    "title_2": "Fayetteville's Public Meetings This Week",
+    "subtitle": "Residents are encouraged to participate in various public meetings scheduled for the week.",
+    "tag_1": "#FayettevilleMeetings",
+    "tag_2": "#CommunityEngagement",
+    "content_html": "<h2>City Council Meeting</h2><p>The Fayetteville City Council will convene to discuss various local issues and initiatives. Residents are invited to attend and voice their opinions on matters affecting the community.</p><h2>Parks and Recreation Advisory Board</h2><p>This board will hold a meeting to review upcoming projects and programs aimed at enhancing Fayetteville's parks and recreational facilities. Community input is vital for shaping these initiatives.</p><h2>Urban Forestry Advisory Board</h2><p>Another important meeting will be held by the Urban Forestry Advisory Board, focusing on the management and preservation of Fayetteville's urban trees. Residents interested in environmental issues are encouraged to participate.</p><p>These meetings provide an excellent opportunity for Fayetteville residents to engage with local government and contribute to the decision-making process that impacts their community.</p>",
+    "fact_check_notes": "The article is based on the scheduled public meetings in Fayetteville, ensuring accurate representation of local governance."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville public meetings: Oct. 5-9, 2026",
+    "source_url": "https://fayettevilleflyer.com/2026/10/05/fayetteville-public-meetings-oct-5-9-2026/",
+    "published_at": "2026-10-05T13:00:51+00:00",
+    "categories": [
+      "Featured 3",
+      "Public Meetings"
+    ]
+  }
+}

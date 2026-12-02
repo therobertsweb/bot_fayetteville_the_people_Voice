@@ -1,0 +1,12 @@
+{
+  "interval_minutes": 60,
+  "max_age_days": 30,
+  "sources": [
+    {"id": "kuaf_politica", "name": "KUAF · Arkansas Politics", "type": "rss", "url": "https://www.kuaf.com/arkansas-politics.rss", "enabled": true},
+    {"id": "ualr_elecciones", "name": "Little Rock Public Radio · Arkansas Elections", "type": "rss", "url": "https://www.ualrpublicradio.org/tags/arkansas-elections.rss", "electoral_feed": true, "enabled": true},
+    {"id": "sos_elecciones", "name": "Arkansas Secretary of State · Elections", "type": "official", "url": "https://www.sos.arkansas.gov/elections", "selector": "#content", "enabled": true},
+    {"id": "sos_resultados", "name": "Arkansas Secretary of State · Results", "type": "official", "url": "https://www.sos.arkansas.gov/elections/research/election-results", "selector": "#content", "enabled": true},
+    {"id": "extension_guia", "name": "University of Arkansas Extension · Voter Education", "type": "official", "url": "https://www.uaex.uada.edu/business-communities/voter-education/", "selector": "#content", "enabled": true},
+    {"id": "advocate_elecciones", "name": "Arkansas Advocate · Elections", "type": "rss", "url": "https://arkansasadvocate.com/category/elections/feed/", "enabled": false, "note": "HTTP 403 when checked on October 10, 2026; access protection is respected."}
+  ]
+}

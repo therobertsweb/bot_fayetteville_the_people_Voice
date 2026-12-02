@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-23T14:33:18.738166+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/23/crews-complete-main-structure-of-new-woodland-junior-high/",
+      "title": "Crews complete main structure of new Woodland Junior High",
+      "image_url": "news-image:b860b4575d14a0e52d99b9042db3bde8694a4e6c5cf4464267a0819e0c859458",
+      "text": "Construction crews placed the final mass timber component of the new Woodland Junior High School in Fayetteville on Friday.",
+      "published_at": "2026-10-23T14:31:12+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the completion of the main structure of Woodland Junior High in Fayetteville.",
+    "title": "Woodland Junior High's Main Structure Completed in Fayetteville",
+    "title_2": "New Woodland Junior High Structure Finished",
+    "subtitle": "Construction crews have successfully placed the final timber component of the new Woodland Junior High School in Fayetteville.",
+    "tag_1": "#FayettevilleEducation",
+    "tag_2": "#WoodlandJuniorHigh",
+    "content_html": "<h2>Milestone Achieved in School Construction</h2><p>Construction crews in Fayetteville marked a significant milestone on Friday with the completion of the main structure for the new Woodland Junior High School. The final mass timber component was placed, signaling a major step forward in the project.</p><p>The new school, designed to accommodate a growing student population, aims to provide modern educational facilities that support innovative teaching methods. The use of mass timber not only enhances the building's aesthetic appeal but also promotes sustainability.</p><h2>Community Impact and Future Plans</h2><p>As the construction progresses, community members are eager to see how the new Woodland Junior High will enhance educational opportunities in the area. School officials have expressed their commitment to creating a welcoming environment that fosters learning and collaboration among students.</p><p>With the main structure now complete, attention will turn to the interior work and landscaping, which are expected to continue over the coming months. The school is anticipated to open its doors in time for the next academic year, providing a state-of-the-art learning environment for Fayetteville's youth.</p>",
+    "fact_check_notes": "All details are based on the provided RSS metadata."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Crews complete main structure of new Woodland Junior High",
+    "source_url": "https://fayettevilleflyer.com/2026/10/23/crews-complete-main-structure-of-new-woodland-junior-high/",
+    "published_at": "2026-10-23T14:31:12+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

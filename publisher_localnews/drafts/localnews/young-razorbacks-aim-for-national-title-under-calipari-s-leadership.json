@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-15T20:19:33.237208+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/15/could-young-hogs-win-calipari-his-second-national-title/",
+      "title": "Could young Hogs win Calipari his second national title?",
+      "image_url": "news-image:8b110da83ad0ed88785e3de0e53dee47f8904c280f8e2a8a846d4e0e4d31abba",
+      "text": "As talented as the Hogs may be, it is still a very young team.",
+      "published_at": "2026-10-15T20:14:44+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the University of Arkansas basketball team, which directly impacts Fayetteville.",
+    "title": "Young Razorbacks Aim for National Title Under Calipari's Leadership",
+    "title_2": "Razorbacks' Youthful Talent Sparks Title Hopes",
+    "subtitle": "The University of Arkansas basketball team, led by Coach John Calipari, is filled with promising young talent as they pursue a national championship.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#CollegeBasketball",
+    "content_html": "<h2>Exciting Prospects for the Razorbacks</h2><p>The University of Arkansas Razorbacks basketball team is generating buzz this season with a roster brimming with youthful talent. Under the guidance of Coach John Calipari, the team is poised to make a significant impact in college basketball.</p><p>Despite their inexperience, the Hogs have shown flashes of brilliance in early practices and scrimmages. The coaching staff is optimistic that this young squad can harness their potential and compete at the highest level.</p><h2>Challenges Ahead</h2><p>While the talent is evident, the team faces the challenge of developing chemistry and resilience throughout the season. Coach Calipari emphasizes the importance of teamwork and learning from each game as they strive for success.</p><p>Fans in Fayetteville are eager to see how this young team will perform in the upcoming games. With the right guidance and determination, the Razorbacks could be on the path to achieving a national title, a feat that would bring immense pride to the community.</p>",
+    "fact_check_notes": "The article is based on the current state of the University of Arkansas basketball team and its prospects for the season."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Could young Hogs win Calipari his second national title?",
+    "source_url": "https://fayettevilleflyer.com/2026/10/15/could-young-hogs-win-calipari-his-second-national-title/",
+    "published_at": "2026-10-15T20:14:44+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-28T19:09:22.792071+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "New book revisits the 2023 killing of an unhoused man in crisis on the NYC subway",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/28/nx-s1-6019370/jordan-neely-daniel-penny-anand-giridharadas-man-in-the-mirror"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/28/nx-s1-6019370/jordan-neely-daniel-penny-anand-giridharadas-man-in-the-mirror",
+      "title": "New book revisits the 2023 killing of an unhoused man in crisis on the NYC subway",
+      "text": "Published: 2026-10-28T14:07:33-04:00. Feed description: Jordan Neely was frightening fellow passengers. A former Marine named Daniel Penny put Neely into a chokehold, killing him. Journalist Anand Giridharadas investigates the incident in Man in the Mirror.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=New+book+revisits+the+2023+killing+of+an+unhoused+man+in+crisis+on+the+NYC+subway&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/28/nx-s1-6019370/jordan-neely-daniel-penny-anand-giridharadas-man-in-the-mirror",
+      "title": "New book revisits the 2023 killing of an unhoused man in crisis on the NYC subway",
+      "text": "Published: 2026-10-28T14:07:33-04:00. Feed description: Jordan Neely was frightening fellow passengers. A former Marine named Daniel Penny put Neely into a chokehold, killing him. Journalist Anand Giridharadas investigates the incident in Man in the Mirror.",
+      "image_url": "news-image:e3c861d2b6b5e9135219773ee80d12700ead136d31ab000a084d35dc918583b7"
+    }
+  ],
+  "draft": {
+    "title": "New book revisits the 2023 killing of an unhoused man in crisis on the NYC subway",
+    "title_2": "New Book Explores 2023 Subway Killing of Jordan Neely",
+    "subtitle": "Journalist Anand Giridharadas examines the fatal incident involving Jordan Neely and Daniel Penny in his new book, 'Man in the Mirror.'",
+    "tag_1": "#JordanNeely",
+    "tag_2": "#AnandGiridharadas",
+    "content_html": "<p>The tragic death of Jordan Neely, an unhoused man who was killed on a New York City subway in 2023, is the subject of a new book by journalist Anand Giridharadas titled 'Man in the Mirror.' The incident occurred when Neely, who was reportedly in crisis and frightening passengers, was placed in a chokehold by Daniel Penny, a former Marine. This event sparked significant public discourse about mental health, homelessness, and the use of force in public spaces.</p><p>Giridharadas's book delves into the complexities surrounding the incident, examining not only the actions of Penny but also the societal factors that contribute to such tragedies. The narrative seeks to provide a deeper understanding of the circumstances leading to Neely's death and the broader implications for communities grappling with similar issues.</p>",
+    "fact_check_notes": "The article is based on the NPR report regarding the book by Anand Giridharadas, which discusses the killing of Jordan Neely by Daniel Penny on the NYC subway.",
+    "_url": "source-e3c861d2b6b5e9135219773ee80d12700ead136d"
+  }
+}

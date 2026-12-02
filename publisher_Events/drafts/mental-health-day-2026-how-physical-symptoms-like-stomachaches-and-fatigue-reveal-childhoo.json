@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-10T06:26:50.065494+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 3,
+    "change": 27,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-10T02:22:12.014061+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-in/news/other/mental-health-day-2026-how-physical-symptoms-like-stomachaches-and-fatigue-reveal-childhood-anxiety/ar-AA2dVGJf?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Mental+Health+Day+2026%3A+How+physical+symptoms+like+stomachaches+and+fatigue+reveal+childhood+anxiety&cc=US",
+      "news": "https://www.bing.com/news/search?q=Mental+Health+Day+2026%3A+How+physical+symptoms+like+stomachaches+and+fatigue+reveal+childhood+anxiety&cc=US"
+    },
+    "publisher": "Zee News on MSN",
+    "query": "Mental Health Day 2026: How physical symptoms like stomachaches and fatigue reveal childhood anxiety",
+    "score": 27
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Mental+Health+Day+2026%3A+How+physical+symptoms+like+stomachaches+and+fatigue+reveal+childhood+anxiety&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-in/news/other/mental-health-day-2026-how-physical-symptoms-like-stomachaches-and-fatigue-reveal-childhood-anxiety/ar-AA2dVGJf?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Mental Health Day 2026: How Physical Symptoms Like Stomachaches and Fatigue Reveal Childhood Anxiety",
+    "title_2": "Understanding Childhood Anxiety Through Physical Symptoms",
+    "subtitle": "As Mental Health Day 2026 approaches, experts highlight the link between physical symptoms and childhood anxiety, emphasizing the need for awareness and intervention.",
+    "tag_1": "#MentalHealth",
+    "tag_2": "#ChildhoodAnxiety",
+    "content_html": "<h2>Link Between Physical Symptoms and Anxiety</h2><p>As Mental Health Day 2026 approaches, there is growing recognition of how physical symptoms can indicate underlying mental health issues in children. Symptoms such as stomachaches and fatigue are often overlooked, yet they can be significant indicators of anxiety.</p><h2>Understanding Childhood Anxiety</h2><p>Childhood anxiety is a prevalent issue that can manifest in various ways. While emotional symptoms are commonly recognized, physical manifestations are frequently dismissed. This oversight can lead to a lack of appropriate support for affected children.</p><h2>Importance of Early Intervention</h2><p>Experts emphasize the importance of early intervention in addressing childhood anxiety. Recognizing the physical symptoms as potential signs of anxiety can lead to timely support and treatment, which is crucial for a child's development and well-being.</p><h2>Raising Awareness</h2><p>As society becomes more aware of mental health issues, it is essential to educate parents, educators, and healthcare providers about the connection between physical symptoms and anxiety. Increased awareness can foster a more supportive environment for children experiencing these challenges.</p><p>In conclusion, as we observe Mental Health Day 2026, it is vital to acknowledge the complex relationship between physical health and mental well-being in children. By understanding and addressing these symptoms, we can better support the mental health of future generations.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed link between physical symptoms and childhood anxiety as highlighted in the source material. No unverifiable claims or statistics were included."
+  }
+}

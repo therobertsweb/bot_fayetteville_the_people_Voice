@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-06T02:02:20.875773+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/05/owner-tiny-tims-pizza-to-remain-on-fayetteville-square-after-eviction-scare/",
+      "title": "Owner: Tiny Tim’s Pizza to remain on Fayetteville square after eviction scare",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/westmountain.jpg",
+      "text": "After a missed rent payment led to a threat of termination of its lease, it looks like Tiny Tim’s Pizza will be able to remain on the square after all.",
+      "published_at": "2026-10-06T01:57:54+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses Tiny Tim's Pizza, a local business in Fayetteville, and its lease situation.",
+    "title": "Tiny Tim’s Pizza Secures Future on Fayetteville Square Amid Lease Concerns",
+    "title_2": "Tiny Tim’s Pizza to Stay on Fayetteville Square",
+    "subtitle": "After facing a potential eviction due to a missed rent payment, Tiny Tim's Pizza has resolved its lease issues and will continue operating on the square.",
+    "tag_1": "#FayettevilleEats",
+    "tag_2": "#LocalBusiness",
+    "content_html": "<h2>Lease Issues Resolved</h2><p>Tiny Tim’s Pizza, a beloved eatery located on the Fayetteville square, has successfully navigated a recent lease scare that threatened its operation. The restaurant faced potential eviction after a missed rent payment, raising concerns among its loyal customer base.</p><p>Fortunately, the owner has confirmed that the situation has been resolved, allowing Tiny Tim’s to remain a staple of the local dining scene. The restaurant has been a popular destination for both residents and visitors, known for its unique pizza offerings and vibrant atmosphere.</p><h2>Community Support</h2><p>The news of Tiny Tim’s potential eviction sparked an outpouring of support from the Fayetteville community. Many patrons expressed their love for the restaurant on social media, emphasizing its importance to the local culture and economy.</p><p>As the restaurant continues to serve its customers, it remains committed to providing quality food and a welcoming environment. The resolution of the lease issue is a relief not only for the owner but also for the many fans of Tiny Tim’s Pizza who frequent the establishment.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which confirms the lease situation of Tiny Tim's Pizza in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Owner: Tiny Tim’s Pizza to remain on Fayetteville square after eviction scare",
+    "source_url": "https://fayettevilleflyer.com/2026/10/05/owner-tiny-tims-pizza-to-remain-on-fayetteville-square-after-eviction-scare/",
+    "published_at": "2026-10-06T01:57:54+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

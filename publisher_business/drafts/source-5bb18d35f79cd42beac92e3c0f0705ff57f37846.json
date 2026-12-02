@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-18T10:10:01.987865+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Nvidia hold first earnings call since former CEO's departure",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/18/nx-s1-6042563/nvidia-hold-first-earnings-call-since-former-ceos-departure"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6042563/nvidia-hold-first-earnings-call-since-former-ceos-departure",
+      "title": "Nvidia hold first earnings call since former CEO's departure",
+      "text": "Published: 2026-11-18T04:43:50-05:00. Feed description: Chip giant Nvidia held its first earnings call since the departure of former CEO Jensen Huang, as interim CEO Colette Kress takes over.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Nvidia+hold+first+earnings+call+since+former+CEO%27s+departure&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6042563/nvidia-hold-first-earnings-call-since-former-ceos-departure",
+      "title": "Nvidia hold first earnings call since former CEO's departure",
+      "text": "Published: 2026-11-18T04:43:50-05:00. Feed description: Chip giant Nvidia held its first earnings call since the departure of former CEO Jensen Huang, as interim CEO Colette Kress takes over.",
+      "image_url": "news-image:5bb18d35f79cd42beac92e3c0f0705ff57f378468fa6c3f433d34fcc4554f308"
+    }
+  ],
+  "draft": {
+    "title": "Nvidia Holds First Earnings Call Since Former CEO's Departure",
+    "title_2": "Nvidia's First Earnings Call After CEO Transition",
+    "subtitle": "Nvidia conducted its initial earnings call with interim CEO Colette Kress following the exit of former CEO Jensen Huang.",
+    "tag_1": "#Nvidia",
+    "tag_2": "#EarningsCall",
+    "content_html": "<p>Nvidia recently held its first earnings call since the departure of its long-time CEO Jensen Huang. The call was led by interim CEO Colette Kress, who is stepping in during this transitional period for the company.</p><p>This earnings call marks a significant moment for Nvidia as it navigates leadership changes and seeks to maintain its position in the competitive chip industry. Investors and analysts are keenly observing how Kress will steer the company moving forward.</p><p>For more details, visit the full article on NPR.</p>",
+    "fact_check_notes": "The article is based on the confirmed event of Nvidia's earnings call and the leadership change.",
+    "_url": "source-5bb18d35f79cd42beac92e3c0f0705ff57f37846"
+  }
+}

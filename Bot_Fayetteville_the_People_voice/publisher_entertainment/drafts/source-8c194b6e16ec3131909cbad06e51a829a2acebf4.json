@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T19:45:47.846076+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "Sunday Puzzle: Grand opening",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/15/g-s1-153101/sunday-puzzle-grand-opening"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/15/g-s1-153101/sunday-puzzle-grand-opening",
+      "title": "Sunday Puzzle: Grand opening",
+      "text": "Published: 2026-11-15T10:52:56-05:00. Feed description: NPR's Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WCAI listener Dianne Harrison.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Sunday+Puzzle%3A+Grand+opening&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/15/g-s1-153101/sunday-puzzle-grand-opening",
+      "title": "Sunday Puzzle: Grand opening",
+      "text": "Published: 2026-11-15T10:52:56-05:00. Feed description: NPR's Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and WCAI listener Dianne Harrison.",
+      "image_url": "news-image:8c194b6e16ec3131909cbad06e51a829a2acebf485da5a256bdf3d14c98299d0"
+    }
+  ],
+  "draft": {
+    "title": "Sunday Puzzle: Grand opening",
+    "title_2": "NPR's Sunday Puzzle Celebrates Grand Opening",
+    "subtitle": "NPR's Ayesha Rascoe joins Weekend Edition's Will Shortz for a fun puzzle experience.",
+    "tag_1": "#SundayPuzzle",
+    "tag_2": "#NPR",
+    "content_html": "<p>NPR's latest Sunday Puzzle, titled \"Grand Opening,\" features host Ayesha Rascoe alongside Weekend Edition's Puzzlemaster Will Shortz and listener Dianne Harrison from WCAI. This engaging segment invites listeners to participate in solving a variety of puzzles, showcasing the interactive nature of NPR's programming.</p><p>The grand opening of this puzzle segment highlights NPR's commitment to providing entertaining and intellectually stimulating content for its audience. The collaboration between Rascoe, Shortz, and Harrison exemplifies the community-driven approach that NPR embraces.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed details from the NPR article regarding the Sunday Puzzle segment.",
+    "_url": "source-8c194b6e16ec3131909cbad06e51a829a2acebf4"
+  }
+}

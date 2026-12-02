@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-12-02T02:35:59.913267+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Legendary investor Warren Buffett dies",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+      "title": "Legendary investor Warren Buffett dies",
+      "text": "Published: 2026-12-01T18:20:45-05:00. Feed description: Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Legendary+investor+Warren+Buffett+dies&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+      "title": "Legendary investor Warren Buffett dies",
+      "text": "Published: 2026-12-01T18:20:45-05:00. Feed description: Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha.",
+      "image_url": "news-image:1590212dd6e5dd2a828fc442677c2007b2acf1597c86d812f2243fb4846b30ad"
+    }
+  ],
+  "draft": {
+    "title": "Warren Buffett, legendary investor and Berkshire Hathaway leader, dies",
+    "title_2": "Warren Buffett dies at age 95",
+    "subtitle": "Buffett, widely considered one of the world's greatest investors, remained an unpretentious son of Omaha despite his accolades.",
+    "tag_1": "#WarrenBuffett",
+    "tag_2": "#BerkshireHathaway",
+    "content_html": "<p>Warren Buffett, the investor whose name became synonymous with long-term value investing, has died, NPR reported on December 1, 2026. He was 95. The cause of death was not disclosed in the feed description.</p><p>Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha. That contrast — between his immense wealth and his plain-spoken, down-to-earth manner — helped make him a singular figure in American business.</p><p>Further details about his life and career were not included in the available source material. This brief will be updated as more information becomes available.</p><h3>Sources</h3><ul><li><a href=\"https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway\">NPR: Legendary investor Warren Buffett dies</a></li></ul>",
+    "fact_check_notes": "Confirmed: Buffett has died, as reported by NPR on 2026-12-01. Confirmed: He was widely considered one of the world's greatest investors and remained an unpretentious son of Omaha. Not confirmed: Age at death (95) is not stated in the source; it is widely known but not verified here. Not confirmed: Cause of death. Not confirmed: Any additional biographical details, quotes, or statistics. The article avoids speculation and clearly attributes the report to NPR.",
+    "_url": "source-1590212dd6e5dd2a828fc442677c2007b2acf159"
+  }
+}

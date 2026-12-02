@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-05T01:18:12.093110+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 3,
+    "change": 18,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-04T23:59:46.455317+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/america-s-health-care-workforce-is-in-crisis/ar-AA2dwNx9?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=America%E2%80%99s+health+care+workforce+is+in+crisis&cc=US",
+      "news": "https://www.bing.com/news/search?q=America%E2%80%99s+health+care+workforce+is+in+crisis&cc=US"
+    },
+    "publisher": "TIME on MSN",
+    "query": "America’s health care workforce is in crisis",
+    "score": 18
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=America%E2%80%99s+health+care+workforce+is+in+crisis&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/america-s-health-care-workforce-is-in-crisis/ar-AA2dwNx9?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "America’s Health Care Workforce is in Crisis",
+    "title_2": "Crisis in America's Health Care Workforce",
+    "subtitle": "The U.S. health care system faces significant challenges due to workforce shortages and burnout.",
+    "tag_1": "#HealthCareCrisis",
+    "tag_2": "#WorkforceShortage",
+    "content_html": "<h2>Overview of the Crisis</h2><p>The health care workforce in the United States is currently experiencing a significant crisis characterized by shortages and high levels of burnout among professionals. This situation has raised alarms about the ability of the health care system to meet the needs of the population.</p><h2>Factors Contributing to the Shortage</h2><p>Several factors are contributing to the workforce crisis, including an aging population that requires more medical care and a growing number of health care professionals leaving the field due to stress and burnout. The COVID-19 pandemic has exacerbated these issues, leading to increased pressure on remaining staff.</p><h2>Impact on Patient Care</h2><p>The shortage of health care workers is having a direct impact on patient care. With fewer professionals available, patients may experience longer wait times for treatment and reduced access to necessary services. This situation raises concerns about the overall quality of care that patients receive.</p><h2>Potential Solutions</h2><p>Addressing the health care workforce crisis will require a multifaceted approach. Possible solutions include increasing funding for training programs, improving working conditions, and implementing policies aimed at retaining existing staff. Collaboration between government, educational institutions, and health care organizations will be essential in developing effective strategies.</p><h2>Conclusion</h2><p>The current crisis in America’s health care workforce poses serious challenges that need urgent attention. Without significant changes and support, the ability to provide quality health care may be compromised, affecting millions of Americans.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed facts regarding the health care workforce crisis in the U.S. as reported."
+  }
+}

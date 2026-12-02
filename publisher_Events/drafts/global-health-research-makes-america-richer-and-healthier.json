@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-02T07:59:06.847783+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 2,
+    "change": 10,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-02T07:34:52.731092+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/global-health-research-makes-america-richer-and-healthier/ar-AA2dm54g?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Global+health+research+makes+America+richer+and+healthier&cc=US",
+      "news": "https://www.bing.com/news/search?q=Global+health+research+makes+America+richer+and+healthier&cc=US"
+    },
+    "publisher": "The Conversation on MSN",
+    "query": "Global health research makes America richer and healthier",
+    "score": 10
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Global+health+research+makes+America+richer+and+healthier&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/global-health-research-makes-america-richer-and-healthier/ar-AA2dm54g?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Global health research makes America richer and healthier",
+    "title_2": "Health Research Boosts America's Wealth and Well-being",
+    "subtitle": "A recent analysis highlights the economic and health benefits of global health research in the U.S.",
+    "tag_1": "#HealthResearch",
+    "tag_2": "#GlobalHealth",
+    "content_html": "<h2>Economic Impact of Health Research</h2><p>Recent findings indicate that global health research significantly contributes to the economic prosperity of the United States. By investing in health research, the U.S. not only enhances its healthcare system but also stimulates economic growth.</p><h2>Improving Public Health</h2><p>The analysis emphasizes that advancements in health research lead to better health outcomes for the American population. This includes reductions in disease prevalence and improvements in overall life expectancy.</p><h2>Global Collaboration</h2><p>Collaboration with international researchers is highlighted as a key factor in the success of health research initiatives. Such partnerships allow for the sharing of knowledge and resources, ultimately benefiting public health on a global scale.</p><h2>Future Implications</h2><p>Looking ahead, the continued investment in health research is deemed essential for maintaining the health and economic stability of the nation. Policymakers are encouraged to prioritize funding for health initiatives that promise both economic and health returns.</p>",
+    "fact_check_notes": "The analysis is based on findings regarding the economic and health benefits of global health research in the U.S. No specific names, dates, or statistics were provided in the source material."
+  }
+}

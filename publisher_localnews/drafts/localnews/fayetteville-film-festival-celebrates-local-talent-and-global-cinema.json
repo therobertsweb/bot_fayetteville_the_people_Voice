@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-01T15:06:11.469970+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/01/17th-annual-fayetteville-film-festival-reveals-the-thriving-local-film-community/",
+      "title": "17th annual Fayetteville Film Festival reveals the thriving local film community",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/fff.jpg",
+      "text": "The festival is this little microcosm of the greater film community around the world.",
+      "published_at": "2026-10-01T15:01:03+00:00",
+      "categories": [
+        "Arts & Events",
+        "Columns & Features",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Fayetteville Film Festival, which directly involves the local community.",
+    "title": "Fayetteville Film Festival Celebrates Local Talent and Global Cinema",
+    "title_2": "Fayetteville Film Festival Highlights Local Filmmakers",
+    "subtitle": "The 17th annual Fayetteville Film Festival showcases the vibrant film community in the area, connecting local talent with global cinema.",
+    "tag_1": "#FayettevilleFilmFestival",
+    "tag_2": "#LocalFilmCommunity",
+    "content_html": "<h2>Celebrating Local Filmmaking</h2><p>The 17th annual Fayetteville Film Festival is set to take place this year, bringing together filmmakers, enthusiasts, and audiences to celebrate the art of cinema. This event has become a cornerstone of the local arts scene, showcasing a diverse range of films from both emerging and established filmmakers.</p><p>As the festival continues to grow, it highlights the thriving film community in Fayetteville and the surrounding areas. Attendees can expect a rich program filled with screenings, panels, and networking opportunities that foster collaboration and creativity among filmmakers.</p><h2>A Microcosm of Global Cinema</h2><p>The festival is described as a microcosm of the greater film community worldwide, offering a platform for local stories to be told alongside international narratives. This unique blend not only enriches the local culture but also provides filmmakers with the chance to gain exposure and connect with audiences beyond their immediate surroundings.</p><p>In addition to film screenings, the festival will feature workshops and discussions led by industry professionals, aimed at educating and inspiring the next generation of filmmakers. This commitment to fostering local talent is a testament to Fayetteville's dedication to the arts.</p><p>As the festival approaches, excitement builds within the community, with many eager to see the innovative works that will be presented. The Fayetteville Film Festival not only celebrates film but also strengthens community ties and promotes the importance of storytelling in all its forms.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about the Fayetteville Film Festival, ensuring accuracy in representation of local events."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "17th annual Fayetteville Film Festival reveals the thriving local film community",
+    "source_url": "https://fayettevilleflyer.com/2026/10/01/17th-annual-fayetteville-film-festival-reveals-the-thriving-local-film-community/",
+    "published_at": "2026-10-01T15:01:03+00:00",
+    "categories": [
+      "Arts & Events",
+      "Columns & Features",
+      "Featured 3"
+    ]
+  }
+}

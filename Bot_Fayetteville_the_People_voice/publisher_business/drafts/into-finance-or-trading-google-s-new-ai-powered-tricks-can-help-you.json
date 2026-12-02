@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-09-30T18:40:09.178737+00:00",
+  "category": "business",
+  "trend": {
+    "appearances": 17,
+    "change": 108,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-09-30T16:32:38.384746+00:00",
+    "links": {
+      "article": "https://finance.yahoo.com/news/finance-trading-google-ai-powered-004446813.html",
+      "bing": "https://www.bing.com/search?q=Into+finance+or+trading%3F+Google%E2%80%99s+new+AI-powered+tricks+can+help+you&cc=US",
+      "news": "https://www.bing.com/news/search?q=Into+finance+or+trading%3F+Google%E2%80%99s+new+AI-powered+tricks+can+help+you&cc=US"
+    },
+    "publisher": "Yahoo Finance",
+    "query": "Into finance or trading? Google’s new AI-powered tricks can help you",
+    "score": 108
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Into+finance+or+trading%3F+Google%E2%80%99s+new+AI-powered+tricks+can+help+you&geo=US",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/news/finance-trading-google-ai-powered-004446813.html",
+      "title": "Into finance or trading? Google’s new AI-powered tricks can help you",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/8f6573c1585e75a3fab51ccf9b26f12c94efdb9e81c637957246a023d732b6a6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_webp/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdigital_trends_973%2F1ffa943a48180af3bcb9a2ece8772dcd",
+      "text": "Oops, something went wrong What's happened? Google Finance is getting a major upgrade with AI at its core. A new Deep Search mode powered by Google Gemini AI lets users ask complex financial questions and receive detailed answers with charts, links, and sources in minutes. The platform now includes advanced charting tools and expanded market coverage on commodities, cryptocurrencies, and live news feeds. Google is even adding prediction-market data from platforms like Kalshi and Polymarket, so you can query predictions (\"What will GDP growth be for 2025?\") and see how probabilities shift over time. A redesigned earnings tab makes it easier to track company results with live audio from earnings calls, AI-generated highlights, and historical comparisons all in one view. These new features (Deep Search, prediction markets, and earnings) are rolling out first in the U.S., followed by India (this week), with an optional Google Labs early access program. This is important because: These upgrades reposition Google Finance from a static quote-and-chart aggregator to a dynamic research assistant. Deep Search lets investors ask complex finance questions and get structured, cited results instead of raw data. Prediction data lets users see market expectations as they shift, blending traditional analysis with real-time sentiment. By bringing AI into Google Finance, the company is stepping into territory usually dominated by fintech apps and trading platforms . Why should I care? For everyday investors, this means: Faster insights: Instead of manually comparing assets, you can ask one question and get a synthesized response. Deeper visuals: Charting tools once reserved for trading platforms are now available in Google Finance, making it easier to grasp market shifts. Broader view: With commodities and crypto added, your financial view becomes more complete. OK, what's next? This update intensifies competition between AI search engines , fintech apps, and brokerage platforms. Going forward, everyone will need to integrate AI and predictive data or risk falling behind. Sign in to access your portfolio"
+    }
+  ],
+  "draft": {
+    "title": "Into finance or trading? Google’s new AI-powered tricks can help you",
+    "title_2": "Google Finance Enhances User Experience with AI Features",
+    "subtitle": "Google Finance is introducing AI-driven tools to improve financial insights and analysis for users in the U.S. and India.",
+    "tag_1": "#GoogleFinance",
+    "tag_2": "#AIinFinance",
+    "content_html": "<h2>Introduction of AI in Google Finance</h2><p>Google Finance is undergoing significant enhancements with the integration of artificial intelligence, specifically through its new Deep Search mode powered by Google Gemini AI. This feature allows users to pose complex financial inquiries and receive comprehensive answers, complete with charts, links, and sources, in a matter of minutes.</p><h2>New Features and Tools</h2><p>The platform is also introducing advanced charting tools and expanding its market coverage to include commodities, cryptocurrencies, and live news feeds. Additionally, Google is incorporating prediction-market data from platforms such as Kalshi and Polymarket, enabling users to query future predictions and observe how probabilities evolve over time.</p><p>Another notable upgrade is the redesigned earnings tab, which simplifies the process of tracking company results. This tab will feature live audio from earnings calls, AI-generated highlights, and historical comparisons, all consolidated into a single view.</p><h2>Impact on Investors</h2><p>These enhancements are poised to transform Google Finance from a basic quote-and-chart aggregator into a more dynamic research assistant. The Deep Search capability allows investors to receive structured and cited results rather than just raw data, facilitating quicker and more informed decision-making.</p><p>For everyday investors, the implications are significant. The new tools promise faster insights, enabling users to ask a single question and obtain a synthesized response. The introduction of sophisticated charting tools makes it easier for users to understand market fluctuations, while the broader coverage of commodities and cryptocurrencies provides a more comprehensive financial perspective.</p><h2>Future Competition in the Financial Sector</h2><p>This update is likely to heighten competition among AI search engines, fintech applications, and brokerage platforms. As Google Finance integrates AI and predictive data, it sets a precedent that may compel other financial services to adopt similar technologies to remain competitive in the evolving market landscape.</p>",
+    "fact_check_notes": "The article outlines confirmed features and updates to Google Finance, including the introduction of AI tools and expanded market coverage. No speculative information or unverifiable claims were included."
+  }
+}

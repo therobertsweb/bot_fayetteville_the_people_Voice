@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-21T21:45:39.045917+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "Bayer reaches Roundup settlement that could cost the company billions",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/21/nx-s1-6049684/roundup-bayer-hodgkins-settlement"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/21/nx-s1-6049684/roundup-bayer-hodgkins-settlement",
+      "title": "Bayer reaches Roundup settlement that could cost the company billions",
+      "text": "Published: 2026-11-21T15:37:35-05:00. Feed description: The money will go to thousands of people who have been or will be diagnosed with non-Hodgkin lymphoma – a blood cancer linked to the herbicide.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Bayer+reaches+Roundup+settlement+that+could+cost+the+company+billions&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/21/nx-s1-6049684/roundup-bayer-hodgkins-settlement",
+      "title": "Bayer reaches Roundup settlement that could cost the company billions",
+      "text": "Published: 2026-11-21T15:37:35-05:00. Feed description: The money will go to thousands of people who have been or will be diagnosed with non-Hodgkin lymphoma – a blood cancer linked to the herbicide.",
+      "image_url": "news-image:ea0993b99f5f6acd991d97966d5e16c2474802f3f432ca6085a65396889cff28"
+    }
+  ],
+  "draft": {
+    "title": "Bayer reaches Roundup settlement that could cost the company billions",
+    "title_2": "Bayer's Roundup Settlement Could Reach Billions",
+    "subtitle": "Bayer has agreed to a settlement regarding Roundup, potentially costing billions to compensate those diagnosed with non-Hodgkin lymphoma linked to the herbicide.",
+    "tag_1": "#BayerSettlement",
+    "tag_2": "#RoundupLawsuit",
+    "content_html": "<p>Bayer has reached a significant settlement concerning its herbicide Roundup, which is associated with non-Hodgkin lymphoma, a type of blood cancer. This agreement could result in costs amounting to billions of dollars, aimed at compensating thousands of individuals who have been diagnosed with this illness.</p><p>The settlement reflects ongoing legal challenges faced by Bayer related to Roundup, as many claim that the herbicide contributed to their cancer diagnoses. The financial implications for Bayer are substantial, as they navigate the complexities of these lawsuits and the public health concerns surrounding their product.</p><p>For more details, visit the source: <a href=\"https://www.npr.org/2026/11/21/nx-s1-6049684/roundup-bayer-hodgkins-settlement\">NPR</a>.</p>",
+    "fact_check_notes": "The article confirms Bayer's settlement related to Roundup and its financial implications. It specifically mentions the connection between Roundup and non-Hodgkin lymphoma, as well as the number of affected individuals.",
+    "_url": "source-ea0993b99f5f6acd991d97966d5e16c2474802f3"
+  }
+}

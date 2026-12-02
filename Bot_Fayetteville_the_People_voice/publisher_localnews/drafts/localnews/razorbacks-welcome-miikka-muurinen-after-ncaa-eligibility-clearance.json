@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-25T21:03:11.737466+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/25/miikka-muurinen-cleared-by-ncaa-eligibility/",
+      "title": "Miikka Muurinen cleared for NCAA eligibility",
+      "image_url": "",
+      "text": "The Arkansas Razorbacks got their final chess piece on the board Thursday.",
+      "published_at": "2026-09-25T14:37:36+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a player relevant to the Arkansas Razorbacks, which directly impacts Fayetteville's sports community.",
+    "title": "Razorbacks Welcome Miikka Muurinen After NCAA Eligibility Clearance",
+    "title_2": "Miikka Muurinen Cleared for Razorbacks",
+    "subtitle": "The Arkansas Razorbacks have received confirmation of Miikka Muurinen's NCAA eligibility, enhancing their roster for the upcoming season.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#NCAASports",
+    "content_html": "<h2>Exciting News for Razorbacks Fans</h2><p>In a significant development for the Arkansas Razorbacks, Miikka Muurinen has been officially cleared for NCAA eligibility. This announcement comes as the team prepares for the upcoming season, adding a crucial player to their roster.</p><p>Muurinen's addition is expected to bolster the Razorbacks' lineup, providing both depth and skill. Fans and coaches alike are eager to see how his presence will influence the team's performance on the court.</p><h2>Impact on the Team's Strategy</h2><p>With Muurinen now eligible, the coaching staff will likely adjust their strategies to incorporate his unique talents. His ability to contribute in various positions could be a game-changer for the Razorbacks as they aim for a successful season.</p><p>The Razorbacks community is buzzing with anticipation as they look forward to seeing Muurinen in action. His journey to eligibility has been closely followed, and now that it has come to fruition, expectations are high for what he will bring to the team.</p>",
+    "fact_check_notes": "The article is based on the eligibility status of a player relevant to the Razorbacks, a key aspect of Fayetteville's sports culture."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Miikka Muurinen cleared for NCAA eligibility",
+    "source_url": "https://fayettevilleflyer.com/2026/09/25/miikka-muurinen-cleared-by-ncaa-eligibility/",
+    "published_at": "2026-09-25T14:37:36+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

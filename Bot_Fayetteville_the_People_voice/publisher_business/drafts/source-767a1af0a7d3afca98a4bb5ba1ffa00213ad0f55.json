@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-22T10:35:19.039754+00:00",
+  "category": "business",
+  "trend": {
+    "query": "He expected a small-business loan. It turned out to be a trap",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/22/nx-s1-5752261/small-business-loan-merchant-cash-advance"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/22/nx-s1-5752261/small-business-loan-merchant-cash-advance",
+      "title": "He expected a small-business loan. It turned out to be a trap",
+      "text": "Published: 2026-11-22T05:00:00-05:00. Feed description: America's fastest-growing source of funding for small businesses is also one of the least regulated. One man has waged a long, lonely fight to recoup its punishing cost.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=He+expected+a+small-business+loan.+It+turned+out+to+be+a+trap&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/22/nx-s1-5752261/small-business-loan-merchant-cash-advance",
+      "title": "He expected a small-business loan. It turned out to be a trap",
+      "text": "Published: 2026-11-22T05:00:00-05:00. Feed description: America's fastest-growing source of funding for small businesses is also one of the least regulated. One man has waged a long, lonely fight to recoup its punishing cost.",
+      "image_url": "news-image:767a1af0a7d3afca98a4bb5ba1ffa00213ad0f55f08fdea9b1d47346e016b985"
+    }
+  ],
+  "draft": {
+    "title": "He Expected a Small-Business Loan. It Turned Out to Be a Trap",
+    "title_2": "Small-Business Loan Turns Into Financial Trap",
+    "subtitle": "A small-business owner discovers the harsh realities of merchant cash advances, a growing yet poorly regulated funding source.",
+    "tag_1": "#SmallBusiness",
+    "tag_2": "#Finance",
+    "content_html": "<p>In the evolving landscape of small-business financing, merchant cash advances have emerged as a popular, albeit risky, option. These advances, which are often marketed as quick solutions for cash flow issues, can lead to significant financial burdens for business owners.</p><p>One individual’s experience highlights the challenges associated with these funding methods. Initially seeking a straightforward small-business loan, he found himself ensnared in a costly agreement that has proven difficult to navigate. As the demand for alternative funding sources grows, the lack of regulation in this sector raises concerns about the potential for exploitation.</p><p>This case underscores the importance of understanding the terms and implications of financial agreements before committing, particularly in an environment where many small businesses are struggling to stay afloat.</p>",
+    "fact_check_notes": "The article discusses the risks associated with merchant cash advances, emphasizing the lack of regulation and the financial challenges faced by small-business owners.",
+    "_url": "source-767a1af0a7d3afca98a4bb5ba1ffa00213ad0f55"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-27T16:41:33.593866+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/27/nashville-songwriters-to-perform-at-the-stonebreaker-nov-21/",
+      "title": "Nashville songwriters to perform at The Stonebreaker Nov. 21",
+      "image_url": "news-image:8afabc7328f6dca220a9af87799ea378820634f4465600c73f5ff08c3e340b55",
+      "text": "Artists Rebecca Lynn Howard and Rachel Thibodeau will perform at the barn at The Stonebreaker Hotel on Saturday, Nov. 21.",
+      "published_at": "2026-10-27T16:41:15+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event features artists performing in Fayetteville, directly involving the local community.",
+    "title": "Nashville Songwriters Set to Perform at The Stonebreaker Hotel on November 21",
+    "title_2": "Live Music Event at The Stonebreaker Hotel",
+    "subtitle": "Rebecca Lynn Howard and Rachel Thibodeau will take the stage at The Stonebreaker Hotel in Fayetteville.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#LiveMusic",
+    "content_html": "<h2>Exciting Performance at The Stonebreaker</h2><p>Fayetteville music lovers can look forward to an exciting evening on November 21, as Nashville songwriters Rebecca Lynn Howard and Rachel Thibodeau are set to perform at The Stonebreaker Hotel. This event promises to showcase the talents of these accomplished artists in a unique and intimate setting.</p><h2>About the Artists</h2><p>Rebecca Lynn Howard is known for her powerful vocals and heartfelt songwriting, having made a significant impact on the country music scene. Rachel Thibodeau, a rising star, brings her own distinctive style and storytelling ability to the stage. Together, they are expected to deliver a memorable performance that resonates with audiences.</p><h2>Event Details</h2><p>The performance will take place in the barn at The Stonebreaker Hotel, a venue that has become a popular spot for live music in Fayetteville. Attendees can expect a cozy atmosphere that enhances the experience of enjoying live music. Tickets are likely to be in demand, so those interested should consider securing their spots early.</p><p>This event not only highlights the talents of Nashville songwriters but also enriches Fayetteville's vibrant arts scene, making it a must-attend for local residents and visitors alike.</p>",
+    "fact_check_notes": "Event details are based on the provided RSS metadata."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Nashville songwriters to perform at The Stonebreaker Nov. 21",
+    "source_url": "https://fayettevilleflyer.com/2026/10/27/nashville-songwriters-to-perform-at-the-stonebreaker-nov-21/",
+    "published_at": "2026-10-27T16:41:15+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

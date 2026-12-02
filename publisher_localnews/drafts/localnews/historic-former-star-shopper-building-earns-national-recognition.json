@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-09-25T21:18:04.062019+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/22/former-star-shopper-building-listed-on-national-register-of-historic-places/",
+      "title": "Former Star Shopper building listed on National Register of Historic Places",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/ss.jpg",
+      "text": "Constructed in 1935, the building was developed and designed by Rosa Zagnoni Marinoni, Arkansas' first poet laureate.",
+      "published_at": "2026-09-22T21:33:38+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a historic building in Fayetteville that has been listed on the National Register of Historic Places.",
+    "title": "Historic Former Star Shopper Building Earns National Recognition",
+    "title_2": "Star Shopper Building Listed on National Register of Historic Places",
+    "subtitle": "The former Star Shopper building, designed by Arkansas' first poet laureate, has been recognized for its historical significance.",
+    "tag_1": "#FayettevilleHistory",
+    "tag_2": "#HistoricPreservation",
+    "content_html": "<h2>Recognition for a Historic Landmark</h2><p>The former Star Shopper building in Fayetteville has been officially listed on the National Register of Historic Places, marking a significant milestone for the structure and the community. Built in 1935, this notable building showcases the architectural vision of Rosa Zagnoni Marinoni, who holds the distinction of being Arkansas' first poet laureate.</p><h2>A Tribute to Local Heritage</h2><p>The listing not only honors the building's unique design but also highlights its importance in the cultural and historical landscape of Fayetteville. Marinoni's contributions to the arts and her role in shaping the local community are celebrated through this recognition.</p><p>As Fayetteville continues to grow and evolve, preserving its historical landmarks like the former Star Shopper building is crucial for maintaining a connection to the city's rich heritage. Local officials and historians are hopeful that this designation will encourage further interest in the preservation of other historic sites in the area.</p>",
+    "fact_check_notes": "The article is based on the provided metadata, which includes verified facts about the building's history and significance."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Former Star Shopper building listed on National Register of Historic Places",
+    "source_url": "https://fayettevilleflyer.com/2026/09/22/former-star-shopper-building-listed-on-national-register-of-historic-places/",
+    "published_at": "2026-09-22T21:33:38+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

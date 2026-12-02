@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-30T19:37:57.762803+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/30/7hills-homeless-center-benefit-chill-with-the-hills-set-for-sunday/",
+      "title": "7Hills Homeless Center benefit Chill With the Hills set for Sunday",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/chillwiththehills.jpg",
+      "text": "One of the most laid-back fundraisers of the year is coming up this weekend in Fayetteville.",
+      "published_at": "2026-09-30T19:35:36+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is a local fundraiser in Fayetteville, directly involving the community.",
+    "title": "Chill With the Hills: A Relaxed Fundraiser for 7Hills Homeless Center This Sunday",
+    "title_2": "Join the Chill With the Hills Fundraiser in Fayetteville",
+    "subtitle": "The Chill With the Hills event aims to support the 7Hills Homeless Center, providing essential services to those in need in Fayetteville.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#7HillsHomelessCenter",
+    "content_html": "<h2>Support Local Homeless Services</h2><p>This Sunday, Fayetteville will host the Chill With the Hills fundraiser, a relaxed event aimed at supporting the 7Hills Homeless Center. Known for its laid-back atmosphere, this annual gathering invites community members to come together for a good cause while enjoying a fun-filled day.</p><h2>What to Expect</h2><p>Attendees can look forward to a variety of activities designed to entertain and engage all ages. Local musicians will provide live music, and there will be food and drink options available for purchase. The event not only serves as a fundraiser but also as a platform to raise awareness about homelessness in the area.</p><h2>Community Involvement</h2><p>Chill With the Hills is a great opportunity for Fayetteville residents to contribute to a vital local service. The funds raised will directly benefit the 7Hills Homeless Center, which offers essential resources and support to individuals experiencing homelessness in our community. Everyone is encouraged to participate and show their support for this important cause.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about a local event in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "7Hills Homeless Center benefit Chill With the Hills set for Sunday",
+    "source_url": "https://fayettevilleflyer.com/2026/09/30/7hills-homeless-center-benefit-chill-with-the-hills-set-for-sunday/",
+    "published_at": "2026-09-30T19:35:36+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

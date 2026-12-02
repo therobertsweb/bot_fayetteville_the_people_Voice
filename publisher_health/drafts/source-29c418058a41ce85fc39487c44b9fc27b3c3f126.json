@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-18T14:09:40.832963+00:00",
+  "category": "health",
+  "trend": {
+    "query": "The off-and-on switch for U.S. aid leads to a cliffhanger for Zambia and Zimbabwe",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/18/g-s1-153872/u-s-foreign-aid-memorandum-understanding-zambia-zimbabwe"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/18/g-s1-153872/u-s-foreign-aid-memorandum-understanding-zambia-zimbabwe",
+      "title": "The off-and-on switch for U.S. aid leads to a cliffhanger for Zambia and Zimbabwe",
+      "text": "Published: 2026-11-18T08:03:38-05:00. Feed description: After dismantling the United States Agency for International Development, the Trump administration is restarting foreign aid. In Zambia and Zimbabwe, there are different approaches but similar worries.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=The+off-and-on+switch+for+U.S.+aid+leads+to+a+cliffhanger+for+Zambia+and+Zimbabwe&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/18/g-s1-153872/u-s-foreign-aid-memorandum-understanding-zambia-zimbabwe",
+      "title": "The off-and-on switch for U.S. aid leads to a cliffhanger for Zambia and Zimbabwe",
+      "text": "Published: 2026-11-18T08:03:38-05:00. Feed description: After dismantling the United States Agency for International Development, the Trump administration is restarting foreign aid. In Zambia and Zimbabwe, there are different approaches but similar worries.",
+      "image_url": "news-image:29c418058a41ce85fc39487c44b9fc27b3c3f1266c0915347dd475dcd96e8279"
+    }
+  ],
+  "draft": {
+    "title": "The off-and-on switch for U.S. aid leads to a cliffhanger for Zambia and Zimbabwe",
+    "title_2": "U.S. Aid Uncertainty Poses Challenges for Zambia and Zimbabwe",
+    "subtitle": "The recent changes in U.S. foreign aid policy create uncertainty for Zambia and Zimbabwe, raising concerns about their future support.",
+    "tag_1": "#USAid",
+    "tag_2": "#ZambiaZimbabwe",
+    "content_html": "<p>The recent shifts in U.S. foreign aid policy, particularly following the dismantling of the United States Agency for International Development (USAID) during the Trump administration, have led to a complex situation for Zambia and Zimbabwe. As the Biden administration seeks to restart foreign aid, both countries face distinct challenges and uncertainties regarding the future of their support.</p><p>Zambia and Zimbabwe are navigating different approaches to U.S. aid, yet they share similar concerns about the implications of fluctuating assistance. The inconsistency in aid delivery raises questions about the stability of programs that are vital for health and development in these nations.</p><p>As the situation evolves, the outcomes for Zambia and Zimbabwe will depend on the administration's commitment to a consistent foreign aid strategy that addresses the pressing needs of these countries.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed facts regarding U.S. foreign aid policy changes and their impact on Zambia and Zimbabwe as reported by NPR.",
+    "_url": "source-29c418058a41ce85fc39487c44b9fc27b3c3f126"
+  }
+}

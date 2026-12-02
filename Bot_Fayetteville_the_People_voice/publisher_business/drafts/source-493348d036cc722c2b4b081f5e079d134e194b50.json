@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T19:46:07.217669+00:00",
+  "category": "business",
+  "trend": {
+    "query": "These economists say in-person work boosts creativity, but office mandates fall short",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/14/nx-s1-6040158/these-economists-say-in-person-work-boosts-creativity-but-office-mandates-fall-short"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/14/nx-s1-6040158/these-economists-say-in-person-work-boosts-creativity-but-office-mandates-fall-short",
+      "title": "These economists say in-person work boosts creativity, but office mandates fall short",
+      "text": "Published: 2026-11-14T07:40:28-05:00. Feed description: A pair economists argue in a new book that people are more creative and productive when they work together in person. But it's not enough for employers to simply order workers back to the office.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=These+economists+say+in-person+work+boosts+creativity%2C+but+office+mandates+fall+short&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/14/nx-s1-6040158/these-economists-say-in-person-work-boosts-creativity-but-office-mandates-fall-short",
+      "title": "These economists say in-person work boosts creativity, but office mandates fall short",
+      "text": "Published: 2026-11-14T07:40:28-05:00. Feed description: A pair economists argue in a new book that people are more creative and productive when they work together in person. But it's not enough for employers to simply order workers back to the office.",
+      "image_url": "news-image:493348d036cc722c2b4b081f5e079d134e194b50472b9c632fa2371bfbd465cd"
+    }
+  ],
+  "draft": {
+    "title": "These economists say in-person work boosts creativity, but office mandates fall short",
+    "title_2": "In-Person Work Enhances Creativity, Economists Say",
+    "subtitle": "A new analysis by economists suggests that collaboration in person fosters creativity, yet mere office mandates may not yield desired results.",
+    "tag_1": "#Business",
+    "tag_2": "#Economics",
+    "content_html": "<p>Economists have recently highlighted the benefits of in-person work for enhancing creativity and productivity. Their findings, presented in a new book, emphasize that collaboration among colleagues can lead to more innovative outcomes. However, they caution that simply mandating employees to return to the office is insufficient to achieve these benefits.</p><p>The economists argue that the quality of interactions and the environment in which work occurs play critical roles in fostering creativity. They suggest that organizations should focus on creating conducive workspaces and encouraging meaningful collaboration rather than relying solely on policies that require physical presence.</p><p>As businesses navigate the complexities of post-pandemic work arrangements, understanding the nuances of in-person collaboration could be key to unlocking employee potential.</p>",
+    "fact_check_notes": "The analysis is based on the findings of economists as reported by NPR. No specific names, dates, or statistics were provided in the source material.",
+    "_url": "source-493348d036cc722c2b4b081f5e079d134e194b50"
+  }
+}

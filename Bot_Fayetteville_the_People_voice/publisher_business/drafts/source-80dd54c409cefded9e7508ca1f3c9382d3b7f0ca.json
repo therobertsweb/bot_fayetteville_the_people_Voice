@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-03T22:10:23.180099+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Two economists studied California's billionaire tax. They reached wildly different conclusions",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
+      "title": "Two economists studied California's billionaire tax. They reached wildly different conclusions",
+      "text": "Published: 2026-11-02T06:30:00-05:00. Feed description: What happens in California could shape how America taxes the superrich. But will its billionaire tax fill state coffers — or drain them?",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Two+economists+studied+California%27s+billionaire+tax.+They+reached+wildly+different+conclusions&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions",
+      "title": "Two economists studied California's billionaire tax. They reached wildly different conclusions",
+      "text": "Published: 2026-11-02T06:30:00-05:00. Feed description: What happens in California could shape how America taxes the superrich. But will its billionaire tax fill state coffers — or drain them?",
+      "image_url": "news-image:80dd54c409cefded9e7508ca1f3c9382d3b7f0ca3cdf234147856c406755b197"
+    }
+  ],
+  "draft": {
+    "title": "Two economists studied California's billionaire tax. They reached wildly different conclusions",
+    "title_2": "Divergent Views on California's Billionaire Tax",
+    "subtitle": "A recent analysis by two economists reveals contrasting predictions about the impact of California's billionaire tax on state revenue.",
+    "tag_1": "#BillionaireTax",
+    "tag_2": "#Economics",
+    "content_html": "<p>California's proposed billionaire tax has sparked significant debate among economists, with two experts presenting starkly different forecasts regarding its financial implications for the state. One economist argues that the tax will bolster state revenues, while the other warns it could lead to a decrease in overall income for California.</p><p>The contrasting analyses highlight the complexities involved in taxing the ultra-wealthy and raise questions about the broader effects such a tax could have on economic behavior and state funding. As California moves forward with this initiative, the outcomes could influence tax policies across the United States.</p><p>For further details, visit the full article on NPR: <a href=\"https://www.npr.org/sections/planet-money/2026/11/02/g-s1-151009/two-economists-studied-californias-billionaire-tax-they-reached-wildly-different-conclusions\">NPR</a>.</p>",
+    "fact_check_notes": "The analysis is based on the differing conclusions of two economists regarding California's billionaire tax, as reported by NPR.",
+    "_url": "source-80dd54c409cefded9e7508ca1f3c9382d3b7f0ca"
+  }
+}

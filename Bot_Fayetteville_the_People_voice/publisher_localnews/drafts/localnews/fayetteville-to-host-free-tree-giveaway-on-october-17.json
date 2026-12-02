@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-25T21:17:39.604232+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/23/city-to-give-away-free-trees-oct-17/",
+      "title": "City to give away free trees Oct. 17",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/freetrees.jpg",
+      "text": "Species available this year include strawberry bush, Virginia sweetspire, arrowwood viburnum, buttonbush, pawpaw and more.",
+      "published_at": "2026-09-23T19:34:13+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event involves the city of Fayetteville and offers free trees to residents.",
+    "title": "Fayetteville to Host Free Tree Giveaway on October 17",
+    "title_2": "Free Tree Giveaway Scheduled for Fayetteville Residents",
+    "subtitle": "On October 17, Fayetteville residents can receive free trees, including various native species, to enhance local greenery.",
+    "tag_1": "#FayettevilleTrees",
+    "tag_2": "#CommunityEvent",
+    "content_html": "<h2>Enhancing Fayetteville's Greenery</h2><p>The city of Fayetteville is excited to announce a free tree giveaway event scheduled for October 17. This initiative aims to promote environmental sustainability and enhance the local landscape by encouraging residents to plant trees in their yards.</p><h2>Available Tree Species</h2><p>This year, the giveaway will feature a variety of native tree species, including strawberry bush, Virginia sweetspire, arrowwood viburnum, buttonbush, and pawpaw. These selections are chosen not only for their beauty but also for their ability to thrive in the local climate and support local wildlife.</p><h2>How to Participate</h2><p>Residents interested in receiving a free tree are encouraged to mark their calendars for this event. Further details regarding the location and distribution process will be provided by the city closer to the date. This initiative reflects Fayetteville's commitment to fostering a greener community and enhancing the quality of life for its residents.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which includes specific details about the event and tree species."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "City to give away free trees Oct. 17",
+    "source_url": "https://fayettevilleflyer.com/2026/09/23/city-to-give-away-free-trees-oct-17/",
+    "published_at": "2026-09-23T19:34:13+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

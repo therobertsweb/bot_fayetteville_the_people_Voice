@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-30T17:18:08.080437+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/30/chile-pepper-cross-country-festival-returns-oct-2-3-for-38th-year/",
+      "title": "Chile Pepper Cross Country Festival returns Oct. 2-3 for 38th year",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/cpf-2025-washington-2mile.jpg",
+      "text": "This year’s event will be the first with former Arkansas All-American Danny Green serving as executive director.",
+      "published_at": "2026-09-30T14:42:22+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The Chile Pepper Cross Country Festival is a local event in Fayetteville, Arkansas.",
+    "title": "Fayetteville's Chile Pepper Cross Country Festival Set for 38th Year",
+    "title_2": "Chile Pepper Festival Returns to Fayetteville This October",
+    "subtitle": "The annual festival will take place on October 2-3, featuring a new executive director.",
+    "tag_1": "#ChilePepperFestival",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>Celebrating 38 Years of Tradition</h2><p>The Chile Pepper Cross Country Festival, a beloved annual event in Fayetteville, is gearing up for its 38th edition on October 2-3. This festival has become a staple in the local community, attracting runners and spectators from across the region.</p><h2>A New Leadership Era</h2><p>This year marks a significant change in leadership, as former Arkansas All-American Danny Green takes on the role of executive director. Green's experience and passion for the sport are expected to bring fresh energy to the festival.</p><h2>What to Expect</h2><p>Participants can look forward to a weekend filled with competitive races, family-friendly activities, and a vibrant atmosphere celebrating the spirit of cross country running. The festival not only highlights athletic talent but also fosters community engagement and local pride.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about the Chile Pepper Cross Country Festival in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Chile Pepper Cross Country Festival returns Oct. 2-3 for 38th year",
+    "source_url": "https://fayettevilleflyer.com/2026/09/30/chile-pepper-cross-country-festival-returns-oct-2-3-for-38th-year/",
+    "published_at": "2026-09-30T14:42:22+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

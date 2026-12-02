@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-20T02:37:01.641564+00:00",
+  "category": "health",
+  "trend": {
+    "query": "After Nepal's epic flood, they're restoring their community ... and their lives",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/18/nx-s1-6022034/flood-nepal-survival-climate-change"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6022034/flood-nepal-survival-climate-change",
+      "title": "After Nepal's epic flood, they're restoring their community ... and their lives",
+      "text": "Published: 2026-11-18T17:01:17-05:00. Feed description: As the emergency response to the flood ends, aid workers turn to the hard work of rebuilding communities that lost everything. Many of those workers lost everything, too.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=After+Nepal%27s+epic+flood%2C+they%27re+restoring+their+community+...+and+their+lives&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6022034/flood-nepal-survival-climate-change",
+      "title": "After Nepal's epic flood, they're restoring their community ... and their lives",
+      "text": "Published: 2026-11-18T17:01:17-05:00. Feed description: As the emergency response to the flood ends, aid workers turn to the hard work of rebuilding communities that lost everything. Many of those workers lost everything, too.",
+      "image_url": "news-image:a852678438017c2d6ba8b08d71e8080bf6c21dbc25ce7b243da047ab96ef7b37"
+    }
+  ],
+  "draft": {
+    "title": "After Nepal's epic flood, they're restoring their community ... and their lives",
+    "title_2": "Nepal's Recovery Efforts Post-Flood",
+    "subtitle": "As emergency response concludes, aid workers focus on rebuilding devastated communities in Nepal.",
+    "tag_1": "#NepalFloodRecovery",
+    "tag_2": "#CommunityRebuilding",
+    "content_html": "<p>In the aftermath of a catastrophic flood in Nepal, the focus is shifting from immediate emergency response to long-term recovery efforts. Aid workers, many of whom have also suffered significant losses, are now dedicated to rebuilding the communities that were devastated by the disaster.</p><p>The flood has left a profound impact on the affected regions, with entire neighborhoods requiring reconstruction. The rebuilding process is not just about physical infrastructure; it also involves restoring the social fabric of these communities, which have been deeply affected by the tragedy.</p><p>As the recovery progresses, the resilience of the local population is evident. Despite the challenges, there is a collective effort to restore not only homes but also livelihoods and community ties.</p>",
+    "fact_check_notes": "The article discusses the transition from emergency response to recovery efforts in Nepal following a significant flood, highlighting the challenges faced by aid workers and the community.",
+    "_url": "source-a852678438017c2d6ba8b08d71e8080bf6c21dbc"
+  }
+}

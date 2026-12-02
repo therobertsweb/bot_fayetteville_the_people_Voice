@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-18T23:12:21.838961+00:00",
+  "category": "business",
+  "trend": {
+    "appearances": 15,
+    "change": 60,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-18T23:05:47.445685+00:00",
+    "links": {
+      "article": "https://www.cnbc.com/digital-finance-forum-events/",
+      "bing": "https://www.bing.com/search?q=Digital+Finance+Forum+Events&cc=US",
+      "news": "https://www.bing.com/news/search?q=Digital+Finance+Forum+Events&cc=US"
+    },
+    "publisher": "CNBC",
+    "query": "Digital Finance Forum Events",
+    "score": 60
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Digital+Finance+Forum+Events&geo=US",
+  "sources": [
+    {
+      "url": "https://www.cnbc.com/digital-finance-forum-events/",
+      "title": "Digital Finance Forum Events",
+      "image_url": "news-image:af0ad9f93a7e2b43a53759de5516e42a25ce732dacfa14dbcf36e64f5ab1d845",
+      "text": "CNBC's Digital Finance Forum brings together the decision makers who are building the next layer of global finance to discuss the protocols enabling autonomous value exchange, the regulatory frameworks struggling to keep pace, and the strategic decisions Wall Street can no longer defer."
+    }
+  ],
+  "draft": {
+    "title": "Digital Finance Forum Events",
+    "title_2": "Insights from the Digital Finance Forum",
+    "subtitle": "CNBC's Digital Finance Forum gathers industry leaders to discuss advancements in global finance and regulatory challenges.",
+    "tag_1": "#DigitalFinance",
+    "tag_2": "#FinanceForum",
+    "content_html": "<p>CNBC's Digital Finance Forum serves as a platform for key decision-makers in the finance sector to explore the evolving landscape of digital finance. The forum focuses on the protocols that facilitate autonomous value exchange, highlighting the need for innovative solutions in a rapidly changing environment.</p><p>Participants will also address the regulatory frameworks that are struggling to keep up with technological advancements. As the financial industry faces pressing strategic decisions, the forum aims to foster discussions that could shape the future of finance.</p>",
+    "fact_check_notes": "The analysis is based on confirmed information from CNBC regarding the Digital Finance Forum events.",
+    "_url": "source-af0ad9f93a7e2b43a53759de5516e42a25ce732d"
+  }
+}

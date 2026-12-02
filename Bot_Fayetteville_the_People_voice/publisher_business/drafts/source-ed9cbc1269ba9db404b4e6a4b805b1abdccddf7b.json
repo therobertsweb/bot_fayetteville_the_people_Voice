@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-14T10:01:58.044904+00:00",
+  "category": "business",
+  "trend": {
+    "query": "The skincare scheme that led to consumer complaints, lawsuits and a federal investigation",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/14/nx-s1-5550974/skincare-scheme-mazal-group-investigation"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/14/nx-s1-5550974/skincare-scheme-mazal-group-investigation",
+      "title": "The skincare scheme that led to consumer complaints, lawsuits and a federal investigation",
+      "text": "Published: 2026-10-14T05:00:00-04:00. Feed description: Free samples, high-pressure pitches and $50,000 bills: An NPR investigation reveals how a network of mall skincare stores systematically targeted older adults and people with disabilities across the U.S..",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=The+skincare+scheme+that+led+to+consumer+complaints%2C+lawsuits+and+a+federal+investigation&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/14/nx-s1-5550974/skincare-scheme-mazal-group-investigation",
+      "title": "The skincare scheme that led to consumer complaints, lawsuits and a federal investigation",
+      "text": "Published: 2026-10-14T05:00:00-04:00. Feed description: Free samples, high-pressure pitches and $50,000 bills: An NPR investigation reveals how a network of mall skincare stores systematically targeted older adults and people with disabilities across the U.S..",
+      "image_url": "news-image:ed9cbc1269ba9db404b4e6a4b805b1abdccddf7bd522f2f90ee7a9ce2b77301c"
+    }
+  ],
+  "draft": {
+    "title": "The skincare scheme that led to consumer complaints, lawsuits and a federal investigation",
+    "title_2": "Skincare Scheme Faces Complaints and Legal Scrutiny",
+    "subtitle": "An investigation reveals a network of mall skincare stores targeting vulnerable consumers, resulting in numerous complaints and a federal probe.",
+    "tag_1": "#SkincareScam",
+    "tag_2": "#ConsumerProtection",
+    "content_html": "<p>An NPR investigation has uncovered a troubling skincare scheme involving a network of mall stores that allegedly targeted older adults and individuals with disabilities across the United States. The investigation highlights a pattern of high-pressure sales tactics, where consumers were lured in with offers of free samples, only to face aggressive pitches leading to exorbitant charges, sometimes reaching up to $50,000.</p><p>This scheme has resulted in a significant number of consumer complaints and has drawn the attention of federal authorities, prompting an investigation into the practices of the Mazal Group, the company behind these stores. The findings raise serious concerns about the exploitation of vulnerable populations in the beauty industry.</p>",
+    "fact_check_notes": "The article is based on an NPR investigation published on October 14, 2026, detailing consumer complaints and the federal investigation into the skincare scheme.",
+    "_url": "source-ed9cbc1269ba9db404b4e6a4b805b1abdccddf7b"
+  }
+}

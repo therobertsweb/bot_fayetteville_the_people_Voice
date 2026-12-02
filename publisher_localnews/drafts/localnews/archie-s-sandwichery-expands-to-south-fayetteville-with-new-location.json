@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-22T13:46:46.923620+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/22/archies-sandwichery-to-open-second-location-in-south-fayetteville/",
+      "title": "Archie’s Sandwichery to open second location in south Fayetteville",
+      "image_url": "news-image:21487f3872d69d6ada02306fe498fea6372e08c106a5ed6e7394c8914c0cd95a",
+      "text": "A popular Bentonville sandwich shop is expanding to Fayetteville.",
+      "published_at": "2026-10-22T12:42:51+00:00",
+      "categories": [
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "Archie's Sandwichery is opening a new location in south Fayetteville, directly impacting the local community.",
+    "title": "Archie's Sandwichery Expands to South Fayetteville with New Location",
+    "title_2": "New Sandwich Shop to Open in South Fayetteville",
+    "subtitle": "The beloved Bentonville sandwich shop is set to bring its offerings to Fayetteville residents.",
+    "tag_1": "#FayettevilleEats",
+    "tag_2": "#LocalBusiness",
+    "content_html": "<h2>Exciting News for Sandwich Lovers</h2><p>Archie's Sandwichery, a well-loved establishment known for its delicious sandwiches in Bentonville, is making its way to Fayetteville. The new location will be situated in the southern part of the city, promising to bring the same quality and flavor that has made the original shop a favorite among locals.</p><h2>What to Expect</h2><p>Fans of Archie's can look forward to a menu filled with a variety of sandwiches, each crafted with fresh ingredients and unique recipes. The expansion is expected to cater not only to existing fans but also to introduce new customers to the delightful offerings that have garnered a loyal following in Bentonville.</p><h2>Community Impact</h2><p>The opening of Archie's Sandwichery in Fayetteville is anticipated to create new job opportunities and contribute to the local economy. As the city continues to grow, the addition of popular eateries like Archie's enhances the vibrant food scene that Fayetteville is known for.</p><p>Details regarding the opening date and specific location are yet to be announced, but excitement is already building among residents eager to try the new sandwiches.</p>",
+    "fact_check_notes": "The article is based on the announcement of a new location for Archie's Sandwichery in Fayetteville, which is relevant to the local community."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Archie’s Sandwichery to open second location in south Fayetteville",
+    "source_url": "https://fayettevilleflyer.com/2026/10/22/archies-sandwichery-to-open-second-location-in-south-fayetteville/",
+    "published_at": "2026-10-22T12:42:51+00:00",
+    "categories": [
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

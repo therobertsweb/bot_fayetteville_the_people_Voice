@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-24T10:13:30.298747+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Is your Medicare Advantage plan ending next year? Here's what to know",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/24/nx-s1-6014612/medicare-advantage-open-enrollment-cancelled-plan"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/24/nx-s1-6014612/medicare-advantage-open-enrollment-cancelled-plan",
+      "title": "Is your Medicare Advantage plan ending next year? Here's what to know",
+      "text": "Published: 2026-10-24T06:00:00-04:00. Feed description: Medicare open enrollment runs through Dec. 7, and for as many as 5 million seniors, it will be important to log on and pick a new plan.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Is+your+Medicare+Advantage+plan+ending+next+year%3F+Here%27s+what+to+know&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/24/nx-s1-6014612/medicare-advantage-open-enrollment-cancelled-plan",
+      "title": "Is your Medicare Advantage plan ending next year? Here's what to know",
+      "text": "Published: 2026-10-24T06:00:00-04:00. Feed description: Medicare open enrollment runs through Dec. 7, and for as many as 5 million seniors, it will be important to log on and pick a new plan.",
+      "image_url": "news-image:aa2c3b3a25bd9a23025b6ad16bdb4208be7e82cacb2e50bcfa6f090c804c24a0"
+    }
+  ],
+  "draft": {
+    "title": "Is your Medicare Advantage plan ending next year? Here's what to know",
+    "title_2": "Medicare Advantage Plans: Key Changes Ahead",
+    "subtitle": "As Medicare open enrollment approaches, millions of seniors may need to choose new plans due to potential cancellations.",
+    "tag_1": "#MedicareAdvantage",
+    "tag_2": "#HealthCare",
+    "content_html": "<p>Medicare open enrollment is currently underway and will continue until December 7. This period is crucial for seniors, as it allows them to review and select their Medicare Advantage plans. Notably, up to 5 million seniors may face the cancellation of their current plans, necessitating a careful evaluation of available options.</p><p>With the potential for significant changes in coverage, seniors are encouraged to log on and assess their choices. Understanding the implications of these changes is vital for maintaining adequate health care coverage in the coming year.</p><p>For more information, visit the source: <a href=\"https://www.npr.org/2026/10/24/nx-s1-6014612/medicare-advantage-open-enrollment-cancelled-plan\">NPR</a>.</p>",
+    "fact_check_notes": "The article discusses the Medicare open enrollment period and the potential cancellation of plans affecting millions of seniors. All facts are based on the provided source.",
+    "_url": "source-aa2c3b3a25bd9a23025b6ad16bdb4208be7e82ca"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-17T22:06:58.158892+00:00",
+  "category": "health",
+  "trend": {
+    "query": "U.S. officially loses its measles elimination status",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/17/nx-s1-6044227/u-s-officially-loses-its-measles-elimination-status"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6044227/u-s-officially-loses-its-measles-elimination-status",
+      "title": "U.S. officially loses its measles elimination status",
+      "text": "Published: 2026-11-17T16:53:30-05:00. Feed description: The Pan American Health Organization announced that measles is no longer considered eliminated in the U.S. It's classified as endemic now because a strain has lingered in the U.S. for over a year.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=U.S.+officially+loses+its+measles+elimination+status&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6044227/u-s-officially-loses-its-measles-elimination-status",
+      "title": "U.S. officially loses its measles elimination status",
+      "text": "Published: 2026-11-17T16:53:30-05:00. Feed description: The Pan American Health Organization announced that measles is no longer considered eliminated in the U.S. It's classified as endemic now because a strain has lingered in the U.S. for over a year.",
+      "image_url": "news-image:9b89fe5104dbeb49ceb8d0b6211dd5aa3570076fba9db491924174737c153b9b"
+    }
+  ],
+  "draft": {
+    "title": "U.S. officially loses its measles elimination status",
+    "title_2": "Measles Declared Endemic in the U.S.",
+    "subtitle": "The Pan American Health Organization has announced that measles is no longer eliminated in the U.S., marking a significant public health concern.",
+    "tag_1": "#Health",
+    "tag_2": "#Measles",
+    "content_html": "<p>The Pan American Health Organization (PAHO) has officially declared that the United States has lost its measles elimination status. This change comes after a strain of the virus has persisted in the country for over a year, leading to its classification as endemic.</p><p>This development raises alarms about public health and vaccination rates, as the U.S. had previously maintained its elimination status for several years. The implications of this classification could affect health policies and vaccination efforts nationwide.</p>",
+    "fact_check_notes": "The information is based on the announcement from the Pan American Health Organization regarding the U.S. measles status.",
+    "_url": "source-9b89fe5104dbeb49ceb8d0b6211dd5aa3570076f"
+  }
+}

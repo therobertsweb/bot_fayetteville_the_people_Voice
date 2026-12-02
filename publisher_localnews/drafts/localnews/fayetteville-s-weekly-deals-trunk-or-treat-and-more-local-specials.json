@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-19T19:44:08.907726+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/19/weekly-deals-more-trunk-or-treat-patio-season-new-merch-and-more/",
+      "title": "Weekly deals & more: Trunk or Treat, patio season, new merch, and more",
+      "image_url": "news-image:c66f3ad930bc3818d666c1e898eb09bb483f3a9b7c5a39570c55b6f06254c241",
+      "text": "Sales, specials, deals, discounts, and more from the local places that keep the Flyer alive.",
+      "published_at": "2026-10-19T19:43:18+00:00",
+      "categories": [
+        "Featured 3",
+        "Weekly Deals"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses local deals and events in Fayetteville, including Trunk or Treat.",
+    "title": "Fayetteville's Weekly Deals: Trunk or Treat and More Local Specials",
+    "title_2": "Explore Local Deals and Events in Fayetteville This Week",
+    "subtitle": "This week, Fayetteville residents can enjoy special deals and community events, including Trunk or Treat festivities.",
+    "tag_1": "#FayettevilleDeals",
+    "tag_2": "#CommunityEvents",
+    "content_html": "<h2>Exciting Local Events and Offers</h2><p>Fayetteville is buzzing with activity as local businesses roll out their weekly deals and community events. This week, families can look forward to the popular Trunk or Treat event, a safe and fun way for children to celebrate Halloween.</p><p>Participating businesses are offering a variety of discounts and specials to encourage residents to shop local. From seasonal merchandise to dining deals, there’s something for everyone. Many stores are also showcasing new fall items, perfect for the upcoming holidays.</p><h2>Trunk or Treat Festivities</h2><p>The Trunk or Treat event promises to be a highlight for families in Fayetteville. Local organizations and businesses will set up decorated vehicles in a designated area, providing a safe environment for children to collect treats. This event not only offers a fun Halloween experience but also fosters community spirit.</p><p>Residents are encouraged to check social media and local flyers for specific details about participating locations and times for Trunk or Treat. It’s a great opportunity to enjoy the festive season while supporting local businesses.</p><h2>Support Local Businesses</h2><p>As the holiday season approaches, supporting local businesses becomes even more important. Fayetteville's shops and restaurants are vital to the community’s economy, and this week’s deals provide an excellent chance to explore what they have to offer. Whether you’re looking for unique gifts or a cozy meal, Fayetteville’s local establishments are ready to welcome you.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about local deals and events in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekly deals & more: Trunk or Treat, patio season, new merch, and more",
+    "source_url": "https://fayettevilleflyer.com/2026/10/19/weekly-deals-more-trunk-or-treat-patio-season-new-merch-and-more/",
+    "published_at": "2026-10-19T19:43:18+00:00",
+    "categories": [
+      "Featured 3",
+      "Weekly Deals"
+    ]
+  }
+}

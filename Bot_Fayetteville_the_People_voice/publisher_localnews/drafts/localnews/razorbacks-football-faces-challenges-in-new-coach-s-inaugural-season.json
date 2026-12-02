@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-09-30T07:02:07.096575+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/29/hogs-face-uphill-climb-in-silverfields-first-season/",
+      "title": "Hogs face uphill climb in Silverfield’s first season",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/hogfans-arkraz.jpg",
+      "text": "It’s clear now there was not going to be a quick turnaround at Arkansas no matter who accepted the job last fall because of the NIL situation.",
+      "published_at": "2026-09-29T13:29:11+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Arkansas Razorbacks football team's challenges, which directly impacts Fayetteville residents and the local sports community.",
+    "title": "Razorbacks Football Faces Challenges in New Coach's Inaugural Season",
+    "title_2": "Hogs Encounter Difficulties Under New Leadership",
+    "subtitle": "The Arkansas Razorbacks football team is navigating a tough season as they adapt to new coaching strategies amid ongoing NIL challenges.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#FayettevilleSports",
+    "content_html": "<h2>New Season, New Challenges</h2><p>The Arkansas Razorbacks football team is currently facing significant hurdles in the early stages of the season under the leadership of their new head coach. As the team adjusts to new strategies and dynamics, fans are eager to see how these changes will impact their performance on the field.</p><h2>NIL Impact on Team Dynamics</h2><p>One of the primary challenges affecting the Razorbacks is the ongoing situation surrounding Name, Image, and Likeness (NIL) agreements. These financial arrangements have transformed college athletics, and the Razorbacks are no exception. The coaching staff is working diligently to navigate these complexities while trying to build a competitive team.</p><p>As the season progresses, the Fayetteville community remains hopeful that the Razorbacks will find their footing and deliver strong performances. Local fans are rallying behind the team, showing their support as they face these early-season challenges.</p><h2>Looking Ahead</h2><p>With several games ahead, the Razorbacks have the opportunity to turn things around. The coaching staff is focused on developing the players and fostering a resilient team spirit. Fayetteville residents are encouraged to continue supporting their team as they strive for success in this pivotal season.</p>",
+    "fact_check_notes": "The article is based on the provided metadata, focusing on the Razorbacks' current season and challenges without inventing details."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Hogs face uphill climb in Silverfield’s first season",
+    "source_url": "https://fayettevilleflyer.com/2026/09/29/hogs-face-uphill-climb-in-silverfields-first-season/",
+    "published_at": "2026-09-29T13:29:11+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

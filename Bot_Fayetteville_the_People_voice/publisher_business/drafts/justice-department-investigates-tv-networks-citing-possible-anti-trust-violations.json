@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-11T21:23:53.639663+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Justice Department investigates TV networks, citing possible anti-trust violations",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/11/nx-s1-5997574/the-doj-is-investigating-5-tv-networks-for-suspending-pool-coverage-of-trump"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/11/nx-s1-5997574/the-doj-is-investigating-5-tv-networks-for-suspending-pool-coverage-of-trump",
+      "title": "Justice Department investigates TV networks, citing possible anti-trust violations",
+      "text": "Published: 2026-10-11T08:04:00-04:00. Feed description: The move escalates Trump's fight with the press amid court battle over barring CNN, Politico and MS NOW from the White House.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Justice+Department+investigates+TV+networks%2C+citing+possible+anti-trust+violations&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/11/nx-s1-5997574/the-doj-is-investigating-5-tv-networks-for-suspending-pool-coverage-of-trump",
+      "title": "Justice Department investigates TV networks, citing possible anti-trust violations",
+      "text": "Published: 2026-10-11T08:04:00-04:00. Feed description: The move escalates Trump's fight with the press amid court battle over barring CNN, Politico and MS NOW from the White House.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  ],
+  "draft": {
+    "title": "Justice Department investigates TV networks, citing possible anti-trust violations",
+    "title_2": "DOJ probes TV networks for potential anti-trust issues",
+    "subtitle": "The Justice Department is investigating five television networks for possible anti-trust violations related to their coverage of Trump amid ongoing legal disputes.",
+    "tag_1": "#Antitrust",
+    "tag_2": "#MediaCoverage",
+    "content_html": "<p>The Justice Department has initiated an investigation into five television networks, focusing on potential anti-trust violations. This inquiry comes in the context of heightened tensions between former President Trump and the media, particularly as Trump seeks to limit coverage from certain outlets, including CNN, Politico, and MS NOW.</p><p>This investigation marks a significant escalation in the ongoing conflict between Trump and the press, as it raises questions about media practices and the implications of network decisions on public discourse. The outcome of this investigation could have far-reaching effects on how news organizations operate and their relationships with political figures.</p><p>For more details, visit the source: <a href='https://www.npr.org/2026/10/11/nx-s1-5997574/the-doj-is-investigating-5-tv-networks-for-suspending-pool-coverage-of-trump'>NPR</a>.</p>",
+    "fact_check_notes": "The investigation is confirmed, but specific details about the networks involved and the nature of the violations are still emerging."
+  }
+}

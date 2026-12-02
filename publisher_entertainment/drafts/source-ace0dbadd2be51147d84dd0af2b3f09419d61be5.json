@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-29T15:14:11.024152+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "A stress-free guide to organizing important paperwork and documents",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/29/nx-s1-6020623/a-stress-free-guide-to-organizing-important-paperwork-and-documents"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/29/nx-s1-6020623/a-stress-free-guide-to-organizing-important-paperwork-and-documents",
+      "title": "A stress-free guide to organizing important paperwork and documents",
+      "text": "Published: 2026-10-29T10:38:32-04:00. Feed description: Got piles of mail stacking up in the kitchen? Not sure where your Social Security card is? It might be time to sort through your paperwork. Don't let it overwhelm you with this simple guide.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=A+stress-free+guide+to+organizing+important+paperwork+and+documents&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/29/nx-s1-6020623/a-stress-free-guide-to-organizing-important-paperwork-and-documents",
+      "title": "A stress-free guide to organizing important paperwork and documents",
+      "text": "Published: 2026-10-29T10:38:32-04:00. Feed description: Got piles of mail stacking up in the kitchen? Not sure where your Social Security card is? It might be time to sort through your paperwork. Don't let it overwhelm you with this simple guide.",
+      "image_url": "news-image:ace0dbadd2be51147d84dd0af2b3f09419d61be5878b1f531d52171153505cc3"
+    }
+  ],
+  "draft": {
+    "title": "A Stress-Free Guide to Organizing Important Paperwork and Documents",
+    "title_2": "Simplifying Paperwork Organization",
+    "subtitle": "This guide offers practical tips for managing important documents and reducing clutter.",
+    "tag_1": "#Organization",
+    "tag_2": "#Paperwork",
+    "content_html": "<p>As many people face the challenge of managing piles of paperwork, NPR provides a helpful guide aimed at simplifying the organization process. The article emphasizes the importance of sorting through essential documents, such as mail and identification cards, to prevent feelings of overwhelm.</p><p>Readers are encouraged to take a systematic approach to organizing their paperwork. By following the suggested steps, individuals can create a more manageable system that not only declutters their space but also makes important documents easier to access when needed.</p>",
+    "fact_check_notes": "The article presents practical advice for organizing paperwork without introducing any unverifiable claims.",
+    "_url": "source-ace0dbadd2be51147d84dd0af2b3f09419d61be5"
+  }
+}

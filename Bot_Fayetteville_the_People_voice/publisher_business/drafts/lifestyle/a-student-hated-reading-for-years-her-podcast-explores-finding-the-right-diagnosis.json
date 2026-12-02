@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T01:20:37.861002+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "A student hated reading for years. Her podcast explores finding the right diagnosis",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/09/nx-s1-5977043/dyslexia-teenager-diagnosis-reading"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5977043/dyslexia-teenager-diagnosis-reading",
+      "title": "A student hated reading for years. Her podcast explores finding the right diagnosis",
+      "text": "Published: 2026-10-09T05:00:00-04:00. Feed description: Middle schooler Cora Walsh of Long Island, N.Y., has won the 2026 NPR Student Podcast Challenge with a story about her journey with dyslexia.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=A+student+hated+reading+for+years.+Her+podcast+explores+finding+the+right+diagnosis&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5977043/dyslexia-teenager-diagnosis-reading",
+      "title": "A student hated reading for years. Her podcast explores finding the right diagnosis",
+      "text": "Published: 2026-10-09T05:00:00-04:00. Feed description: Middle schooler Cora Walsh of Long Island, N.Y., has won the 2026 NPR Student Podcast Challenge with a story about her journey with dyslexia.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  ],
+  "draft": {
+    "title": "A student hated reading for years. Her podcast explores finding the right diagnosis",
+    "title_2": "Student Podcast Highlights Journey with Dyslexia",
+    "subtitle": "Cora Walsh, a middle schooler from Long Island, N.Y., shares her experience with dyslexia in a winning podcast.",
+    "tag_1": "#Dyslexia",
+    "tag_2": "#StudentPodcast",
+    "content_html": "<p>Cora Walsh, a middle school student from Long Island, New York, has gained recognition for her podcast that delves into her personal struggles with dyslexia. Her story, which won the 2026 NPR Student Podcast Challenge, highlights the challenges faced by those with reading difficulties and the importance of proper diagnosis.</p><p>Walsh's podcast not only reflects her journey but also aims to raise awareness about dyslexia, encouraging others to seek help and understand their own experiences with reading challenges. By sharing her narrative, she hopes to inspire peers and foster a supportive community for those dealing with similar issues.</p>",
+    "fact_check_notes": "Cora Walsh's podcast won the 2026 NPR Student Podcast Challenge, focusing on her dyslexia journey."
+  }
+}

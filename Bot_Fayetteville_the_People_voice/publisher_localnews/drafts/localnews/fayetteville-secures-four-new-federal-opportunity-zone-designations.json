@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-19T21:08:19.642100+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/19/fayetteville-receives-four-new-federal-opportunity-zone-designations/",
+      "title": "Fayetteville receives four new federal Opportunity Zone designations",
+      "image_url": "news-image:e4e5ff0d9a2520a8e9ec3ad60ff4c53fa79ce2e853ed6bbd36dfc64e313a1b33",
+      "text": "The U.S. Department of the Treasury approved four census tracts submitted by the city through the state of Arkansas.",
+      "published_at": "2026-11-19T21:05:44+00:00",
+      "categories": [
+        "City Hall",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses new federal Opportunity Zone designations approved for Fayetteville.",
+    "title": "Fayetteville Secures Four New Federal Opportunity Zone Designations",
+    "title_2": "New Opportunity Zones Approved for Fayetteville",
+    "subtitle": "The U.S. Department of the Treasury has approved four census tracts in Fayetteville as Opportunity Zones.",
+    "tag_1": "#OpportunityZones",
+    "tag_2": "#Fayetteville",
+    "content_html": "<h2>New Designations to Boost Economic Development</h2><p>The city of Fayetteville has recently received approval for four new federal Opportunity Zone designations from the U.S. Department of the Treasury. This initiative aims to stimulate economic growth and attract investments in designated areas.</p><p>Opportunity Zones are specific census tracts where investors can receive tax incentives for investing in businesses and properties. The designations are part of a broader effort to encourage development in economically distressed areas, providing a pathway for revitalization and job creation.</p><h2>City's Efforts Recognized</h2><p>Fayetteville officials submitted the census tracts through the state of Arkansas, highlighting the city's commitment to enhancing local economic conditions. The approval of these zones is expected to open doors for new business opportunities and development projects.</p><p>Local leaders are optimistic that these designations will not only attract new investments but also improve the quality of life for residents by fostering sustainable growth and development in the community.</p>",
+    "fact_check_notes": "The article is based on the approval of new Opportunity Zones in Fayetteville, as stated in the RSS metadata."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville receives four new federal Opportunity Zone designations",
+    "source_url": "https://fayettevilleflyer.com/2026/11/19/fayetteville-receives-four-new-federal-opportunity-zone-designations/",
+    "published_at": "2026-11-19T21:05:44+00:00",
+    "categories": [
+      "City Hall",
+      "Featured 3"
+    ]
+  }
+}

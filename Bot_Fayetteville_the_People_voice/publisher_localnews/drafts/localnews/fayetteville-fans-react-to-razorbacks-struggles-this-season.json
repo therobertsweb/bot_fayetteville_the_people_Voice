@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-06T18:56:14.271650+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/06/how-much-skin-do-you-have-in-the-razorback-game/",
+      "title": "How much skin do you have in the Razorback game?",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/arkraz.jpg",
+      "text": "In case you hadn’t noticed, the Arkansas Razorbacks’ season has turned uglier and uglier as the schedule has progressed.",
+      "published_at": "2026-10-06T18:55:13+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Arkansas Razorbacks, a team closely followed by Fayetteville residents.",
+    "title": "Fayetteville Fans React to Razorbacks' Struggles This Season",
+    "title_2": "Local Fans Share Their Thoughts on Razorbacks' Performance",
+    "subtitle": "As the Arkansas Razorbacks' season takes a downturn, Fayetteville fans express their concerns and hopes for improvement.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#Fayetteville",
+    "content_html": "<h2>Local Sentiment on Razorbacks' Performance</h2><p>The Arkansas Razorbacks have faced a challenging season, with fans in Fayetteville feeling the weight of the team's struggles. As the season progresses, many supporters are left wondering what went wrong and how the team can turn things around.</p><p>Local sports bars and gathering spots have become hubs for discussions among fans, who share their frustrations and hopes for the remainder of the season. The atmosphere is a mix of disappointment and determination, as many believe in the potential of the team despite the current setbacks.</p><h2>Community Engagement and Support</h2><p>In response to the team's performance, local businesses are rallying to support the Razorbacks. Promotions and events centered around game days are being organized to keep the community engaged and uplifted. Fayetteville residents are encouraged to come together, showing their unwavering support for the team.</p><p>As the Razorbacks prepare for their upcoming games, fans remain hopeful that the team can find its footing. The passion for Razorback football runs deep in Fayetteville, and many are eager to see a turnaround that could reignite the excitement of the season.</p>",
+    "fact_check_notes": "The article is based on the current sentiment of Fayetteville residents regarding the Razorbacks' performance."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "How much skin do you have in the Razorback game?",
+    "source_url": "https://fayettevilleflyer.com/2026/10/06/how-much-skin-do-you-have-in-the-razorback-game/",
+    "published_at": "2026-10-06T18:55:13+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

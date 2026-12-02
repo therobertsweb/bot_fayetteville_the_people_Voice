@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-08T20:34:23.595723+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/08/weekend-flyer-jude-brothers-vintage-pistol-hogs-vols-and-more/",
+      "title": "Weekend Flyer: Jude Brothers, Vintage Pistol, Hogs/Vols, and more",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/jude.jpg",
+      "text": "Live music, community events, performances, and more happening in and around Fayetteville this weekend.",
+      "published_at": "2026-10-08T20:31:26+00:00",
+      "categories": [
+        "Featured 3",
+        "Weekend Flyer"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses local events and performances in Fayetteville, which directly affects the community.",
+    "title": "Exciting Weekend Ahead: Live Music and Community Events in Fayetteville",
+    "title_2": "Fayetteville's Weekend Lineup: Music and More",
+    "subtitle": "This weekend, Fayetteville will host a variety of live music performances and community events for residents to enjoy.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#LiveMusic",
+    "content_html": "<h2>Live Music Highlights</h2><p>Fayetteville is set for an exciting weekend filled with live music and community gatherings. Local favorites, the Jude Brothers, will take the stage at a popular venue, promising an evening of engaging performances that showcase their unique sound.</p><h2>Community Events</h2><p>In addition to musical acts, residents can look forward to various community events throughout the city. Vintage Pistol, another local band, will also perform, adding to the vibrant atmosphere of the weekend. These events not only provide entertainment but also foster community spirit and connection among Fayetteville residents.</p><p>For sports enthusiasts, the highly anticipated matchup between the Hogs and the Vols will be a focal point this weekend. Fans are encouraged to gather at local establishments to cheer on their team, making it a perfect opportunity for community bonding.</p><p>Whether you're a music lover or a sports fan, Fayetteville has something for everyone this weekend. Be sure to check out the local listings for times and venues to make the most of these exciting events.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about local events in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekend Flyer: Jude Brothers, Vintage Pistol, Hogs/Vols, and more",
+    "source_url": "https://fayettevilleflyer.com/2026/10/08/weekend-flyer-jude-brothers-vintage-pistol-hogs-vols-and-more/",
+    "published_at": "2026-10-08T20:31:26+00:00",
+    "categories": [
+      "Featured 3",
+      "Weekend Flyer"
+    ]
+  }
+}

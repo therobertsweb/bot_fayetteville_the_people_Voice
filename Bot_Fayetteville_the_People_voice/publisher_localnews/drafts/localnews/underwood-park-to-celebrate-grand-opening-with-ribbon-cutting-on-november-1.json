@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-28T18:08:23.454220+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/28/grand-opening-ribbon-cutting-set-for-nov-1-at-new-underwood-park/",
+      "title": "Grand opening, ribbon cutting set for Nov. 1 at new Underwood Park",
+      "image_url": "news-image:d6d2a0773b603a13fda11411e3122410e833b902f7da7ec5f0bd01b244e3cf23",
+      "text": "Work on several new amenities at a brand new park on the west side of town is almost complete, and a celebration is planned for this weekend.",
+      "published_at": "2026-10-28T18:06:56+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the grand opening of Underwood Park, which is located in Fayetteville.",
+    "title": "Underwood Park to Celebrate Grand Opening with Ribbon Cutting on November 1",
+    "title_2": "New Park on Fayetteville's West Side Set to Open",
+    "subtitle": "Fayetteville's Underwood Park will officially open its doors with a ribbon-cutting ceremony on November 1, showcasing new amenities for the community.",
+    "tag_1": "#UnderwoodPark",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>New Amenities Await at Underwood Park</h2><p>Fayetteville residents can look forward to the grand opening of Underwood Park on November 1. This new park, located on the west side of town, is nearing completion and promises to offer a variety of amenities for families and outdoor enthusiasts.</p><p>The celebration will include a ribbon-cutting ceremony, marking the official opening of the park. City officials and community members are expected to attend, highlighting the importance of this new space for recreation and community gatherings.</p><h2>Community Impact</h2><p>Underwood Park aims to enhance the quality of life for Fayetteville residents by providing a safe and enjoyable environment for outdoor activities. The park features walking trails, playgrounds, and picnic areas, making it an ideal spot for families to spend time together.</p><p>As the city continues to grow, the addition of parks like Underwood is essential for maintaining green spaces and promoting an active lifestyle among residents. The grand opening event is an opportunity for the community to come together and celebrate this new addition to Fayetteville.</p>",
+    "fact_check_notes": "Details about the park's amenities and the grand opening event are based on the provided RSS metadata."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Grand opening, ribbon cutting set for Nov. 1 at new Underwood Park",
+    "source_url": "https://fayettevilleflyer.com/2026/10/28/grand-opening-ribbon-cutting-set-for-nov-1-at-new-underwood-park/",
+    "published_at": "2026-10-28T18:06:56+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

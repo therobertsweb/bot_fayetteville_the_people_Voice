@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-18T13:54:55.475811+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "Pope Leo XIV leaves hospital days after lung cancer surgery",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/17/nx-s1-6006762/pope-leo-xiv-leaves-hospital-days-after-lung-cancer-surgery"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/17/nx-s1-6006762/pope-leo-xiv-leaves-hospital-days-after-lung-cancer-surgery",
+      "title": "Pope Leo XIV leaves hospital days after lung cancer surgery",
+      "text": "Published: 2026-10-17T11:10:14-04:00. Feed description: The Pope left Rome's Gemelli Hospital Saturday, days after surgery for lung cancer removed the lower lobe of his right lung. He is currently scheduled to travel to Latin America in November.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Pope+Leo+XIV+leaves+hospital+days+after+lung+cancer+surgery&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/17/nx-s1-6006762/pope-leo-xiv-leaves-hospital-days-after-lung-cancer-surgery",
+      "title": "Pope Leo XIV leaves hospital days after lung cancer surgery",
+      "text": "Published: 2026-10-17T11:10:14-04:00. Feed description: The Pope left Rome's Gemelli Hospital Saturday, days after surgery for lung cancer removed the lower lobe of his right lung. He is currently scheduled to travel to Latin America in November.",
+      "image_url": "news-image:1c1e78e43ed50b2c4c3106311517098f3936fc6c5af58124bcb521e38ae04295"
+    }
+  ],
+  "draft": {
+    "title": "Pope Leo XIV Leaves Hospital Days After Lung Cancer Surgery",
+    "title_2": "Pope Leo XIV Discharged After Lung Cancer Surgery",
+    "subtitle": "Pope Leo XIV has been discharged from Rome's Gemelli Hospital following surgery to remove the lower lobe of his right lung due to lung cancer.",
+    "tag_1": "#PopeLeoXIV",
+    "tag_2": "#LungCancer",
+    "content_html": "<p>Pope Leo XIV has left Rome's Gemelli Hospital just days after undergoing surgery for lung cancer. The procedure involved the removal of the lower lobe of his right lung. His recovery appears to be progressing well, as he is expected to travel to Latin America in November.</p><p>This surgery marks a significant moment in the Pope's health journey, and his upcoming travel plans indicate a return to his public duties. The Vatican has not provided extensive details about his recovery process, but the Pope's discharge is a positive sign following a serious medical intervention.</p><p>For more information, visit NPR's coverage of the event.</p>",
+    "fact_check_notes": "The article confirms the Pope's surgery and discharge but does not provide details on his recovery or specific health status.",
+    "_url": "source-1c1e78e43ed50b2c4c3106311517098f3936fc6c"
+  }
+}

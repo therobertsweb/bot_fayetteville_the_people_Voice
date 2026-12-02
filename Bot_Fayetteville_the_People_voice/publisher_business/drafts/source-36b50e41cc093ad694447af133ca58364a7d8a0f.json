@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-20T12:04:41.092277+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Critics are worried about Anthropic's influence after first day of public trading",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/20/nx-s1-6047539/critics-are-worried-about-anthropics-influence-after-first-day-of-public-trading"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/20/nx-s1-6047539/critics-are-worried-about-anthropics-influence-after-first-day-of-public-trading",
+      "title": "Critics are worried about Anthropic's influence after first day of public trading",
+      "text": "Published: 2026-11-20T06:37:31-05:00. Feed description: Anthropic's initial public offering was a success for shareholders, including its founders. But there were also protests about whether the company can be a responsible steward of AI technology.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Critics+are+worried+about+Anthropic%27s+influence+after+first+day+of+public+trading&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/20/nx-s1-6047539/critics-are-worried-about-anthropics-influence-after-first-day-of-public-trading",
+      "title": "Critics are worried about Anthropic's influence after first day of public trading",
+      "text": "Published: 2026-11-20T06:37:31-05:00. Feed description: Anthropic's initial public offering was a success for shareholders, including its founders. But there were also protests about whether the company can be a responsible steward of AI technology.",
+      "image_url": "news-image:36b50e41cc093ad694447af133ca58364a7d8a0f92a95fb942fbd43c32e58ea9"
+    }
+  ],
+  "draft": {
+    "title": "Critics are worried about Anthropic's influence after first day of public trading",
+    "title_2": "Concerns Rise Over Anthropic's Market Influence Post-IPO",
+    "subtitle": "Anthropic's successful IPO has raised alarms among critics regarding the company's potential impact on AI governance and responsibility.",
+    "tag_1": "#AI",
+    "tag_2": "#IPO",
+    "content_html": "<p>Anthropic, a prominent player in the artificial intelligence sector, recently completed its initial public offering (IPO), which was met with enthusiasm from shareholders, including the company's founders. However, this financial success has sparked significant concern among critics who question the company's ability to responsibly manage the implications of its technology.</p><p>Protests have emerged, highlighting fears that Anthropic's influence in the AI field could lead to irresponsible practices and governance. As the company steps into the public arena, the balance between innovation and ethical stewardship remains a critical point of discussion.</p>",
+    "fact_check_notes": "The article discusses the successful IPO of Anthropic and the subsequent protests regarding its influence on AI technology. No specific names, dates, or statistics were provided beyond the IPO event.",
+    "_url": "source-36b50e41cc093ad694447af133ca58364a7d8a0f"
+  }
+}

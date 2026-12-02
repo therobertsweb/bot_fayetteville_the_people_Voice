@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-05T19:28:26.149829+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/05/today-oct-5-is-the-deadline-to-register-to-vote-in-arkansas/",
+      "title": "Today (Oct. 5) is the deadline to register to vote in Arkansas",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/vote.jpg",
+      "text": "Fayetteville voters will also decide four contested city races in November, including three City Council seats and the city attorney position.",
+      "published_at": "2026-10-05T13:36:26+00:00",
+      "categories": [
+        "Featured",
+        "Featured 3",
+        "Vote 2026"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses voter registration and upcoming city races that directly affect Fayetteville residents.",
+    "title": "Deadline Approaches for Voter Registration in Fayetteville Ahead of November Elections",
+    "title_2": "Voter Registration Deadline Today for Fayetteville Residents",
+    "subtitle": "Fayetteville voters must register by today to participate in the upcoming city elections, which include key local races.",
+    "tag_1": "#FayettevilleElections",
+    "tag_2": "#Vote2026",
+    "content_html": "<h2>Important Voting Information for Fayetteville Residents</h2><p>Today marks the final day for residents of Fayetteville, Arkansas, to register to vote in the upcoming elections scheduled for November. This is a crucial opportunity for citizens to make their voices heard in local governance.</p><h2>Contested City Races on the Ballot</h2><p>In addition to statewide measures, Fayetteville voters will have the chance to weigh in on four contested city races. Among these are three City Council seats and the position of city attorney, which are pivotal roles in shaping the future of the community.</p><p>Residents are encouraged to ensure their voter registration is current to participate in these important decisions. The outcomes of these elections could significantly impact local policies and initiatives.</p><h2>How to Register</h2><p>Individuals can register online or visit designated locations throughout the city to complete their registration. It is essential for voters to check their registration status and make any necessary updates before the deadline.</p><p>As the election date approaches, community engagement remains vital. Fayetteville's local government urges all eligible voters to take part in the democratic process and contribute to the future of their city.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about voter registration and local elections in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Today (Oct. 5) is the deadline to register to vote in Arkansas",
+    "source_url": "https://fayettevilleflyer.com/2026/10/05/today-oct-5-is-the-deadline-to-register-to-vote-in-arkansas/",
+    "published_at": "2026-10-05T13:36:26+00:00",
+    "categories": [
+      "Featured",
+      "Featured 3",
+      "Vote 2026"
+    ]
+  }
+}

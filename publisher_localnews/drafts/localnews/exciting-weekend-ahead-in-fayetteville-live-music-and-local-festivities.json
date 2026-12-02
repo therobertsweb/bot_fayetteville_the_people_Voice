@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-15T20:40:12.827609+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/15/weekend-flyer-me-like-bees-swinkfest-tv-preacher-and-more/",
+      "title": "Weekend Flyer: Me Like Bees, Swinkfest, TV Preacher, and more",
+      "image_url": "news-image:12b33b5c330189e851c195187f0a1c0775131b32a5e2f7c80437d1706867e554",
+      "text": "Y’all aren’t going to believe this, but it’s time for another weekend again. Guess we better celebrate. George’s will kick off their weekend with a happy hour show on Friday with Maud Crawford, followed by Athens, GA rockers the Gringos along with locals Ted Hammig and the Campaign. On Saturday night, Joplin rockers Me Like",
+      "published_at": "2026-10-15T20:39:41+00:00",
+      "categories": [
+        "Featured 3",
+        "Weekly Deals"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The events mentioned are taking place in Fayetteville and involve local venues and artists.",
+    "title": "Exciting Weekend Ahead in Fayetteville: Live Music and Local Festivities",
+    "title_2": "Fayetteville Weekend: Music and Fun Await",
+    "subtitle": "This weekend in Fayetteville features live performances and local celebrations at popular venues.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#LiveMusic",
+    "content_html": "<h2>Live Music Kicks Off the Weekend</h2><p>Fayetteville is gearing up for an exciting weekend filled with live music and community festivities. George's Majestic Lounge will start the celebrations on Friday evening with a happy hour show featuring local artist Maud Crawford. This performance promises to set a lively tone for the weekend.</p><h2>Rocking into Saturday Night</h2><p>As the weekend progresses, Saturday night will bring more musical talent to the stage. The Joplin-based band Me Like Bees will perform, bringing their unique sound to Fayetteville. They will be joined by Athens, Georgia rockers, the Gringos, along with local favorites Ted Hammig and the Campaign. This lineup is sure to attract music lovers from across the region.</p><p>In addition to the music, Swinkfest will also take place this weekend, celebrating local culture and community spirit. Attendees can expect a variety of activities and entertainment that highlight the best of Fayetteville.</p><p>Whether you're a fan of live music or looking to enjoy local festivities, this weekend in Fayetteville offers something for everyone. Be sure to check out these events and support our local artists and venues.</p>",
+    "fact_check_notes": "The article is based on the events mentioned in the RSS feed, focusing on local music and community activities."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekend Flyer: Me Like Bees, Swinkfest, TV Preacher, and more",
+    "source_url": "https://fayettevilleflyer.com/2026/10/15/weekend-flyer-me-like-bees-swinkfest-tv-preacher-and-more/",
+    "published_at": "2026-10-15T20:39:41+00:00",
+    "categories": [
+      "Featured 3",
+      "Weekly Deals"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-06T19:56:33.902988+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/06/onyx-coffee-lab-plans-location-as-part-of-new-drake-farms-development/",
+      "title": "Onyx Coffee Lab plans location as part of new Drake Farms development",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/drakefarms-2.jpg",
+      "text": "A coffee shop chain and roaster that got its start in Fayetteville plans to open a new location in town.",
+      "published_at": "2026-10-06T19:52:05+00:00",
+      "categories": [
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "Onyx Coffee Lab, a local coffee shop chain, is opening a new location in Fayetteville.",
+    "title": "Onyx Coffee Lab to Open New Location in Fayetteville's Drake Farms Development",
+    "title_2": "New Onyx Coffee Lab Coming to Fayetteville",
+    "subtitle": "The popular coffee roaster, originally from Fayetteville, is expanding with a new shop in the Drake Farms area.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#CoffeeCulture",
+    "content_html": "<h2>Expansion Plans for Onyx Coffee Lab</h2><p>Onyx Coffee Lab, a beloved coffee shop chain that began in Fayetteville, is set to open a new location in the upcoming Drake Farms development. This expansion marks another significant step for the local brand, which has gained a loyal following for its quality coffee and innovative brewing techniques.</p><h2>Drake Farms Development</h2><p>The Drake Farms project is expected to enhance the local community by providing a vibrant space for residents and visitors. With the addition of Onyx Coffee Lab, the development aims to create a hub for coffee lovers and those seeking a cozy atmosphere to relax or work.</p><h2>Community Impact</h2><p>As Onyx Coffee Lab continues to grow, its new location is anticipated to contribute positively to the Fayetteville economy. The shop will not only offer a variety of coffee options but also create job opportunities for local residents. This development reflects the ongoing trend of supporting local businesses while enhancing the city’s cultural landscape.</p>",
+    "fact_check_notes": "The article is based on the announcement of a new Onyx Coffee Lab location in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Onyx Coffee Lab plans location as part of new Drake Farms development",
+    "source_url": "https://fayettevilleflyer.com/2026/10/06/onyx-coffee-lab-plans-location-as-part-of-new-drake-farms-development/",
+    "published_at": "2026-10-06T19:52:05+00:00",
+    "categories": [
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

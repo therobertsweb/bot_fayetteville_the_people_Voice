@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-18T10:10:09.885769+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Columbia professor on whether Nvidia earnings call helped ease investors' concerns",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/18/nx-s1-6044070/columbia-professor-on-whether-nvidia-earnings-call-helped-ease-investors-concerns"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6044070/columbia-professor-on-whether-nvidia-earnings-call-helped-ease-investors-concerns",
+      "title": "Columbia professor on whether Nvidia earnings call helped ease investors' concerns",
+      "text": "Published: 2026-11-18T04:43:44-05:00. Feed description: Did Colette Kress, Nvidia's interim CEO, reassure shareholders in Tuesday's earning call? NPR's Leila Fadel asks Shiva Rajgopal of Columbia Business School.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Columbia+professor+on+whether+Nvidia+earnings+call+helped+ease+investors%27+concerns&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6044070/columbia-professor-on-whether-nvidia-earnings-call-helped-ease-investors-concerns",
+      "title": "Columbia professor on whether Nvidia earnings call helped ease investors' concerns",
+      "text": "Published: 2026-11-18T04:43:44-05:00. Feed description: Did Colette Kress, Nvidia's interim CEO, reassure shareholders in Tuesday's earning call? NPR's Leila Fadel asks Shiva Rajgopal of Columbia Business School.",
+      "image_url": "news-image:84668c711317c1cd44b912244c6f3fa9826e7edb40b457f9a1993efa8201b011"
+    }
+  ],
+  "draft": {
+    "title": "Columbia professor on whether Nvidia earnings call helped ease investors' concerns",
+    "title_2": "Nvidia Earnings Call: Insights from Columbia Professor",
+    "subtitle": "Columbia Business School's Shiva Rajgopal discusses the impact of Nvidia's earnings call on investor sentiment.",
+    "tag_1": "#Nvidia",
+    "tag_2": "#Investors",
+    "content_html": "<p>In a recent analysis, Columbia Business School professor Shiva Rajgopal examined Nvidia's latest earnings call, which took place on November 18, 2026. The call featured interim CEO Colette Kress, who addressed shareholder concerns amidst fluctuating market conditions.</p><p>Rajgopal highlighted the significance of Kress's remarks in potentially reassuring investors. The discussion focused on Nvidia's performance and future outlook, which may have played a role in stabilizing investor sentiment following a period of uncertainty.</p><p>For more insights, listen to the full conversation on NPR.</p>",
+    "fact_check_notes": "The analysis is based on the NPR article discussing the Nvidia earnings call and insights from Shiva Rajgopal.",
+    "_url": "source-84668c711317c1cd44b912244c6f3fa9826e7edb"
+  }
+}

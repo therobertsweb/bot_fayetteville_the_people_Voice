@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-09-25T21:03:06.903389+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/25/ardot-reminds-candidates-to-keep-campaign-signs-off-highway-right-of-way/",
+      "title": "ARDOT reminds candidates to keep campaign signs off highway right-of-way",
+      "image_url": "",
+      "text": "The Arkansas Department of Transportation is reminding candidates and their supporters that political campaign signs are not permitted on state highway right-of-way.",
+      "published_at": "2026-09-25T19:08:32+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News",
+        "Vote 2026"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article addresses local regulations affecting political campaign signs in Fayetteville.",
+    "title": "Fayetteville Candidates Advised on Campaign Sign Regulations",
+    "title_2": "Guidelines for Political Signs in Fayetteville",
+    "subtitle": "The Arkansas Department of Transportation emphasizes that campaign signs must not be placed in highway right-of-way areas.",
+    "tag_1": "#FayettevilleElections",
+    "tag_2": "#CampaignRegulations",
+    "content_html": "<h2>Important Reminder for Candidates</h2><p>The Arkansas Department of Transportation (ARDOT) has issued a reminder to political candidates and their supporters regarding the placement of campaign signs. As the election season heats up, it is crucial for those running for office in Fayetteville to adhere to local regulations concerning signage.</p><h2>Sign Placement Restrictions</h2><p>According to ARDOT, political campaign signs are strictly prohibited from being placed within the right-of-way of state highways. This regulation is in place to ensure the safety of drivers and maintain the aesthetic quality of the roadways. Candidates are encouraged to familiarize themselves with the specific boundaries of these areas to avoid any potential violations.</p><h2>Impact on Local Campaigns</h2><p>As Fayetteville prepares for the upcoming elections, candidates must be mindful of these guidelines to ensure their campaign efforts are compliant with state laws. Violating these regulations could lead to the removal of signs and potential penalties. Candidates are advised to explore alternative locations for their campaign signage that comply with local ordinances.</p>",
+    "fact_check_notes": "The article is based on a reminder from ARDOT about campaign sign regulations, which directly affects Fayetteville candidates."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "ARDOT reminds candidates to keep campaign signs off highway right-of-way",
+    "source_url": "https://fayettevilleflyer.com/2026/09/25/ardot-reminds-candidates-to-keep-campaign-signs-off-highway-right-of-way/",
+    "published_at": "2026-09-25T19:08:32+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News",
+      "Vote 2026"
+    ]
+  }
+}

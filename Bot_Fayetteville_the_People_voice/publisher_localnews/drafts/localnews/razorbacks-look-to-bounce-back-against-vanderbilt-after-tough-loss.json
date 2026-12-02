@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-14T14:48:14.963675+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/14/can-hogs-continue-improvement-at-vandy/",
+      "title": "Can Hogs continue improvement at Vandy?",
+      "image_url": "news-image:a7d66b706f3abb84b6b5610ec6f2be6b1ef8a0c94ffc277f5a56e01127576d36",
+      "text": "It’s time for Hog fans to turn the page on the Razorbacks’ 24-17 loss to Tennessee, as tough as that may be.",
+      "published_at": "2026-10-14T14:43:22+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Razorbacks, a local sports team, and their upcoming game, which is of direct interest to Fayetteville residents.",
+    "title": "Razorbacks Look to Bounce Back Against Vanderbilt After Tough Loss",
+    "title_2": "Hogs Aim for Improvement in Upcoming Matchup",
+    "subtitle": "Following a narrow defeat to Tennessee, the Razorbacks prepare for a crucial game against Vanderbilt.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#CollegeFootball",
+    "content_html": "<h2>Turning the Page</h2><p>After a challenging 24-17 loss to Tennessee, Razorback fans are eager to see their team rebound in the upcoming game against Vanderbilt. The defeat was a tough pill to swallow, but the focus now shifts to improving performance and securing a win.</p><h2>Upcoming Challenge</h2><p>The Razorbacks face a formidable opponent in Vanderbilt, who will be looking to capitalize on any weaknesses. Coach and players have emphasized the importance of learning from past mistakes and coming into this game with a renewed sense of determination.</p><p>Fans are hopeful that the team can build on their strengths and make the necessary adjustments to enhance their gameplay. The atmosphere at the next home game is expected to be electric, as supporters rally behind their team in this pivotal matchup.</p><h2>Community Support</h2><p>As the Razorbacks prepare for this important game, the Fayetteville community is rallying to show their support. Local businesses and fans are gearing up for game day, creating a vibrant atmosphere that reflects the town's passion for college football.</p>",
+    "fact_check_notes": "The article is based on the Razorbacks' performance and upcoming game, which is relevant to Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Can Hogs continue improvement at Vandy?",
+    "source_url": "https://fayettevilleflyer.com/2026/10/14/can-hogs-continue-improvement-at-vandy/",
+    "published_at": "2026-10-14T14:43:22+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

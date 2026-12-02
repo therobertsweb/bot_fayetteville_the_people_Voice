@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-17T05:05:02.103713+00:00",
+  "category": "health",
+  "trend": {
+    "query": "How Sen. Chris Van Hollen plans to flex Democratic power on the foreign aid front",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/13/g-s1-153350/senator-chris-van-hollen-global-health-development-aid"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/13/g-s1-153350/senator-chris-van-hollen-global-health-development-aid",
+      "title": "How Sen. Chris Van Hollen plans to flex Democratic power on the foreign aid front",
+      "text": "Published: 2026-11-13T10:46:35-05:00. Feed description: He's the ranking member of the Senate Foreign Relations Subcommittee that oversees health aid and he's just announced he's running for Majority Leader. He spoke to NPR about his foreign aid vision.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+Sen.+Chris+Van+Hollen+plans+to+flex+Democratic+power+on+the+foreign+aid+front&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/13/g-s1-153350/senator-chris-van-hollen-global-health-development-aid",
+      "title": "How Sen. Chris Van Hollen plans to flex Democratic power on the foreign aid front",
+      "text": "Published: 2026-11-13T10:46:35-05:00. Feed description: He's the ranking member of the Senate Foreign Relations Subcommittee that oversees health aid and he's just announced he's running for Majority Leader. He spoke to NPR about his foreign aid vision.",
+      "image_url": "news-image:715dda4d1834df6b607de2aeb7159decfaaf98dbda7a9a07ba51d367b3fb23c7"
+    }
+  ],
+  "draft": {
+    "title": "How Sen. Chris Van Hollen plans to flex Democratic power on the foreign aid front",
+    "title_2": "Sen. Van Hollen's Vision for Foreign Aid",
+    "subtitle": "Senator Chris Van Hollen, a key figure in foreign aid oversight, outlines his strategy for enhancing health aid as he campaigns for Majority Leader.",
+    "tag_1": "#ForeignAid",
+    "tag_2": "#HealthPolicy",
+    "content_html": "<p>Senator Chris Van Hollen, the ranking member of the Senate Foreign Relations Subcommittee responsible for health aid, has recently announced his candidacy for Majority Leader. In a conversation with NPR, he shared his vision for foreign aid, emphasizing the importance of health initiatives in global development.</p><p>Van Hollen's approach aims to leverage Democratic influence to enhance the effectiveness and reach of health aid programs. His leadership role positions him to advocate for increased funding and strategic partnerships that address pressing health challenges worldwide.</p>",
+    "fact_check_notes": "Confirmed facts include Van Hollen's role in the Senate Foreign Relations Subcommittee and his announcement to run for Majority Leader. Context about his vision for foreign aid is derived from his statements in the NPR interview.",
+    "_url": "source-715dda4d1834df6b607de2aeb7159decfaaf98db"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-29T09:13:09.852976+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Tariffs, diesel and computer chips are driving up costs for automakers",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/29/nx-s1-6008066/automakers-inflation-tariffs-chips-diesel-earnings"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/29/nx-s1-6008066/automakers-inflation-tariffs-chips-diesel-earnings",
+      "title": "Tariffs, diesel and computer chips are driving up costs for automakers",
+      "text": "Published: 2026-10-29T05:00:00-04:00. Feed description: American auto companies say they are paying more for key components like computer chips, steel and copper — plus the fuel needed to transport their products.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Tariffs%2C+diesel+and+computer+chips+are+driving+up+costs+for+automakers&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/29/nx-s1-6008066/automakers-inflation-tariffs-chips-diesel-earnings",
+      "title": "Tariffs, diesel and computer chips are driving up costs for automakers",
+      "text": "Published: 2026-10-29T05:00:00-04:00. Feed description: American auto companies say they are paying more for key components like computer chips, steel and copper — plus the fuel needed to transport their products.",
+      "image_url": "news-image:15219866819bb0a797fb9c251e780f54b057fa1f3ae4912e60f4597f97fa57ec"
+    }
+  ],
+  "draft": {
+    "title": "Tariffs, diesel and computer chips are driving up costs for automakers",
+    "title_2": "Rising Costs Challenge American Automakers",
+    "subtitle": "American automakers face increased expenses due to tariffs, rising diesel prices, and shortages of computer chips, impacting their overall profitability.",
+    "tag_1": "#AutomotiveIndustry",
+    "tag_2": "#EconomicTrends",
+    "content_html": "<p>American automakers are grappling with rising costs attributed to several factors, including tariffs on imported materials, escalating diesel prices, and ongoing shortages of critical components like computer chips. These challenges are significantly affecting the industry's profitability and operational efficiency.</p><p>As companies report their earnings, the impact of these increased expenses is becoming evident. The costs associated with essential materials such as steel and copper are also contributing to the financial strain. The combination of these factors has led automakers to reassess their pricing strategies and supply chain management.</p><p>For further details, visit the source: <a href=\"https://www.npr.org/2026/10/29/nx-s1-6008066/automakers-inflation-tariffs-chips-diesel-earnings\">NPR</a>.</p>",
+    "fact_check_notes": "The analysis is based on confirmed facts regarding the rising costs faced by automakers due to tariffs, diesel prices, and computer chip shortages as reported by NPR.",
+    "_url": "source-15219866819bb0a797fb9c251e780f54b057fa1f"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-19T14:14:29.191640+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Hit a midlife wall? Here's how to rediscover your strengths",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/15/nx-s1-5996678/midlife-wall-reset-test-guide"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/15/nx-s1-5996678/midlife-wall-reset-test-guide",
+      "title": "Hit a midlife wall? Here's how to rediscover your strengths",
+      "text": "Published: 2026-10-15T16:50:53-04:00. Feed description: Health and science correspondent Allison Aubrey talks with Ailsa Chang about her new podcast Your Turn with Allison Aubrey — and they share a survey that can help us identify our most positive character traits.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Hit+a+midlife+wall%3F+Here%27s+how+to+rediscover+your+strengths&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/15/nx-s1-5996678/midlife-wall-reset-test-guide",
+      "title": "Hit a midlife wall? Here's how to rediscover your strengths",
+      "text": "Published: 2026-10-15T16:50:53-04:00. Feed description: Health and science correspondent Allison Aubrey talks with Ailsa Chang about her new podcast Your Turn with Allison Aubrey — and they share a survey that can help us identify our most positive character traits.",
+      "image_url": "news-image:bffc1575a2f7d7b36c2149a2ec0185797e76702363f707c01b6127b90311eef9"
+    }
+  ],
+  "draft": {
+    "title": "Hit a midlife wall? This test identifies your strengths and what matters to you",
+    "title_2": "Identifying Strengths in Midlife",
+    "subtitle": "A new test aims to help individuals assess their strengths and priorities during midlife transitions, featuring insights from experts on achieving a flow state.",
+    "tag_1": "#MidlifeWellness",
+    "tag_2": "#PersonalGrowth",
+    "content_html": "<p>In the latest episode of NPR's series 'Your Turn with Allison Aubrey,' the focus is on navigating midlife challenges. The episode features violinist Diane Allen, who shares her journey of losing and rediscovering her creative flow. Alongside her story, Dr. Richard Huskey provides insights into the concept of flow and how individuals can tap into their strengths during this pivotal life stage.</p><p>The discussion highlights a new test designed to help people identify their strengths and what truly matters to them as they face midlife transitions. This resource aims to empower individuals to reflect on their experiences and make informed decisions about their futures.</p>",
+    "fact_check_notes": "The analysis is based on the NPR article published on October 15, 2026, which discusses midlife challenges and personal growth strategies.",
+    "_url": "source-bffc1575a2f7d7b36c2149a2ec0185797e767023"
+  }
+}

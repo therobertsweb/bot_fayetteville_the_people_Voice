@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-22T16:50:01.718456+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "You're invited to a party at Duke Ellington's house in 'Once Upon a Time in Harlem'",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/22/nx-s1-6010584/once-upon-a-time-in-harlem-review"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/22/nx-s1-6010584/once-upon-a-time-in-harlem-review",
+      "title": "You're invited to a party at Duke Ellington's house in 'Once Upon a Time in Harlem'",
+      "text": "Published: 2026-10-22T12:06:39-04:00. Feed description: In '72, filmmaker William Greaves hosted a cocktail party for the surviving members of the Harlem Renaissance. Our critic says the footage is \"like watching a 50th college reunion set on Mt. Olympus.\"",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=You%27re+invited+to+a+party+at+Duke+Ellington%27s+house+in+%27Once+Upon+a+Time+in+Harlem%27&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/22/nx-s1-6010584/once-upon-a-time-in-harlem-review",
+      "title": "You're invited to a party at Duke Ellington's house in 'Once Upon a Time in Harlem'",
+      "text": "Published: 2026-10-22T12:06:39-04:00. Feed description: In '72, filmmaker William Greaves hosted a cocktail party for the surviving members of the Harlem Renaissance. Our critic says the footage is \"like watching a 50th college reunion set on Mt. Olympus.\"",
+      "image_url": "news-image:573db5501225c504db4ef47087d50147ad1c9eb99d73e704239ed66dd01e4ec5"
+    }
+  ],
+  "draft": {
+    "title": "You're invited to a party at Duke Ellington's house in 'Once Upon a Time in Harlem'",
+    "title_2": "A Look Inside 'Once Upon a Time in Harlem'",
+    "subtitle": "The film captures a 1972 gathering of Harlem Renaissance figures, showcasing their legacy and camaraderie.",
+    "tag_1": "#HarlemRenaissance",
+    "tag_2": "#FilmReview",
+    "content_html": "<p>'Once Upon a Time in Harlem' offers a unique glimpse into a 1972 cocktail party hosted by filmmaker William Greaves for notable figures of the Harlem Renaissance. The film presents a rich tapestry of conversations and interactions among these cultural icons, reminiscent of a reunion celebrating their shared history and achievements.</p><p>Critics have noted that the footage feels like a nostalgic gathering, akin to a college reunion set against a backdrop of artistic legacy. The film not only highlights the personalities present but also serves as a tribute to the enduring impact of the Harlem Renaissance on American culture.</p><p>For those interested in the arts and history, this film is a compelling exploration of a pivotal moment in African American cultural history.</p><p>Sources: <a href=\"https://www.npr.org/2026/10/22/nx-s1-6010584/once-upon-a-time-in-harlem-review\">NPR</a></p>",
+    "fact_check_notes": "The analysis is based on the review of the film 'Once Upon a Time in Harlem' as published by NPR.",
+    "_url": "source-573db5501225c504db4ef47087d50147ad1c9eb9"
+  }
+}

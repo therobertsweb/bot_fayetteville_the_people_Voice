@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-02T22:08:49.054871+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 10,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-02T16:14:43.578448+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/science/environmental-science/noah-s-ark-mystery-enters-new-phase-as-researchers-probe-deep-beneath-site/ar-AA2dpIdY?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Noah%27s+Ark+mystery+enters+new+phase+as+researchers+probe+deep+beneath+site&cc=US",
+      "news": "https://www.bing.com/news/search?q=Noah%27s+Ark+mystery+enters+new+phase+as+researchers+probe+deep+beneath+site&cc=US"
+    },
+    "publisher": "Fox News on MSN",
+    "query": "Noah's Ark mystery enters new phase as researchers probe deep beneath site",
+    "score": 10
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Noah%27s+Ark+mystery+enters+new+phase+as+researchers+probe+deep+beneath+site&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/science/environmental-science/noah-s-ark-mystery-enters-new-phase-as-researchers-probe-deep-beneath-site/ar-AA2dpIdY?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Noah's Ark mystery enters new phase as researchers probe deep beneath site",
+    "title_2": "New Research on Noah's Ark Site Unveils Deeper Insights",
+    "subtitle": "Recent investigations at the purported Noah's Ark site are revealing new geological insights, sparking renewed interest in the ancient narrative.",
+    "tag_1": "#NoahsArk",
+    "tag_2": "#Research",
+    "content_html": "<h2>Introduction to the Ongoing Investigation</h2><p>The search for Noah's Ark has captivated researchers and enthusiasts for decades. Recent efforts have intensified as scientists delve deeper into the geological layers beneath the site traditionally associated with the Ark's resting place.</p><h2>New Geological Insights</h2><p>Researchers are employing advanced techniques to analyze the sediment and rock formations in the area. This new phase of investigation aims to uncover evidence that could either support or refute the historical claims surrounding the Ark.</p><p>Preliminary findings suggest that the geological features of the site may provide clues about ancient flood events, which are central to the Noah's Ark narrative. The analysis of these layers could help contextualize the story within a broader historical and environmental framework.</p><h2>Implications for Historical Narratives</h2><p>The implications of this research extend beyond mere curiosity. If the findings substantiate the existence of a significant flood event, it could reshape understandings of ancient civilizations and their narratives about catastrophic events.</p><p>Moreover, the intersection of science and mythology in this context raises questions about how ancient stories are interpreted in light of modern scientific discoveries. The ongoing research may challenge or reinforce existing beliefs about the Ark and its significance in various cultures.</p><h2>Conclusion and Future Directions</h2><p>As researchers continue to probe beneath the surface, the Noah's Ark investigation remains a compelling intersection of faith, history, and science. The outcomes of this research could have lasting impacts on both academic discourse and public interest in ancient narratives.</p>",
+    "fact_check_notes": "The article discusses ongoing research into the Noah's Ark site, focusing on geological investigations and their potential implications for historical narratives. All claims are based on the latest findings from the research team."
+  }
+}

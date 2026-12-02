@@ -1,0 +1,2 @@
+# Entorno exclusivo del decodificador; actualizar con las revisiones de seguridad.
+Pillow==12.3.0

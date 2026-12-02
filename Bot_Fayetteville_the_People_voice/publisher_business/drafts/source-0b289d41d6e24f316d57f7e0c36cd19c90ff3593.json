@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-21T20:13:09.320773+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Anthropic says it will put humanity first. Will its IPO change that?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/21/nx-s1-6048678/anthropic-ipo-mission-ai-safety"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/21/nx-s1-6048678/anthropic-ipo-mission-ai-safety",
+      "title": "Anthropic says it will put humanity first. Will its IPO change that?",
+      "text": "Published: 2026-11-21T05:00:00-05:00. Feed description: Critics say now that the AI giant is a public company, its commitment to put safety ahead of commercial success will be tested.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Anthropic+says+it+will+put+humanity+first.+Will+its+IPO+change+that%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/21/nx-s1-6048678/anthropic-ipo-mission-ai-safety",
+      "title": "Anthropic says it will put humanity first. Will its IPO change that?",
+      "text": "Published: 2026-11-21T05:00:00-05:00. Feed description: Critics say now that the AI giant is a public company, its commitment to put safety ahead of commercial success will be tested.",
+      "image_url": "news-image:0b289d41d6e24f316d57f7e0c36cd19c90ff359316db1302d484bccb2540e7bf"
+    }
+  ],
+  "draft": {
+    "title": "Anthropic says it will put humanity first. Will its IPO change that?",
+    "title_2": "Anthropic's IPO: A Test of Commitment to Safety",
+    "subtitle": "As Anthropic transitions to a public company, its dedication to prioritizing safety over profits faces scrutiny from critics.",
+    "tag_1": "#AI",
+    "tag_2": "#Business",
+    "content_html": "<p>Anthropic, an artificial intelligence company, has recently gone public, raising questions about its commitment to prioritizing human safety in its operations. Critics argue that the shift to a publicly traded company may challenge the firm’s stated mission of putting humanity first.</p><p>The transition to an IPO often brings increased pressure to deliver financial returns, which could conflict with the company's foundational principles of safety and ethical AI development. Observers are keenly watching how Anthropic navigates this balance in the competitive AI landscape.</p><p>For more information, visit <a href=\"https://www.npr.org/2026/11/21/nx-s1-6048678/anthropic-ipo-mission-ai-safety\">NPR</a>.</p>",
+    "fact_check_notes": "The analysis is based on confirmed facts regarding Anthropic's IPO and its implications for the company's mission.",
+    "_url": "source-0b289d41d6e24f316d57f7e0c36cd19c90ff3593"
+  }
+}

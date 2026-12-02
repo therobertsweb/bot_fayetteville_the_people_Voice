@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-03T02:09:08.940460+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "appearances": 29,
+    "change": 225,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-03T02:06:37.842620+00:00",
+    "links": {
+      "article": "https://www.npr.org/2026/10/02/nx-s1-5989381/miley-cyrus-lands-first-no-1-album-in-over-a-decade",
+      "bing": "https://www.bing.com/search?q=Miley+Cyrus+lands+first+No.+1+album+in+over+a+decade&cc=US",
+      "news": "https://www.bing.com/news/search?q=Miley+Cyrus+lands+first+No.+1+album+in+over+a+decade&cc=US"
+    },
+    "publisher": "NPR",
+    "query": "Miley Cyrus lands first No. 1 album in over a decade",
+    "score": 225
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Miley+Cyrus+lands+first+No.+1+album+in+over+a+decade&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/02/nx-s1-5989381/miley-cyrus-lands-first-no-1-album-in-over-a-decade",
+      "title": "Miley Cyrus lands first No. 1 album in over a decade",
+      "image_url": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "text": "Stephen Thompson This week, pop star Miley Cyrus accomplished a feat that eluded her for 13 years. Bass Persuades debuted in the top spot on the albums chart. NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR. Sponsor Message Become an NPR sponsor"
+    }
+  ],
+  "draft": {
+    "title": "Miley Cyrus lands first No. 1 album in over a decade",
+    "title_2": "Miley Cyrus Achieves First No. 1 Album in 13 Years",
+    "subtitle": "Miley Cyrus's latest album, Bass Persuades, has debuted at No. 1 on the charts, marking her first top album in over a decade.",
+    "tag_1": "#MileyCyrus",
+    "tag_2": "#MusicNews",
+    "content_html": "<h2>Miley Cyrus's Chart-Topping Achievement</h2><p>This week, Miley Cyrus has reached a significant milestone in her music career by securing her first No. 1 album in over a decade. Her latest release, titled Bass Persuades, has debuted at the top of the albums chart, a feat that has not been accomplished by the artist since 13 years ago.</p><h2>A Long-Awaited Success</h2><p>The achievement highlights a notable comeback for Cyrus, who has been a prominent figure in the music industry since her early career. The success of Bass Persuades reflects her evolving artistry and the continued support from her fan base.</p><p>Over the years, Cyrus has experimented with various musical styles, and this latest album appears to resonate well with listeners, contributing to its strong debut performance.</p><h2>Industry Impact</h2><p>Cyrus's return to the top of the charts not only marks a personal victory but also signifies her enduring influence in the pop music landscape. The album's success may inspire other artists and signal a shift in trends within the industry.</p><p>As the music scene continues to evolve, Cyrus's ability to capture the attention of audiences after such a long hiatus from the top spot is a testament to her talent and adaptability.</p>",
+    "fact_check_notes": "Miley Cyrus's album Bass Persuades debuted at No. 1, marking her first top album in 13 years."
+  }
+}

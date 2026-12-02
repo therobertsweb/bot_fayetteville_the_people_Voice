@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-19T20:43:01.545721+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/19/string-of-holiday-shows-coming-to-walton-arts-center/",
+      "title": "String of holiday shows coming to Walton Arts Center",
+      "image_url": "news-image:cb2dd997dab910bbd6b251d7245ad40d873741ee3d31f83691d41264905cf37b",
+      "text": "Walton Arts Center has about 10 holiday shows and events coming up over the next few weeks.",
+      "published_at": "2026-11-19T20:42:22+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses upcoming holiday shows at Walton Arts Center, which is a key venue in Fayetteville.",
+    "title": "Walton Arts Center to Host a Series of Holiday Shows This Season",
+    "title_2": "Upcoming Holiday Events at Walton Arts Center",
+    "subtitle": "Fayetteville's Walton Arts Center is set to feature nearly ten holiday performances and events in the coming weeks.",
+    "tag_1": "#WaltonArtsCenter",
+    "tag_2": "#HolidayEvents",
+    "content_html": "<h2>Exciting Holiday Performances Ahead</h2><p>The Walton Arts Center in Fayetteville is gearing up for a festive season with nearly ten holiday shows and events scheduled over the next few weeks. This beloved local venue is known for its diverse programming, and this year's holiday lineup promises to bring joy and entertainment to the community.</p><h2>A Variety of Shows for All Ages</h2><p>From classic holiday performances to contemporary shows, there will be something for everyone. Families can look forward to engaging productions that capture the spirit of the season, making it a perfect opportunity to create lasting memories together.</p><p>As the holiday season approaches, residents are encouraged to check the Walton Arts Center's schedule for specific dates and ticket information. Attending these events not only supports local arts but also enhances the festive atmosphere in Fayetteville.</p><h2>Community Engagement and Support</h2><p>The Walton Arts Center plays a vital role in Fayetteville's cultural landscape, and these holiday shows are a testament to its commitment to bringing the community together. Local residents are invited to participate in the celebrations, ensuring that the spirit of the holidays is felt throughout the city.</p>",
+    "fact_check_notes": "The article is based on the upcoming holiday events at Walton Arts Center, a significant venue in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "String of holiday shows coming to Walton Arts Center",
+    "source_url": "https://fayettevilleflyer.com/2026/11/19/string-of-holiday-shows-coming-to-walton-arts-center/",
+    "published_at": "2026-11-19T20:42:22+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

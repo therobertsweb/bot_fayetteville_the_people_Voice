@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-03T23:11:37.051316+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/02/walmart-amp-announces-7-7-million-in-hospitality-improvements/",
+      "title": "Walmart AMP announces $7.7 million in hospitality improvements",
+      "image_url": "news-image:97f6106d33c9abfb7b15e97c97116edd1bd40485c879f532f2038265a5805a02",
+      "text": "The Walmart AMP on Friday announced a $7.7 million expansion that will provide improvements for visiting artists and a new two story hospitality complex near the stage.",
+      "published_at": "2026-11-02T22:53:26+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The Walmart AMP expansion directly affects Fayetteville by enhancing local entertainment facilities.",
+    "title": "Walmart AMP Unveils $7.7 Million Expansion for Artist Hospitality",
+    "title_2": "Walmart AMP to Enhance Artist Experience with New Complex",
+    "subtitle": "The Walmart AMP in Fayetteville will undergo a $7.7 million expansion to improve hospitality for artists and guests.",
+    "tag_1": "#WalmartAMP",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>Major Improvements Coming to Walmart AMP</h2><p>The Walmart Arkansas Music Pavilion (AMP) has announced a significant investment of $7.7 million aimed at enhancing the experience for visiting artists and concertgoers. This expansion will introduce a new two-story hospitality complex located near the stage, designed to provide better accommodations and amenities.</p><p>According to the announcement, the improvements are part of a broader effort to elevate the venue's status as a premier destination for live performances. The new complex will feature upgraded facilities that cater specifically to the needs of artists, ensuring they have a comfortable and welcoming environment during their time at the venue.</p><h2>Impact on Fayetteville's Cultural Scene</h2><p>This expansion is expected to not only benefit the artists but also enhance the overall experience for attendees. By investing in the infrastructure of the Walmart AMP, Fayetteville aims to attract more high-profile acts and larger audiences, which could have a positive ripple effect on local businesses and the community.</p><p>As the city continues to grow as a cultural hub, improvements like these at the Walmart AMP are crucial for maintaining its competitive edge in the entertainment industry. The venue's commitment to providing top-notch facilities reflects its dedication to fostering a vibrant arts scene in Fayetteville.</p>",
+    "fact_check_notes": "The article is based on the announcement of the Walmart AMP expansion, which is relevant to Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Walmart AMP announces $7.7 million in hospitality improvements",
+    "source_url": "https://fayettevilleflyer.com/2026/11/02/walmart-amp-announces-7-7-million-in-hospitality-improvements/",
+    "published_at": "2026-11-02T22:53:26+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

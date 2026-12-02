@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-09T18:27:48.052742+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/09/hog-football-should-be-measured-by-improvement-not-just-victories/",
+      "title": "Hog football should be measured by improvement, not just victories",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/arkraz-fb.jpg",
+      "text": "Fasten your seatbelts, Hog fans, it’s going to be a bumpy ride.",
+      "published_at": "2026-10-09T13:54:09+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the performance of the University of Arkansas football team, which is directly relevant to Fayetteville residents and fans.",
+    "title": "Hog Football: Focus on Growth Amidst Challenges",
+    "title_2": "Evaluating the Razorbacks Beyond Wins",
+    "subtitle": "As the Razorbacks face a challenging season, fans are encouraged to prioritize player development over just the win-loss record.",
+    "tag_1": "#HogFootball",
+    "tag_2": "#Razorbacks",
+    "content_html": "<h2>Challenges Ahead for the Razorbacks</h2><p>As the University of Arkansas football team navigates a tough season, fans are reminded to focus on the growth and development of the players rather than solely on the scoreboard. The Razorbacks have faced a series of challenges that have tested their resilience and skill on the field.</p><h2>Importance of Improvement</h2><p>Coaches and analysts emphasize that improvement in gameplay, teamwork, and individual skills is crucial for the team's future success. While victories are always the goal, the journey of player development is equally important for building a strong foundation for the program.</p><h2>Community Support</h2><p>Fayetteville fans are known for their unwavering support, and this season is no different. The community is encouraged to rally behind the team, celebrating the small victories and improvements that occur week by week. The spirit of the Razorbacks is alive and well, and fans are reminded that every game is an opportunity for growth.</p>",
+    "fact_check_notes": "The article is based on the performance of the University of Arkansas football team, which is relevant to Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Hog football should be measured by improvement, not just victories",
+    "source_url": "https://fayettevilleflyer.com/2026/10/09/hog-football-should-be-measured-by-improvement-not-just-victories/",
+    "published_at": "2026-10-09T13:54:09+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

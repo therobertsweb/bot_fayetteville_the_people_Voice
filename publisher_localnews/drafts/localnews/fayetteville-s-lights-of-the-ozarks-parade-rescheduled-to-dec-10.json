@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-12-02T02:01:24.742653+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/12/01/lights-of-the-ozarks-parade-postponed-to-dec-10/",
+      "title": "Lights of the Ozarks parade postponed to Dec. 10",
+      "image_url": "news-image:bf1f584927b928c33edf15c2b477c8cb5a68cf304ce6e6c7bb9252b1d75bef68",
+      "text": "The city's annual Lights of the Ozarks parade has been postponed one week due to anticipated inclement weather.",
+      "published_at": "2026-12-01T19:10:41+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The Lights of the Ozarks parade is a Fayetteville city event, and the postponement directly affects the local community.",
+    "title": "Fayetteville's Lights of the Ozarks Parade Rescheduled to Dec. 10",
+    "title_2": "Lights of the Ozarks Parade Moved to Dec. 10",
+    "subtitle": "The city's annual holiday parade has been postponed one week due to anticipated inclement weather.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#LightsOfTheOzarks",
+    "content_html": "<h2>Parade postponed due to weather</h2>\n<p>Fayetteville's annual Lights of the Ozarks parade, originally scheduled for this week, has been postponed to Dec. 10, city officials announced. The decision was made because of anticipated inclement weather.</p>\n<p>The parade is a highlight of the holiday season in Fayetteville, drawing residents and visitors to downtown for a festive procession. The new date aims to ensure safer conditions for participants and spectators.</p>\n<h2>What to expect</h2>\n<p>The Lights of the Ozarks celebration features illuminated floats and community groups, though specific details about this year's lineup have not been released. The event typically includes a route through the city center, but organizers have not yet confirmed whether any changes will be made beyond the date.</p>\n<p>Residents are encouraged to check the city's official channels for updates as Dec. 10 approaches. The postponement allows for additional preparation and hopefully clearer skies.</p>\n<h2>Community impact</h2>\n<p>Local businesses and organizations that participate in the parade may need to adjust their plans. The city has not announced any other schedule changes related to the Lights of the Ozarks festivities.</p>\n<p>For now, the community looks forward to celebrating a week later than originally planned, keeping the holiday spirit alive in Fayetteville.</p>",
+    "fact_check_notes": "Verified facts from RSS: parade name (Lights of the Ozarks), city (Fayetteville), postponement to Dec. 10, reason (anticipated inclement weather). No other details were added."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Lights of the Ozarks parade postponed to Dec. 10",
+    "source_url": "https://fayettevilleflyer.com/2026/12/01/lights-of-the-ozarks-parade-postponed-to-dec-10/",
+    "published_at": "2026-12-01T19:10:41+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-12-02T02:36:56.276178+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Can luxury save Macy's?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
+      "title": "Can luxury save Macy's?",
+      "text": "Published: 2026-11-27T05:01:00-05:00. Feed description: This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Can+luxury+save+Macy%27s%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury",
+      "title": "Can luxury save Macy's?",
+      "text": "Published: 2026-11-27T05:01:00-05:00. Feed description: This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end destination.",
+      "image_url": "news-image:c9d42a4110a51a3a26a54f8113ab7e7cf401a50fd62801da52e7180fe1a409cf"
+    }
+  ],
+  "draft": {
+    "title": "Macy's Bets on Luxury as It Marks a Century of Thanksgiving Parades",
+    "title_2": "Macy's Turns to Luxury to Reverse Sales Decline",
+    "subtitle": "After years of falling sales, Macy's is repositioning itself as a higher-end retailer, according to NPR.",
+    "tag_1": "#Macys",
+    "tag_2": "#RetailStrategy",
+    "content_html": "<p>Macy's is using its 100th Thanksgiving Day parade as a backdrop for a strategic pivot. According to NPR, the department store chain is reimagining itself as a higher-end destination after years of declining sales. The shift marks a turning point for a retailer long associated with middle-market appeal.</p><p>NPR reports that the luxury repositioning comes as Macy's seeks to reverse a sustained sales slump. The company has not disclosed specific details of the strategy in the source material, leaving open questions about which brands, store formats, or price points will define the new approach. The 100th parade celebration, a high-profile cultural event, coincides with this moment of transition.</p><p>The outcome of the luxury bet remains uncertain. Macy's faces a competitive landscape where higher-end retail requires distinct merchandising, service, and store environments. Whether the chain can successfully elevate its image while retaining its broad customer base is a question the coming seasons will answer.</p><h3>Sources</h3><ul><li><a href=\"https://www.npr.org/2026/11/27/nx-s1-6026486/macys-tries-to-reinvent-with-luxury\">NPR: Can luxury save Macy's?</a></li></ul>",
+    "fact_check_notes": "Confirmed from source: Macy's is celebrating its 100th Thanksgiving parade; the retailer is repositioning as a higher-end destination; it has experienced years of declining sales. The source does not specify the luxury strategy's details, timeline, or expected outcomes. No names, quotes, or statistics beyond those in the source are included. The analysis of competitive challenges is general context, not a sourced claim.",
+    "_url": "source-c9d42a4110a51a3a26a54f8113ab7e7cf401a50f"
+  }
+}

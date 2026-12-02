@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-02T13:02:05.694702+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 10,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-02T09:59:40.723424+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/maryland-gov-wes-moore-invites-trump-to-tour-key-bridge-rebuild-site/ar-AA2dnswQ?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Maryland+Gov.+Wes+Moore+invites+Trump+to+tour+Key+Bridge+rebuild+site&cc=US",
+      "news": "https://www.bing.com/news/search?q=Maryland+Gov.+Wes+Moore+invites+Trump+to+tour+Key+Bridge+rebuild+site&cc=US"
+    },
+    "publisher": "CBS News on MSN",
+    "query": "Maryland Gov. Wes Moore invites Trump to tour Key Bridge rebuild site",
+    "score": 10
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Maryland+Gov.+Wes+Moore+invites+Trump+to+tour+Key+Bridge+rebuild+site&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/maryland-gov-wes-moore-invites-trump-to-tour-key-bridge-rebuild-site/ar-AA2dnswQ?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Maryland Gov. Wes Moore Invites Trump to Tour Key Bridge Rebuild Site",
+    "title_2": "Moore Extends Invitation to Trump for Key Bridge Tour",
+    "subtitle": "Governor Wes Moore has invited former President Donald Trump to visit the Key Bridge rebuild site, highlighting bipartisan cooperation in infrastructure development.",
+    "tag_1": "#Infrastructure",
+    "tag_2": "#Bipartisanship",
+    "content_html": "<h2>Invitation to a Former President</h2><p>Maryland Governor Wes Moore has publicly invited former President Donald Trump to tour the site of the Key Bridge rebuild. This invitation marks a significant moment in the ongoing discussions about infrastructure development in the state.</p><h2>Focus on Bipartisan Efforts</h2><p>The invitation is seen as an effort to foster bipartisan cooperation in addressing infrastructure needs. Governor Moore's approach emphasizes the importance of collaboration across party lines to achieve common goals.</p><p>The Key Bridge, a critical transportation link, has been a focal point for state infrastructure improvements. The rebuild aims to enhance safety and efficiency for commuters and freight traffic alike.</p><h2>Context of Infrastructure Development</h2><p>Infrastructure has emerged as a key issue in American politics, with both parties recognizing the need for substantial investment in roads, bridges, and public transit systems. Governor Moore's invitation to Trump reflects a broader trend of seeking unity in tackling these challenges.</p><p>As discussions around infrastructure continue, the involvement of prominent political figures like Trump could influence public perception and support for such projects. The Key Bridge rebuild may serve as a case study for future bipartisan initiatives.</p><h2>Looking Ahead</h2><p>Governor Moore's invitation could pave the way for further dialogue between state leaders and federal officials. Engaging former presidents in local projects may help bridge gaps and promote a shared vision for the future of Maryland's infrastructure.</p><p>Ultimately, the success of the Key Bridge rebuild will depend on effective collaboration among various stakeholders, including government officials, engineers, and the community.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed invitation from Governor Wes Moore to Donald Trump regarding the Key Bridge rebuild, emphasizing bipartisan cooperation in infrastructure development."
+  }
+}

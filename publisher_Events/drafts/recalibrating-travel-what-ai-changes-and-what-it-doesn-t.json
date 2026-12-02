@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-09-25T14:50:46.869206+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "appearances": 1,
+    "change": -10,
+    "engine": "bing",
+    "is_new": false,
+    "links": {
+      "article": "https://skift.com/2026/09/24/recalibrating-travel-what-ai-changes-and-what-it-doesnt/",
+      "bing": "https://www.bing.com/search?q=Recalibrating+Travel%3A+What+AI+Changes%2C+and+What+It+Doesn%E2%80%99t&cc=US",
+      "news": "https://www.bing.com/news/search?q=Recalibrating+Travel%3A+What+AI+Changes%2C+and+What+It+Doesn%E2%80%99t&cc=US"
+    },
+    "publisher": "Skift",
+    "query": "Recalibrating Travel: What AI Changes, and What It Doesn’t",
+    "score": 10
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Recalibrating+Travel%3A+What+AI+Changes%2C+and+What+It+Doesn%E2%80%99t&geo=US",
+  "sources": [
+    {
+      "url": "https://skift.com/2026/09/24/recalibrating-travel-what-ai-changes-and-what-it-doesnt/",
+      "title": "Recalibrating Travel: What AI Changes, and What It Doesn’t",
+      "image_url": "https://skift.com/wp-content/uploads/2026/09/Hilton-CEO-SGF-2026.jpg?resize=1024,683",
+      "text": "Decision Engine Trackers Air & Travel Lodging & Distribution Multimedia Reports Insights & Indices Events Publications Services Christopher Nassetta , President & CEO, Hilton Moderated by Sean O’Neill, Skift Every travel operator is weighing where to use AI first: to chase growth or to optimize profitability. Nassetta said Hilton has done both. He launched Hilton’s Project RISE in mid-2025, targeting 75 to 100 basis points of owner margin improvement through AI and process redesign. “Our job is to try and drive the absolute best profit per room we can,” Nassetta said. He said non-residential fixed investment exceeded 10% in Q2 2026, a level he said has been reached only twice since World War II, which gives the industry room to make structural cost improvements while demand is strong. The question for any travel company: can you use this economic wave to gain margins, or will you wait for a “normal” economic cycle? Access all the Skift Takeaways from this event, as well as full session videos, presentation documents, and more editorial coverage at our Skift Global Forum attendees hub."
+    }
+  ],
+  "draft": {
+    "title": "Recalibrating Travel: What AI Changes, and What It Doesn’t",
+    "title_2": "AI's Impact on the Travel Industry: Growth vs. Profitability",
+    "subtitle": "Travel operators are exploring AI's potential to enhance growth and profitability amid changing economic conditions.",
+    "tag_1": "#TravelAI",
+    "tag_2": "#TravelIndustry",
+    "content_html": "<h2>AI's Role in the Travel Sector</h2><p>The travel industry is currently navigating the integration of artificial intelligence (AI) into its operations. Companies are assessing how best to leverage AI to either stimulate growth or enhance profitability. This dual focus reflects a broader trend in the industry as it adapts to evolving economic conditions.</p><h2>Hilton's Strategic Approach</h2><p>Hilton has taken a proactive stance by launching Project RISE, aimed at improving profit margins through AI and process redesign. The initiative, which began in mid-2025, seeks to achieve a margin improvement of 75 to 100 basis points for hotel owners. This strategic move underscores Hilton's commitment to maximizing profit per room.</p><h2>Economic Context</h2><p>The current economic landscape presents unique opportunities for the travel industry. Recent data indicates that non-residential fixed investment surpassed 10% in the second quarter of 2026, a milestone that has only been reached twice since World War II. This economic strength provides a favorable environment for travel companies to implement structural cost improvements.</p><h2>Future Considerations</h2><p>As travel operators weigh their options, a critical question arises: should they capitalize on the current economic wave to enhance margins, or adopt a more cautious approach in anticipation of a return to a 'normal' economic cycle? This decision will significantly influence the trajectory of AI adoption in the industry.</p><p>Ultimately, the integration of AI in travel is not just about technology; it is about strategic decision-making in a rapidly changing environment. Companies must carefully consider how to balance growth ambitions with the need for sustainable profitability.</p>",
+    "fact_check_notes": "The analysis is based on confirmed facts regarding Hilton's Project RISE and the current economic conditions affecting the travel industry. No speculative information was included."
+  }
+}

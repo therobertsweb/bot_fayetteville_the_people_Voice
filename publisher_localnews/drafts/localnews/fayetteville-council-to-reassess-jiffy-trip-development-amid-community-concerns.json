@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-22T22:05:11.985038+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/22/fayetteville-council-to-revisit-appeal-of-jiffy-trip-development-plan/",
+      "title": "Fayetteville council to revisit appeal of Jiffy Trip development plan",
+      "image_url": "news-image:c33126cf8be5273bcf947454e335ed2876a56b0f3a3954964a4cadaba86a6cf8",
+      "text": "Neighbors expressed concerns over traffic safety, light and noise pollution, trash, drainage and the project's proximity to homes.",
+      "published_at": "2026-10-22T22:04:24+00:00",
+      "categories": [
+        "City Hall",
+        "Featured 2",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a Fayetteville council meeting regarding a local development plan that affects residents.",
+    "title": "Fayetteville Council to Reassess Jiffy Trip Development Amid Community Concerns",
+    "title_2": "Council to Revisit Jiffy Trip Development Plan",
+    "subtitle": "The Fayetteville City Council will review the Jiffy Trip development plan following resident concerns about safety and environmental impacts.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#CityCouncil",
+    "content_html": "<h2>Community Concerns Prompt Council Review</h2><p>The Fayetteville City Council is set to revisit the appeal of the Jiffy Trip development plan, responding to a wave of concerns raised by local residents. Issues highlighted include traffic safety, light and noise pollution, and the project's proximity to nearby homes.</p><p>Residents have voiced their apprehensions about how the development could impact their daily lives, particularly regarding increased traffic in the area. Many fear that the influx of vehicles could lead to dangerous conditions for pedestrians and cyclists.</p><h2>Environmental and Aesthetic Impacts</h2><p>In addition to traffic concerns, neighbors have expressed worries about potential light and noise pollution emanating from the proposed site. They argue that these factors could significantly alter the character of their community.</p><p>Concerns about trash management and drainage issues have also been raised, with residents questioning how the development would handle waste and stormwater runoff. The council's reassessment aims to address these issues and ensure that the development aligns with community standards and safety regulations.</p><p>The upcoming council meeting will provide a platform for residents to voice their opinions and for council members to consider the implications of the Jiffy Trip project on Fayetteville's neighborhoods.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which outlines community concerns regarding a local development plan."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville council to revisit appeal of Jiffy Trip development plan",
+    "source_url": "https://fayettevilleflyer.com/2026/10/22/fayetteville-council-to-revisit-appeal-of-jiffy-trip-development-plan/",
+    "published_at": "2026-10-22T22:04:24+00:00",
+    "categories": [
+      "City Hall",
+      "Featured 2",
+      "Featured 3"
+    ]
+  }
+}

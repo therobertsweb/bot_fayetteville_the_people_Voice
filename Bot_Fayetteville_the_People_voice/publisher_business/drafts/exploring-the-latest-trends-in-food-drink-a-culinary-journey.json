@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-05T00:19:03.402042+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "appearances": 31,
+    "change": 188,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-05T00:16:05.645580+00:00",
+    "links": {
+      "article": "https://www.cntraveler.com/inspiration/food-and-drink",
+      "bing": "https://www.bing.com/search?q=Food+%26+Drink&cc=US",
+      "news": "https://www.bing.com/news/search?q=Food+%26+Drink&cc=US"
+    },
+    "publisher": "Condé Nast Traveler",
+    "query": "Food & Drink",
+    "score": 188
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Food+%26+Drink&geo=US",
+  "sources": [
+    {
+      "url": "https://www.cntraveler.com/inspiration/food-and-drink",
+      "title": "Food & Drink",
+      "image_url": "https://media.cntraveler.com/photos/5a930fcdafa6cb3864785874/16:9/w_1280,c_limit/Il-Ristorante-Luca-Fantin_2018_Ravioli-ripieni-di-mozzarella-di-Bufala-e-alici-marinate.jpg",
+      "text": "Will be used in accordance with our Privacy Policy ."
+    }
+  ],
+  "draft": {
+    "title": "Exploring the Latest Trends in Food & Drink: A Culinary Journey",
+    "title_2": "Latest Trends in Food & Drink",
+    "subtitle": "A deep dive into the evolving landscape of food and drink trends shaping our culinary experiences.",
+    "tag_1": "#FoodTrends",
+    "tag_2": "#CulinaryCulture",
+    "content_html": "<h2>Introduction to Culinary Trends</h2><p>The food and drink industry is constantly evolving, influenced by cultural shifts, health consciousness, and sustainability concerns. Recent trends highlight a growing interest in diverse cuisines and innovative dining experiences.</p><h2>Health and Wellness in Food Choices</h2><p>Consumers are increasingly prioritizing health in their food choices. This shift has led to a rise in plant-based diets, organic ingredients, and functional foods that offer health benefits beyond basic nutrition.</p><h2>Sustainability and Ethical Eating</h2><p>Sustainability has become a key focus for many consumers. There is a noticeable demand for locally sourced ingredients and environmentally friendly practices in food production and packaging. This trend reflects a broader awareness of the impact of food choices on the planet.</p><h2>The Rise of Global Flavors</h2><p>As globalization continues to influence culinary practices, there is a growing appreciation for international flavors. Chefs and home cooks alike are experimenting with spices and techniques from various cultures, enriching the dining experience.</p><h2>Innovative Dining Experiences</h2><p>Dining is no longer just about the food; it’s also about the experience. Restaurants are creating immersive environments that engage all the senses, from themed decor to interactive meal preparation, enhancing the overall enjoyment of food.</p><h2>Conclusion</h2><p>The food and drink landscape is vibrant and dynamic, reflecting broader societal trends. As consumers become more discerning, the industry must adapt to meet their evolving preferences and values.</p>",
+    "fact_check_notes": "The analysis is based on general trends in the food and drink industry without specific data or quotes."
+  }
+}

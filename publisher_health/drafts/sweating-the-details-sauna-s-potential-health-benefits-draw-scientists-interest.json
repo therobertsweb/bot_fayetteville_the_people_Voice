@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T19:22:42.810855+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Sweating the details: Sauna's potential health benefits draw scientists' interest",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/11/nx-s1-5996655/heat-therapy-sauna-thermoregulation-health-benefits"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/11/nx-s1-5996655/heat-therapy-sauna-thermoregulation-health-benefits",
+      "title": "Sweating the details: Sauna's potential health benefits draw scientists' interest",
+      "text": "Published: 2026-10-11T06:00:00-04:00. Feed description: A group of international researchers is pushing to rigorously study the potential health benefits of sauna and other heat therapies. They hope to bring scientific legitimacy to the age-old practices.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Sweating+the+details%3A+Sauna%27s+potential+health+benefits+draw+scientists%27+interest&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/11/nx-s1-5996655/heat-therapy-sauna-thermoregulation-health-benefits",
+      "title": "Sweating the details: Sauna's potential health benefits draw scientists' interest",
+      "text": "Published: 2026-10-11T06:00:00-04:00. Feed description: A group of international researchers is pushing to rigorously study the potential health benefits of sauna and other heat therapies. They hope to bring scientific legitimacy to the age-old practices.",
+      "image_url": "news-image:f576a4ebb3a7e35815154d441a70979ace2201983ebda0421e9e883d2e1875de"
+    }
+  ],
+  "draft": {
+    "title": "Sweating the details: Sauna's potential health benefits draw scientists' interest",
+    "title_2": "Scientists Explore Health Benefits of Sauna Use",
+    "subtitle": "International researchers are advocating for rigorous studies on sauna and heat therapies to validate their health benefits.",
+    "tag_1": "#Health",
+    "tag_2": "#Sauna",
+    "content_html": "<p>A growing interest in the health benefits of saunas has prompted a group of international researchers to call for comprehensive studies on the subject. These scientists aim to explore the potential advantages of sauna use and other heat therapies, which have been part of various cultures for centuries.</p><p>The researchers believe that rigorous scientific investigation could provide the evidence needed to support the health claims surrounding these traditional practices. By establishing a clearer understanding of how heat exposure affects the body, they hope to enhance the credibility of saunas as a legitimate health practice.</p>",
+    "fact_check_notes": "The article discusses ongoing research into sauna use and heat therapy, emphasizing the need for scientific validation of their health benefits."
+  }
+}

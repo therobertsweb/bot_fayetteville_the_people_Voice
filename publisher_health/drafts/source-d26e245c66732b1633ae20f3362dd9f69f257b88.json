@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-12-02T02:36:46.847625+00:00",
+  "category": "health",
+  "trend": {
+    "query": "12 strategies to cut your risk of dementia. Take this quiz to start",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn",
+      "title": "12 strategies to cut your risk of dementia. Take this quiz to start",
+      "text": "Published: 2026-11-27T05:00:00-05:00. Feed description: Here's something you can do as you gather with family and friends this holiday season: Take a free, five-minute quiz to assess your brain health. You'll learn simple changes to keep your mind sharp.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=12+strategies+to+cut+your+risk+of+dementia.+Take+this+quiz+to+start&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn",
+      "title": "12 strategies to cut your risk of dementia. Take this quiz to start",
+      "text": "Published: 2026-11-27T05:00:00-05:00. Feed description: Here's something you can do as you gather with family and friends this holiday season: Take a free, five-minute quiz to assess your brain health. You'll learn simple changes to keep your mind sharp.",
+      "image_url": "news-image:d26e245c66732b1633ae20f3362dd9f69f257b88f021421ea8299fcac1c865c7"
+    }
+  ],
+  "draft": {
+    "title": "NPR Quiz Offers 12 Strategies to Reduce Dementia Risk",
+    "title_2": "NPR Quiz: 12 Strategies to Cut Dementia Risk",
+    "subtitle": "A free five-minute quiz from NPR assesses brain health and suggests simple changes to help keep your mind sharp.",
+    "tag_1": "#dementia",
+    "tag_2": "#brainhealth",
+    "content_html": "<p>NPR has published a free, five-minute quiz that assesses brain health and outlines 12 strategies to reduce the risk of dementia. The quiz is presented as a practical activity for the holiday season, when families and friends often gather.</p><p>The source material does not specify the individual strategies, the quiz's methodology, or the evidence behind the recommendations. It also does not provide statistics on dementia risk or the quiz's effectiveness. Readers should treat the quiz as a general educational tool rather than a diagnostic test.</p><p>For those interested, the quiz is available on NPR's website. It is not a substitute for professional medical advice.</p><h3>Sources</h3><ul><li><a href=\"https://www.npr.org/2026/11/27/nx-s1-6050867/prevent-dementia-alzheimers-your-turn\">NPR: 12 strategies to cut your risk of dementia. Take this quiz to start</a></li></ul>",
+    "fact_check_notes": "Confirmed: NPR published a free five-minute quiz on brain health and dementia risk reduction on 2026-11-27. Confirmed: The quiz is described as offering simple changes to keep the mind sharp. Not confirmed: The specific 12 strategies, quiz methodology, evidence base, or any statistics. The article avoids inventing details and clearly labels what is not in the source.",
+    "_url": "source-d26e245c66732b1633ae20f3362dd9f69f257b88"
+  }
+}

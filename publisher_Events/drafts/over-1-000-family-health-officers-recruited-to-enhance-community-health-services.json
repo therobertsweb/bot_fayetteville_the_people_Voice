@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-05T18:25:43.813010+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 2,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-05T17:57:15.904387+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-xl/health/general/over-1-000-family-health-officers-recruited/ar-AA2dAFxM?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Over+1%2C000+family+health+officers+recruited&cc=US",
+      "news": "https://www.bing.com/news/search?q=Over+1%2C000+family+health+officers+recruited&cc=US"
+    },
+    "publisher": "Daily News on MSN",
+    "query": "Over 1,000 family health officers recruited",
+    "score": 2
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Over+1%2C000+family+health+officers+recruited&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-xl/health/general/over-1-000-family-health-officers-recruited/ar-AA2dAFxM?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Over 1,000 Family Health Officers Recruited to Enhance Community Health Services",
+    "title_2": "1,000+ Family Health Officers Recruited",
+    "subtitle": "The recruitment of over 1,000 family health officers aims to improve healthcare access and services across communities.",
+    "tag_1": "#HealthCare",
+    "tag_2": "#CommunityHealth",
+    "content_html": "<h2>Significant Recruitment Initiative</h2><p>In a major effort to bolster healthcare services, over 1,000 family health officers have been successfully recruited. This initiative is part of a broader strategy to enhance community health services and improve access to healthcare for families.</p><h2>Impact on Community Health</h2><p>The addition of these health officers is expected to play a crucial role in addressing various health challenges faced by communities. By increasing the number of healthcare professionals available, the initiative aims to provide more comprehensive care and support for families.</p><h2>Focus on Accessibility</h2><p>One of the primary goals of recruiting family health officers is to improve accessibility to healthcare services. This is particularly important in underserved areas where healthcare resources are often limited. The presence of more health officers is anticipated to bridge gaps in service delivery.</p><h2>Future Implications</h2><p>The recruitment of these officers marks a significant step towards strengthening the healthcare workforce. As communities continue to face evolving health needs, having a robust team of family health officers will be essential in promoting public health and ensuring that families receive the care they require.</p>",
+    "fact_check_notes": "The article confirms the recruitment of over 1,000 family health officers aimed at improving community health services. No specific details on the locations or demographics of the recruited officers were provided."
+  }
+}

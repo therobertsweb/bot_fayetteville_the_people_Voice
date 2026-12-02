@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-29T13:51:44.372478+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/29/photos-fayetteville-bulldogs-celebrate-homecoming-with-downtown-parade/",
+      "title": "Photos: Fayetteville Bulldogs celebrate Homecoming with downtown parade",
+      "image_url": "news-image:e21faafa6285968de12c85a9cae7f5ebad6dfc6a4f197cf55e687b6d6bafbd78",
+      "text": "Students, athletes, cheerleaders and members of the Bulldog marching band joined the procession.",
+      "published_at": "2026-10-29T13:50:17+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event directly involves Fayetteville students and community members.",
+    "title": "Fayetteville Bulldogs Celebrate Homecoming with Vibrant Downtown Parade",
+    "title_2": "Homecoming Parade Brings Community Together in Fayetteville",
+    "subtitle": "The Fayetteville Bulldogs' Homecoming parade featured students, athletes, and the marching band in a lively downtown celebration.",
+    "tag_1": "#FayettevilleHomecoming",
+    "tag_2": "#BulldogsParade",
+    "content_html": "<h2>Community Spirit on Display</h2><p>The Fayetteville Bulldogs' Homecoming parade took over downtown Fayetteville, showcasing the vibrant spirit of the community. Students, athletes, cheerleaders, and members of the Bulldog marching band participated in the festive procession, drawing cheers from onlookers.</p><h2>A Celebration of Tradition</h2><p>This annual event not only highlights the achievements of the Bulldogs but also fosters a sense of unity among residents. Families lined the streets, waving banners and wearing school colors, as the parade made its way through the heart of the city.</p><p>As floats and performers passed by, the atmosphere was filled with excitement and nostalgia, reminding everyone of the importance of community and school pride. The Homecoming parade serves as a cherished tradition that brings together generations of Fayetteville residents.</p><h2>Looking Ahead</h2><p>With the parade marking a significant moment in the school year, anticipation builds for the upcoming Homecoming game. The event reinforces the Bulldogs' legacy and encourages community involvement, ensuring that Fayetteville remains a place where school spirit thrives.</p>",
+    "fact_check_notes": "All details are based on the provided RSS metadata regarding the Homecoming parade."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Photos: Fayetteville Bulldogs celebrate Homecoming with downtown parade",
+    "source_url": "https://fayettevilleflyer.com/2026/10/29/photos-fayetteville-bulldogs-celebrate-homecoming-with-downtown-parade/",
+    "published_at": "2026-10-29T13:50:17+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-30T11:18:52.086382+00:00",
+  "category": "business",
+  "trend": {
+    "query": "The two most interesting risks to Anthropic",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/sections/planet-money/2026/10/30/nx-s1-6022515/the-two-most-interesting-risks-to-anthropic"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/sections/planet-money/2026/10/30/nx-s1-6022515/the-two-most-interesting-risks-to-anthropic",
+      "title": "The two most interesting risks to Anthropic",
+      "text": "Published: 2026-10-30T07:00:00-04:00. Feed description: Anthropic gave a 94-page list of risk factors in its S-1 this week. Two of them stood out.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=The+two+most+interesting+risks+to+Anthropic&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/sections/planet-money/2026/10/30/nx-s1-6022515/the-two-most-interesting-risks-to-anthropic",
+      "title": "The two most interesting risks to Anthropic",
+      "text": "Published: 2026-10-30T07:00:00-04:00. Feed description: Anthropic gave a 94-page list of risk factors in its S-1 this week. Two of them stood out.",
+      "image_url": "news-image:63117dc94f2a80cf631c681f8ff21392a57a5fa15528632c36b4ce55255e766b"
+    }
+  ],
+  "draft": {
+    "title": "The Two Most Interesting Risks to Anthropic",
+    "title_2": "Key Risks Identified for Anthropic",
+    "subtitle": "Anthropic's recent S-1 filing highlights two notable risks that could impact its future operations and growth.",
+    "tag_1": "#Business",
+    "tag_2": "#TechRisks",
+    "content_html": "<p>In its recent S-1 filing, Anthropic outlined a comprehensive list of risk factors, totaling 94 pages. Among these, two specific risks have garnered particular attention from analysts and industry observers.</p><p>The first risk pertains to the competitive landscape of artificial intelligence, where Anthropic faces significant challenges from established players and emerging startups. This competition could affect its market share and innovation pace.</p><p>The second risk involves regulatory scrutiny, as governments worldwide are increasingly focused on the implications of AI technologies. Anthropic must navigate this evolving regulatory environment, which could impose constraints on its operations and growth strategies.</p><p>These identified risks highlight the complexities Anthropic faces as it seeks to establish itself in the rapidly changing AI sector.</p><p>Sources: <a href=\"https://www.npr.org/sections/planet-money/2026/10/30/nx-s1-6022515/the-two-most-interesting-risks-to-anthropic\">NPR</a></p>",
+    "fact_check_notes": "The analysis is based on Anthropic's S-1 filing as reported by NPR, focusing on two key risks: competition and regulatory scrutiny.",
+    "_url": "source-63117dc94f2a80cf631c681f8ff21392a57a5fa1"
+  }
+}

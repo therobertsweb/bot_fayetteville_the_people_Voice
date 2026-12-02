@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-15T11:27:28.858073+00:00",
+  "category": "health",
+  "trend": {
+    "query": "After booting 760K off ACA health plans, the Trump administration adds some people back",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/15/nx-s1-6002957/aca-fraud-trump-health-insurance"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/15/nx-s1-6002957/aca-fraud-trump-health-insurance",
+      "title": "After booting 760K off ACA health plans, the Trump administration adds some people back",
+      "text": "Published: 2026-10-15T07:06:21-04:00. Feed description: The Trump administration provided few details about its process for canceling hundreds of thousands of Affordable Care Act enrollments — even as the next stage of the anti-fraud effort is underway.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=After+booting+760K+off+ACA+health+plans%2C+the+Trump+administration+adds+some+people+back&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/15/nx-s1-6002957/aca-fraud-trump-health-insurance",
+      "title": "After booting 760K off ACA health plans, the Trump administration adds some people back",
+      "text": "Published: 2026-10-15T07:06:21-04:00. Feed description: The Trump administration provided few details about its process for canceling hundreds of thousands of Affordable Care Act enrollments — even as the next stage of the anti-fraud effort is underway.",
+      "image_url": "news-image:36828041af655e35e2e00c9fc1d07506040da92babea88fdccba0b5c05803fd2"
+    }
+  ],
+  "draft": {
+    "title": "After booting 760K off ACA health plans, the Trump administration adds some people back",
+    "title_2": "Trump Administration Reinstates Some ACA Health Plan Enrollees",
+    "subtitle": "The Trump administration has reinstated a portion of the 760,000 individuals removed from Affordable Care Act plans amid ongoing anti-fraud efforts.",
+    "tag_1": "#HealthCare",
+    "tag_2": "#AffordableCareAct",
+    "content_html": "<p>The Trump administration recently announced that it has reinstated some individuals who were previously removed from Affordable Care Act (ACA) health plans. This decision comes after the administration's controversial move to cancel the enrollments of approximately 760,000 people as part of an anti-fraud initiative.</p><p>Details regarding the criteria used for reinstatement remain sparse, raising questions about the transparency of the process. The administration has not provided specific information on how it determined which individuals would be allowed back into the ACA plans, nor has it clarified the overall impact of these cancellations on healthcare access.</p><p>As the next phase of the anti-fraud effort unfolds, stakeholders are closely monitoring the situation, particularly in light of the significant number of individuals affected by the initial cancellations.</p><p>Sources: <a href=\"https://www.npr.org/2026/10/15/nx-s1-6002957/aca-fraud-trump-health-insurance\">NPR</a></p>",
+    "fact_check_notes": "The article reports on the reinstatement of some ACA enrollees after a significant number were removed. It highlights the lack of transparency in the reinstatement process.",
+    "_url": "source-36828041af655e35e2e00c9fc1d07506040da92b"
+  }
+}

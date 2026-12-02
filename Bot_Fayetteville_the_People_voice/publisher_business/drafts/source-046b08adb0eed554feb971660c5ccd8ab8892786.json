@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-23T09:56:01.750315+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Gen Z candidates in both parties aim to tackle high housing costs",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/23/nx-s1-5983813/gen-z-candidates-midterms-housing-affordability"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/23/nx-s1-5983813/gen-z-candidates-midterms-housing-affordability",
+      "title": "Gen Z candidates in both parties aim to tackle high housing costs",
+      "text": "Published: 2026-10-23T05:00:00-04:00. Feed description: Young candidates who rent or live with parents say their generation is \"in the thick\" of the country's housing affordability crisis. They argue this gives them new energy to solve it for everyone.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Gen+Z+candidates+in+both+parties+aim+to+tackle+high+housing+costs&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/23/nx-s1-5983813/gen-z-candidates-midterms-housing-affordability",
+      "title": "Gen Z candidates in both parties aim to tackle high housing costs",
+      "text": "Published: 2026-10-23T05:00:00-04:00. Feed description: Young candidates who rent or live with parents say their generation is \"in the thick\" of the country's housing affordability crisis. They argue this gives them new energy to solve it for everyone.",
+      "image_url": "news-image:046b08adb0eed554feb971660c5ccd8ab8892786a46abf6ad66959c94084dc0f"
+    }
+  ],
+  "draft": {
+    "title": "Gen Z candidates in both parties aim to tackle high housing costs",
+    "title_2": "Gen Z Candidates Address Housing Affordability Crisis",
+    "subtitle": "Young candidates from both political parties are focusing on housing affordability, drawing from their own experiences as renters or living with parents.",
+    "tag_1": "#HousingAffordability",
+    "tag_2": "#GenZPolitics",
+    "content_html": "<p>As the housing affordability crisis continues to affect many Americans, a new wave of Gen Z candidates is stepping into the political arena. These young politicians, who often rent or live with their parents, claim their firsthand experiences with the housing market provide them with unique insights and motivation to address the issue.</p><p>Both Democratic and Republican candidates are advocating for policies aimed at reducing housing costs, emphasizing the urgency of the situation for their generation. They argue that their involvement in politics is crucial to finding innovative solutions that can benefit not only their peers but also future generations.</p>",
+    "fact_check_notes": "The analysis is based on the NPR article discussing Gen Z candidates' focus on housing affordability. No additional claims or statistics were introduced.",
+    "_url": "source-046b08adb0eed554feb971660c5ccd8ab8892786"
+  }
+}

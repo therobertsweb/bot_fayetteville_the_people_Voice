@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-25T12:27:35.414512+00:00",
+  "category": "health",
+  "trend": {
+    "query": "The College of Magic turns ordinary kids into confident, top-hat wearing magicians",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/25/g-s1-149089/magic-magicians-south-africa-school-students"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/25/g-s1-149089/magic-magicians-south-africa-school-students",
+      "title": "The College of Magic turns ordinary kids into confident, top-hat wearing magicians",
+      "text": "Published: 2026-10-25T07:24:58-04:00. Feed description: The students, many from marginalized communities, learn to conjure up candy, do card tricks — and face the world with a confident, creative and resilient mindset.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=The+College+of+Magic+turns+ordinary+kids+into+confident%2C+top-hat+wearing+magicians&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/25/g-s1-149089/magic-magicians-south-africa-school-students",
+      "title": "The College of Magic turns ordinary kids into confident, top-hat wearing magicians",
+      "text": "Published: 2026-10-25T07:24:58-04:00. Feed description: The students, many from marginalized communities, learn to conjure up candy, do card tricks — and face the world with a confident, creative and resilient mindset.",
+      "image_url": "news-image:c603104c41fb0a58865039e25648183e8b8bfc27ee1dcd93937c2511fe914678"
+    }
+  ],
+  "draft": {
+    "title": "The College of Magic turns ordinary kids into confident, top-hat wearing magicians",
+    "title_2": "Empowering Kids Through Magic at The College of Magic",
+    "subtitle": "The College of Magic teaches children from marginalized communities to perform magic, fostering confidence and creativity.",
+    "tag_1": "#MagicEducation",
+    "tag_2": "#YouthEmpowerment",
+    "content_html": "<p>The College of Magic in South Africa is transforming the lives of children, particularly those from marginalized backgrounds, by teaching them the art of magic. Through engaging lessons, students learn various tricks, including card manipulation and candy conjuring, which not only entertain but also build essential life skills.</p><p>By participating in magic, these young learners develop confidence, creativity, and resilience. The program aims to empower them to face challenges with a positive mindset, equipping them with tools that extend beyond the classroom and into their everyday lives.</p><p>For more information, visit <a href=\"https://www.npr.org/2026/10/25/g-s1-149089/magic-magicians-south-africa-school-students\">NPR</a>.</p>",
+    "fact_check_notes": "The article discusses the impact of The College of Magic on children from marginalized communities, focusing on the skills and confidence they gain through learning magic.",
+    "_url": "source-c603104c41fb0a58865039e25648183e8b8bfc27"
+  }
+}

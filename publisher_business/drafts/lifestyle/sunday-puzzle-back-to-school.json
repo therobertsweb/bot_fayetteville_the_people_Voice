@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T02:21:01.322652+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "Sunday Puzzle: Back to school",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/11/g-s1-147131/sunday-puzzle-back-to-school"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/11/g-s1-147131/sunday-puzzle-back-to-school",
+      "title": "Sunday Puzzle: Back to school",
+      "text": "Published: 2026-10-11T07:55:05-04:00. Feed description: NPR's Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and LAist listener Bill Etienne of Laguna Niguel, California.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Sunday+Puzzle%3A+Back+to+school&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/11/g-s1-147131/sunday-puzzle-back-to-school",
+      "title": "Sunday Puzzle: Back to school",
+      "text": "Published: 2026-10-11T07:55:05-04:00. Feed description: NPR's Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and LAist listener Bill Etienne of Laguna Niguel, California.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  ],
+  "draft": {
+    "title": "Sunday Puzzle: Back to School",
+    "title_2": "Exploring the Sunday Puzzle: Back to School",
+    "subtitle": "NPR's Ayesha Rascoe engages in a fun puzzle challenge with Will Shortz and a listener, celebrating the back-to-school theme.",
+    "tag_1": "#SundayPuzzle",
+    "tag_2": "#BackToSchool",
+    "content_html": "<p>NPR's Weekend Edition featured a special segment titled 'Sunday Puzzle: Back to School,' where host Ayesha Rascoe teamed up with Puzzlemaster Will Shortz and LAist listener Bill Etienne from Laguna Niguel, California. The segment, aired on October 11, 2026, invites listeners to participate in a light-hearted puzzle challenge that aligns with the back-to-school season.</p><p>This engaging activity not only entertains but also encourages listeners to think creatively and enjoy the spirit of learning as schools resume. The collaboration highlights the joy of puzzles and the community aspect of sharing such experiences.</p><p>For those interested in participating, the puzzle can be accessed through NPR's website, allowing fans to join in on the fun.</p>",
+    "fact_check_notes": "The information presented is based on the NPR article published on October 11, 2026, detailing the Sunday Puzzle segment."
+  }
+}

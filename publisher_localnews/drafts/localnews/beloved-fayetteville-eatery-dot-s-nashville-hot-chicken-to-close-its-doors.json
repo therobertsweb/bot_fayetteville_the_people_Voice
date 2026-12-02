@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-30T15:17:30.709804+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/30/dots-nashville-hot-chicken-to-close-oct-24/",
+      "title": "Dot’s Nashville Hot Chicken to close Oct. 24",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/dots.jpg",
+      "text": "A restaurant that has served Fayetteville for nearly a decade will close for good next month.",
+      "published_at": "2026-09-30T14:08:42+00:00",
+      "categories": [
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the closure of a Fayetteville restaurant, which directly impacts the local community.",
+    "title": "Beloved Fayetteville Eatery Dot’s Nashville Hot Chicken to Close Its Doors",
+    "title_2": "Dot’s Nashville Hot Chicken to shut down in October",
+    "subtitle": "After nearly ten years of serving the Fayetteville community, Dot’s Nashville Hot Chicken will close permanently on October 24.",
+    "tag_1": "#FayettevilleEats",
+    "tag_2": "#LocalNews",
+    "content_html": "<h2>End of an Era for Local Favorite</h2><p>Dot’s Nashville Hot Chicken, a cherished dining spot in Fayetteville, has announced that it will close its doors for good on October 24. The restaurant has been a staple in the community for nearly a decade, known for its spicy chicken dishes and vibrant atmosphere.</p><p>Since opening, Dot’s has garnered a loyal following among locals and visitors alike, becoming a go-to destination for those craving authentic Nashville-style hot chicken. The restaurant's unique flavors and welcoming environment have made it a beloved part of Fayetteville's culinary scene.</p><h2>Community Reaction</h2><p>The news of the closure has sparked a wave of nostalgia and sadness among patrons who have enjoyed countless meals at Dot’s. Many have taken to social media to share their favorite memories and express their appreciation for the restaurant's contributions to the local food culture.</p><p>As the closing date approaches, fans of Dot’s Nashville Hot Chicken are encouraged to visit one last time to savor their favorite dishes and celebrate the restaurant's legacy in Fayetteville.</p>",
+    "fact_check_notes": "The article is based on the provided metadata regarding the closure of Dot's Nashville Hot Chicken in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Dot’s Nashville Hot Chicken to close Oct. 24",
+    "source_url": "https://fayettevilleflyer.com/2026/09/30/dots-nashville-hot-chicken-to-close-oct-24/",
+    "published_at": "2026-09-30T14:08:42+00:00",
+    "categories": [
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

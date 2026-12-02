@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-18T11:08:31.024543+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "How the East Potomac golf course became a D.C. landmark — and what could happen to it",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/18/nx-s1-6042889/how-the-east-potomac-golf-course-became-a-d-c-landmark-and-what-could-happen-to-it"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6042889/how-the-east-potomac-golf-course-became-a-d-c-landmark-and-what-could-happen-to-it",
+      "title": "How the East Potomac golf course became a D.C. landmark — and what could happen to it",
+      "text": "Published: 2026-11-18T05:02:00-05:00. Feed description: A federal judge is keeping East Potomac Park open for now, but hasn't ordered the government to keep the municipal golf course operational.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+the+East+Potomac+golf+course+became+a+D.C.+landmark+%E2%80%94+and+what+could+happen+to+it&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6042889/how-the-east-potomac-golf-course-became-a-d-c-landmark-and-what-could-happen-to-it",
+      "title": "How the East Potomac golf course became a D.C. landmark — and what could happen to it",
+      "text": "Published: 2026-11-18T05:02:00-05:00. Feed description: A federal judge is keeping East Potomac Park open for now, but hasn't ordered the government to keep the municipal golf course operational.",
+      "image_url": "news-image:b5641e36fd49a3ccc3bbb0c791b155b3943f9884dad8b7235903b32de3d29530"
+    }
+  ],
+  "draft": {
+    "title": "How the East Potomac golf course became a D.C. landmark — and what could happen to it",
+    "title_2": "East Potomac Golf Course: A D.C. Landmark's Future in Question",
+    "subtitle": "A federal judge has temporarily kept East Potomac Park open, but the future of its municipal golf course remains uncertain.",
+    "tag_1": "#EastPotomac",
+    "tag_2": "#GolfCourse",
+    "content_html": "<p>The East Potomac golf course, located within East Potomac Park, has become a significant landmark in Washington, D.C. However, its future is currently in jeopardy. A recent ruling by a federal judge has allowed the park to remain open for the time being, but there has been no directive to ensure the continued operation of the municipal golf course.</p><p>This situation raises questions about the course's fate amid ongoing discussions regarding land use and preservation in the area. As a beloved recreational space, the golf course has served the community for many years, but its status is now under scrutiny as potential changes loom.</p>",
+    "fact_check_notes": "The article confirms that a federal judge has kept East Potomac Park open but has not mandated the golf course's operation. No additional details about future plans or decisions were provided in the source material.",
+    "_url": "source-b5641e36fd49a3ccc3bbb0c791b155b3943f9884"
+  }
+}

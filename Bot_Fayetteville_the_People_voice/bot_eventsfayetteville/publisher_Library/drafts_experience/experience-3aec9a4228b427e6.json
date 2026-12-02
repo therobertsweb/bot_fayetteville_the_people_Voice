@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-09-27T03:57:21.431679+00:00",
+  "category": "Events",
+  "source_type": "experience",
+  "sources": [
+    {
+      "url": "https://www.experiencefayetteville.com/event-detail/?event_id=4429f9de-5a65-4b26-a6e6-364c454021f0&theme=fayetteville",
+      "title": "August Wilson's Fences",
+      "image_url": "https://ik.imagekit.io/vibemap/original_images_image_F-Wf4aR9t.jpeg?updatedAt=1789589908073",
+      "text": "August Wilson's towering masterwork—one of the most decorated plays in the American canon—comes to TheatreSquared. In 1950s Pittsburgh, Troy Maxson built fences to keep his family safe. But what happens when those same walls keep dreams out? A father's love collides with a son's aspirations in this powerful, funny, heartbreaking story about legacy, responsibility, and the American Dream deferred.",
+      "event": {
+        "date": "Saturday, September 26, 2026",
+        "time": "02:00 PM – September 27, 2026 09:00 AM CDT",
+        "location": "TheatreSquared, 477 W Spring St, Fayetteville, AR 72701, USA",
+        "room": null,
+        "registration_url": null,
+        "website_url": "https://tix.theatre2.org/32659/32660",
+        "organizer": "TheatreSquared",
+        "price": null
+      }
+    }
+  ],
+  "draft": {
+    "title": "Experience the Power of August Wilson's Fences at TheatreSquared",
+    "title_2": "Don't Miss August Wilson's Fences at TheatreSquared",
+    "subtitle": "Join us for a captivating performance of August Wilson's Fences at TheatreSquared in Fayetteville.",
+    "tag_1": "#FencesAtTheatreSquared",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>About the Event</h2><p>August Wilson's acclaimed play, Fences, will be performed at TheatreSquared, located at 477 W Spring St, Fayetteville, AR. This powerful narrative unfolds in 1950s Pittsburgh, where Troy Maxson grapples with the challenges of fatherhood and the weight of his dreams.</p><p>The story centers on Troy, who has built metaphorical fences to protect his family. However, these very barriers may also hinder their aspirations. Fences is a poignant exploration of legacy, responsibility, and the complexities of the American Dream.</p><h2>Event Details</h2><p>The performance is scheduled for Saturday, September 26, 2026, starting at 2:00 PM and will continue until September 27, 2026, at 9:00 AM CDT. This is a unique opportunity to witness one of the most celebrated plays in American theater.</p><p>As a community, we invite you to immerse yourself in this heartfelt story that resonates with themes of love, ambition, and the struggles of everyday life. Fences promises to be a memorable experience for all attendees.</p><h2>Get Your Tickets</h2><p>For more information and to purchase tickets, please visit the official TheatreSquared website at <a href=\"https://tix.theatre2.org/32659/32660\">theatre2.org</a>. Don't miss out on this chance to see a masterwork of American theater right here in Fayetteville!</p>",
+    "fact_check_notes": "Event details are based on the information provided by Experience Fayetteville.",
+    "source_slug": "experience-3aec9a4228b427e6"
+  },
+  "event": {
+    "id": "experience:4429f9de-5a65-4b26-a6e6-364c454021f0:2026-09-26T14:00:00-05:00",
+    "title": "August Wilson's Fences",
+    "description": "<p>August Wilson's towering masterwork—one of the most decorated plays in the American canon—comes to TheatreSquared. In 1950s Pittsburgh, Troy Maxson built fences to keep his family safe. But what happens when those same walls keep dreams out? A father's love collides with a son's aspirations in this powerful, funny, heartbreaking story about legacy, responsibility, and the American Dream deferred.</p>",
+    "event_start": "2026-09-26T14:00:00-05:00",
+    "event_end": "2026-09-27T09:00:00-05:00",
+    "datestring": "Saturday, September 26, 2026",
+    "time_string": "02:00 PM – September 27, 2026 09:00 AM CDT",
+    "location": "TheatreSquared, 477 W Spring St, Fayetteville, AR 72701, USA",
+    "url": "https://www.experiencefayetteville.com/event-detail/?event_id=4429f9de-5a65-4b26-a6e6-364c454021f0&theme=fayetteville",
+    "website_url": "https://tix.theatre2.org/32659/32660",
+    "image_candidates": [
+      "https://ik.imagekit.io/vibemap/original_images_image_F-Wf4aR9t.jpeg?updatedAt=1789589908073"
+    ],
+    "organizer": "TheatreSquared",
+    "price": null,
+    "provider": "Experience Fayetteville"
+  },
+  "remote_id": 325,
+  "remote_status": "draft"
+}

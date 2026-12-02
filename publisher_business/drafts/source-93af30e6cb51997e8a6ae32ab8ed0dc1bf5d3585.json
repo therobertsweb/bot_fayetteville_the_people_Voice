@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-19T21:50:11.066195+00:00",
+  "category": "business",
+  "trend": {
+    "query": "AI giant Anthropic's shares pop in debut after blockbuster IPO",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/19/nx-s1-6042560/ai-giant-anthropics-shares-pop-in-debut-after-blockbuster-ipo"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/19/nx-s1-6042560/ai-giant-anthropics-shares-pop-in-debut-after-blockbuster-ipo",
+      "title": "AI giant Anthropic's shares pop in debut after blockbuster IPO",
+      "text": "Published: 2026-11-19T16:19:56-05:00. Feed description: Shares in the AI juggernaut Anthropic are now trading on the stock market. They debuted Thursday, after a record-breaking IPO.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=AI+giant+Anthropic%27s+shares+pop+in+debut+after+blockbuster+IPO&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/19/nx-s1-6042560/ai-giant-anthropics-shares-pop-in-debut-after-blockbuster-ipo",
+      "title": "AI giant Anthropic's shares pop in debut after blockbuster IPO",
+      "text": "Published: 2026-11-19T16:19:56-05:00. Feed description: Shares in the AI juggernaut Anthropic are now trading on the stock market. They debuted Thursday, after a record-breaking IPO.",
+      "image_url": "news-image:93af30e6cb51997e8a6ae32ab8ed0dc1bf5d3585ec34719a1530cd22ddd452de"
+    }
+  ],
+  "draft": {
+    "title": "AI giant Anthropic's shares pop in debut after blockbuster IPO",
+    "title_2": "Anthropic's Shares Surge Following Successful IPO",
+    "subtitle": "Anthropic, a leading AI company, has successfully launched its shares on the stock market after a record-breaking initial public offering.",
+    "tag_1": "#AI",
+    "tag_2": "#IPO",
+    "content_html": "<p>Shares of Anthropic, a prominent player in the artificial intelligence sector, made a strong debut on the stock market following a highly successful initial public offering (IPO). The company’s IPO has been characterized as record-breaking, reflecting significant investor interest and confidence in the AI industry.</p><p>This debut marks a significant milestone for Anthropic, positioning it among the key companies in the rapidly evolving AI landscape. The positive market response indicates a robust demand for shares in technology firms, particularly those focused on artificial intelligence.</p><p>For more details, visit the source: <a href=\"https://www.npr.org/2026/11/19/nx-s1-6042560/ai-giant-anthropics-shares-pop-in-debut-after-blockbuster-ipo\">NPR</a>.</p>",
+    "fact_check_notes": "The article confirms that Anthropic's shares debuted on the stock market after a record-breaking IPO, reflecting strong investor interest.",
+    "_url": "source-93af30e6cb51997e8a6ae32ab8ed0dc1bf5d3585"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-18T16:10:21.725098+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Nvidia needs more than a new CEO. An expert offers a way forward",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/18/nx-s1-6044070/nvidia-jensen-huang-ceo-replacement-engineers"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6044070/nvidia-jensen-huang-ceo-replacement-engineers",
+      "title": "Nvidia needs more than a new CEO. An expert offers a way forward",
+      "text": "Published: 2026-11-18T04:43:44-05:00. Feed description: Nvidia needs a new CEO. Keeping its engineers is another story.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Nvidia+needs+more+than+a+new+CEO.+An+expert+offers+a+way+forward&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6044070/nvidia-jensen-huang-ceo-replacement-engineers",
+      "title": "Nvidia needs more than a new CEO. An expert offers a way forward",
+      "text": "Published: 2026-11-18T04:43:44-05:00. Feed description: Nvidia needs a new CEO. Keeping its engineers is another story.",
+      "image_url": "news-image:86a728defade4a4782bded22cf0f319b4745fea30a9a210d87d2ef5b9df60fb4"
+    }
+  ],
+  "draft": {
+    "title": "Nvidia needs more than a new CEO. An expert offers a way forward",
+    "title_2": "Nvidia's Future: Beyond Leadership Changes",
+    "subtitle": "As Nvidia seeks a new CEO, experts emphasize the importance of retaining engineering talent for sustainable growth.",
+    "tag_1": "#Nvidia",
+    "tag_2": "#BusinessLeadership",
+    "content_html": "<p>Nvidia is at a pivotal moment as it searches for a new CEO following the departure of its long-time leader. While leadership changes can signal a shift in strategy, experts argue that the company's success hinges on more than just filling the top position. Retaining skilled engineers is crucial for maintaining innovation and competitiveness in the tech industry.</p><p>The need for a robust engineering team is underscored by the rapid advancements in technology and increasing competition. Experts suggest that Nvidia must focus on creating an environment that fosters talent retention and encourages collaboration among its engineers. This approach could help the company navigate the challenges ahead and capitalize on emerging opportunities.</p><p>As Nvidia embarks on this transition, the emphasis on engineering talent could prove to be a decisive factor in its future success.</p>",
+    "fact_check_notes": "The analysis is based on the article from NPR, which discusses Nvidia's leadership transition and the importance of engineering talent.",
+    "_url": "source-86a728defade4a4782bded22cf0f319b4745fea3"
+  }
+}

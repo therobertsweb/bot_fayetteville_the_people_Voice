@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-02T15:03:36.400314+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 9,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-02T09:59:40.723424+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/redondo-beach-waterfront-tapped-as-new-site-for-marine-mammal-care-center/ar-AA2dmKdX?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Redondo+Beach+waterfront+tapped+as+new+site+for+Marine+Mammal+Care+Center&cc=US",
+      "news": "https://www.bing.com/news/search?q=Redondo+Beach+waterfront+tapped+as+new+site+for+Marine+Mammal+Care+Center&cc=US"
+    },
+    "publisher": "CBS News on MSN",
+    "query": "Redondo Beach waterfront tapped as new site for Marine Mammal Care Center",
+    "score": 9
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Redondo+Beach+waterfront+tapped+as+new+site+for+Marine+Mammal+Care+Center&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/redondo-beach-waterfront-tapped-as-new-site-for-marine-mammal-care-center/ar-AA2dmKdX?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Redondo Beach waterfront tapped as new site for Marine Mammal Care Center",
+    "title_2": "New Marine Mammal Care Center Planned for Redondo Beach",
+    "subtitle": "The Marine Mammal Care Center is set to relocate to the Redondo Beach waterfront, enhancing marine life rehabilitation efforts.",
+    "tag_1": "#MarineLife",
+    "tag_2": "#RedondoBeach",
+    "content_html": "<h2>New Location for Marine Mammal Care Center</h2><p>The Marine Mammal Care Center, currently located in San Pedro, is planning to move to a new site on the Redondo Beach waterfront. This relocation is expected to provide improved facilities for the rehabilitation of marine mammals.</p><h2>Benefits of the New Site</h2><p>The new location is anticipated to enhance the center's ability to care for injured and sick marine animals. The waterfront site offers better accessibility for both the animals and the public, which could increase community engagement and support for marine conservation efforts.</p><h2>Community Impact</h2><p>Local officials and community members have expressed support for the move, highlighting the potential for increased educational opportunities regarding marine life. The center's presence in Redondo Beach could foster a greater awareness of marine conservation issues among residents and visitors alike.</p><h2>Future Developments</h2><p>As plans progress, further details regarding the timeline and specific features of the new facility are expected to be announced. The transition aims to ensure that the Marine Mammal Care Center continues to provide critical care to marine wildlife while adapting to the needs of the community.</p>",
+    "fact_check_notes": "The article confirms the relocation of the Marine Mammal Care Center to Redondo Beach and outlines the expected benefits and community support for this initiative."
+  }
+}

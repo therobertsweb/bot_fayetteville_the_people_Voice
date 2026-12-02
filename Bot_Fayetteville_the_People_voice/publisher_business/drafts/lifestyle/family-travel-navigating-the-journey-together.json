@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-10T08:34:51.235463+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "appearances": 9,
+    "change": 48,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-10T06:01:33.188270+00:00",
+    "links": {
+      "article": "https://www.cntraveler.com/inspiration/family-travel",
+      "bing": "https://www.bing.com/search?q=Family+Travel&cc=US",
+      "news": "https://www.bing.com/news/search?q=Family+Travel&cc=US"
+    },
+    "publisher": "Condé Nast Traveler",
+    "query": "Family Travel",
+    "score": 48
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Family+Travel&geo=US",
+  "sources": [
+    {
+      "url": "https://www.cntraveler.com/inspiration/family-travel",
+      "title": "Family Travel",
+      "image_url": "https://media.cntraveler.com/photos/67e1bfb9e43888e340d87b46/16:9/w_1280,c_limit/FamilyTravel-07.jpg",
+      "text": "Capturing the highs, the lows, and the must-knows of traveling as a family, from the best hotel kids clubs, to advice for multi-gen reunions, and tips on how to send your pre-college kid off on their first trip alone. Our new family travel hub is for parents and kids, brothers and sisters, grandparents and aunts, teens and tweens, and everyone in between who chose to navigate the world in all sorts of ways, together."
+    }
+  ],
+  "draft": {
+    "title": "Family Travel: Navigating the Journey Together",
+    "title_2": "Exploring Family Travel Insights and Tips",
+    "subtitle": "A new family travel hub offers insights for parents and kids on navigating travel together.",
+    "tag_1": "#FamilyTravel",
+    "tag_2": "#TravelTips",
+    "content_html": "<h2>Understanding Family Travel</h2><p>Family travel encompasses a variety of experiences that cater to the needs of parents, children, and extended family members. It includes everything from planning vacations that accommodate multiple generations to ensuring that children have engaging activities during their stay.</p><h2>Resources for Families</h2><p>The newly launched family travel hub provides a wealth of resources aimed at making travel easier and more enjoyable for families. This includes recommendations for hotels with dedicated kids' clubs, which can enhance the experience for younger travelers.</p><p>Additionally, the hub offers advice for families planning multi-generational reunions, ensuring that everyone from grandparents to grandchildren can find activities that suit their interests.</p><h2>Preparing for Independent Travel</h2><p>As children grow older, the transition to independent travel becomes an important topic. The hub includes tips for parents on how to prepare their pre-college kids for their first solo trips, helping to build confidence and ensure safety.</p><h2>Connecting Through Travel</h2><p>Traveling as a family not only creates lasting memories but also strengthens bonds between family members. The hub emphasizes the importance of shared experiences, whether it's a weekend getaway or an international adventure.</p><p>In summary, the family travel hub serves as a comprehensive guide for families looking to explore the world together, providing essential tips and insights for a successful journey.</p>",
+    "fact_check_notes": "The content is based on the provided source material, focusing on family travel insights and resources."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-27T20:42:24.856240+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/27/fayetteville-homecoming-parade-set-for-oct-28/",
+      "title": "Fayetteville homecoming parade set for Oct. 28",
+      "image_url": "news-image:ead250617c77fad9f73b462e3c4bc5432ab9dba288d1994e44547dbe26cac13c",
+      "text": "Fayetteville High School will host its annual Homecoming parade and pep rally Wednesday, Oct. 28, on the downtown square.",
+      "published_at": "2026-10-27T20:38:54+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses Fayetteville High School's homecoming parade, a local event.",
+    "title": "Fayetteville High School's Homecoming Parade Scheduled for October 28",
+    "title_2": "Annual Homecoming Parade to Take Place in Downtown Fayetteville",
+    "subtitle": "The Fayetteville High School Homecoming parade and pep rally will take place on the downtown square on October 28.",
+    "tag_1": "#FayettevilleHomecoming",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>Celebrating School Spirit</h2><p>The Fayetteville High School community is gearing up for its annual Homecoming parade, set to take place on October 28. This cherished tradition brings together students, families, and alumni to celebrate school spirit and foster community connections.</p><p>The parade will commence at the downtown square, where participants will showcase floats, banners, and school pride. Following the parade, a pep rally will energize attendees, featuring performances by the school band and cheerleaders, along with speeches from school officials.</p><h2>Community Involvement</h2><p>Local businesses and organizations are encouraged to participate by sponsoring floats or providing refreshments. This event not only highlights the achievements of Fayetteville High School but also strengthens ties within the community.</p><p>Residents are invited to come out and support the students as they march through the streets, celebrating a tradition that has become a staple of Fayetteville's fall festivities.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata about the homecoming parade."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville homecoming parade set for Oct. 28",
+    "source_url": "https://fayettevilleflyer.com/2026/10/27/fayetteville-homecoming-parade-set-for-oct-28/",
+    "published_at": "2026-10-27T20:38:54+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

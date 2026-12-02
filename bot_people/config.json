@@ -1,0 +1,27 @@
+{
+  "language": "English",
+  "draft_photo_link": "/static/assets/img/180x180.png",
+  "region": "Northwest Arkansas (NWA), Arkansas, USA",
+  "counties": [
+    "Washington",
+    "Benton",
+    "Madison",
+    "Carroll"
+  ],
+  "domains": [
+    "neverforgotten.ar.gov",
+    "dps.arkansas.gov",
+    "fayetteville-ar.gov",
+    "missingkids.org",
+    "missingkids.com",
+    "namus.nij.ojp.gov",
+    "namus.gov",
+    "washingtoncountyar.gov",
+    "sheriff.bentoncountyar.gov"
+  ],
+  "max_articles": 5,
+  "lookback_days": 7,
+  "include_active_cases": false,
+  "max_case_age_days": 30,
+  "direct_official_sources": true
+}

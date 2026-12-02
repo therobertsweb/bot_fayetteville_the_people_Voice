@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-04T09:24:03.760364+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 10,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-04T08:31:13.338425+00:00",
+    "links": {
+      "article": "https://www.foxnews.com/video/6406174092112",
+      "bing": "https://www.bing.com/search?q=Radar+scans+fuel+investigation+at+possible+Noah%27s+Ark+site&cc=US",
+      "news": "https://www.bing.com/news/search?q=Radar+scans+fuel+investigation+at+possible+Noah%27s+Ark+site&cc=US"
+    },
+    "publisher": "Fox News",
+    "query": "Radar scans fuel investigation at possible Noah's Ark site",
+    "score": 10
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Radar+scans+fuel+investigation+at+possible+Noah%27s+Ark+site&geo=US",
+  "sources": [
+    {
+      "url": "https://www.foxnews.com/video/6406174092112",
+      "title": "Radar scans fuel investigation at possible Noah's Ark site | Fox News Video",
+      "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/8b49fbd7-0f48-4812-b512-edb64079fc36/101af624-7376-464a-970f-0a0966eb8b3c/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
+      "text": "Log in to comment on videos and join in on the fun. Watch the live stream of Fox News and full episodes. Reduce eye strain and focus on the content that matters. Noah's Ark Scans founder Andrew Jones discusses potential evidence of the biblical ship in Turkey. Researchers analyze the 538-foot Durupinar formation using radar scans and soil samples. Noah's Ark Scans founder Andrew Jones discusses potential evidence of the biblical ship in Turkey. Researchers analyze the 538-foot Durupinar formation using radar scans and soil analysis. They also are planning core drilling at the site to verify if the structural voids match the biblical description of the legendary vessel."
+    }
+  ],
+  "draft": {
+    "title": "Radar scans fuel investigation at possible Noah's Ark site",
+    "title_2": "Investigation into Possible Noah's Ark Site Intensifies",
+    "subtitle": "Researchers are using radar scans and soil samples to explore the Durupinar formation in Turkey for evidence of Noah's Ark.",
+    "tag_1": "#NoahsArk",
+    "tag_2": "#Archaeology",
+    "content_html": "<h2>Investigation Overview</h2><p>The search for evidence of Noah's Ark has gained momentum as researchers focus on the Durupinar formation in Turkey. This site, measuring approximately 538 feet, has drawn attention due to its potential connection to the biblical narrative.</p><h2>Research Methods</h2><p>Utilizing advanced radar scans and soil analysis, the team is examining the geological features of the formation. These methods aim to identify structural voids that could correspond to descriptions of the Ark found in religious texts.</p><h2>Future Plans</h2><p>In addition to radar scans, the researchers are planning core drilling at the site. This drilling will provide further insights and help verify whether the geological findings align with the biblical account of Noah's Ark.</p><h2>Significance of Findings</h2><p>The implications of this research extend beyond archaeology, as it touches on historical and cultural narratives that have persisted for centuries. The ongoing investigation may contribute to a deeper understanding of ancient stories and their significance in contemporary society.</p>",
+    "fact_check_notes": "The article discusses ongoing research at the Durupinar formation in Turkey, focusing on radar scans and soil samples to investigate claims related to Noah's Ark. No specific evidence has been confirmed yet."
+  }
+}

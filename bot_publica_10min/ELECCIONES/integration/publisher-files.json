@@ -1,0 +1,11 @@
+{
+  "/home/parallels/Desktop/publisher_localnews/article_creator.py": "/home/parallels/Desktop/bot_publica_10min/ELECCIONES/integration/publishers/publicher_localnews.py",
+  "/home/parallels/Desktop/bot_eventsfayetteville/publisher_Experience/event_bot.py": "/home/parallels/Desktop/bot_publica_10min/ELECCIONES/integration/publishers/publisher_Experience.py",
+  "/home/parallels/Desktop/publisher_Library/article_creator.py": "/home/parallels/Desktop/bot_publica_10min/ELECCIONES/integration/publishers/publisher_Library.py",
+  "/home/parallels/Desktop/publisher_business/article_creator.py": "/home/parallels/Desktop/bot_publica_10min/ELECCIONES/integration/publishers/publisher_business.py",
+  "/home/parallels/Desktop/publisher_entertainment/article_creator.py": "/home/parallels/Desktop/bot_publica_10min/ELECCIONES/integration/publishers/publisher_entretainment.py",
+  "/home/parallels/Desktop/publisher_health/article_creator.py": "/home/parallels/Desktop/bot_publica_10min/ELECCIONES/integration/publishers/publisher_health.py",
+  "/home/parallels/Desktop/conspiration_bot/publisher_conspiration/article_creator.py": "/home/parallels/Desktop/bot_publica_10min/ELECCIONES/integration/publishers/publisher_conspiration.py",
+  "/home/parallels/Desktop/bot_forbes/article_creator.py": "/home/parallels/Desktop/bot_publica_10min/ELECCIONES/integration/publishers/publisher_forbes.py",
+  "/home/parallels/Desktop/bot_propublica/article_creator.py": "/home/parallels/Desktop/bot_publica_10min/ELECCIONES/integration/publishers/publisher_propublica.py"
+}

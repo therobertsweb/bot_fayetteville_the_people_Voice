@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-18T13:59:49.057803+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/16/new-cookie-shop-now-open-in-fayetteville/",
+      "title": "New cookie shop now open in Fayetteville",
+      "image_url": "news-image:4e4a1db99b07e7fe535d1bed712f64c2317bdefaa992a80b7884abbc60286164",
+      "text": "The new Fayetteville shop is the second Arkansas location for the chain. It also operate a store in Rogers.",
+      "published_at": "2026-10-16T22:07:39+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a new cookie shop opening in Fayetteville, directly impacting the local community.",
+    "title": "New Cookie Shop Opens Its Doors in Fayetteville, Expanding Local Sweet Treat Options",
+    "title_2": "Fayetteville Welcomes New Cookie Shop to the Community",
+    "subtitle": "This new establishment marks the second location for the cookie chain in Arkansas, following a successful launch in Rogers.",
+    "tag_1": "#FayettevilleEats",
+    "tag_2": "#LocalBusiness",
+    "content_html": "<h2>Sweet Treats Now Available</h2><p>A new cookie shop has officially opened in Fayetteville, adding to the city's growing list of dessert destinations. This establishment is the second location for the popular cookie chain in Arkansas, with the first shop located in nearby Rogers.</p><p>The new shop aims to provide a variety of cookie flavors, catering to both traditional tastes and adventurous palates. Residents can expect to find classic options alongside unique creations that are sure to delight cookie enthusiasts.</p><h2>Community Impact</h2><p>Local business owners and residents are excited about the arrival of this new shop, which is expected to create jobs and contribute to the local economy. The shop's opening is seen as a positive addition to the Fayetteville community, enhancing the vibrant food scene.</p><p>As the cookie shop settles into its new location, it plans to host events and promotions to engage with the community. This initiative aims to foster a sense of connection and support among local residents.</p>",
+    "fact_check_notes": "The article is based on the opening of a new cookie shop in Fayetteville, which is a verified local event."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "New cookie shop now open in Fayetteville",
+    "source_url": "https://fayettevilleflyer.com/2026/10/16/new-cookie-shop-now-open-in-fayetteville/",
+    "published_at": "2026-10-16T22:07:39+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

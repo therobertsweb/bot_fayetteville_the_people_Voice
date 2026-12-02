@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-12-02T01:56:05.940606+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/12/01/us-pizza-to-close-dickson-street-location/",
+      "title": "U.S. Pizza to close Dickson Street location",
+      "image_url": "news-image:6e17aefdc1350e935bb37e6262cf4bb0b0732f97feace5f3137838a52254ce27",
+      "text": "A pizza restaurant that has served Dickson Street for more than three decades will close its doors this month.",
+      "published_at": "2026-12-01T23:06:17+00:00",
+      "categories": [
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The story is directly about a Dickson Street business in Fayetteville closing after more than three decades, which is a concrete local connection.",
+    "title": "U.S. Pizza to close Dickson Street location after more than 30 years",
+    "title_2": "U.S. Pizza closing Dickson Street location",
+    "subtitle": "The pizza restaurant, a fixture on Dickson Street for over three decades, will close this month, according to a report.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#DicksonStreet",
+    "content_html": "<p>A pizza restaurant that has been part of Dickson Street for more than three decades will close its doors this month, according to a report. U.S. Pizza is set to shut its location on the entertainment district strip, marking the end of a long run for the business.</p>\n<h2>A long tenure on Dickson Street</h2>\n<p>The restaurant has served the area for over 30 years, making it one of the longer-standing food establishments on Dickson Street. Its departure adds to the ongoing changes in the district's business mix.</p>\n<h2>What comes next</h2>\n<p>Details about the closure, including an exact closing date and plans for the space, were not included in the initial report. The Fayetteville Flyer will provide updates if more information becomes available.</p>",
+    "fact_check_notes": "Verified facts from RSS metadata: U.S. Pizza is closing its Dickson Street location this month; it has served Dickson Street for more than three decades. No other details (exact date, reasons, future plans) were invented. The article avoids speculation and closely paraphrased wording."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "U.S. Pizza to close Dickson Street location",
+    "source_url": "https://fayettevilleflyer.com/2026/12/01/us-pizza-to-close-dickson-street-location/",
+    "published_at": "2026-12-01T23:06:17+00:00",
+    "categories": [
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T22:22:23.113561+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Farmers say they'll take the relief of Trump's EO — but they're still hurting",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/12/nx-s1-5993837/farmers-say-theyll-take-the-relief-of-trumps-eo-but-theyre-still-hurting"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/12/nx-s1-5993837/farmers-say-theyll-take-the-relief-of-trumps-eo-but-theyre-still-hurting",
+      "title": "Farmers say they'll take the relief of Trump's EO — but they're still hurting",
+      "text": "Published: 2026-10-12T17:33:18-04:00. Feed description: President Trump says his Monday executive order temporarily suspending federal taxes on diesel will be a big relief for farmers. Some farmers call it a campaign ploy with marginal impact.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Farmers+say+they%27ll+take+the+relief+of+Trump%27s+EO+%E2%80%94+but+they%27re+still+hurting&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/12/nx-s1-5993837/farmers-say-theyll-take-the-relief-of-trumps-eo-but-theyre-still-hurting",
+      "title": "Farmers say they'll take the relief of Trump's EO — but they're still hurting",
+      "text": "Published: 2026-10-12T17:33:18-04:00. Feed description: President Trump says his Monday executive order temporarily suspending federal taxes on diesel will be a big relief for farmers. Some farmers call it a campaign ploy with marginal impact.",
+      "image_url": "news-image:92e5858d27de486c20a34931a7acf4cf350596195708a7a308c28fed84edafe0"
+    }
+  ],
+  "draft": {
+    "title": "Farmers say they'll take the relief of Trump's EO — but they're still hurting",
+    "title_2": "Farmers Respond to Trump's Diesel Tax Relief Executive Order",
+    "subtitle": "While President Trump's executive order suspending federal diesel taxes aims to aid farmers, many express skepticism about its effectiveness amid ongoing challenges.",
+    "tag_1": "#FarmersRelief",
+    "tag_2": "#EconomicImpact",
+    "content_html": "<p>Farmers across the United States are reacting to President Trump's recent executive order that temporarily suspends federal taxes on diesel fuel. Announced on October 12, the order is intended to provide financial relief to the agricultural sector, which has been grappling with rising operational costs.</p><p>Despite the potential benefits of this measure, many farmers remain skeptical. Some view the executive order as a political maneuver rather than a substantial solution to their ongoing struggles. They argue that while the suspension of diesel taxes may offer some immediate relief, it does not address the broader economic challenges they face.</p><p>As farmers weigh the implications of this executive order, the conversation continues about the long-term sustainability of agricultural practices and the need for more comprehensive support from the government.</p>",
+    "fact_check_notes": "The executive order aims to suspend federal diesel taxes, but farmers express doubts about its overall impact on their financial situation."
+  }
+}

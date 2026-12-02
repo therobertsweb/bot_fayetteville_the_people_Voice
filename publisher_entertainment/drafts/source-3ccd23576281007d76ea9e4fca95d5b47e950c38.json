@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T20:46:49.095410+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "'Wait Wait' for November 14, 2026: Live in Normal, Illinois with Brendan Hunt!",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/14/g-s1-153673/wait-wait-for-november-14-2026-live-in-normal-illinois-with-brendan-hunt"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/14/g-s1-153673/wait-wait-for-november-14-2026-live-in-normal-illinois-with-brendan-hunt",
+      "title": "'Wait Wait' for November 14, 2026: Live in Normal, Illinois with Brendan Hunt!",
+      "text": "Published: 2026-11-14T12:30:00-05:00. Feed description: This week, Wait Wait is live in Normal, Illinois with host Peter Sagal, special guest Brendan Hunt and panelists Adam Burke, Shane O'Neill, and Paula Poundstone",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=%27Wait+Wait%27+for+November+14%2C+2026%3A+Live+in+Normal%2C+Illinois+with+Brendan+Hunt%21&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/14/g-s1-153673/wait-wait-for-november-14-2026-live-in-normal-illinois-with-brendan-hunt",
+      "title": "'Wait Wait' for November 14, 2026: Live in Normal, Illinois with Brendan Hunt!",
+      "text": "Published: 2026-11-14T12:30:00-05:00. Feed description: This week, Wait Wait is live in Normal, Illinois with host Peter Sagal, special guest Brendan Hunt and panelists Adam Burke, Shane O'Neill, and Paula Poundstone",
+      "image_url": "news-image:3ccd23576281007d76ea9e4fca95d5b47e950c383b5d982e983859937abf2caa"
+    }
+  ],
+  "draft": {
+    "title": "'Wait Wait' for November 14, 2026: Live in Normal, Illinois with Brendan Hunt!",
+    "title_2": "'Wait Wait' Live in Normal, Illinois Featuring Brendan Hunt",
+    "subtitle": "The popular NPR quiz show 'Wait Wait... Don't Tell Me!' will host a live event in Normal, Illinois, featuring Brendan Hunt and a panel of comedians.",
+    "tag_1": "#WaitWait",
+    "tag_2": "#NPR",
+    "content_html": "<p>This week, NPR's quiz show 'Wait Wait... Don't Tell Me!' is set to host a live event in Normal, Illinois. The show will be led by host Peter Sagal and will feature special guest Brendan Hunt, known for his work in comedy. The panel will also include comedians Adam Burke, Shane O'Neill, and Paula Poundstone, promising an entertaining evening for attendees.</p><p>The live event is part of the show's ongoing efforts to engage with audiences across the country, bringing its unique blend of humor and current events to various locations. Fans of the show can expect a lively atmosphere and plenty of laughs as the panel tackles the week’s news in their signature style.</p>",
+    "fact_check_notes": "The information is based on the NPR announcement regarding the live event, confirming the date, location, and participants.",
+    "_url": "source-3ccd23576281007d76ea9e4fca95d5b47e950c38"
+  }
+}

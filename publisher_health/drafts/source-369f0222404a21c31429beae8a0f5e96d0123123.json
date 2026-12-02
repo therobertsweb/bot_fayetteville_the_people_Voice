@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-02T02:36:59.576091+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Public health specialist discusses the aftermath of the munitions detonation in Iowa",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/26/nx-s1-6053950/public-health-specialist-discusses-the-aftermath-of-the-munitions-detonation-in-iowa"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/26/nx-s1-6053950/public-health-specialist-discusses-the-aftermath-of-the-munitions-detonation-in-iowa",
+      "title": "Public health specialist discusses the aftermath of the munitions detonation in Iowa",
+      "text": "Published: 2026-11-26T04:42:38-05:00. Feed description: NPR's A Martinez speaks with public health specialist Will Sander of the University of Illinois Urbana-Champaign about the aftermath of the Iowa munitions detonation.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Public+health+specialist+discusses+the+aftermath+of+the+munitions+detonation+in+Iowa&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/26/nx-s1-6053950/public-health-specialist-discusses-the-aftermath-of-the-munitions-detonation-in-iowa",
+      "title": "Public health specialist discusses the aftermath of the munitions detonation in Iowa",
+      "text": "Published: 2026-11-26T04:42:38-05:00. Feed description: NPR's A Martinez speaks with public health specialist Will Sander of the University of Illinois Urbana-Champaign about the aftermath of the Iowa munitions detonation.",
+      "image_url": "news-image:369f0222404a21c31429beae8a0f5e96d0123123cf9c49bc0ab2236ac5a9240c"
+    }
+  ],
+  "draft": {
+    "type": "json_object",
+    "title": "Public Health Specialist Will Sander Discusses Aftermath of Iowa Munitions Detonation",
+    "title_2": "Iowa Munitions Detonation: Public Health Aftermath Discussed",
+    "subtitle": "NPR spoke with Will Sander of the University of Illinois Urbana-Champaign about the aftermath of the munitions detonation in Iowa.",
+    "tag_1": "#Iowa",
+    "tag_2": "#PublicHealth",
+    "content_html": "<p>NPR's A Martinez interviewed public health specialist Will Sander of the University of Illinois Urbana-Champaign about the aftermath of the munitions detonation in Iowa, according to the network's published feed description.</p><p>The available source material confirms only the interview and its subject. It does not specify when or where the detonation occurred, what munitions were involved, whether anyone was injured, or what health risks residents may face. Those details remain unverified here and should not be assumed.</p><p>Sander's affiliation places the discussion in an academic public health context, but the source does not include his specific findings, recommendations, or statements. Readers seeking details on safety guidance or official assessments should consult the full NPR segment and updates from Iowa authorities.</p><h2>Sources</h2><ul><li><a href=\"https://www.npr.org/2026/11/26/nx-s1-6053950/public-health-specialist-discusses-the-aftermath-of-the-munitions-detonation-in-iowa\">NPR: Public health specialist discusses the aftermath of the munitions detonation in Iowa</a></li></ul>",
+    "fact_check_notes": "Verified from source: NPR's A Martinez spoke with Will Sander of the University of Illinois Urbana-Champaign about the aftermath of the Iowa munitions detonation; publication date 2026-11-26. Not in source and therefore omitted: location and date of the detonation, type or quantity of munitions, casualties, evacuation or shelter orders, environmental test results, and any direct quotes or recommendations from Sander. The brief avoids characterizing the health impact because the source provides no such details.",
+    "_url": "source-369f0222404a21c31429beae8a0f5e96d0123123"
+  }
+}

@@ -1,0 +1,17 @@
+[Unit]
+Description=ProPublica collector (OpenAI to site Draft)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Desktop/bot_propublica
+Environment=PYTHONDONTWRITEBYTECODE=1
+UMask=0077
+ExecStart=/usr/bin/python3 -u %h/Desktop/bot_control_panel/run_collector_service.py publisher_propublica
+Restart=always
+RestartSec=300
+
+[Install]
+WantedBy=default.target

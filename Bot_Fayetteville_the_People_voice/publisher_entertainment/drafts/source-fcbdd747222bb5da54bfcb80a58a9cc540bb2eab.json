@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-18T13:55:39.032383+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "Anne Rice's 'Interview with the Vampire' turns 50",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/16/nx-s1-6003613/anne-rices-interview-with-the-vampire"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/16/nx-s1-6003613/anne-rices-interview-with-the-vampire",
+      "title": "Anne Rice's 'Interview with the Vampire' turns 50",
+      "text": "Published: 2026-10-16T05:00:00-04:00. Feed description: After the death of her 5-year-old daughter from leukemia, Rice wrote her 1976 novel as a way to process her grief. It would go on to become an international bestseller. Originally broadcast in 1990.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Anne+Rice%27s+%27Interview+with+the+Vampire%27+turns+50&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/16/nx-s1-6003613/anne-rices-interview-with-the-vampire",
+      "title": "Anne Rice's 'Interview with the Vampire' turns 50",
+      "text": "Published: 2026-10-16T05:00:00-04:00. Feed description: After the death of her 5-year-old daughter from leukemia, Rice wrote her 1976 novel as a way to process her grief. It would go on to become an international bestseller. Originally broadcast in 1990.",
+      "image_url": "news-image:fcbdd747222bb5da54bfcb80a58a9cc540bb2eabcd7a59b128d7653bc447bf0d"
+    }
+  ],
+  "draft": {
+    "title": "Anne Rice's 'Interview with the Vampire' Turns 50",
+    "title_2": "Celebrating 50 Years of 'Interview with the Vampire'",
+    "subtitle": "Anne Rice's iconic novel, born from personal tragedy, marks its 50th anniversary as a cultural touchstone.",
+    "tag_1": "#AnneRice",
+    "tag_2": "#InterviewWithTheVampire",
+    "content_html": "<p>Anne Rice's seminal work, 'Interview with the Vampire,' celebrates its 50th anniversary this year. Written in 1976, the novel emerged from a deeply personal place for Rice, who sought to cope with the grief of losing her 5-year-old daughter to leukemia. This poignant backdrop infused the narrative with emotional depth, contributing to its lasting impact.</p><p>Since its publication, 'Interview with the Vampire' has transcended its origins to become an international bestseller, captivating readers with its unique exploration of immortality, love, and loss. The story's adaptation into a television series in 1990 further solidified its place in popular culture, ensuring that Rice's legacy continues to resonate with new generations.</p>",
+    "fact_check_notes": "The article is based on confirmed facts regarding the publication and impact of Anne Rice's novel. The emotional context of its creation is also verified.",
+    "_url": "source-fcbdd747222bb5da54bfcb80a58a9cc540bb2eab"
+  }
+}

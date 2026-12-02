@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-08T17:38:46.505784+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/08/leon-bridges-to-perform-at-walmart-amp-in-september-2027/",
+      "title": "Leon Bridges to perform at Walmart AMP in September 2027",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/lb.jpg",
+      "text": "Soul singer Leon Bridges will bring his Happiness Anytime Tour to the Walmart AMP.",
+      "published_at": "2026-10-08T17:37:59+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event involves a performance at a local venue in Fayetteville.",
+    "title": "Leon Bridges to Bring His Soulful Sound to Walmart AMP in September 2027",
+    "title_2": "Leon Bridges to perform at Walmart AMP in September 2027",
+    "subtitle": "The acclaimed soul artist will be part of his Happiness Anytime Tour, promising an unforgettable night.",
+    "tag_1": "#LeonBridges",
+    "tag_2": "#WalmartAMP",
+    "content_html": "<h2>Exciting Performance Scheduled</h2><p>Fayetteville residents can look forward to an exciting musical event as renowned soul singer Leon Bridges is set to perform at the Walmart AMP in September 2027. This concert is part of his highly anticipated Happiness Anytime Tour, which aims to spread joy through his uplifting music.</p><p>Bridges, known for his smooth vocals and heartfelt lyrics, has garnered a dedicated following since his rise to fame. His performances are celebrated for their emotional depth and engaging stage presence, making this concert a must-see for music lovers in the area.</p><h2>What to Expect</h2><p>Fans attending the concert can expect a night filled with soulful melodies and a vibrant atmosphere. Bridges is expected to perform a mix of his classic hits along with new material, showcasing his evolution as an artist.</p><p>As the date approaches, local music enthusiasts are encouraged to secure their tickets early, as events at the Walmart AMP often sell out quickly. This performance not only highlights the venue's commitment to bringing top-tier talent to Fayetteville but also enhances the local arts scene.</p>",
+    "fact_check_notes": "The article is based on the announcement of a concert by Leon Bridges at Walmart AMP, which is a local venue in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Leon Bridges to perform at Walmart AMP in September 2027",
+    "source_url": "https://fayettevilleflyer.com/2026/10/08/leon-bridges-to-perform-at-walmart-amp-in-september-2027/",
+    "published_at": "2026-10-08T17:37:59+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

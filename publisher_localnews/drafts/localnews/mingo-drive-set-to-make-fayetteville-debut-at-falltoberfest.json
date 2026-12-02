@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-10-02T13:25:57.977153+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/02/get-to-know-mingo-drive-before-their-falltoberfest-set/",
+      "title": "FLYER Q&A: Get to know Mingo Drive before their Falltoberfest set",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/md.jpg",
+      "text": "The Tulsa-based indie pop band talks new music, Tulsa favorites and their Fayetteville debut.",
+      "published_at": "2026-10-02T13:25:33+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 2",
+        "Featured 3",
+        "Flyer Q&A"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses Mingo Drive's upcoming performance in Fayetteville, connecting the band to the local music scene.",
+    "title": "Mingo Drive Set to Make Fayetteville Debut at Falltoberfest",
+    "title_2": "Indie Pop Band Mingo Drive to Perform in Fayetteville",
+    "subtitle": "The Tulsa-based band shares insights on their music and local favorites ahead of their Falltoberfest performance.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#LiveMusic",
+    "content_html": "<h2>Excitement Builds for Falltoberfest</h2><p>As Falltoberfest approaches, Fayetteville is gearing up for an exciting weekend filled with music and community spirit. Among the highlights of this year's festival is the debut performance of Mingo Drive, a rising indie pop band from Tulsa.</p><h2>Getting to Know Mingo Drive</h2><p>Mingo Drive has been making waves in the regional music scene with their catchy melodies and engaging lyrics. In a recent interview, the band shared their excitement about performing in Fayetteville for the first time. They discussed their musical influences and what fans can expect from their set at Falltoberfest.</p><p>The band also expressed their appreciation for the vibrant music culture in Fayetteville, noting how the city has become a hub for artists and music lovers alike. With a mix of new music and fan favorites, Mingo Drive aims to create an unforgettable experience for attendees.</p><h2>Join the Celebration</h2><p>Falltoberfest promises to be a fantastic event for all ages, featuring a variety of activities, food vendors, and, of course, live music. Mingo Drive's performance is set to be a highlight, and fans are encouraged to come out and support local and regional talent.</p><p>As the festival draws near, anticipation continues to build for what is sure to be a memorable celebration of music and community in Fayetteville.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about Mingo Drive's performance at Falltoberfest in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "FLYER Q&A: Get to know Mingo Drive before their Falltoberfest set",
+    "source_url": "https://fayettevilleflyer.com/2026/10/02/get-to-know-mingo-drive-before-their-falltoberfest-set/",
+    "published_at": "2026-10-02T13:25:33+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 2",
+      "Featured 3",
+      "Flyer Q&A"
+    ]
+  }
+}

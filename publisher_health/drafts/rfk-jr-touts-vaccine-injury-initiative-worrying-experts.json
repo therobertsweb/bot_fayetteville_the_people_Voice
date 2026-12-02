@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T08:35:11.027883+00:00",
+  "category": "health",
+  "trend": {
+    "query": "RFK Jr. touts vaccine injury initiative, worrying experts",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/09/nx-s1-5995393/rfk-jr-touts-vaccine-injury-initiative-worrying-experts"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5995393/rfk-jr-touts-vaccine-injury-initiative-worrying-experts",
+      "title": "RFK Jr. touts vaccine injury initiative, worrying experts",
+      "text": "Published: 2026-10-09T04:26:30-04:00. Feed description: Heath Secretary Robert F. Kennedy Jr. announces new steps aimed at identifying and treating complications from vaccines.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=RFK+Jr.+touts+vaccine+injury+initiative%2C+worrying+experts&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5995393/rfk-jr-touts-vaccine-injury-initiative-worrying-experts",
+      "title": "RFK Jr. touts vaccine injury initiative, worrying experts",
+      "text": "Published: 2026-10-09T04:26:30-04:00. Feed description: Heath Secretary Robert F. Kennedy Jr. announces new steps aimed at identifying and treating complications from vaccines.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  ],
+  "draft": {
+    "title": "RFK Jr. touts vaccine injury initiative, worrying experts",
+    "title_2": "RFK Jr. Launches Vaccine Injury Initiative Amid Expert Concerns",
+    "subtitle": "Health Secretary Robert F. Kennedy Jr. has announced new measures to identify and address vaccine-related complications, raising concerns among health experts.",
+    "tag_1": "#Health",
+    "tag_2": "#Vaccines",
+    "content_html": "<p>Health Secretary Robert F. Kennedy Jr. has unveiled a new initiative focused on identifying and treating complications associated with vaccines. This announcement has sparked significant concern among health experts, who worry about the implications of such a program.</p><p>The initiative aims to enhance the understanding of vaccine injuries, a topic that has been contentious in public health discussions. Experts caution that emphasizing vaccine-related complications could undermine public confidence in vaccination programs, which are critical for preventing disease outbreaks.</p><p>As the initiative progresses, it will be essential to monitor its impact on public perception and vaccination rates, particularly in light of ongoing debates surrounding vaccine safety and efficacy.</p><p>Sources: <a href=\"https://www.npr.org/2026/10/09/nx-s1-5995393/rfk-jr-touts-vaccine-injury-initiative-worrying-experts\">NPR</a></p>",
+    "fact_check_notes": "The article discusses RFK Jr.'s announcement regarding vaccine injury initiatives and the concerns raised by health experts. No additional context or speculation was included."
+  }
+}

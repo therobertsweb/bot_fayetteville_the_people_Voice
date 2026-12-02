@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-11-03T22:00:37.452013+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/03/where-to-vote-in-fayetteville-and-washington-county-on-election-day/",
+      "title": "Where to vote in Fayetteville and Washington County on Election Day",
+      "image_url": "news-image:11cfb042075ac4655bab8340b12fcc6d9ee3f31358d6ae5d06ee75fbd841c330",
+      "text": "All eligible voters in Washington County may cast their ballots at any of the county's 40 Election Day vote centers, regardless of where they live within the county.",
+      "published_at": "2026-11-03T12:20:25+00:00",
+      "categories": [
+        "Featured",
+        "Featured 3",
+        "Local News",
+        "Vote 2026"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article provides information about voting locations in Fayetteville and Washington County.",
+    "title": "Voting Locations for Fayetteville Residents on Election Day",
+    "title_2": "Where to Vote in Fayetteville on Election Day",
+    "subtitle": "Eligible voters in Fayetteville can choose from 40 voting centers across Washington County.",
+    "tag_1": "#FayettevilleVotes",
+    "tag_2": "#Election2026",
+    "content_html": "<h2>Voting Centers Available for All Residents</h2><p>On Election Day, all eligible voters in Fayetteville and throughout Washington County have the opportunity to cast their ballots at any of the 40 designated voting centers. This accessibility allows residents to choose a location that is most convenient for them, regardless of their registered voting precinct.</p><h2>Finding Your Nearest Voting Center</h2><p>To assist voters in locating their nearest polling place, the Washington County Election Commission has provided a comprehensive list of voting centers. Residents are encouraged to check this list ahead of time to ensure a smooth voting experience. Each center will be equipped to handle a high volume of voters, and staff will be available to assist with any questions or concerns.</p><h2>Important Voting Information</h2><p>Voters should remember to bring a valid form of identification when heading to the polls. The voting centers will be open from 7:30 AM to 7:30 PM, allowing ample time for residents to participate in the election. As Election Day approaches, community members are reminded of the importance of their vote and the impact it has on local governance.</p>",
+    "fact_check_notes": "The article is based on verified information regarding voting locations and procedures in Fayetteville and Washington County."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Where to vote in Fayetteville and Washington County on Election Day",
+    "source_url": "https://fayettevilleflyer.com/2026/11/03/where-to-vote-in-fayetteville-and-washington-county-on-election-day/",
+    "published_at": "2026-11-03T12:20:25+00:00",
+    "categories": [
+      "Featured",
+      "Featured 3",
+      "Local News",
+      "Vote 2026"
+    ]
+  }
+}

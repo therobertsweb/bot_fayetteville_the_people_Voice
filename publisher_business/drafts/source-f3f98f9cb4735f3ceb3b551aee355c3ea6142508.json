@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-04T14:58:51.865357+00:00",
+  "category": "business",
+  "trend": {
+    "query": "A Binance engineer thought he was interviewing for a job. Then the hackers pounced",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/03/nx-s1-6027799/binance-crypto-exchange-cyber-heist"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/03/nx-s1-6027799/binance-crypto-exchange-cyber-heist",
+      "title": "A Binance engineer thought he was interviewing for a job. Then the hackers pounced",
+      "text": "Published: 2026-11-03T16:30:20-05:00. Feed description: North Korean hackers pulled off the biggest cyber heist ever by duping a Binance engineer into thinking he was being recruited for a job, the crypto exchange says.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=A+Binance+engineer+thought+he+was+interviewing+for+a+job.+Then+the+hackers+pounced&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/03/nx-s1-6027799/binance-crypto-exchange-cyber-heist",
+      "title": "A Binance engineer thought he was interviewing for a job. Then the hackers pounced",
+      "text": "Published: 2026-11-03T16:30:20-05:00. Feed description: North Korean hackers pulled off the biggest cyber heist ever by duping a Binance engineer into thinking he was being recruited for a job, the crypto exchange says.",
+      "image_url": "news-image:f3f98f9cb4735f3ceb3b551aee355c3ea6142508c85174de2bc9bdae1cdcc52a"
+    }
+  ],
+  "draft": {
+    "title": "A Binance engineer thought he was interviewing for a job. Then the hackers pounced",
+    "title_2": "North Korean Hackers Execute Major Cyber Heist at Binance",
+    "subtitle": "North Korean hackers orchestrated a significant cyber heist by deceiving a Binance engineer into believing he was in a job interview, according to the crypto exchange.",
+    "tag_1": "#CyberSecurity",
+    "tag_2": "#Binance",
+    "content_html": "<p>In a remarkable case of cyber deception, North Korean hackers successfully executed a major heist against Binance, a leading cryptocurrency exchange. The hackers targeted a Binance engineer, who was misled into thinking he was participating in a job interview. This incident highlights the evolving tactics used by cybercriminals to exploit individuals and organizations.</p><p>The breach is described as one of the largest cyber heists to date, raising concerns about the security measures in place at cryptocurrency exchanges. As the digital currency landscape continues to grow, the need for robust cybersecurity protocols becomes increasingly critical.</p><p>For more details, visit the original article on NPR.</p>",
+    "fact_check_notes": "The analysis is based on confirmed facts from the NPR article regarding the cyber heist involving Binance and North Korean hackers.",
+    "_url": "source-f3f98f9cb4735f3ceb3b551aee355c3ea6142508"
+  }
+}

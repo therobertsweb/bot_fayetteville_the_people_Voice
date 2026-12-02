@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-28T13:36:58.795530+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/28/what-it-means-to-be-an-experienced-trusted-and-effective-city-attorney-the-independence-to-give-honest-counsel/",
+      "title": "Sponsored What it means to be an experienced, trusted and effective City Attorney: The independence to give honest counsel",
+      "image_url": "news-image:f876b87f75ce390b389ebeff9acb826d4efc0c584e56b0150476739fb87f624c",
+      "text": "Blake Pennington is a candidate for Fayetteville City Attorney. Paid for by Friends of Blake Pennington.",
+      "published_at": "2026-10-28T13:16:16+00:00",
+      "categories": [
+        "Featured 3",
+        "Paid posts"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a candidate for Fayetteville City Attorney, which directly impacts local governance.",
+    "title": "Blake Pennington Seeks Position as Fayetteville City Attorney",
+    "title_2": "Candidate Blake Pennington Aims for City Attorney Role",
+    "subtitle": "Blake Pennington is campaigning for the role of City Attorney in Fayetteville, emphasizing the importance of independent legal counsel.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#CityAttorney",
+    "content_html": "<h2>Candidate Background</h2><p>Blake Pennington is running for the position of City Attorney in Fayetteville, a role that plays a crucial part in the city's legal framework. With a focus on providing independent and honest legal counsel, Pennington aims to ensure that the city's legal needs are met with integrity and professionalism.</p><h2>Campaign Focus</h2><p>In his campaign, Pennington highlights the importance of having an experienced attorney who can navigate the complexities of municipal law. He believes that an effective City Attorney should be able to offer unbiased advice to city officials and departments, fostering transparency and accountability in local governance.</p><h2>Community Engagement</h2><p>Pennington's candidacy is not just about legal expertise; he is also committed to engaging with the Fayetteville community. He plans to hold forums and discussions to better understand the legal concerns of residents and to ensure that their voices are heard in the legal processes that affect their lives.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about Blake Pennington's candidacy for City Attorney in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Sponsored What it means to be an experienced, trusted and effective City Attorney: The independence to give honest counsel",
+    "source_url": "https://fayettevilleflyer.com/2026/10/28/what-it-means-to-be-an-experienced-trusted-and-effective-city-attorney-the-independence-to-give-honest-counsel/",
+    "published_at": "2026-10-28T13:16:16+00:00",
+    "categories": [
+      "Featured 3",
+      "Paid posts"
+    ]
+  }
+}

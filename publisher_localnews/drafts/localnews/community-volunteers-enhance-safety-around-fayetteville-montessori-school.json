@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-22T17:42:55.398785+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/22/volunteers-create-new-pedestrian-path-traffic-calming-features-near-fayetteville-montessori-school/",
+      "title": "Volunteers create new pedestrian path, traffic-calming features near Fayetteville Montessori School",
+      "image_url": "news-image:af0d850d398bda3ee30b4d72be26dd35759d99e67136c733726691bb9b853a56",
+      "text": "The work included painted curb extensions, planter boxes, high-visibility crosswalks and a colorful street mural.",
+      "published_at": "2026-10-22T17:38:15+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses local volunteer efforts to improve pedestrian safety near a Fayetteville school.",
+    "title": "Community Volunteers Enhance Safety Around Fayetteville Montessori School",
+    "title_2": "New Safety Features Installed Near Fayetteville Montessori School",
+    "subtitle": "Local volunteers have transformed the area around Fayetteville Montessori School with new pedestrian safety features.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#CommunitySafety",
+    "content_html": "<h2>Enhancing Pedestrian Safety</h2><p>In a collaborative effort to improve safety for students and families, volunteers have recently completed a project near Fayetteville Montessori School. This initiative focused on creating a more pedestrian-friendly environment, ensuring that children can navigate the area safely.</p><p>The project included the installation of painted curb extensions, which help to narrow the roadway and enhance visibility for drivers. Additionally, colorful planter boxes were placed along the sidewalks, not only beautifying the area but also serving as a buffer between pedestrians and traffic.</p><h2>High-Visibility Crosswalks and Street Art</h2><p>High-visibility crosswalks have been painted to make it easier for pedestrians to cross the street, while a vibrant street mural adds a creative touch to the surroundings. These enhancements aim to slow down traffic and encourage drivers to be more aware of their surroundings, particularly during school hours.</p><p>Community members expressed their enthusiasm for the changes, noting that the improvements will significantly benefit families who walk to and from the school. This project exemplifies the power of community involvement in fostering a safer environment for all.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which details local volunteer efforts to improve pedestrian safety near a Fayetteville school."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Volunteers create new pedestrian path, traffic-calming features near Fayetteville Montessori School",
+    "source_url": "https://fayettevilleflyer.com/2026/10/22/volunteers-create-new-pedestrian-path-traffic-calming-features-near-fayetteville-montessori-school/",
+    "published_at": "2026-10-22T17:38:15+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

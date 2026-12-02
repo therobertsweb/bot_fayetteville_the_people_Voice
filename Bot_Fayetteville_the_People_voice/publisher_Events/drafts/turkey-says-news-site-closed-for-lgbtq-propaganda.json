@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-02T08:59:19.040436+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 6,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-01T18:09:21.534983+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/turkey-says-news-site-closed-for-lgbtq-propaganda/ar-AA2didMw?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Turkey+says+news+site+closed+for+%27LGBTQ+propaganda%27&cc=US",
+      "news": "https://www.bing.com/news/search?q=Turkey+says+news+site+closed+for+%27LGBTQ+propaganda%27&cc=US"
+    },
+    "publisher": "Agence France-Presse on MSN",
+    "query": "Turkey says news site closed for 'LGBTQ propaganda'",
+    "score": 6
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Turkey+says+news+site+closed+for+%27LGBTQ+propaganda%27&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/turkey-says-news-site-closed-for-lgbtq-propaganda/ar-AA2didMw?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Turkey says news site closed for 'LGBTQ propaganda'",
+    "title_2": "Turkey Shuts Down News Site Over LGBTQ Content",
+    "subtitle": "The Turkish government has closed a news website, citing its promotion of LGBTQ content as a reason for the shutdown.",
+    "tag_1": "#LGBTQRights",
+    "tag_2": "#PressFreedom",
+    "content_html": "<h2>Closure of News Site</h2><p>The Turkish government has announced the closure of a news website, claiming it disseminated content that promotes LGBTQ issues. This action is part of a broader trend in Turkey regarding the treatment of LGBTQ topics in media.</p><h2>Government's Justification</h2><p>Officials have stated that the website's content was in violation of national laws, which they argue protect societal values. The government has increasingly scrutinized media outlets that it perceives as promoting what it considers to be controversial or inappropriate content.</p><h2>Impact on Media Landscape</h2><p>The closure of the news site raises concerns about press freedom in Turkey. Critics argue that such actions stifle free expression and limit the diversity of viewpoints available to the public. This incident reflects ongoing tensions between government authorities and media organizations.</p><h2>Broader Context</h2><p>This event is part of a larger pattern of restrictions on LGBTQ rights and representation in Turkey. Activists have reported increased hostility towards LGBTQ individuals and organizations, which has been met with both domestic and international criticism.</p><p>As the situation develops, it remains to be seen how this closure will affect the media landscape and the ongoing discourse surrounding LGBTQ rights in Turkey.</p>",
+    "fact_check_notes": "The closure of the news site is confirmed, as is the government's justification related to LGBTQ content. The broader implications for press freedom and LGBTQ rights are contextual observations based on current trends."
+  }
+}

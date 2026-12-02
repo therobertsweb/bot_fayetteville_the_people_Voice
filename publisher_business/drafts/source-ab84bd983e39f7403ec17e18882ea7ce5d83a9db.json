@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-19T22:31:53.126144+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Difficult times in agriculture are making it tough for the next generation of farmers",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/19/nx-s1-5966889/difficult-times-in-agriculture-are-making-it-tough-for-the-next-generation-of-farmers"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/19/nx-s1-5966889/difficult-times-in-agriculture-are-making-it-tough-for-the-next-generation-of-farmers",
+      "title": "Difficult times in agriculture are making it tough for the next generation of farmers",
+      "text": "Published: 2026-10-19T17:57:57-04:00. Feed description: Many farmers across the U.S. are reaching retirement age. But lately, increasing volatility and sky-high prices in agriculture are making it tough for the next generation to take over.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Difficult+times+in+agriculture+are+making+it+tough+for+the+next+generation+of+farmers&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/19/nx-s1-5966889/difficult-times-in-agriculture-are-making-it-tough-for-the-next-generation-of-farmers",
+      "title": "Difficult times in agriculture are making it tough for the next generation of farmers",
+      "text": "Published: 2026-10-19T17:57:57-04:00. Feed description: Many farmers across the U.S. are reaching retirement age. But lately, increasing volatility and sky-high prices in agriculture are making it tough for the next generation to take over.",
+      "image_url": "news-image:ab84bd983e39f7403ec17e18882ea7ce5d83a9db059e9a39b4cd846f65c5855f"
+    }
+  ],
+  "draft": {
+    "title": "Difficult times in agriculture are making it tough for the next generation of farmers",
+    "title_2": "Challenges for Future Farmers Amid Agricultural Volatility",
+    "subtitle": "As many U.S. farmers approach retirement, rising costs and market instability hinder new entrants into farming.",
+    "tag_1": "#Agriculture",
+    "tag_2": "#FarmingFuture",
+    "content_html": "<p>Across the United States, the agricultural sector is facing significant challenges that threaten the future of farming. Many current farmers are nearing retirement age, creating a pressing need for new generations to step in. However, the landscape is increasingly difficult for these potential successors.</p><p>Recent trends indicate that rising prices and market volatility are making it hard for young farmers to establish themselves. The financial barriers to entry are steep, and the uncertainty surrounding agricultural markets adds to the difficulties of transitioning into farming.</p><p>These factors contribute to a growing concern about the sustainability of agriculture in the U.S. as the older generation prepares to pass the torch.</p><p>Sources: <a href=\"https://www.npr.org/2026/10/19/nx-s1-5966889/difficult-times-in-agriculture-are-making-it-tough-for-the-next-generation-of-farmers\">NPR</a></p>",
+    "fact_check_notes": "The analysis is based on confirmed facts regarding the challenges faced by new farmers in the U.S. as reported by NPR.",
+    "_url": "source-ab84bd983e39f7403ec17e18882ea7ce5d83a9db"
+  }
+}

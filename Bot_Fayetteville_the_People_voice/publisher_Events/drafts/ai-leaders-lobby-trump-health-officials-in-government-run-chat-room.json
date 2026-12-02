@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-10T10:29:00.860281+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 2,
+    "change": 19,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-09T20:44:20.283890+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/ai-leaders-lobby-trump-health-officials-in-government-run-chat-room/ar-AA2dSU5Y?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=AI+leaders+lobby+Trump+health+officials+in+government-run+chat+room&cc=US",
+      "news": "https://www.bing.com/news/search?q=AI+leaders+lobby+Trump+health+officials+in+government-run+chat+room&cc=US"
+    },
+    "publisher": "CBS News on MSN",
+    "query": "AI leaders lobby Trump health officials in government-run chat room",
+    "score": 19
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=AI+leaders+lobby+Trump+health+officials+in+government-run+chat+room&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/ai-leaders-lobby-trump-health-officials-in-government-run-chat-room/ar-AA2dSU5Y?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "AI Leaders Lobby Trump Health Officials in Government-Run Chat Room",
+    "title_2": "AI Leaders Engage with Trump Health Officials",
+    "subtitle": "Prominent figures in artificial intelligence are advocating for their interests with health officials in a government chat room.",
+    "tag_1": "#AIHealth",
+    "tag_2": "#GovernmentLobbying",
+    "content_html": "<h2>AI Leaders' Engagement with Health Officials</h2><p>Recent reports indicate that leaders in the artificial intelligence sector are actively lobbying health officials associated with the Trump administration. This engagement is taking place in a government-run chat room designed for discussions on health policy.</p><h2>Purpose of the Lobbying Efforts</h2><p>The primary goal of these AI leaders appears to be to influence health policy decisions that could impact the development and implementation of AI technologies in the healthcare sector. By directly communicating with officials, they aim to advocate for favorable regulations and support for AI initiatives.</p><h2>Context of the Discussions</h2><p>The discussions in the chat room reflect a growing trend where technology leaders seek to shape public policy in ways that align with their business interests. This interaction highlights the intersection of technology and health policy, particularly as AI continues to play a more significant role in healthcare solutions.</p><h2>Implications for Health Policy</h2><p>The involvement of AI leaders in health policy discussions raises questions about the influence of private interests on public health decisions. As these technologies evolve, the need for balanced regulations that protect public health while fostering innovation becomes increasingly important.</p><h2>Future of AI in Healthcare</h2><p>As the dialogue between AI leaders and health officials continues, the future of AI in healthcare remains uncertain. Stakeholders will need to navigate the complexities of integrating AI into health systems while addressing ethical and regulatory challenges.</p>",
+    "fact_check_notes": "The article discusses the lobbying efforts of AI leaders with Trump health officials in a government chat room, focusing on the implications for health policy and the future of AI in healthcare."
+  }
+}

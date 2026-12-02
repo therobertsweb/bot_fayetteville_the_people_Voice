@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-17T04:18:04.696780+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/16/tourism-panel-ends-contract-with-experience-fayetteville-ceo-hired-in-2025/",
+      "title": "Tourism panel ends contract with Experience Fayetteville CEO hired in 2025",
+      "image_url": "news-image:44aa91272066e154432fa4e773a22f404c40105e1450624eb772487fcb1ee480",
+      "text": "Ryan Hauck, who became chief executive officer of the city's tourism bureau in July 2025, had his contract terminated with a 7-0 vote.",
+      "published_at": "2026-11-17T01:44:55+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the termination of the CEO of Experience Fayetteville, directly impacting local tourism leadership.",
+    "title": "Experience Fayetteville CEO Contract Terminated by Tourism Panel",
+    "title_2": "Tourism Bureau CEO's Contract Ended by Unanimous Vote",
+    "subtitle": "The tourism panel voted unanimously to terminate Ryan Hauck's contract, affecting Fayetteville's tourism strategy.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#Tourism",
+    "content_html": "<h2>Leadership Change at Experience Fayetteville</h2><p>In a significant move for the city's tourism sector, the tourism panel has unanimously voted to terminate the contract of Ryan Hauck, the CEO of Experience Fayetteville. Hauck, who took on the role in July 2025, has seen his tenure come to an abrupt end following a 7-0 vote by the panel.</p><p>The decision reflects a shift in direction for the tourism bureau, which plays a crucial role in promoting Fayetteville as a destination for visitors. The panel's decision indicates a desire for new leadership and possibly a new vision for the city's tourism initiatives.</p><h2>Implications for Fayetteville's Tourism</h2><p>The termination of Hauck's contract raises questions about the future strategies that will be implemented to attract tourists to Fayetteville. As the city continues to develop its cultural and recreational offerings, the tourism bureau's leadership will be pivotal in shaping how these assets are marketed.</p><p>Community members and local businesses will be watching closely to see how this leadership change impacts tourism efforts and what new strategies will be introduced to enhance Fayetteville's appeal to both visitors and residents alike.</p>",
+    "fact_check_notes": "The article is based on the provided metadata regarding the termination of the CEO of Experience Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Tourism panel ends contract with Experience Fayetteville CEO hired in 2025",
+    "source_url": "https://fayettevilleflyer.com/2026/11/16/tourism-panel-ends-contract-with-experience-fayetteville-ceo-hired-in-2025/",
+    "published_at": "2026-11-17T01:44:55+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-11T23:30:23.465561+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "Sunday Puzzle: Back to school",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/11/g-s1-147131/sunday-puzzle-back-to-school"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/11/g-s1-147131/sunday-puzzle-back-to-school",
+      "title": "Sunday Puzzle: Back to school",
+      "text": "Published: 2026-10-11T07:55:05-04:00. Feed description: NPR's Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and LAist listener Bill Etienne of Laguna Niguel, California.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Sunday+Puzzle%3A+Back+to+school&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/11/g-s1-147131/sunday-puzzle-back-to-school",
+      "title": "Sunday Puzzle: Back to school",
+      "text": "Published: 2026-10-11T07:55:05-04:00. Feed description: NPR's Ayesha Rascoe plays the puzzle along with Weekend Edition Puzzlemaster Will Shortz and LAist listener Bill Etienne of Laguna Niguel, California.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  ],
+  "draft": {
+    "title": "Sunday Puzzle: Back to school",
+    "title_2": "Exploring the Sunday Puzzle: Back to School",
+    "subtitle": "NPR's Ayesha Rascoe engages in a fun puzzle segment with Will Shortz and a listener.",
+    "tag_1": "#SundayPuzzle",
+    "tag_2": "#BackToSchool",
+    "content_html": "<p>NPR's Ayesha Rascoe hosted a segment of the Sunday Puzzle titled \"Back to school,\" featuring Weekend Edition Puzzlemaster Will Shortz and listener Bill Etienne from Laguna Niguel, California. This engaging puzzle segment invites participants to solve various word challenges, reflecting the theme of returning to school.</p><p>The segment is part of NPR's ongoing tradition of interactive puzzles, which aim to entertain and challenge listeners while fostering a sense of community among puzzle enthusiasts.</p><p>For more details, visit the original NPR article.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed details from the NPR article regarding the Sunday Puzzle segment."
+  }
+}

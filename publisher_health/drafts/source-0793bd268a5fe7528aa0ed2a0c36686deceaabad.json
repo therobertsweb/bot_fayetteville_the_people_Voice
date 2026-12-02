@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T20:45:33.157858+00:00",
+  "category": "health",
+  "trend": {
+    "query": "A new policy could help solve the U.S. organ shortage. Critics say it's unethical",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/14/nx-s1-6032604/organ-transplant-donor-dead-ethics"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/14/nx-s1-6032604/organ-transplant-donor-dead-ethics",
+      "title": "A new policy could help solve the U.S. organ shortage. Critics say it's unethical",
+      "text": "Published: 2026-11-14T05:00:00-05:00. Feed description: New guidelines are supposed to protect organ donors in a retrieval procedure that keeps blood flowing through livers, kidneys, lungs and hearts. But bioethicists have troubling questions.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=A+new+policy+could+help+solve+the+U.S.+organ+shortage.+Critics+say+it%27s+unethical&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/14/nx-s1-6032604/organ-transplant-donor-dead-ethics",
+      "title": "A new policy could help solve the U.S. organ shortage. Critics say it's unethical",
+      "text": "Published: 2026-11-14T05:00:00-05:00. Feed description: New guidelines are supposed to protect organ donors in a retrieval procedure that keeps blood flowing through livers, kidneys, lungs and hearts. But bioethicists have troubling questions.",
+      "image_url": "news-image:0793bd268a5fe7528aa0ed2a0c36686deceaabad78f26d0c4d30a7158a34dfee"
+    }
+  ],
+  "draft": {
+    "title": "A new policy could help solve the U.S. organ shortage. Critics say it's unethical",
+    "title_2": "New organ donation policy faces ethical scrutiny",
+    "subtitle": "New guidelines aim to enhance organ retrieval while raising ethical concerns among bioethicists regarding donor protection.",
+    "tag_1": "#OrganDonation",
+    "tag_2": "#Bioethics",
+    "content_html": "<p>A proposed policy in the United States seeks to address the ongoing organ shortage by implementing new guidelines for organ retrieval. These guidelines are designed to maintain blood flow to vital organs such as livers, kidneys, lungs, and hearts during the donation process. The intention is to improve the viability of organs for transplantation, potentially saving more lives.</p><p>However, the policy has sparked significant debate among bioethicists and medical professionals. Critics argue that the ethical implications of the new retrieval procedures could undermine the protection of organ donors. They raise concerns about the potential for coercion and the moral responsibilities of medical practitioners in ensuring that donors are fully informed and consenting.</p><p>As the discussion unfolds, the balance between addressing the urgent need for organ transplants and maintaining ethical standards in medical practice remains a critical focus.</p>",
+    "fact_check_notes": "The article discusses a new organ retrieval policy aimed at addressing organ shortages while highlighting ethical concerns raised by critics.",
+    "_url": "source-0793bd268a5fe7528aa0ed2a0c36686deceaabad"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-09-25T00:51:42.721889+00:00",
+  "category": "technology",
+  "trend": {
+    "appearances": 2,
+    "change": 3,
+    "engine": "bing",
+    "is_new": false,
+    "links": {
+      "article": "https://www.pcmag.com/news/snapdragon-demo-i-watched-ai-create-a-sound-bubble-around-a-phone",
+      "bing": "https://www.bing.com/search?q=Snapdragon+Demo%3A+I+Watched+AI+Create+a+Sound+Bubble+Around+a+Phone&cc=US",
+      "news": "https://www.bing.com/news/search?q=Snapdragon+Demo%3A+I+Watched+AI+Create+a+Sound+Bubble+Around+a+Phone&cc=US"
+    },
+    "publisher": "PCMag on MSN",
+    "query": "Snapdragon Demo: I Watched AI Create a Sound Bubble Around a Phone",
+    "score": 5
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Snapdragon+Demo%3A+I+Watched+AI+Create+a+Sound+Bubble+Around+a+Phone&geo=US",
+  "sources": [
+    {
+      "url": "https://www.pcmag.com/news/snapdragon-demo-i-watched-ai-create-a-sound-bubble-around-a-phone",
+      "title": "Snapdragon Demo: I Watched AI Create a Sound Bubble Around a Phone",
+      "image_url": "https://i.pcmag.com/imagery/articles/077cSAy6OQtT0HdctN5cong-1.fit_lim.size_1200x630.v1790201863.jpg",
+      "text": "What if your phone could silence everything around you, negating the need for noise-cancelling headphones when you're in noisy spaces? I saw AI do exactly that. Getting your Trinity Audio player ready... LAHAINA, Hawaii—AI is everywhere at Qualcomm's Snapdragon Summit, including the actual air! Sort of. The company had a number of AI technology demos on hand, and the one that caught my ear involved silence. We're all familiar with how noise-cancelling headphones work. They use embedded mics to capture ambient sound, then process it with algorithms to generate an inverse sound wave that cancels it out. They function the same way whether you're listening to music or making phone calls. In the latter case, the headphones use the inverse wave to cancel out the surrounding din so you and your caller don't hear it. The result depends somewhat on the strength of the manufacturer's algorithms; some are better at it than others. But what if you didn't need noise-cancelling earphones for crystal-clear calls at all? Phones already use the onboard mics to process and lower background noise; they've done so for many years. What I saw takes things to a whole new level. Qualcomm had a test device on-site with its new Snapdragon 8 Elite Extreme Gen 6 processor. As described to me, the phone could triangulate its mics to create an algorithmically defined sound bubble around it, silencing everything outside it. The invisible bubble had a radius of about 5 feet for the purposes of the demonstration, but it can be made any size you want or need. A Qualcomm staffer made a call with the device and played sound from a nearby Bluetooth speaker, about 10 feet away. Despite the noise, his phone captured and transmitted only his voice; it completely stripped the Bluetooth speaker's sound from his call, making it inaudible on the other end of the line. The algorithms were also trained to silence extraneous noise from inside the bubble. The staffer started clapping right next to the phone while he was speaking, and still, the only sound that came through the other phone was his voice. This could be a great tool not just for call quality, but for privacy. Consider how many times you've had to take a call in a space where it wasn't appropriate for your caller to hear the background noise, such as certain work environments. Or times when you didn't have a pair of headphones handy. There's definite potential here. Qualcomm didn't say if or when this type of technology would reach actual shipping devices, but it's a neat use of AI to accomplish something helpful for a basic activity like making phone calls. To think about it in a much cooler way: Qualcomm used AI to create a force field that blocks sound. How rad is that? I’m PCMag’s Managing Editor for Consumer Electronics content, overseeing an experienced team of reviewers and product testers. I’ve been covering technology for more than 25 years. Prior to PCMag, I worked at outlets such as Android Authority, Fortune, InformationWeek, and Phonescoop. Advertisement"
+    }
+  ],
+  "draft": {
+    "title": "Snapdragon Demo: I Watched AI Create a Sound Bubble Around a Phone",
+    "title_2": "AI Technology Creates Sound Bubble Around Phones at Snapdragon Summit",
+    "subtitle": "Qualcomm showcased a groundbreaking AI technology that can create a sound bubble around a phone, enhancing call quality and privacy.",
+    "tag_1": "#AI",
+    "tag_2": "#Snapdragon",
+    "content_html": "<h2>Innovative AI Demonstration</h2><p>At the recent Snapdragon Summit in Lahaina, Hawaii, Qualcomm presented an innovative demonstration of AI technology that could revolutionize how we use our phones in noisy environments. This technology aims to enhance call quality by creating a sound bubble around the device, effectively silencing external noise.</p><h2>How It Works</h2><p>The demonstration featured a test device equipped with Qualcomm's Snapdragon 8 Elite Extreme Gen 6 processor. This phone utilizes its onboard microphones to triangulate sound and generate an algorithmically defined sound bubble. During the demo, the bubble was shown to have a radius of approximately five feet, although it can be adjusted to different sizes as needed.</p><p>In a practical test, a Qualcomm staff member made a phone call while a Bluetooth speaker played music nearby. Remarkably, the phone was able to capture only the staff member's voice, completely filtering out the sound from the speaker. This capability extends to other noises as well, as demonstrated when the staff member clapped next to the phone, yet only his voice was transmitted.</p><h2>Potential Applications</h2><p>This technology could significantly improve the quality of phone calls in various settings, particularly in environments where background noise is prevalent. It also presents a solution for privacy concerns, allowing users to take calls without the worry of their conversation being overheard.</p><p>While Qualcomm has not provided specific details on when this technology will be available in consumer devices, the demonstration highlights the potential of AI to enhance everyday activities such as making phone calls. The concept of creating a sound-blocking force field around a phone is both intriguing and promising.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed facts from the provided source material regarding Qualcomm's AI demonstration at the Snapdragon Summit."
+  }
+}

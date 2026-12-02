@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-18T13:55:38.936702+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Hot flashes, night sweats, insomnia – OB-GYNS set new rules for menopause treatment",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/16/nx-s1-6005201/health-treatment-menopause-hot-flash-night-sweats-insomnia"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/16/nx-s1-6005201/health-treatment-menopause-hot-flash-night-sweats-insomnia",
+      "title": "Hot flashes, night sweats, insomnia – OB-GYNS set new rules for menopause treatment",
+      "text": "Published: 2026-10-16T13:45:16-04:00. Feed description: For the first time since 2014, the American College of Obstetricians and Gynecologists has updated its guidelines for the treatment of symptoms commonly associated with menopause.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Hot+flashes%2C+night+sweats%2C+insomnia+%E2%80%93+OB-GYNS+set+new+rules+for+menopause+treatment&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/16/nx-s1-6005201/health-treatment-menopause-hot-flash-night-sweats-insomnia",
+      "title": "Hot flashes, night sweats, insomnia – OB-GYNS set new rules for menopause treatment",
+      "text": "Published: 2026-10-16T13:45:16-04:00. Feed description: For the first time since 2014, the American College of Obstetricians and Gynecologists has updated its guidelines for the treatment of symptoms commonly associated with menopause.",
+      "image_url": "news-image:7902f8c962c4510d7668d5b566d75eed6f076bf322da35cf0bb03884513e113c"
+    }
+  ],
+  "draft": {
+    "title": "Hot flashes, night sweats, insomnia – OB-GYNS set new rules for menopause treatment",
+    "title_2": "New Guidelines for Menopause Treatment Issued by OB-GYNS",
+    "subtitle": "The American College of Obstetricians and Gynecologists has revised its menopause treatment guidelines for the first time since 2014, addressing common symptoms like hot flashes and insomnia.",
+    "tag_1": "#Menopause",
+    "tag_2": "#HealthGuidelines",
+    "content_html": "<p>In a significant update, the American College of Obstetricians and Gynecologists (ACOG) has released new guidelines for treating menopause symptoms, marking the first revision since 2014. This update aims to provide clearer recommendations for managing common issues such as hot flashes, night sweats, and insomnia that many women experience during menopause.</p><p>The updated guidelines reflect a growing understanding of menopause and its impact on women's health. ACOG emphasizes the importance of personalized treatment plans, considering each woman's unique symptoms and health history. This shift aims to enhance the quality of care for women navigating menopause.</p><p>For more information, visit the full article on NPR.</p>",
+    "fact_check_notes": "The information is based on the NPR article published on October 16, 2026, regarding ACOG's updated guidelines.",
+    "_url": "source-7902f8c962c4510d7668d5b566d75eed6f076bf3"
+  }
+}

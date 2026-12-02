@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-26T17:19:29.728083+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "'New Yorker' cartoonists confess to the horrors lurking in their kitchens",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/26/nx-s1-6017750/roz-chast-jason-adam-katzenstein"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/26/nx-s1-6017750/roz-chast-jason-adam-katzenstein",
+      "title": "'New Yorker' cartoonists confess to the horrors lurking in their kitchens",
+      "text": "Published: 2026-10-26T12:27:43-04:00. Feed description: Roz Chast and Jason Adam Katzenstein discuss roaches, molding food and dysfunctional appliances. Their new graphic memoir, The Two Saddest Kitchens , reveals it all.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=%27New+Yorker%27+cartoonists+confess+to+the+horrors+lurking+in+their+kitchens&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/26/nx-s1-6017750/roz-chast-jason-adam-katzenstein",
+      "title": "'New Yorker' cartoonists confess to the horrors lurking in their kitchens",
+      "text": "Published: 2026-10-26T12:27:43-04:00. Feed description: Roz Chast and Jason Adam Katzenstein discuss roaches, molding food and dysfunctional appliances. Their new graphic memoir, The Two Saddest Kitchens , reveals it all.",
+      "image_url": "news-image:07f2b2b4dfbe27f11a206b153a1b6d6ff396deb44114803799c972bedc5ddc01"
+    }
+  ],
+  "draft": {
+    "title": "'New Yorker' Cartoonists Confess to the Horrors Lurking in Their Kitchens",
+    "title_2": "Cartoonists Share Kitchen Nightmares in New Memoir",
+    "subtitle": "Roz Chast and Jason Adam Katzenstein explore the chaotic realities of kitchen life in their graphic memoir, 'The Two Saddest Kitchens.'",
+    "tag_1": "#Lifestyle",
+    "tag_2": "#Cartoons",
+    "content_html": "<p>In a candid exploration of domestic life, cartoonists Roz Chast and Jason Adam Katzenstein reveal the often-overlooked challenges of kitchen management in their new graphic memoir, <em>The Two Saddest Kitchens</em>. The work delves into the unsettling realities of kitchen environments, including issues like roaches, molding food, and malfunctioning appliances.</p><p>Chast and Katzenstein's humorous yet relatable anecdotes highlight the chaos that can unfold in what is typically considered the heart of the home. Their insights resonate with many, as they candidly share their experiences and the absurdities that accompany daily kitchen tasks.</p> <p>For those interested in the intersection of humor and domestic life, this memoir offers a unique perspective on the trials of maintaining a kitchen.</p>",
+    "fact_check_notes": "The analysis is based on the NPR article discussing the new graphic memoir by Roz Chast and Jason Adam Katzenstein, which addresses kitchen challenges.",
+    "_url": "source-07f2b2b4dfbe27f11a206b153a1b6d6ff396deb4"
+  }
+}

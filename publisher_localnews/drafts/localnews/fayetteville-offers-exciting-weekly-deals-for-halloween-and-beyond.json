@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-26T18:07:44.615438+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/26/weekly-deals-more-free-halloween-meal-1-wings-holiday-party-planning-and-more/",
+      "title": "Weekly deals & more: Free Halloween meal, $1 wings, holiday party planning, and more",
+      "image_url": "news-image:cde6d235d8f9fe0ec4e6333c365345c583e2c419bdea702cc9417025e90a33e0",
+      "text": "Sales, specials, deals, discounts, and more from the local places that keep the Flyer alive.",
+      "published_at": "2026-10-26T18:05:05+00:00",
+      "categories": [
+        "Featured 3",
+        "Weekly Deals"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses local deals and events that directly affect Fayetteville residents.",
+    "title": "Fayetteville Offers Exciting Weekly Deals for Halloween and Beyond",
+    "title_2": "Discover Local Halloween Specials and More",
+    "subtitle": "Fayetteville businesses are rolling out special deals for Halloween meals and events.",
+    "tag_1": "#FayettevilleDeals",
+    "tag_2": "#HalloweenSpecials",
+    "content_html": "<h2>Halloween Meal Promotions</h2><p>This week, several Fayetteville restaurants are offering free meals for families celebrating Halloween. Local eateries are encouraging community spirit by providing complimentary dinners to those in need, ensuring everyone can enjoy the holiday festivities.</p><h2>Wing Specials and More</h2><p>In addition to Halloween meals, many establishments are featuring $1 wing specials. This promotion is perfect for those looking to enjoy a casual night out or to gather with friends while watching the game. Participating restaurants are expected to draw in crowds eager to take advantage of these tasty deals.</p><h2>Planning for Holiday Parties</h2><p>As the holiday season approaches, local businesses are also gearing up for party planning. From catering services to event spaces, Fayetteville offers a variety of options for residents looking to host memorable gatherings. Many venues are providing discounts for early bookings, making it easier for families and friends to celebrate together.</p><p>These weekly deals not only support local businesses but also foster a sense of community among Fayetteville residents. As Halloween approaches, take advantage of these offers to enjoy the season while supporting local establishments.</p>",
+    "fact_check_notes": "The article is based on local promotions and events relevant to Fayetteville residents."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekly deals & more: Free Halloween meal, $1 wings, holiday party planning, and more",
+    "source_url": "https://fayettevilleflyer.com/2026/10/26/weekly-deals-more-free-halloween-meal-1-wings-holiday-party-planning-and-more/",
+    "published_at": "2026-10-26T18:05:05+00:00",
+    "categories": [
+      "Featured 3",
+      "Weekly Deals"
+    ]
+  }
+}

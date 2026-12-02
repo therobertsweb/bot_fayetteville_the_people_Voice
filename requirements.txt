@@ -1,0 +1,8 @@
+# Entorno Python compartido para los bots de Fayetteville y su panel.
+# Instalar desde la raiz: .venv/bin/python -m pip install -r requirements.txt
+requests>=2.32,<3
+beautifulsoup4>=4.12,<5
+python-dotenv>=1.0,<2
+Flask>=3.0,<4
+Pillow==12.3.0
+langdetect==1.0.9

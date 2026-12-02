@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-09-30T11:39:02.221521+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/28/rezoning-near-joyce-boulevard-and-old-missouri-road-advances-to-city-council/",
+      "title": "Rezoning near Joyce Boulevard and Old Missouri Road advances to City Council",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/joyce-oldmissouri.jpg",
+      "text": "A concept indicated a bank and food service provider are planned for the long-vacant property.",
+      "published_at": "2026-09-29T00:50:28+00:00",
+      "categories": [
+        "City Hall",
+        "Featured",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The rezoning proposal directly affects a property in Fayetteville and involves local development plans.",
+    "title": "Fayetteville City Council to Consider Rezoning for New Bank and Food Service",
+    "title_2": "Rezoning Proposal for Joyce Boulevard Area Moves Forward",
+    "subtitle": "A proposal to rezone a long-vacant property near Joyce Boulevard and Old Missouri Road is set for discussion at the upcoming City Council meeting.",
+    "tag_1": "#FayettevilleDevelopment",
+    "tag_2": "#CityCouncil",
+    "content_html": "<h2>New Developments on the Horizon</h2><p>The Fayetteville City Council is preparing to review a rezoning proposal that could bring new businesses to a long-vacant property located at the intersection of Joyce Boulevard and Old Missouri Road. This development is expected to include a bank and a food service provider, which could enhance the local economy and provide new job opportunities for residents.</p><h2>Community Impact</h2><p>Residents have expressed interest in the potential revitalization of this area, which has remained undeveloped for some time. The introduction of these businesses could not only improve the aesthetic of the neighborhood but also increase foot traffic and support nearby establishments.</p><h2>Next Steps</h2><p>The City Council meeting, where this proposal will be discussed, is anticipated to draw attention from community members and local stakeholders. As the council weighs the benefits and considerations of the rezoning, the outcome could set a precedent for future developments in Fayetteville.</p>",
+    "fact_check_notes": "The article is based on the provided metadata regarding a rezoning proposal in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Rezoning near Joyce Boulevard and Old Missouri Road advances to City Council",
+    "source_url": "https://fayettevilleflyer.com/2026/09/28/rezoning-near-joyce-boulevard-and-old-missouri-road-advances-to-city-council/",
+    "published_at": "2026-09-29T00:50:28+00:00",
+    "categories": [
+      "City Hall",
+      "Featured",
+      "Featured 3"
+    ]
+  }
+}

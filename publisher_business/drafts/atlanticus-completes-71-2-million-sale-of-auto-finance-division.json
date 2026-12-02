@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-09-25T03:39:45.643747+00:00",
+  "category": "busiiness",
+  "trend": {
+    "appearances": 1,
+    "change": -17,
+    "engine": "bing",
+    "is_new": false,
+    "links": {
+      "article": "https://finance.yahoo.com/markets/stocks/articles/atlanticus-completes-71-2-million-121001995.html",
+      "bing": "https://www.bing.com/search?q=Atlanticus+Completes+%2471.2+Million+Sale+of+Auto+Finance+Division&cc=US",
+      "news": "https://www.bing.com/news/search?q=Atlanticus+Completes+%2471.2+Million+Sale+of+Auto+Finance+Division&cc=US"
+    },
+    "publisher": "Yahoo Finance",
+    "query": "Atlanticus Completes $71.2 Million Sale of Auto Finance Division",
+    "score": 1
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Atlanticus+Completes+%2471.2+Million+Sale+of+Auto+Finance+Division&geo=US",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/markets/stocks/articles/atlanticus-completes-71-2-million-121001995.html",
+      "title": "Atlanticus Completes $71.2 Million Sale of Auto Finance Division",
+      "image_url": "https://s.yimg.com/lo/mysterio/api/53c49fddf33509f464cd39ea82754da143d423cb49bae59a4b0f2bc48c6389d5/lightyear_networkapi/resizefill_h48%3Bquality_100%3Bformat_webp/https%3A%2F%2Fs.yimg.com%2Fos%2Fcreatr-uploaded-images%2F2024-04%2F574923e0-f0fc-11ee-974b-71130e999eaa",
+      "text": "Oops, something went wrong Atlanticus (ATLC) said Thursday it has completed the $71.2 million sale of its CAR Auto Finance operations to an unaffiliated third party. The total consisted of $56.2 million in cash and a $15.0 million seller note, the company said. Following the transaction, Atlanticus will no longer operate an auto finance business. Atlanticus said it expects to use the proceeds to reduce debt and invest in higher-growth products. Atlanticus shares were 5.7% higher in premarket trading. Sign in to access your portfolio"
+    }
+  ],
+  "draft": {
+    "title": "Atlanticus Completes $71.2 Million Sale of Auto Finance Division",
+    "title_2": "Atlanticus Finalizes $71.2 Million Auto Finance Division Sale",
+    "subtitle": "Atlanticus has finalized the sale of its CAR Auto Finance operations for $71.2 million, aiming to reduce debt and invest in growth opportunities.",
+    "tag_1": "#Atlanticus",
+    "tag_2": "#FinanceNews",
+    "content_html": "<h2>Overview of the Transaction</h2><p>Atlanticus Holdings Corporation has successfully completed the sale of its CAR Auto Finance operations for a total of $71.2 million. This transaction was finalized with an unaffiliated third party, marking a significant shift in the company's operational focus.</p><h2>Details of the Sale</h2><p>The sale comprised $56.2 million in cash along with a $15.0 million seller note. This structure indicates a substantial immediate cash inflow for Atlanticus, which may enhance its financial flexibility.</p><h2>Future Plans for Atlanticus</h2><p>Following the completion of this sale, Atlanticus will no longer engage in auto finance activities. The company has indicated that it plans to utilize the proceeds from this transaction primarily to reduce its existing debt levels and to invest in products that promise higher growth potential.</p><h2>Market Reaction</h2><p>In the wake of the announcement, Atlanticus shares experienced a notable increase, rising by 5.7% in premarket trading. This uptick reflects investor confidence in the company's strategic direction post-sale.</p><h2>Implications for Atlanticus</h2><p>The decision to divest its auto finance division may signal a broader strategy for Atlanticus to streamline operations and focus on more lucrative opportunities. The company’s future investments will likely be closely monitored by market analysts and investors alike.</p>",
+    "fact_check_notes": "The article confirms the completion of the sale, the financial details involved, and the company's future plans regarding debt reduction and investment strategies."
+  }
+}

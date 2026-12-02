@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-19T20:34:56.230555+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "Judges have put Trump's arch and golf course on hold, but only for a matter of days",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/19/nx-s1-6047151/trump-arch-golf-course-judge-orders"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/19/nx-s1-6047151/trump-arch-golf-course-judge-orders",
+      "title": "Judges have put Trump's arch and golf course on hold, but only for a matter of days",
+      "text": "Published: 2026-11-19T14:46:27-05:00. Feed description: A federal judge has twice delayed construction of Trump's arch. Another is keeping East Potomac Park open. The proposed golf course redesign got mixed feedback from a federal arts panel on Thursday.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Judges+have+put+Trump%27s+arch+and+golf+course+on+hold%2C+but+only+for+a+matter+of+days&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/19/nx-s1-6047151/trump-arch-golf-course-judge-orders",
+      "title": "Judges have put Trump's arch and golf course on hold, but only for a matter of days",
+      "text": "Published: 2026-11-19T14:46:27-05:00. Feed description: A federal judge has twice delayed construction of Trump's arch. Another is keeping East Potomac Park open. The proposed golf course redesign got mixed feedback from a federal arts panel on Thursday.",
+      "image_url": "news-image:9a18ca2366aef86da1846880f2721ee68a8882c4cfe0c3063a40f84739304001"
+    }
+  ],
+  "draft": {
+    "title": "Judges have put Trump's arch and golf course on hold, but only for a matter of days",
+    "title_2": "Trump's Arch and Golf Course Construction Delayed Briefly",
+    "subtitle": "Federal judges have temporarily halted construction on Trump's arch and golf course, with decisions expected soon.",
+    "tag_1": "#Trump",
+    "tag_2": "#GolfCourse",
+    "content_html": "<p>Recent judicial decisions have temporarily stalled the construction of former President Donald Trump's proposed arch and golf course redesign. A federal judge has issued two delays regarding the arch's construction, while another ruling has ensured that East Potomac Park remains accessible to the public.</p><p>The golf course redesign has received mixed reviews from a federal arts panel, indicating that community and regulatory feedback may influence future developments. As the situation evolves, stakeholders are awaiting further judicial guidance on the projects.</p><p>For more information, visit <a href=\"https://www.npr.org/2026/11/19/nx-s1-6047151/trump-arch-golf-course-judge-orders\">NPR</a>.</p>",
+    "fact_check_notes": "The article reports on judicial delays affecting Trump's arch and golf course, highlighting the temporary nature of these decisions and the mixed feedback from a federal arts panel.",
+    "_url": "source-9a18ca2366aef86da1846880f2721ee68a8882c4"
+  }
+}

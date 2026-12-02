@@ -1,0 +1,11 @@
+[Unit]
+Description=Auditoría diaria del recopilador electoral
+
+[Timer]
+OnCalendar=*-*-* 12:00:00
+RandomizedDelaySec=5m
+Persistent=true
+Unit=elecciones-healthcheck.service
+
+[Install]
+WantedBy=timers.target

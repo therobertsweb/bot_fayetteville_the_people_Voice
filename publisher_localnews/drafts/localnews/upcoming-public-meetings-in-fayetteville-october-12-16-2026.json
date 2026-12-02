@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-13T00:46:11.076970+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/12/fayetteville-public-meetings-oct-12-16-2026/",
+      "title": "Fayetteville public meetings: Oct. 12-16, 2026",
+      "image_url": "news-image:739837b5614e40f2dc29f48abf05c8d3749d2475aec1d9395ffd74e202d94f05",
+      "text": "City Council agenda-setting session, Advertising and Promotion Commission, Civil Service Commission - Police Officer List Certification, and more.",
+      "published_at": "2026-10-12T12:42:00+00:00",
+      "categories": [
+        "Featured 3",
+        "Public Meetings"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses upcoming public meetings in Fayetteville, which directly affects local governance and community involvement.",
+    "title": "Upcoming Public Meetings in Fayetteville: October 12-16, 2026",
+    "title_2": "Fayetteville's Public Meetings Scheduled for This Week",
+    "subtitle": "Residents can participate in key discussions at various city meetings this week.",
+    "tag_1": "#FayettevilleMeetings",
+    "tag_2": "#CommunityEngagement",
+    "content_html": "<h2>City Council Agenda-Setting Session</h2><p>This week, Fayetteville's City Council will hold an agenda-setting session where council members will discuss upcoming initiatives and community concerns. Residents are encouraged to attend and voice their opinions on local issues.</p><h2>Advertising and Promotion Commission Meeting</h2><p>The Advertising and Promotion Commission will also meet to review proposals for local events and marketing strategies aimed at boosting tourism and community engagement. This meeting is crucial for those interested in the economic development of Fayetteville.</p><h2>Civil Service Commission - Police Officer List Certification</h2><p>Additionally, the Civil Service Commission will certify the list of candidates for police officer positions. This process is vital for maintaining public safety and ensuring that the Fayetteville Police Department is adequately staffed with qualified personnel.</p><p>Residents are encouraged to participate in these meetings to stay informed and involved in the decision-making processes that affect their community.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata regarding public meetings in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville public meetings: Oct. 12-16, 2026",
+    "source_url": "https://fayettevilleflyer.com/2026/10/12/fayetteville-public-meetings-oct-12-16-2026/",
+    "published_at": "2026-10-12T12:42:00+00:00",
+    "categories": [
+      "Featured 3",
+      "Public Meetings"
+    ]
+  }
+}

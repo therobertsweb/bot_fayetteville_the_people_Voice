@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-12-02T02:36:17.583268+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+      "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+      "text": "Published: 2026-11-30T05:00:00-05:00. Feed description: Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Democrats+won+big+in+Texas.+Could+they+loosen+the+state%27s+strict+bans+on+abortion%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson",
+      "title": "Democrats won big in Texas. Could they loosen the state's strict bans on abortion?",
+      "text": "Published: 2026-11-30T05:00:00-05:00. Feed description: Democrats in Texas won races for Governor, Attorney General and U.S. Senator. Without control of the state senate, making abortion legal entirely again is unlikely, but they can change some things",
+      "image_url": "news-image:8194a8eb5a50fcc0a6f777868cf2fae8bea0bf63857147bc80d23a789c0340f7"
+    }
+  ],
+  "draft": {
+    "title": "Texas Democrats' Midterm Wins Raise Question of Loosening Abortion Bans",
+    "title_2": "Texas Democrats' Wins Test Abortion Ban Loosening",
+    "subtitle": "Democrats captured the governor's office, attorney general and a U.S. Senate seat, but without state Senate control full repeal is unlikely.",
+    "tag_1": "#TexasAbortion",
+    "tag_2": "#TexasPolitics",
+    "content_html": "<p>Texas Democrats won the governor's office, the attorney general's office and a U.S. Senate seat in the midterm elections, according to NPR. The victories have prompted questions about whether the party can loosen the state's strict abortion bans.</p><p>NPR reports that without control of the state Senate, making abortion legal entirely again is unlikely. Democrats could still change some things, though the source material does not specify which policies or how far those changes might reach.</p><p>The outcome leaves Democrats with new statewide offices but limited legislative leverage on abortion. What they can accomplish will depend on the Senate's composition and the details of any proposals, which remain unclear from the available information.</p><h3>Sources</h3><ul><li><a href=\"https://www.npr.org/2026/11/30/nx-s1-6039272/democrats-texas-midterm-abortion-ban-gina-hinojosa-nathan-johnson\">NPR: Democrats won big in Texas. Could they loosen the state's strict bans on abortion?</a></li></ul>",
+    "fact_check_notes": "Confirmed from source: Democrats won races for Governor, Attorney General and U.S. Senator in Texas; without control of the state Senate, making abortion legal entirely again is unlikely; Democrats can change some things. Not specified in source: exact policy changes, Senate composition, names of winners, vote margins, or timeline. No quotes or statistics were invented. The analysis is limited to the feed description and does not assert specific legislative outcomes beyond what the source states.",
+    "_url": "source-8194a8eb5a50fcc0a6f777868cf2fae8bea0bf63"
+  }
+}

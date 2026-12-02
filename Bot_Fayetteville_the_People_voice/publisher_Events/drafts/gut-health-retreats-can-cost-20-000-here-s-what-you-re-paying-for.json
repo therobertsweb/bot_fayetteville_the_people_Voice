@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-06T13:36:36.685025+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 10,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-06T12:43:08.089630+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/health/mindandbody/gut-health-retreats-can-cost-20-000-here-s-what-you-re-paying-for/ar-AA2dF1aW?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Gut-health+retreats+can+cost+%2420%2C000+-+here%27s+what+you%27re+paying+for&cc=US",
+      "news": "https://www.bing.com/news/search?q=Gut-health+retreats+can+cost+%2420%2C000+-+here%27s+what+you%27re+paying+for&cc=US"
+    },
+    "publisher": "Us Weekly on MSN",
+    "query": "Gut-health retreats can cost $20,000 - here's what you're paying for",
+    "score": 10
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Gut-health+retreats+can+cost+%2420%2C000+-+here%27s+what+you%27re+paying+for&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/health/mindandbody/gut-health-retreats-can-cost-20-000-here-s-what-you-re-paying-for/ar-AA2dF1aW?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Gut-health retreats can cost $20,000 - here's what you're paying for",
+    "title_2": "Understanding the Cost of Gut-Health Retreats",
+    "subtitle": "Gut-health retreats are gaining popularity, with some costing up to $20,000, raising questions about their value and offerings.",
+    "tag_1": "#GutHealth",
+    "tag_2": "#HealthRetreats",
+    "content_html": "<h2>Rising Popularity of Gut-Health Retreats</h2><p>In recent years, gut-health retreats have surged in popularity, attracting individuals seeking to improve their digestive health and overall well-being. These retreats often promise a holistic approach to health, combining diet, lifestyle changes, and wellness practices.</p><h2>High Costs and What They Include</h2><p>The cost of attending a gut-health retreat can be substantial, with some programs priced as high as $20,000. This significant investment typically covers accommodations, meals, and various health-related activities designed to enhance gut health.</p><p>Participants can expect to engage in a range of activities, including personalized meal plans, cooking classes, and educational workshops on gut health. Many retreats also offer access to wellness experts, such as nutritionists and health coaches, who provide tailored guidance.</p><h2>Value and Considerations</h2><p>While the high price tag may raise eyebrows, proponents argue that the comprehensive nature of these retreats justifies the cost. They emphasize the potential long-term benefits of improved gut health, which can lead to better overall health outcomes.</p><p>However, potential attendees should carefully consider their personal health goals and whether such an investment aligns with their needs. It is essential to research different retreats and understand what each program offers before making a decision.</p><h2>Conclusion</h2><p>As gut-health retreats continue to grow in popularity, individuals must weigh the costs against the potential benefits. Understanding what these retreats provide can help consumers make informed choices about their health investments.</p>",
+    "fact_check_notes": "The article discusses the rising trend of gut-health retreats and their costs, emphasizing the potential benefits and considerations for participants."
+  }
+}

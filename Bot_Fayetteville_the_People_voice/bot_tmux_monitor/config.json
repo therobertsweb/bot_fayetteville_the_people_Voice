@@ -1,0 +1,9 @@
+{
+  "sockets": [],
+  "ignore_sessions": ["codex-commentV004", "bot-monitor"],
+  "silence_minutes": {"publicher_localnews": 20, "comment_v004": 30, "bot_publica_10min": 30, "codex-publica-bot": 150},
+  "expected_categories": {"publisher_politics": "politics", "publisher_business": "business", "publisher_health": "health"},
+  "cpu_percent": 80,
+  "memory_percent": 25,
+  "error_window_seconds": 300
+}

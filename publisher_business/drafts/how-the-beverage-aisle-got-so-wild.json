@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T19:20:42.564058+00:00",
+  "category": "business",
+  "trend": {
+    "query": "How the beverage aisle got so wild",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/09/nx-s1-5991779/how-the-beverage-aisle-got-so-wild"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5991779/how-the-beverage-aisle-got-so-wild",
+      "title": "How the beverage aisle got so wild",
+      "text": "Published: 2026-10-09T16:38:42-04:00. Feed description: Planet Money traced many new beverage flavors to one laboratory that serves dozens of companies to see how new flavors are created and why we're seeing such an explosion of options right now.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+the+beverage+aisle+got+so+wild&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5991779/how-the-beverage-aisle-got-so-wild",
+      "title": "How the beverage aisle got so wild",
+      "text": "Published: 2026-10-09T16:38:42-04:00. Feed description: Planet Money traced many new beverage flavors to one laboratory that serves dozens of companies to see how new flavors are created and why we're seeing such an explosion of options right now.",
+      "image_url": "news-image:d2e37dcb1e95c8b11ec8529982511615d53cf7498c3b7fbecd7a648d84763e4a"
+    }
+  ],
+  "draft": {
+    "title": "How the Beverage Aisle Got So Wild",
+    "title_2": "Exploring the Explosion of Beverage Options",
+    "subtitle": "A recent analysis reveals the surge in beverage flavors stems from a single laboratory serving multiple companies, highlighting the innovative processes behind this trend.",
+    "tag_1": "#BeverageIndustry",
+    "tag_2": "#FlavorInnovation",
+    "content_html": "<p>The beverage aisle in grocery stores has become increasingly diverse, with a plethora of new flavors and options available to consumers. A recent report from NPR's Planet Money delves into this phenomenon, tracing many of these innovative flavors back to a single laboratory that collaborates with numerous beverage companies.</p><p>This laboratory plays a crucial role in the development of new beverage flavors, employing advanced techniques to create unique taste profiles. The analysis suggests that the current explosion of options is not merely a trend but a result of systematic experimentation and creativity within the industry.</p>",
+    "fact_check_notes": "The analysis is based on a report from NPR, which highlights the role of a specific laboratory in flavor innovation."
+  }
+}

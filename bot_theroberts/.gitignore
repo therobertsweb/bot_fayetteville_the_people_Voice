@@ -1,0 +1,7 @@
+.env
+**/.env
+**/*account*.txt
+**/__pycache__/
+**/myproject/
+theroberts_bot/data/
+theroberts_bot/drafts/

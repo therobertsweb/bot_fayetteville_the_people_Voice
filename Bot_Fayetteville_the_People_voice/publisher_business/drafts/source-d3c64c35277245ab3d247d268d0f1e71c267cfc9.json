@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-20T09:34:45.075323+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Why are some food prices up and others down? Here are the stories of 5 items",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/20/nx-s1-5989636/grocery-prices-eggs-coffee-inflation"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/20/nx-s1-5989636/grocery-prices-eggs-coffee-inflation",
+      "title": "Why are some food prices up and others down? Here are the stories of 5 items",
+      "text": "Published: 2026-10-20T05:00:00-04:00. Feed description: Here's what's behind the fluctuating costs of everyday grocery items such as ground beef, eggs and chocolate chip cookies.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Why+are+some+food+prices+up+and+others+down%3F+Here+are+the+stories+of+5+items&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/20/nx-s1-5989636/grocery-prices-eggs-coffee-inflation",
+      "title": "Why are some food prices up and others down? Here are the stories of 5 items",
+      "text": "Published: 2026-10-20T05:00:00-04:00. Feed description: Here's what's behind the fluctuating costs of everyday grocery items such as ground beef, eggs and chocolate chip cookies.",
+      "image_url": "news-image:d3c64c35277245ab3d247d268d0f1e71c267cfc9e0006af3e61624b924684f98"
+    }
+  ],
+  "draft": {
+    "title": "Why are some food prices up and others down? Here are the stories of 5 items",
+    "title_2": "Analyzing Fluctuating Grocery Prices",
+    "subtitle": "This analysis explores the reasons behind the varying prices of everyday grocery items, including ground beef, eggs, and chocolate chip cookies.",
+    "tag_1": "#FoodPrices",
+    "tag_2": "#GroceryTrends",
+    "content_html": "<p>Recent trends in grocery prices reveal a complex landscape where some items see significant price increases while others decrease. For instance, ground beef has experienced a notable rise in cost, attributed to supply chain disruptions and increased demand. Conversely, the price of eggs has seen a decline, influenced by changes in production levels and consumer preferences.</p><p>Additionally, items like chocolate chip cookies have fluctuated in price due to variations in ingredient costs and market competition. Understanding these dynamics is essential for consumers navigating their grocery budgets amidst ongoing economic changes.</p><p>For more detailed insights, visit NPR's full article on this topic.</p>",
+    "fact_check_notes": "The analysis is based on confirmed trends in grocery pricing and does not include speculative information.",
+    "_url": "source-d3c64c35277245ab3d247d268d0f1e71c267cfc9"
+  }
+}

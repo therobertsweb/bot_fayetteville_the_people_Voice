@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-09-25T21:07:59.613835+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/24/weekend-flyer-the-get-up-kids-old-friends-reunion-nightmare-on-block-street-and-more/",
+      "title": "Weekend Flyer: The Get Up Kids, Old Friends Reunion, Nightmare on Block Street and more",
+      "image_url": "",
+      "text": "Live music, performances, community events, and more happening in and around Fayetteville this weekend.",
+      "published_at": "2026-09-24T20:41:25+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Weekend Flyer"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The events mentioned are taking place in Fayetteville and directly involve the community.",
+    "title": "Exciting Weekend Ahead in Fayetteville: Live Music and Community Events",
+    "title_2": "Fayetteville's Weekend Lineup: Music and Community Fun",
+    "subtitle": "This weekend, Fayetteville will host a variety of live performances and community gatherings, including concerts and seasonal festivities.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#LiveMusic",
+    "content_html": "<h2>Live Music and Performances</h2><p>Fayetteville is set for an action-packed weekend filled with live music and entertainment. The Get Up Kids, a beloved band with local roots, will be performing, drawing fans from across the region. Their energetic show is expected to be a highlight for music lovers.</p><h2>Community Gatherings</h2><p>In addition to the concert, the Old Friends Reunion will bring together community members for a day of nostalgia and connection. This event aims to celebrate friendships and shared memories, fostering a sense of belonging among attendees.</p><h2>Seasonal Festivities</h2><p>As autumn approaches, Fayetteville will also kick off its annual Nightmare on Block Street event. This family-friendly gathering promises fun activities, spooky decorations, and a chance for residents to enjoy the festive spirit of the season.</p><p>Whether you're a fan of live music, looking to reconnect with old friends, or eager to embrace the fall festivities, Fayetteville has something for everyone this weekend. Be sure to check out these events and support local artists and community initiatives.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about events in Fayetteville without any speculative content."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekend Flyer: The Get Up Kids, Old Friends Reunion, Nightmare on Block Street and more",
+    "source_url": "https://fayettevilleflyer.com/2026/09/24/weekend-flyer-the-get-up-kids-old-friends-reunion-nightmare-on-block-street-and-more/",
+    "published_at": "2026-09-24T20:41:25+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Weekend Flyer"
+    ]
+  }
+}

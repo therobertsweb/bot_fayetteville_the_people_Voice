@@ -1,0 +1,12 @@
+.env
+publisher_account.txt
+**/.env
+**/publisher_account.txt
+**/__pycache__/
+**/myproject/
+**/.venv/
+**/drafts/
+**/*.sqlite3*
+**/*.log
+**/creator_state.json
+

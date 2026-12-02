@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-26T09:39:26.618343+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Merck's melanoma vaccine trial shows reduced recurrence or death from skin cancer",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/26/nx-s1-6013568/mercks-melanoma-vaccine-trial-shows-reduced-recurrence-or-death-from-skin-cancer"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/26/nx-s1-6013568/mercks-melanoma-vaccine-trial-shows-reduced-recurrence-or-death-from-skin-cancer",
+      "title": "Merck's melanoma vaccine trial shows reduced recurrence or death from skin cancer",
+      "text": "Published: 2026-10-26T04:42:43-04:00. Feed description: Merck presented its mRNA melanoma vaccine trial data at a European cancer conference this weekend. Results are promising: The vaccine reduces recurrence and death alongside an immunotherapy drug.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Merck%27s+melanoma+vaccine+trial+shows+reduced+recurrence+or+death+from+skin+cancer&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/26/nx-s1-6013568/mercks-melanoma-vaccine-trial-shows-reduced-recurrence-or-death-from-skin-cancer",
+      "title": "Merck's melanoma vaccine trial shows reduced recurrence or death from skin cancer",
+      "text": "Published: 2026-10-26T04:42:43-04:00. Feed description: Merck presented its mRNA melanoma vaccine trial data at a European cancer conference this weekend. Results are promising: The vaccine reduces recurrence and death alongside an immunotherapy drug.",
+      "image_url": "news-image:6fe9a58d837ef61572cd3e693319311387f67edfebc92f1ec7ce646e88cc86f2"
+    }
+  ],
+  "draft": {
+    "title": "Merck's Melanoma Vaccine Trial Shows Reduced Recurrence or Death from Skin Cancer",
+    "title_2": "Promising Results from Merck's Melanoma Vaccine Trial",
+    "subtitle": "Merck's recent trial data indicates that its mRNA melanoma vaccine may significantly lower the chances of recurrence or death when used with an immunotherapy drug.",
+    "tag_1": "#Health",
+    "tag_2": "#Melanoma",
+    "content_html": "<p>Merck has unveiled promising results from its mRNA melanoma vaccine trial, presented at a European cancer conference. The data suggests that the vaccine, when combined with an immunotherapy drug, significantly reduces the risk of recurrence and death from skin cancer.</p><p>This development marks a potential breakthrough in melanoma treatment, as the combination therapy could enhance patient outcomes. The findings are part of ongoing research aimed at improving survival rates for individuals diagnosed with this aggressive form of skin cancer.</p><p>As the medical community evaluates these results, further studies will be essential to confirm the vaccine's efficacy and safety in broader populations.</p><p>Sources: <a href=\"https://www.npr.org/2026/10/26/nx-s1-6013568/mercks-melanoma-vaccine-trial-shows-reduced-recurrence-or-death-from-skin-cancer\">NPR</a></p>",
+    "fact_check_notes": "The article reports on Merck's melanoma vaccine trial results, highlighting reduced recurrence and death rates when used with immunotherapy. No additional context or uncertainty was noted.",
+    "_url": "source-6fe9a58d837ef61572cd3e693319311387f67edf"
+  }
+}

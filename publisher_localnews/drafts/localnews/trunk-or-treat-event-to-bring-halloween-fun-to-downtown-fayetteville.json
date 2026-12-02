@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-20T13:12:56.660951+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/20/join-us-for-trunk-or-treat-sunday-at-center-street-church-of-christ/",
+      "title": "Sponsored Join us for Trunk or Treat Sunday at Center Street Church of Christ",
+      "image_url": "news-image:8141baf78ea6d847c639362cb1dcb86520ad4376d2f7525298828fd56eafbb8c",
+      "text": "Families looking for a fun, safe place to dress up and fill their candy buckets are invited to Trunk or Treat with the crew at Center Street in Downtown Fayetteville.",
+      "published_at": "2026-10-20T13:09:46+00:00",
+      "categories": [
+        "Featured 3",
+        "Paid posts"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is hosted by a local church in Fayetteville, directly involving the community.",
+    "title": "Trunk or Treat Event to Bring Halloween Fun to Downtown Fayetteville",
+    "title_2": "Join the Halloween Festivities at Center Street Church",
+    "subtitle": "Center Street Church of Christ invites families to a safe and festive Trunk or Treat event this Sunday.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#TrunkOrTreat",
+    "content_html": "<h2>Community Celebration This Sunday</h2><p>Families in Fayetteville are invited to join the Trunk or Treat event hosted by Center Street Church of Christ this Sunday. This festive gathering promises a safe and enjoyable environment for children to celebrate Halloween.</p><p>Participants can expect a variety of decorated car trunks filled with candy, providing a fun way for kids to dress up in their favorite costumes and collect treats. The event aims to create a welcoming atmosphere for families in the community.</p><h2>Details of the Event</h2><p>The Trunk or Treat will take place in the parking lot of Center Street Church, located in Downtown Fayetteville. Families are encouraged to arrive early to enjoy the full experience and ensure their little ones have plenty of time to gather candy.</p><p>This event not only offers a chance for children to enjoy Halloween festivities but also fosters community spirit, bringing together families for a night of fun and connection.</p>",
+    "fact_check_notes": "The article is based on the event details provided in the RSS metadata."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Sponsored Join us for Trunk or Treat Sunday at Center Street Church of Christ",
+    "source_url": "https://fayettevilleflyer.com/2026/10/20/join-us-for-trunk-or-treat-sunday-at-center-street-church-of-christ/",
+    "published_at": "2026-10-20T13:09:46+00:00",
+    "categories": [
+      "Featured 3",
+      "Paid posts"
+    ]
+  }
+}

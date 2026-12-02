@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T22:25:21.159646+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Sauna research gathers steam",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/12/nx-s1-5977014/sauna-research-gathers-steam"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/12/nx-s1-5977014/sauna-research-gathers-steam",
+      "title": "Sauna research gathers steam",
+      "text": "Published: 2026-10-12T17:39:54-04:00. Feed description: Leading researchers in heat exposure are coming together to reach a consensus on what we know — and don't  — about the health benefits of sauna and its potential for treating and preventing disease.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Sauna+research+gathers+steam&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/12/nx-s1-5977014/sauna-research-gathers-steam",
+      "title": "Sauna research gathers steam",
+      "text": "Published: 2026-10-12T17:39:54-04:00. Feed description: Leading researchers in heat exposure are coming together to reach a consensus on what we know — and don't  — about the health benefits of sauna and its potential for treating and preventing disease.",
+      "image_url": "news-image:22bf83abc159dba9fd06e8bb467aca8e5efd90a32788fa063813ef2095c6d091"
+    }
+  ],
+  "draft": {
+    "title": "Sauna Research Gathers Steam",
+    "title_2": "Exploring the Health Benefits of Saunas",
+    "subtitle": "Leading researchers are uniting to clarify the health benefits and potential therapeutic uses of saunas.",
+    "tag_1": "#Health",
+    "tag_2": "#SaunaResearch",
+    "content_html": "<p>Recent developments in sauna research are drawing attention as experts collaborate to better understand the health implications of heat exposure. This initiative aims to establish a clearer consensus on the benefits and limitations of sauna use in treating and preventing various diseases.</p><p>As the interest in sauna therapy grows, researchers are focusing on both the positive effects and the uncertainties surrounding this practice. The goal is to provide evidence-based insights that can guide individuals and healthcare professionals in making informed decisions about sauna use.</p><p>For more information, visit the original article on NPR: <a href='https://www.npr.org/2026/10/12/nx-s1-5977014/sauna-research-gathers-steam'>NPR</a>.</p>",
+    "fact_check_notes": "The article discusses ongoing research into sauna health benefits and the collaboration among experts in the field."
+  }
+}

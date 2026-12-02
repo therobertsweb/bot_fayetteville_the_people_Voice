@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-22T13:36:30.549503+00:00",
+  "category": "health",
+  "trend": {
+    "query": "It's Medicare open enrollment time. Here's what you need to know",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/22/nx-s1-6036735/medicare-open-enrollment-2027"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/22/nx-s1-6036735/medicare-open-enrollment-2027",
+      "title": "It's Medicare open enrollment time. Here's what you need to know",
+      "text": "Published: 2026-11-22T08:11:04-05:00. Feed description: Open enrollment for Medicare runs through Dec. 7, and there are a few different pitfalls people should watch out for this year. Your drug plan or Medicare Advantage plan could be changing a lot.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=It%27s+Medicare+open+enrollment+time.+Here%27s+what+you+need+to+know&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/22/nx-s1-6036735/medicare-open-enrollment-2027",
+      "title": "It's Medicare open enrollment time. Here's what you need to know",
+      "text": "Published: 2026-11-22T08:11:04-05:00. Feed description: Open enrollment for Medicare runs through Dec. 7, and there are a few different pitfalls people should watch out for this year. Your drug plan or Medicare Advantage plan could be changing a lot.",
+      "image_url": "news-image:ccfc5e1be27b040d5aa42f93a3bf682fef27b7eb67a9ff0361ae566b44074160"
+    }
+  ],
+  "draft": {
+    "title": "It's Medicare open enrollment time. Here's what you need to know",
+    "title_2": "Medicare Open Enrollment: Key Points for 2027",
+    "subtitle": "Medicare open enrollment is ongoing until December 7, with significant changes to plans that beneficiaries should consider.",
+    "tag_1": "#Medicare",
+    "tag_2": "#HealthCare",
+    "content_html": "<p>The Medicare open enrollment period is currently underway, running until December 7. This annual window allows beneficiaries to review and adjust their Medicare plans, including drug and Medicare Advantage options.</p><p>This year, beneficiaries should be particularly vigilant as many plans may undergo significant changes. It is essential for individuals to assess their current coverage and consider any new offerings that may better suit their health needs.</p>",
+    "fact_check_notes": "The article is based on information from NPR regarding the Medicare open enrollment period and its implications for beneficiaries.",
+    "_url": "source-ccfc5e1be27b040d5aa42f93a3bf682fef27b7eb"
+  }
+}

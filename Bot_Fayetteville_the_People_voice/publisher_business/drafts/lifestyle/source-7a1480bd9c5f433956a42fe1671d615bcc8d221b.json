@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-19T00:11:52.001260+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "appearances": 16,
+    "change": 102,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-19T00:07:16.309745+00:00",
+    "links": {
+      "article": "https://www.nature.com/subjects/food-microbiology",
+      "bing": "https://www.bing.com/search?q=Food+microbiology+articles+from+across+Nature+Portfolio&cc=US",
+      "news": "https://www.bing.com/news/search?q=Food+microbiology+articles+from+across+Nature+Portfolio&cc=US"
+    },
+    "publisher": "Nature",
+    "query": "Food microbiology articles from across Nature Portfolio",
+    "score": 102
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Food+microbiology+articles+from+across+Nature+Portfolio&geo=US",
+  "sources": [
+    {
+      "url": "https://www.nature.com/subjects/food-microbiology",
+      "title": "Food microbiology - Latest research and news | Nature",
+      "image_url": "news-image:7a1480bd9c5f433956a42fe1671d615bcc8d221b0a6518556b8ab29484bd011a",
+      "text": "Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain\n            the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in\n            Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles\n            and JavaScript. Advertisement Food microbiology is the scientific study of microorganisms, both in food and used for the production of food. This includes microorganisms that contaminate food, as well as those used in its production; for example to produce yoghurt, cheese, beer and wine. Authors present their work on practitioner perspectives on antimicrobial resistance (AMR) from Africa, Asia, and the Middle East and North Africa, with a country spotlight on Nigeria, highlighting shared implementation gaps and locally driven innovations. While cheese is enjoyed globally, most of the known physiochemical and microbial characteristics are from western cheeses. Here, the authors expand the global catalogue of cheeses by investigating 235 Chinese samples and compiling over 3000 metagenomic datasets. Campylobacter jejuni deploys secreted invasion antigens to sequentially remodel host actin, redirecting mitochondria and iron handling in Acanthamoeba castellanii to stabilise an intracellular niche that supports long-term persistence. This study suggests that fungicide treatment of stored fruit could contribute to the selection of resistant Candida auris . Companies exploring biotech approaches to flavor and fragrance production must navigate challenges in regulations, market dynamics and public perception. Emily Waltz investigates. This month's Genome Watch discusses how whole-genome sequencing of bacterial pathogens complements existing techniques for analysing food-borne outbreaks. Sign up for the Nature Briefing newsletter — what matters in science, free to your inbox daily."
+    }
+  ],
+  "draft": {
+    "title": "Food Microbiology: Latest Research and Developments from Nature Portfolio",
+    "title_2": "Insights into Food Microbiology Research",
+    "subtitle": "Recent articles from Nature Portfolio explore the role of microorganisms in food production and safety, highlighting global research and innovations.",
+    "tag_1": "#FoodMicrobiology",
+    "tag_2": "#ResearchInsights",
+    "content_html": "<p>Food microbiology encompasses the study of microorganisms involved in food production and safety. Recent articles from the Nature Portfolio delve into various aspects of this field, including the role of microorganisms in producing popular food items like yogurt, cheese, beer, and wine.</p><p>One notable study focuses on antimicrobial resistance (AMR), presenting insights from Africa, Asia, and the Middle East, with a specific look at Nigeria. This research highlights implementation gaps and innovative solutions tailored to local contexts. Additionally, a comprehensive investigation of 235 cheese samples from China expands the global understanding of cheese characteristics, contributing over 3,000 metagenomic datasets to the existing knowledge base.</p><p>Other studies examine the behavior of Campylobacter jejuni in host organisms and the implications of fungicide treatments on fruit storage, which may lead to resistant strains of Candida auris. These findings underscore the complexity of food microbiology and the ongoing challenges faced by companies in the biotech sector regarding flavor and fragrance production.</p><p>For more detailed insights, visit the Nature Portfolio's food microbiology section.</p>",
+    "fact_check_notes": "The article summarizes recent research findings in food microbiology as reported by Nature, focusing on microbial roles in food production and safety, AMR, and global cheese studies.",
+    "_url": "source-7a1480bd9c5f433956a42fe1671d615bcc8d221b"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-20T20:19:44.404670+00:00",
+  "category": "business",
+  "trend": {
+    "appearances": 22,
+    "change": 198,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-20T19:52:03.491010+00:00",
+    "links": {
+      "article": "https://seekingalpha.com/article/4970606-expanding-role-asset-based-finance",
+      "bing": "https://www.bing.com/search?q=The+Expanding+Role+Of+Asset-Based+Finance&cc=US",
+      "news": "https://www.bing.com/news/search?q=The+Expanding+Role+Of+Asset-Based+Finance&cc=US"
+    },
+    "publisher": "Seeking Alpha",
+    "query": "The Expanding Role Of Asset-Based Finance",
+    "score": 198
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=The+Expanding+Role+Of+Asset-Based+Finance&geo=US",
+  "sources": [
+    {
+      "url": "https://seekingalpha.com/article/4970606-expanding-role-asset-based-finance",
+      "title": "The Expanding Role Of Asset-Based Finance",
+      "image_url": "news-image:af6a42f7853d68a0a961eba4157536da0746d84a4a4879ab479be9d9f922c2fb",
+      "text": "cagkansayin/iStock via Getty Images cagkansayin/iStock via Getty Images By Peter Sterling Decision Points is a video series that looks at the data driving fixed income markets. Bringing together views across Neubergerâs Fixed Income team, these perspectives offer a closer look at the opportunity set across This article was written by"
+    }
+  ],
+  "draft": {
+    "title": "The Expanding Role Of Asset-Based Finance",
+    "title_2": "Asset-Based Finance Gains Importance in Business",
+    "subtitle": "Asset-based finance is becoming increasingly significant in the business landscape, providing companies with flexible funding options.",
+    "tag_1": "#AssetFinance",
+    "tag_2": "#BusinessTrends",
+    "content_html": "<p>Asset-based finance is emerging as a crucial tool for businesses seeking flexible funding solutions. This financing method allows companies to leverage their assets, such as inventory or receivables, to secure loans. As traditional lending becomes more stringent, asset-based finance offers an alternative that can help businesses maintain liquidity and support growth.</p><p>The trend reflects a broader shift in the financial landscape, where companies are increasingly turning to asset-based financing to navigate economic uncertainties. This approach not only provides immediate capital but also aligns with the evolving needs of businesses in a competitive market.</p><p>As the role of asset-based finance expands, it is essential for businesses to understand its implications and potential benefits. Companies that effectively utilize this financing method can enhance their financial stability and operational flexibility.</p><p>Sources: <a href=\"https://seekingalpha.com/article/4970606-expanding-role-asset-based-finance\">Seeking Alpha</a></p>",
+    "fact_check_notes": "The analysis is based on the article from Seeking Alpha, which discusses the growing importance of asset-based finance in the current business environment.",
+    "_url": "source-af6a42f7853d68a0a961eba4157536da0746d84a"
+  }
+}

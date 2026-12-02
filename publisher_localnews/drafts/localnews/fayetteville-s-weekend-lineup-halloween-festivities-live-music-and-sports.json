@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-29T21:40:18.368105+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/29/weekend-flyer-halloween-fun-punkinhead-bands-as-bands-hogs-tigers-and-more/",
+      "title": "Weekend Flyer: Halloween fun, Punkinhead, bands as bands, Hogs/Tigers, and more",
+      "image_url": "news-image:5f68ea864f1300d219ac84c2492ab41e2d068793411106e65a2e4d60f2b8e6a1",
+      "text": "Live music, community events, sports, and more happening in and around Fayetteville this weekend.",
+      "published_at": "2026-10-29T21:38:40+00:00",
+      "categories": [
+        "Featured 3",
+        "Weekend Flyer"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The events mentioned in the RSS excerpt are directly related to Fayetteville's weekend activities.",
+    "title": "Fayetteville's Weekend Lineup: Halloween Festivities, Live Music, and Sports",
+    "title_2": "Exciting Events in Fayetteville This Weekend",
+    "subtitle": "Fayetteville offers a variety of activities this weekend, including Halloween events, live music, and sports.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#HalloweenFun",
+    "content_html": "<h2>Halloween Celebrations in Fayetteville</h2><p>This weekend, Fayetteville will come alive with Halloween festivities. Families can enjoy a range of activities, from trick-or-treating events to themed parties at local venues. The community is encouraged to dress up and participate in the fun, making it a memorable experience for all ages.</p><h2>Live Music and Entertainment</h2><p>In addition to Halloween events, several local bands will be performing throughout the weekend. Venues across Fayetteville will host live music, showcasing local talent and providing a vibrant atmosphere for residents and visitors alike. Music lovers can look forward to a variety of genres, ensuring there’s something for everyone.</p><h2>Sports Highlights</h2><p>Sports enthusiasts won't want to miss the highly anticipated matchup between the Hogs and the Tigers. Fans are expected to gather at local sports bars and homes to cheer on their teams. This rivalry game promises to bring excitement and camaraderie to the Fayetteville community.</p><p>With a packed schedule of events, Fayetteville is set for an exciting weekend filled with Halloween fun, live music, and spirited sports activities. Residents are encouraged to participate and enjoy everything the city has to offer.</p>",
+    "fact_check_notes": "The article is based on the provided RSS excerpt, focusing on local events in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekend Flyer: Halloween fun, Punkinhead, bands as bands, Hogs/Tigers, and more",
+    "source_url": "https://fayettevilleflyer.com/2026/10/29/weekend-flyer-halloween-fun-punkinhead-bands-as-bands-hogs-tigers-and-more/",
+    "published_at": "2026-10-29T21:38:40+00:00",
+    "categories": [
+      "Featured 3",
+      "Weekend Flyer"
+    ]
+  }
+}

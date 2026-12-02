@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-02T17:51:43.768460+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/02/fayetteville-seeks-24-volunteers-for-boards-and-committees-2/",
+      "title": "Fayetteville seeks 24 volunteers for boards and committees",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/eac.jpg",
+      "text": "Officials are looking to fill 24 positions on 12 of the city’s boards, commissions and committees.",
+      "published_at": "2026-10-02T17:47:39+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News",
+        "Board and committee openings"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses volunteer opportunities on city boards and committees in Fayetteville.",
+    "title": "Fayetteville Invites Community Members to Join Local Boards and Committees",
+    "title_2": "Volunteer Opportunities Available on City Boards",
+    "subtitle": "The city of Fayetteville is seeking 24 volunteers to fill positions on various boards and committees.",
+    "tag_1": "#FayettevilleVolunteers",
+    "tag_2": "#CommunityEngagement",
+    "content_html": "<h2>Opportunity for Civic Engagement</h2><p>The city of Fayetteville is actively seeking community members to volunteer for 24 open positions across 12 different boards, commissions, and committees. This initiative aims to enhance local governance and ensure diverse representation in city decision-making processes.</p><h2>Importance of Participation</h2><p>Volunteering for these boards and committees provides residents with a unique opportunity to engage with local government, influence community policies, and contribute to the development of Fayetteville. Officials encourage individuals from all backgrounds to apply, emphasizing the importance of varied perspectives in shaping the future of the city.</p><h2>How to Get Involved</h2><p>Interested residents can find more information about the application process and the specific boards available on the city’s official website. The deadline for applications is approaching, so potential volunteers are urged to act quickly to secure their chance to make a difference in their community.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which indicates a call for volunteers in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville seeks 24 volunteers for boards and committees",
+    "source_url": "https://fayettevilleflyer.com/2026/10/02/fayetteville-seeks-24-volunteers-for-boards-and-committees-2/",
+    "published_at": "2026-10-02T17:47:39+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News",
+      "Board and committee openings"
+    ]
+  }
+}

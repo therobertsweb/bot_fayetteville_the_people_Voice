@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "reviewed_at": "2026-10-11T19:07:36.316200+00:00",
+  "article_publication": "reviewed_new_originals",
+  "bots": {
+    "bot_diferenciador": {
+      "script": "/home/parallels/Desktop/bot_Diferenciadorcomment_number/bot_digerenciador/bot.py",
+      "state": "first_party_comments",
+      "reason": "Comentarios sobre contenido del propio sitio; no se certifican los derechos del archivo histórico",
+      "script_sha256": "be3b0d18ae980bc076b4cecae13985ff6987ad1445f96633693293a0cc7ada49"
+    },
+    "bot_publica_10min": {
+      "script": "/home/parallels/Desktop/bot_publica_10min/bot.py",
+      "state": "reviewed_dispatch",
+      "reason": "Reviewed English drafts; persistent administrator account, automatic access renewal and safe retry of read failures.",
+      "script_sha256": "f8921444db46608bbde986fac85c9646827ebbd08692a76286fee915360e9b49"
+    },
+    "codex-publica-bot": {
+      "script": "/home/parallels/Desktop/bot_publica/bot.py",
+      "state": "reviewed_dispatch",
+      "reason": "Original English generation and owned editorial graphics; new drafts recorded in the reviewed queue.",
+      "script_sha256": "f030cc4f8b673a223e3dfd03f761ea1b657c9a5ec75849908ffb401158fb1262"
+    },
+    "comment_v004": {
+      "script": "/home/parallels/Desktop/comment_V004/bot.py",
+      "state": "first_party_comments",
+      "reason": "Comentarios sobre contenido del propio sitio; no se certifican los derechos del archivo histórico",
+      "script_sha256": "69057511fa71fb0a3fc52545af085f4139fe4187a56020f995128fc03c97b177"
+    },
+    "publicher_localnews": {
+      "script": "/home/parallels/Desktop/publisher_localnews/article_creator.py",
+      "state": "original_editorial",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "cc2265e93613d75921ccc3182b0e1c0529c36711bc843de4b035d20cfc7354c7"
+    },
+    "publisher_Experience": {
+      "script": "/home/parallels/Desktop/bot_eventsfayetteville/publisher_Experience/event_bot.py",
+      "state": "original_editorial",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "54630ea1e8fb57126e89e139ba9870b189533e242acdfac2b51857ad79e261c6"
+    },
+    "publisher_Library": {
+      "script": "/home/parallels/Desktop/publisher_Library/article_creator.py",
+      "state": "original_editorial",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "0c67e2447ae33f3da682e8c14fee7f78b648e7bbf62169f8a712b09fb881661a"
+    },
+    "publisher_business": {
+      "script": "/home/parallels/Desktop/publisher_business/article_creator.py",
+      "state": "original_editorial",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "64c1cbfa569abbca281030fa514ad6120551f903c5cdf6274112d395077c617e"
+    },
+    "publisher_entretainment": {
+      "script": "/home/parallels/Desktop/publisher_entertainment/article_creator.py",
+      "state": "original_editorial",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "64c1cbfa569abbca281030fa514ad6120551f903c5cdf6274112d395077c617e"
+    },
+    "publisher_health": {
+      "script": "/home/parallels/Desktop/publisher_health/article_creator.py",
+      "state": "original_editorial",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "64c1cbfa569abbca281030fa514ad6120551f903c5cdf6274112d395077c617e"
+    },
+    "publisher_politics": {
+      "script": "/home/parallels/Desktop/publisher_business/article_creator.py",
+      "state": "original_editorial",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "64c1cbfa569abbca281030fa514ad6120551f903c5cdf6274112d395077c617e"
+    },
+    "responder-comentario": {
+      "script": "/home/parallels/Desktop/bot_AuthorResponder/bot.py",
+      "state": "first_party_comments",
+      "reason": "Comentarios sobre contenido del propio sitio; no se certifican los derechos del archivo histórico",
+      "script_sha256": "5988b96bd67eaef1f78ead33f8b60b45e0278d90f5a0f85acd31a36dc6a8333c"
+    },
+    "bot_negativos": {
+      "script": "/home/parallels/Desktop/bot_negativo/comment_botramdon/negative_bot.py",
+      "state": "first_party_comments",
+      "reason": "Comentarios sobre contenido del propio sitio; no se certifican los derechos del archivo histórico",
+      "script_sha256": "6082db3eb99eb16dfc8ee7d070ce5fe7ef8d524695b8ae1539cad6f791e5aa38"
+    },
+    "welcome_bot": {
+      "script": "/home/parallels/Desktop/welcome_bot/bot_BienvenidaFTPV/bot.py",
+      "state": "first_party_comments",
+      "reason": "Comentarios sobre contenido del propio sitio; no se certifican los derechos del archivo histórico",
+      "script_sha256": "6addab8c13b93d878d631119f3dc1548891c42ed81dafead2c295cb766fc7db6"
+    },
+    "comment_v003": {
+      "script": "/home/parallels/Desktop/comment_V003/bot.py",
+      "state": "first_party_comments",
+      "reason": "Comentarios sobre contenido del propio sitio; no se certifican los derechos del archivo histórico",
+      "script_sha256": null
+    },
+    "comment_random": {
+      "script": "/home/parallels/Desktop/comment_botramdon/bot.py",
+      "state": "first_party_comments",
+      "reason": "Comentarios sobre contenido del propio sitio; no se certifican los derechos del archivo histórico",
+      "script_sha256": "4a4d06ceee4ded9a9c98ea43d7c71dfd5e7635d99f955b937fb3a377e1f7a7ef"
+    },
+    "publisher_events": {
+      "script": "/home/parallels/Desktop/publisher_Events/article_creator.py",
+      "state": "hold",
+      "reason": "Faltan evidencias de permisos para textos e imágenes y revisión por artículo",
+      "script_sha256": "43771dfbef95a798e673b2de59d263df8b24a80055599390c2622f6466ca3e52"
+    },
+    "publisher_health_copy": {
+      "script": "/home/parallels/Desktop/publisher_heallth/article_creator.py",
+      "state": "hold",
+      "reason": "Faltan evidencias de permisos para textos e imágenes y revisión por artículo",
+      "script_sha256": "43771dfbef95a798e673b2de59d263df8b24a80055599390c2622f6466ca3e52"
+    },
+    "publisher_library_copy": {
+      "script": "/home/parallels/Desktop/bot_eventsfayetteville/publisher_Library/article_creator.py",
+      "state": "hold",
+      "reason": "Faltan evidencias de permisos para textos e imágenes y revisión por artículo",
+      "script_sha256": "8f0b2b01232937405ce36a2c78438f684a5b72589926ed8f5afd985bf732d113"
+    },
+    "diferenciador_copy": {
+      "script": "/home/parallels/Desktop/welcome_bot/bot_Diferenciadorcomment_number/bot_digerenciador/bot.py",
+      "state": "first_party_comments",
+      "reason": "Comentarios sobre contenido del propio sitio; no se certifican los derechos del archivo histórico",
+      "script_sha256": "3f2f86be6c6882a3370239218f01ec38f13e4f1ec3a7439f41fff701a107a07f"
+    },
+    "publisher_conspiration": {
+      "script": "/home/parallels/Desktop/conspiration_bot/publisher_conspiration/article_creator.py",
+      "state": "original_editorial",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "90ae848105f31ddb78f8c616a37eed212a6db2322e2854436ffb4053470f4d77"
+    },
+    "publisher_forbes": {
+      "script": "/home/parallels/Desktop/bot_forbes/article_creator.py",
+      "state": "original_editorial",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "cde0758a0101dffd718fc2365bbd80876045f8ee5535681f030466e3a93ccbb3"
+    },
+    "publisher_propublica": {
+      "script": "/home/parallels/Desktop/bot_propublica/article_creator.py",
+      "state": "original_editorial",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "7b6981a2e0508c708a73480165d4a27c1b6a3ff914c7643add673cf15cb792e7"
+    },
+    "conspiration_entertainment_copy": {
+      "script": "/home/parallels/Desktop/conspiration_bot/publisher_entertainment/article_creator.py",
+      "state": "hold",
+      "reason": "Faltan evidencias de permisos para textos e imágenes y revisión por artículo",
+      "script_sha256": "43771dfbef95a798e673b2de59d263df8b24a80055599390c2622f6466ca3e52"
+    },
+    "elecciones_noticias": {
+      "script": "/home/parallels/Desktop/bot_publica_10min/ELECCIONES/bot.py",
+      "state": "original_election_briefs",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "b80eb3f3900d5d4cb7453e39a0178b0078e92155f57485291c76b02a5c97945d"
+    },
+    "elecciones_oficial": {
+      "script": "/home/parallels/Desktop/bot_publica_10min/ELECCIONES/bot.py",
+      "state": "original_election_briefs",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "b80eb3f3900d5d4cb7453e39a0178b0078e92155f57485291c76b02a5c97945d"
+    },
+    "elecciones_boletin": {
+      "script": "/home/parallels/Desktop/bot_publica_10min/ELECCIONES/bot.py",
+      "state": "original_election_briefs",
+      "reason": "Original English drafts, source attribution and the lead photograph from the original source, as explicitly requested by the site owner.",
+      "script_sha256": "b80eb3f3900d5d4cb7453e39a0178b0078e92155f57485291c76b02a5c97945d"
+    }
+  },
+  "watched_code": {},
+  "review_scope": "Original English drafts with verified source lead photographs. Preserve existing article holds; no generated or unrelated cover substitutions.",
+  "operational_maintenance_at": "2026-10-13T15:47:14.067222+00:00"
+}

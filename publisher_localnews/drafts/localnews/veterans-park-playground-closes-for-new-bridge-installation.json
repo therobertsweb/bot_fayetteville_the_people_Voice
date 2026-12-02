@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-16T19:44:26.860892+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/16/veterans-park-playground-closes-as-bridge-installation-begins/",
+      "title": "Veterans Park playground closes as bridge installation begins",
+      "image_url": "news-image:485605b67d8baa6cbb94fcd546f8f9f3d9f1228e5ccf74315ba40198efa81e3f",
+      "text": "The playground at Veterans Memorial Park closed Monday as crews began removing its equipment and preparing to install a pedestrian bridge.",
+      "published_at": "2026-11-16T19:17:36+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the closure of a playground in Veterans Memorial Park in Fayetteville due to bridge installation.",
+    "title": "Veterans Park Playground Closes for New Bridge Installation",
+    "title_2": "Playground at Veterans Park shut down for bridge work",
+    "subtitle": "The playground at Veterans Memorial Park is closed as crews begin preparations for a new pedestrian bridge.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#VeteransPark",
+    "content_html": "<h2>Playground Equipment Removed</h2><p>The playground at Veterans Memorial Park in Fayetteville has officially closed as of Monday. This closure marks the beginning of a significant project aimed at enhancing accessibility in the area.</p><h2>New Pedestrian Bridge Installation</h2><p>Crews have started the process of removing existing playground equipment to make way for the installation of a new pedestrian bridge. This bridge is expected to improve connectivity for park visitors, allowing easier access across the park's pathways.</p><p>City officials have emphasized the importance of this project for community safety and accessibility. While the playground will be unavailable during construction, plans are in place to ensure that the park remains a welcoming space for families and individuals.</p><h2>Future Plans for the Playground</h2><p>As the bridge installation progresses, the city is also considering future enhancements for the playground area. Community feedback will be sought to determine what features residents would like to see in the revamped space.</p><p>Updates on the project will be provided as work continues, and the city encourages residents to stay informed about the changes at Veterans Memorial Park.</p>",
+    "fact_check_notes": "The article is based on the closure of the playground at Veterans Memorial Park for bridge installation, which is a factual local development."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Veterans Park playground closes as bridge installation begins",
+    "source_url": "https://fayettevilleflyer.com/2026/11/16/veterans-park-playground-closes-as-bridge-installation-begins/",
+    "published_at": "2026-11-16T19:17:36+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

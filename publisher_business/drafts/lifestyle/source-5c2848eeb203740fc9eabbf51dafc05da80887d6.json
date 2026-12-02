@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-03T22:12:06.294412+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "In the '70s and '80s, 'SCTV' spoke directly to me",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/31/nx-s1-6017138/sctv-second-city-television-netflix-episodes-documentary"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/31/nx-s1-6017138/sctv-second-city-television-netflix-episodes-documentary",
+      "title": "In the '70s and '80s, 'SCTV' spoke directly to me",
+      "text": "Published: 2026-10-31T05:00:00-04:00. Feed description: A new documentary looks back on the Canadian sketch show Second City Television . If SNL was a smirking upperclassman in a private-school uniform, SCTV was a lovable dirtbag in a denim jacket and jeans.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=In+the+%2770s+and+%2780s%2C+%27SCTV%27+spoke+directly+to+me&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/31/nx-s1-6017138/sctv-second-city-television-netflix-episodes-documentary",
+      "title": "In the '70s and '80s, 'SCTV' spoke directly to me",
+      "text": "Published: 2026-10-31T05:00:00-04:00. Feed description: A new documentary looks back on the Canadian sketch show Second City Television . If SNL was a smirking upperclassman in a private-school uniform, SCTV was a lovable dirtbag in a denim jacket and jeans.",
+      "image_url": "news-image:5c2848eeb203740fc9eabbf51dafc05da80887d6c7dd0da0863bde1c5db0295f"
+    }
+  ],
+  "draft": {
+    "title": "In the '70s and '80s, 'SCTV' spoke directly to me",
+    "title_2": "Reflecting on the Impact of 'SCTV' in the '70s and '80s",
+    "subtitle": "A new documentary revisits the Canadian sketch comedy show 'SCTV,' highlighting its unique charm compared to its contemporaries.",
+    "tag_1": "#SCTV",
+    "tag_2": "#ComedyHistory",
+    "content_html": "<p>A recent documentary explores the legacy of 'SCTV,' a Canadian sketch comedy show that aired in the late 1970s and 1980s. Unlike its more polished counterpart, 'Saturday Night Live,' 'SCTV' embraced a more relatable and down-to-earth approach, resonating with audiences in a distinct way.</p><p>The documentary reflects on how 'SCTV' captured the essence of its time, portraying characters and scenarios that felt genuine and accessible. This contrast to the more elite presentation of 'SNL' allowed 'SCTV' to carve out a unique niche in the world of television comedy, appealing to viewers who appreciated its authenticity and humor.</p>",
+    "fact_check_notes": "The analysis is based on the NPR article discussing the documentary about 'SCTV' and its cultural significance.",
+    "_url": "source-5c2848eeb203740fc9eabbf51dafc05da80887d6"
+  }
+}

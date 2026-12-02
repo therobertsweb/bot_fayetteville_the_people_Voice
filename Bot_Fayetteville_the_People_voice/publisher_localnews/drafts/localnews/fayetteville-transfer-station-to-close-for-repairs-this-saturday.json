@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-14T18:59:30.613108+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/14/fayetteville-transfer-station-to-close-saturday-for-repairs/",
+      "title": "Fayetteville transfer station to close Saturday for repairs",
+      "image_url": "news-image:b9200fc1f6f6daff3860269385ab283f4e6d95dc57333cc0f088f0a0f5b35608",
+      "text": "Repairs to the facility’s drains will require closure of the facility on Saturday, Oct. 17.",
+      "published_at": "2026-10-14T18:56:15+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the closure of a local facility in Fayetteville for repairs.",
+    "title": "Fayetteville Transfer Station to Close for Repairs This Saturday",
+    "title_2": "Transfer Station Closure Scheduled for Repairs",
+    "subtitle": "The Fayetteville transfer station will be closed on Saturday, October 17, for necessary drain repairs.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#LocalNews",
+    "content_html": "<h2>Closure Details</h2><p>The Fayetteville transfer station will be temporarily closed on Saturday, October 17, to facilitate essential repairs to the facility's drainage system. This closure is necessary to ensure the continued safe and efficient operation of the station.</p><h2>Impact on Residents</h2><p>During the closure, residents are advised to plan accordingly for their waste disposal needs. The transfer station is a key resource for Fayetteville residents, and its temporary unavailability may require adjustments in waste management plans.</p><h2>Future Operations</h2><p>City officials expect the repairs to be completed promptly, allowing the transfer station to reopen for regular operations shortly thereafter. Updates will be provided to the community regarding the status of the repairs and the reopening date.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata regarding the transfer station's closure for repairs."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville transfer station to close Saturday for repairs",
+    "source_url": "https://fayettevilleflyer.com/2026/10/14/fayetteville-transfer-station-to-close-saturday-for-repairs/",
+    "published_at": "2026-10-14T18:56:15+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

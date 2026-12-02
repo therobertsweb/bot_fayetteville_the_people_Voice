@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-01T19:02:28.308338+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/01/red-clay-strays-st-paul-and-the-broken-bones-coming-to-walmart-amp-in-2027/",
+      "title": "Red Clay Strays, St. Paul and the Broken Bones coming to Walmart AMP in 2027",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/redclaystrays.jpg",
+      "text": "There are still a few shows yet to come in 2026, but the folks at the Walmart AMP are already working on next year's lineup.",
+      "published_at": "2026-10-01T18:58:09+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses upcoming concerts at Walmart AMP, which is a venue in Fayetteville.",
+    "title": "Exciting Concerts Announced for Walmart AMP in 2027",
+    "title_2": "Walmart AMP Reveals 2027 Concert Lineup",
+    "subtitle": "Red Clay Strays and St. Paul and the Broken Bones are set to perform at Walmart AMP next year.",
+    "tag_1": "#WalmartAMP",
+    "tag_2": "#LiveMusic",
+    "content_html": "<h2>Upcoming Performances at Walmart AMP</h2><p>As the year draws to a close, the Walmart AMP in Fayetteville is already gearing up for an exciting lineup of concerts in 2027. Among the notable acts announced are Red Clay Strays and St. Paul and the Broken Bones, both of which are expected to draw large crowds to the popular venue.</p><h2>What to Expect from the Lineup</h2><p>Red Clay Strays, known for their energetic performances and unique blend of Southern rock and country, are set to bring their dynamic sound to Fayetteville. Meanwhile, St. Paul and the Broken Bones, a soul band with a growing fanbase, promises to deliver an unforgettable show with their powerful vocals and engaging stage presence.</p><p>Fans of live music in the area can look forward to these performances as part of a broader effort by Walmart AMP to enhance its offerings and attract a diverse range of artists. The venue has become a staple in the Fayetteville community, providing entertainment options for residents and visitors alike.</p><h2>Looking Ahead</h2><p>While details on ticket sales and specific dates are yet to be announced, the excitement surrounding these upcoming shows is palpable. Local music lovers are encouraged to stay tuned for more information as the Walmart AMP continues to unveil its 2027 schedule, promising a year filled with memorable performances.</p>",
+    "fact_check_notes": "The article is based on the announcement of upcoming concerts at Walmart AMP, a venue in Fayetteville, ensuring a direct local connection."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Red Clay Strays, St. Paul and the Broken Bones coming to Walmart AMP in 2027",
+    "source_url": "https://fayettevilleflyer.com/2026/10/01/red-clay-strays-st-paul-and-the-broken-bones-coming-to-walmart-amp-in-2027/",
+    "published_at": "2026-10-01T18:58:09+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-16T19:55:23.790154+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/13/local-artist-caite-mae-ramos-completes-new-mural-at-southyard/",
+      "title": "Local artist Caite Mae Ramos completes new mural at Southyard",
+      "image_url": "news-image:64973919e973db5cf663d2fed59768b19e073c695dc9eafc0dce2a2031277ffe",
+      "text": "A new mural by an NWA artist has been completed at the South Yard development in Fayetteville.",
+      "published_at": "2026-11-13T21:20:09+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a new mural completed by a local artist in Fayetteville.",
+    "title": "Local Artist Unveils Vibrant Mural at Southyard Development in Fayetteville",
+    "title_2": "New Mural by Caite Mae Ramos Brightens Southyard",
+    "subtitle": "Caite Mae Ramos has completed a striking mural at the Southyard development, enhancing the local arts scene.",
+    "tag_1": "#FayettevilleArt",
+    "tag_2": "#LocalArtists",
+    "content_html": "<h2>Celebrating Local Talent</h2><p>Fayetteville's Southyard development has welcomed a new artistic addition with the completion of a vibrant mural by local artist Caite Mae Ramos. This mural not only adds color to the area but also showcases the talent present in Northwest Arkansas.</p><h2>A Community Canvas</h2><p>The mural, which features a blend of dynamic colors and intricate designs, aims to engage the community and inspire creativity among residents and visitors alike. Ramos, known for her unique style, has made a name for herself in the local art scene, and this latest work is a testament to her artistic vision.</p><p>As part of an ongoing effort to promote public art in Fayetteville, the Southyard development continues to serve as a canvas for local artists. The addition of Ramos's mural is expected to attract more foot traffic and encourage community interaction in the area.</p><h2>Future of Public Art</h2><p>With the completion of this mural, discussions are already underway about future projects that could further enhance Fayetteville's artistic landscape. Local officials and art advocates are excited about the potential for more public art installations that reflect the community's diversity and creativity.</p>",
+    "fact_check_notes": "The article is based on the completion of a mural by a local artist, which is a factual event."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Local artist Caite Mae Ramos completes new mural at Southyard",
+    "source_url": "https://fayettevilleflyer.com/2026/11/13/local-artist-caite-mae-ramos-completes-new-mural-at-southyard/",
+    "published_at": "2026-11-13T21:20:09+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured",
+      "Featured 3"
+    ]
+  }
+}

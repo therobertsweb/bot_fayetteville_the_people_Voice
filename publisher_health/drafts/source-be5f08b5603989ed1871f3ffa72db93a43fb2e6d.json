@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-04T14:59:12.100014+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Do you know signs of a stroke? BE FAST are the words to remember",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/01/nx-s1-6025502/stroke-acronym-be-fast"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/01/nx-s1-6025502/stroke-acronym-be-fast",
+      "title": "Do you know signs of a stroke? BE FAST are the words to remember",
+      "text": "Published: 2026-11-01T17:22:12-05:00. Feed description: Sen. Chris Murphy is expected to fully recover from his stroke. The acronym BE FAST can help you remember the symptoms of stroke and what to do when it happens: Call 911 quickly.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Do+you+know+signs+of+a+stroke%3F+BE+FAST+are+the+words+to+remember&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/01/nx-s1-6025502/stroke-acronym-be-fast",
+      "title": "Do you know signs of a stroke? BE FAST are the words to remember",
+      "text": "Published: 2026-11-01T17:22:12-05:00. Feed description: Sen. Chris Murphy is expected to fully recover from his stroke. The acronym BE FAST can help you remember the symptoms of stroke and what to do when it happens: Call 911 quickly.",
+      "image_url": "news-image:be5f08b5603989ed1871f3ffa72db93a43fb2e6dd50824a51368985f4c9917d7"
+    }
+  ],
+  "draft": {
+    "title": "Do you know signs of a stroke? BE FAST are the words to remember",
+    "title_2": "Recognizing Stroke Symptoms with BE FAST",
+    "subtitle": "The acronym BE FAST helps identify stroke symptoms and emphasizes the importance of immediate action, such as calling 911.",
+    "tag_1": "#StrokeAwareness",
+    "tag_2": "#HealthTips",
+    "content_html": "<p>Understanding the signs of a stroke is crucial for timely intervention. The acronym BE FAST serves as a helpful reminder of the symptoms to watch for: Balance issues, Eye problems, Facial drooping, Arm weakness, Speech difficulties, and Time to call emergency services.</p><p>Prompt recognition and action can significantly impact recovery outcomes. In light of recent health discussions, including the case of Sen. Chris Murphy, awareness of these symptoms is more important than ever. If you or someone you know exhibits these signs, calling 911 immediately can save a life.</p><p>For more information on stroke awareness and the BE FAST acronym, visit NPR's detailed coverage.</p>",
+    "fact_check_notes": "The information regarding the BE FAST acronym and its significance in recognizing stroke symptoms is supported by the source material.",
+    "_url": "source-be5f08b5603989ed1871f3ffa72db93a43fb2e6d"
+  }
+}

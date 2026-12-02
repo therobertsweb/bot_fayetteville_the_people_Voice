@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-16T20:48:22.838753+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/16/fayetteville-public-meetings-nov-16-20-2026/",
+      "title": "Fayetteville public meetings: Nov. 16-20, 2026",
+      "image_url": "news-image:0a6ebc0de13be865afb61e7464a03eaae6940551b73e74130a56271534f6c90e",
+      "text": "City Council, Advertising and Promotion Commission, Environmental Action Committee, and more.",
+      "published_at": "2026-11-16T15:16:19+00:00",
+      "categories": [
+        "Featured 3",
+        "Public Meetings"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article outlines upcoming public meetings in Fayetteville, which directly affects local residents.",
+    "title": "Upcoming Public Meetings in Fayetteville: November 16-20, 2026",
+    "title_2": "Fayetteville Public Meetings Scheduled for This Week",
+    "subtitle": "Fayetteville residents can participate in various public meetings this week, including the City Council and Environmental Action Committee.",
+    "tag_1": "#FayettevilleMeetings",
+    "tag_2": "#CommunityEngagement",
+    "content_html": "<h2>City Council Meeting</h2><p>The Fayetteville City Council will convene this week to discuss important local issues. Residents are encouraged to attend and voice their opinions on matters affecting the community.</p><h2>Advertising and Promotion Commission</h2><p>Another key meeting will be held by the Advertising and Promotion Commission, focusing on strategies to enhance Fayetteville's tourism and local business support. This is a great opportunity for local business owners to engage with the commission.</p><h2>Environmental Action Committee</h2><p>The Environmental Action Committee will also meet, addressing sustainability initiatives and community environmental concerns. Participation from residents interested in environmental issues is highly encouraged.</p><p>These meetings are vital for fostering community involvement and ensuring that residents have a say in local governance. For those unable to attend in person, options for virtual participation may be available.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about public meetings in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville public meetings: Nov. 16-20, 2026",
+    "source_url": "https://fayettevilleflyer.com/2026/11/16/fayetteville-public-meetings-nov-16-20-2026/",
+    "published_at": "2026-11-16T15:16:19+00:00",
+    "categories": [
+      "Featured 3",
+      "Public Meetings"
+    ]
+  }
+}

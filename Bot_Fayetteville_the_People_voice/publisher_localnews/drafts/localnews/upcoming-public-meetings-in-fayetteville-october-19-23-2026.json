@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-19T14:06:37.405475+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/19/fayetteville-public-meetings-oct-19-23-2026/",
+      "title": "Fayetteville public meetings: Oct. 19-23, 2026",
+      "image_url": "news-image:8310730769de85430cfce591d6cbfc1f1f2f6f0d17381b458d60f3045db9106f",
+      "text": "FPL Board Of Trustees, City Council meeting, Fayetteville Arts Council and more.",
+      "published_at": "2026-10-19T14:05:23+00:00",
+      "categories": [
+        "Uncategorized"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses upcoming public meetings in Fayetteville, which directly affects the community.",
+    "title": "Upcoming Public Meetings in Fayetteville: October 19-23, 2026",
+    "title_2": "Fayetteville's Public Meetings This Week",
+    "subtitle": "Residents can participate in various public meetings, including the City Council and Arts Council sessions.",
+    "tag_1": "#FayettevilleMeetings",
+    "tag_2": "#CommunityEngagement",
+    "content_html": "<h2>Fayetteville Public Meetings Scheduled</h2><p>This week, Fayetteville residents have several opportunities to engage with local governance and community initiatives. Key meetings include sessions held by the FPL Board of Trustees and the City Council.</p><h2>City Council and Arts Council Meetings</h2><p>The City Council will convene to discuss important city matters, while the Fayetteville Arts Council will focus on upcoming cultural events and initiatives. These meetings are open to the public, encouraging community participation and input.</p><p>Residents are encouraged to attend and voice their opinions on issues that affect their neighborhoods and the broader Fayetteville area. Engaging in these discussions is vital for fostering a strong community connection.</p><h2>Importance of Community Involvement</h2><p>Public meetings serve as a platform for residents to stay informed about city developments and to contribute to decision-making processes. Participation in these gatherings not only enhances transparency but also strengthens civic engagement.</p>",
+    "fact_check_notes": "The article is based on the provided metadata regarding public meetings in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville public meetings: Oct. 19-23, 2026",
+    "source_url": "https://fayettevilleflyer.com/2026/10/19/fayetteville-public-meetings-oct-19-23-2026/",
+    "published_at": "2026-10-19T14:05:23+00:00",
+    "categories": [
+      "Uncategorized"
+    ]
+  }
+}

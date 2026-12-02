@@ -1,0 +1,16 @@
+[Unit]
+Description=Recopilación electoral de Arkansas
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Desktop/bot_publica_10min
+ExecStart=/usr/bin/python3 -u %h/Desktop/bot_publica_10min/ELECCIONES/bot.py --watch
+Restart=on-failure
+RestartSec=300
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

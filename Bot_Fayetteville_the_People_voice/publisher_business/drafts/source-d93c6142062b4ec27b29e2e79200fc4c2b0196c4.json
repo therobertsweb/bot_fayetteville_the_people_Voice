@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-30T09:18:14.428196+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Candy prices got you scared stiff? What to know about the cost of Halloween this year",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/30/nx-s1-6018566/halloween-candy-prices-chocolate"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/30/nx-s1-6018566/halloween-candy-prices-chocolate",
+      "title": "Candy prices got you scared stiff? What to know about the cost of Halloween this year",
+      "text": "Published: 2026-10-30T05:00:00-04:00. Feed description: Prices for candy, the most popular Halloween purchase, and gum have risen 7.7% in one year and are up more than 18% in two years, according to the latest federal data.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Candy+prices+got+you+scared+stiff%3F+What+to+know+about+the+cost+of+Halloween+this+year&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/30/nx-s1-6018566/halloween-candy-prices-chocolate",
+      "title": "Candy prices got you scared stiff? What to know about the cost of Halloween this year",
+      "text": "Published: 2026-10-30T05:00:00-04:00. Feed description: Prices for candy, the most popular Halloween purchase, and gum have risen 7.7% in one year and are up more than 18% in two years, according to the latest federal data.",
+      "image_url": "news-image:d93c6142062b4ec27b29e2e79200fc4c2b0196c4036752d4ecff44f7942a10ec"
+    }
+  ],
+  "draft": {
+    "title": "Candy prices got you scared stiff? What to know about the cost of Halloween this year",
+    "title_2": "Rising Candy Prices Impact Halloween Costs",
+    "subtitle": "Candy prices have increased significantly, with a 7.7% rise in the past year and over 18% in two years, affecting Halloween budgets.",
+    "tag_1": "#Halloween2026",
+    "tag_2": "#CandyPrices",
+    "content_html": "<p>This year, Halloween enthusiasts may feel the pinch as candy prices have surged. Recent federal data indicates that prices for candy and gum have risen by 7.7% over the past year alone, and they have increased by more than 18% over the last two years. This trend could lead to higher overall costs for Halloween celebrations, as candy remains a staple purchase for many.</p><p>As families prepare for the holiday, the rising costs may prompt some to reconsider their spending on treats and decorations. The increase in candy prices reflects broader economic trends affecting consumer goods, making it essential for shoppers to plan their budgets accordingly.</p>",
+    "fact_check_notes": "The article cites federal data regarding candy price increases, confirming the stated percentages.",
+    "_url": "source-d93c6142062b4ec27b29e2e79200fc4c2b0196c4"
+  }
+}

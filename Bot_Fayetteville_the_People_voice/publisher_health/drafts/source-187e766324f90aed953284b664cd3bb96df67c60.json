@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-22T09:48:49.501136+00:00",
+  "category": "health",
+  "trend": {
+    "query": "High health costs squeeze workers, even if you have good insurance through a job",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/22/nx-s1-6008153/health-insurance-costs-kff-commonwealth"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/22/nx-s1-6008153/health-insurance-costs-kff-commonwealth",
+      "title": "High health costs squeeze workers, even if you have good insurance through a job",
+      "text": "Published: 2026-10-22T05:00:00-04:00. Feed description: About 157 million Americans get their health insurance through work. A survey of employers shows a moderate price uptick this year, but workers still say health costs are a top concern.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=High+health+costs+squeeze+workers%2C+even+if+you+have+good+insurance+through+a+job&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/22/nx-s1-6008153/health-insurance-costs-kff-commonwealth",
+      "title": "High health costs squeeze workers, even if you have good insurance through a job",
+      "text": "Published: 2026-10-22T05:00:00-04:00. Feed description: About 157 million Americans get their health insurance through work. A survey of employers shows a moderate price uptick this year, but workers still say health costs are a top concern.",
+      "image_url": "news-image:187e766324f90aed953284b664cd3bb96df67c600c78a54597964d2bd9aa5d84"
+    }
+  ],
+  "draft": {
+    "title": "High health costs squeeze workers, even if you have good insurance through a job",
+    "title_2": "Rising Health Costs Challenge Workers with Insurance",
+    "subtitle": "Despite having employer-sponsored health insurance, many workers face increasing health costs, raising concerns about affordability and access to care.",
+    "tag_1": "#HealthInsurance",
+    "tag_2": "#HealthcareCosts",
+    "content_html": "<p>Approximately 157 million Americans rely on employer-sponsored health insurance, yet many are feeling the financial strain of rising healthcare costs. A recent survey of employers indicates a moderate increase in health insurance prices this year, but workers continue to express significant concerns about their out-of-pocket expenses.</p><p>This situation highlights a growing disconnect between the availability of health insurance and the actual affordability of healthcare services. Even with coverage, many employees are finding it challenging to manage the costs associated with medical care, prompting discussions about the sustainability of current health insurance models.</p><p>As the landscape of healthcare continues to evolve, it remains crucial for both employers and policymakers to address these issues to ensure that health insurance remains a viable option for American workers.</p>",
+    "fact_check_notes": "The article is based on a survey of employers regarding health insurance costs and the impact on workers. It does not provide specific statistics or quotes.",
+    "_url": "source-187e766324f90aed953284b664cd3bb96df67c60"
+  }
+}

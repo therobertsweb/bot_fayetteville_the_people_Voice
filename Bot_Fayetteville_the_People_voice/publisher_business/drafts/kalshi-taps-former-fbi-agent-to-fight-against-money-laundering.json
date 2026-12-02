@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T19:20:29.301755+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Kalshi taps former FBI agent to fight against money laundering",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/09/nx-s1-5996683/kalshi-fbi-sean-fern-money-laundering"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5996683/kalshi-fbi-sean-fern-money-laundering",
+      "title": "Kalshi taps former FBI agent to fight against money laundering",
+      "text": "Published: 2026-10-09T18:23:11-04:00. Feed description: The prediction market company says it wants to prevent its platform from being abused by criminals. The company is facing mounting pressure over market manipulation and insider trading on the site.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Kalshi+taps+former+FBI+agent+to+fight+against+money+laundering&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5996683/kalshi-fbi-sean-fern-money-laundering",
+      "title": "Kalshi taps former FBI agent to fight against money laundering",
+      "text": "Published: 2026-10-09T18:23:11-04:00. Feed description: The prediction market company says it wants to prevent its platform from being abused by criminals. The company is facing mounting pressure over market manipulation and insider trading on the site.",
+      "image_url": "news-image:cc519232dff8875913814d8a1d069822a119f60070ad3fa0c55a101b74a4e518"
+    }
+  ],
+  "draft": {
+    "title": "Kalshi taps former FBI agent to fight against money laundering",
+    "title_2": "Kalshi hires ex-FBI agent to combat money laundering",
+    "subtitle": "Kalshi, a prediction market company, has appointed a former FBI agent to enhance its anti-money laundering efforts amid concerns over market manipulation and insider trading.",
+    "tag_1": "#MoneyLaundering",
+    "tag_2": "#BusinessNews",
+    "content_html": "<p>Kalshi, a company specializing in prediction markets, has announced the hiring of a former FBI agent to strengthen its measures against money laundering. This decision comes as the company faces increasing scrutiny regarding potential market manipulation and insider trading activities on its platform.</p><p>The appointment aims to bolster Kalshi's compliance and security protocols, ensuring that its services are not exploited by criminals. As the regulatory landscape evolves, Kalshi is taking proactive steps to maintain the integrity of its market and protect its users.</p><p>For more information, visit the source: <a href=\"https://www.npr.org/2026/10/09/nx-s1-5996683/kalshi-fbi-sean-fern-money-laundering\">NPR</a>.</p>",
+    "fact_check_notes": "The article confirms Kalshi's hiring of a former FBI agent and the context of increasing scrutiny over its operations."
+  }
+}

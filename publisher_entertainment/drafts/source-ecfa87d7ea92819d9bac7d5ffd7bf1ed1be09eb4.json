@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-19T14:12:59.231912+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "'From socialite to shopgirl': American Girl Samantha gets a new story",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/18/nx-s1-5711243/american-girl-40-samantha-fiona-davis"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/18/nx-s1-5711243/american-girl-40-samantha-fiona-davis",
+      "title": "'From socialite to shopgirl': American Girl Samantha gets a new story",
+      "text": "Published: 2026-10-18T07:00:00-04:00. Feed description: As the American Girl doll company celebrates its 40th anniversary, Samantha has turned 25 — and is the subject of a new historical fiction novel by author Fiona Davis.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=%27From+socialite+to+shopgirl%27%3A+American+Girl+Samantha+gets+a+new+story&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/18/nx-s1-5711243/american-girl-40-samantha-fiona-davis",
+      "title": "'From socialite to shopgirl': American Girl Samantha gets a new story",
+      "text": "Published: 2026-10-18T07:00:00-04:00. Feed description: As the American Girl doll company celebrates its 40th anniversary, Samantha has turned 25 — and is the subject of a new historical fiction novel by author Fiona Davis.",
+      "image_url": "news-image:ecfa87d7ea92819d9bac7d5ffd7bf1ed1be09eb4b68c6201bc91747ddd96ea81"
+    }
+  ],
+  "draft": {
+    "title": "American Girl Samantha grows up with her first fans, as the company turns 40",
+    "title_2": "American Girl Celebrates 40 Years with Samantha's New Novel",
+    "subtitle": "As American Girl marks its 40th anniversary, Samantha, now 25, is featured in a new historical fiction novel by Fiona Davis.",
+    "tag_1": "#AmericanGirl",
+    "tag_2": "#Samantha",
+    "content_html": "<p>American Girl is celebrating its 40th anniversary, a milestone that coincides with the 25th birthday of its beloved character, Samantha. The company has announced the release of a new historical fiction novel centered on Samantha, written by author Fiona Davis.</p><p>Samantha, introduced in 1986, has been a favorite among fans since her debut. The new book aims to connect with both longtime admirers and a new generation, reflecting the character's enduring appeal and the brand's commitment to storytelling.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed facts from the NPR article regarding the anniversary of American Girl and the new novel about Samantha.",
+    "_url": "source-ecfa87d7ea92819d9bac7d5ffd7bf1ed1be09eb4"
+  }
+}

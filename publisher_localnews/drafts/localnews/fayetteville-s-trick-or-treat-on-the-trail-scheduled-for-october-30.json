@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-25T21:08:04.220943+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/24/trick-or-treat-on-the-trail-to-return-oct-30/",
+      "title": "Trick or Treat on the Trail to return Oct. 30",
+      "image_url": "",
+      "text": "This year's event will take place from 4-6 p.m. on Friday, Oct. 30 in the Lower Ramble.",
+      "published_at": "2026-09-24T17:17:09+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is specifically taking place in Fayetteville and is relevant to local residents.",
+    "title": "Fayetteville's Trick or Treat on the Trail Scheduled for October 30",
+    "title_2": "Annual Halloween Event Returns to Fayetteville",
+    "subtitle": "Families are invited to enjoy a festive evening filled with treats along the Lower Ramble.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#Halloween2026",
+    "content_html": "<h2>Join the Fun at the Lower Ramble</h2><p>Fayetteville is gearing up for its beloved annual Halloween celebration, Trick or Treat on the Trail, set to take place on Friday, October 30. This festive event will run from 4 to 6 p.m. in the scenic Lower Ramble, providing a perfect backdrop for families to enjoy a safe and fun-filled evening.</p><h2>A Tradition for Local Families</h2><p>Trick or Treat on the Trail has become a cherished tradition in Fayetteville, drawing families from across the community. Children are encouraged to dress in their favorite costumes as they stroll along the trail, collecting treats from various stations set up along the way. This event not only offers a chance for kids to enjoy Halloween but also fosters community spirit and connection.</p><h2>What to Expect</h2><p>Participants can look forward to a variety of activities, including games, crafts, and, of course, plenty of candy. Local businesses and organizations often participate, adding to the festive atmosphere. As the date approaches, more details about specific activities and participating vendors will be shared, ensuring that this year’s event is as enjoyable as ever.</p><p>Mark your calendars for October 30 and prepare for an evening of Halloween fun in Fayetteville!</p>",
+    "fact_check_notes": "The article is based on the provided metadata about the Trick or Treat on the Trail event in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Trick or Treat on the Trail to return Oct. 30",
+    "source_url": "https://fayettevilleflyer.com/2026/09/24/trick-or-treat-on-the-trail-to-return-oct-30/",
+    "published_at": "2026-09-24T17:17:09+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

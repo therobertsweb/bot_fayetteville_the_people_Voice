@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-11-16T20:46:00.198102+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/16/for-nearly-20-years-arts-place-has-made-room-for-thanksgiving/",
+      "title": "For nearly 20 years, Art’s Place has made room for Thanksgiving",
+      "image_url": "news-image:cae7ab6199519e0c45bdb4d4db7da52ca08ecfda1c649c7f540a6387745078b3",
+      "text": "A tradition that began about two decades ago makes room for a different kind of gathering.",
+      "published_at": "2026-11-17T00:59:31+00:00",
+      "categories": [
+        "Arts & Events",
+        "Columns & Features",
+        "Featured 2",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a local tradition in Fayetteville related to Thanksgiving.",
+    "title": "Art’s Place Celebrates Nearly Two Decades of Thanksgiving Gatherings",
+    "title_2": "Thanksgiving Tradition at Art’s Place Marks 20 Years",
+    "subtitle": "Art’s Place in Fayetteville has hosted a unique Thanksgiving gathering for nearly 20 years.",
+    "tag_1": "#Thanksgiving",
+    "tag_2": "#FayettevilleTraditions",
+    "content_html": "<h2>A Local Thanksgiving Tradition</h2><p>For almost 20 years, Art’s Place in Fayetteville has opened its doors to the community for a special Thanksgiving gathering. This event has become a cherished tradition, welcoming individuals and families to come together and celebrate the holiday in a warm and inviting atmosphere.</p><h2>A Different Kind of Gathering</h2><p>Unlike typical family gatherings, Art’s Place offers a unique experience where people from all walks of life can connect over a shared meal. The event emphasizes inclusivity, ensuring that no one feels alone during the holiday season. Many attendees look forward to this occasion as a chance to meet new friends and enjoy a festive meal.</p><p>As the Thanksgiving gathering approaches this year, Art’s Place continues to prepare for another successful event. The community’s support has been instrumental in sustaining this tradition, and organizers are excited to welcome both returning guests and newcomers alike.</p><h2>Looking Ahead</h2><p>With nearly two decades of history, the Thanksgiving gathering at Art’s Place is a testament to the spirit of community in Fayetteville. As the event continues to grow, it remains a vital part of the local culture, reminding everyone of the importance of togetherness during the holiday season.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about a Thanksgiving tradition at Art's Place in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "For nearly 20 years, Art’s Place has made room for Thanksgiving",
+    "source_url": "https://fayettevilleflyer.com/2026/11/16/for-nearly-20-years-arts-place-has-made-room-for-thanksgiving/",
+    "published_at": "2026-11-17T00:59:31+00:00",
+    "categories": [
+      "Arts & Events",
+      "Columns & Features",
+      "Featured 2",
+      "Featured 3"
+    ]
+  }
+}

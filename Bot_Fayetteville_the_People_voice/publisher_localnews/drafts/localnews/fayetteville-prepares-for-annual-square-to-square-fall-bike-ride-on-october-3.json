@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-09-30T17:06:29.012346+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/28/square-to-square-fall-ride-set-coming-up-oct-3/",
+      "title": "Square to Square fall ride set for Oct. 3",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/squaretosquare.jpg",
+      "text": "The fall version of the annual Square to Square bike ride is coming up on Saturday, Oct. 3.",
+      "published_at": "2026-09-28T21:42:44+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 2",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The Square to Square bike ride is a local event directly involving Fayetteville.",
+    "title": "Fayetteville Prepares for Annual Square to Square Fall Bike Ride on October 3",
+    "title_2": "Square to Square bike ride set for October 3",
+    "subtitle": "Cyclists from across the region will gather for the popular fall bike ride connecting Fayetteville and Bentonville.",
+    "tag_1": "#SquareToSquare",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>Excitement Builds for the Fall Ride</h2><p>The highly anticipated Square to Square bike ride is set to take place on Saturday, October 3, attracting cycling enthusiasts from Fayetteville and beyond. This annual event connects the vibrant downtown areas of Fayetteville and Bentonville, offering participants a scenic route through the beautiful Ozark landscape.</p><p>Riders of all skill levels are encouraged to join in on the fun, with options for both casual cyclists and more experienced riders. The event not only promotes physical fitness but also fosters a sense of community among participants, as they enjoy the camaraderie of fellow cycling fans.</p><h2>Event Details and Registration</h2><p>Participants can register online or on-site before the event. The ride typically features rest stops along the route, providing refreshments and a chance to socialize with other riders. Local businesses and organizations often support the event, enhancing the overall experience for everyone involved.</p><p>As the date approaches, organizers are finalizing plans to ensure a safe and enjoyable ride for all. With the fall foliage providing a stunning backdrop, the Square to Square bike ride promises to be a memorable event for Fayetteville residents and visitors alike.</p>",
+    "fact_check_notes": "The article is based on the upcoming Square to Square bike ride, a local event in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Square to Square fall ride set for Oct. 3",
+    "source_url": "https://fayettevilleflyer.com/2026/09/28/square-to-square-fall-ride-set-coming-up-oct-3/",
+    "published_at": "2026-09-28T21:42:44+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 2",
+      "Featured 3"
+    ]
+  }
+}

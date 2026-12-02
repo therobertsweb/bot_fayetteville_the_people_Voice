@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T19:45:29.849013+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "Nearly two million people are behind bars in the US. How did we get here?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/16/nx-s1-6042432/nearly-two-million-people-are-behind-bars-in-the-us-how-did-we-get-here"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/16/nx-s1-6042432/nearly-two-million-people-are-behind-bars-in-the-us-how-did-we-get-here",
+      "title": "Nearly two million people are behind bars in the US. How did we get here?",
+      "text": "Published: 2026-11-16T12:34:07-05:00. Feed description: Lynn Novick's new, four-part PBS documentary series, Crime and Punishment in America , goes inside the U.S. prison system and explores how our approach to criminals has changed over time.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Nearly+two+million+people+are+behind+bars+in+the+US.+How+did+we+get+here%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/16/nx-s1-6042432/nearly-two-million-people-are-behind-bars-in-the-us-how-did-we-get-here",
+      "title": "Nearly two million people are behind bars in the US. How did we get here?",
+      "text": "Published: 2026-11-16T12:34:07-05:00. Feed description: Lynn Novick's new, four-part PBS documentary series, Crime and Punishment in America , goes inside the U.S. prison system and explores how our approach to criminals has changed over time.",
+      "image_url": "news-image:b6fad77edfaa375c3980563a04f6231d7d96d66331f129a7356e56ce25e5e605"
+    }
+  ],
+  "draft": {
+    "title": "Nearly two million people are behind bars in the US. How did we get here?",
+    "title_2": "Exploring America's Prison Population",
+    "subtitle": "A new PBS documentary series examines the evolution of the U.S. prison system and its impact on nearly two million incarcerated individuals.",
+    "tag_1": "#CriminalJustice",
+    "tag_2": "#PrisonReform",
+    "content_html": "<p>Nearly two million individuals are currently incarcerated in the United States, a figure that raises significant questions about the country's criminal justice system. Lynn Novick's new PBS documentary series, <em>Crime and Punishment in America</em>, delves into the historical context and evolving policies that have contributed to this staggering number.</p><p>The series aims to provide insights into how societal attitudes towards crime and punishment have shifted over the years. By examining various aspects of the prison system, it seeks to illuminate the complexities behind the statistics and the human stories that often go unheard.</p><p>As the documentary unfolds, it invites viewers to reflect on the implications of mass incarceration and the potential paths forward for reforming the system.</p><p>Sources: <a href=\"https://www.npr.org/2026/11/16/nx-s1-6042432/nearly-two-million-people-are-behind-bars-in-the-us-how-did-we-get-here\">NPR</a></p>",
+    "fact_check_notes": "The article discusses the U.S. prison population and the PBS documentary series. It does not provide specific statistics or personal accounts.",
+    "_url": "source-b6fad77edfaa375c3980563a04f6231d7d96d663"
+  }
+}

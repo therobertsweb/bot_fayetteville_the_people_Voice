@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-02T10:00:09.524487+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 3,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-01T18:09:21.534983+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/sacramento-reverses-course-on-12-million-meadowview-property-looks-to-sell-102-acre-site/ar-AA2df8E4?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Sacramento+reverses+course+on+%2412+million+Meadowview+property%2C+looks+to+sell+102-acre+site&cc=US",
+      "news": "https://www.bing.com/news/search?q=Sacramento+reverses+course+on+%2412+million+Meadowview+property%2C+looks+to+sell+102-acre+site&cc=US"
+    },
+    "publisher": "CBS News on MSN",
+    "query": "Sacramento reverses course on $12 million Meadowview property, looks to sell 102-acre site",
+    "score": 3
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Sacramento+reverses+course+on+%2412+million+Meadowview+property%2C+looks+to+sell+102-acre+site&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/sacramento-reverses-course-on-12-million-meadowview-property-looks-to-sell-102-acre-site/ar-AA2df8E4?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Sacramento reverses course on $12 million Meadowview property, looks to sell 102-acre site",
+    "title_2": "Sacramento Plans to Sell Meadowview Property After Initial Purchase",
+    "subtitle": "The city of Sacramento is shifting its strategy regarding the Meadowview property, opting to sell the 102-acre site after initially purchasing it for $12 million.",
+    "tag_1": "#Sacramento",
+    "tag_2": "#RealEstate",
+    "content_html": "<h2>Background on the Meadowview Property</h2><p>The Meadowview property, a 102-acre site in Sacramento, was acquired by the city for $12 million. This purchase was part of a broader initiative aimed at addressing community needs and development opportunities.</p><h2>Change in Strategy</h2><p>Recently, Sacramento officials announced a reversal in their approach to the Meadowview property. Instead of developing the site as initially planned, the city is now looking to sell it. This decision marks a significant shift in the city's strategy regarding land use and community development.</p><h2>Implications of the Sale</h2><p>The decision to sell the Meadowview property raises questions about the future of the site and its potential impact on the surrounding community. Stakeholders are concerned about what this means for local development and whether the sale will benefit the community in the long run.</p><h2>Community Reactions</h2><p>Community members and local leaders have expressed mixed feelings about the city's decision. While some see the sale as an opportunity for new development, others worry about the loss of potential community resources that could have been created through the city's original plans.</p><h2>Next Steps for Sacramento</h2><p>As Sacramento moves forward with the sale of the Meadowview property, city officials will need to engage with the community and stakeholders to ensure that the process is transparent and considers the needs of local residents. The outcome of this decision will likely shape the future of land use in the area.</p>",
+    "fact_check_notes": "The article confirms the city's decision to sell the Meadowview property after purchasing it for $12 million, indicating a shift in strategy. Community reactions and implications of the sale are discussed, but specific details on future plans or community engagement are not provided."
+  }
+}

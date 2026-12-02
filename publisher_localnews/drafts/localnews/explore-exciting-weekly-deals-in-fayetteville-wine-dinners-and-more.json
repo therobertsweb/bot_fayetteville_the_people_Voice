@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-05T23:29:52.450000+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/05/weekly-deals-more-wine-dinner-dr-pepper-tenders-brides-of-funkenstein-and-more/",
+      "title": "Weekly deals & more: Wine dinner, Dr. Pepper tenders, Brides of Funkenstein, and more",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/balletto.jpg",
+      "text": "Sales, specials, deals, discounts, and more from the local places that keep the Flyer alive.",
+      "published_at": "2026-10-05T23:28:22+00:00",
+      "categories": [
+        "Featured 3",
+        "Weekly Deals"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses local deals and events that directly involve Fayetteville businesses.",
+    "title": "Explore Exciting Weekly Deals in Fayetteville: Wine Dinners and More",
+    "title_2": "Discover Local Specials and Events This Week",
+    "subtitle": "Fayetteville residents can enjoy a variety of deals and events, including a wine dinner and unique menu items from local eateries.",
+    "tag_1": "#FayettevilleDeals",
+    "tag_2": "#LocalEvents",
+    "content_html": "<h2>Weekly Highlights for Fayetteville Residents</h2><p>This week in Fayetteville, local businesses are offering a range of exciting deals and events that cater to food lovers and entertainment seekers alike. From special dining experiences to unique menu items, there’s something for everyone to enjoy.</p><h2>Wine Dinner and Culinary Delights</h2><p>One of the standout events is a wine dinner hosted by a popular local restaurant, where patrons can indulge in a carefully curated menu paired with exquisite wines. This event promises to be a delightful evening for those looking to explore new flavors and enjoy a night out.</p><p>Additionally, local eateries are featuring special items, such as Dr. Pepper tenders, which have quickly become a fan favorite. These unique offerings highlight the creativity and culinary talent present in Fayetteville’s dining scene.</p><h2>Community Engagement and Fun</h2><p>In addition to dining deals, Fayetteville is buzzing with community events, including performances by local artists and themed nights at various venues. Events like these not only provide entertainment but also foster a sense of community among residents.</p><p>As the week unfolds, residents are encouraged to explore these deals and participate in local events, supporting the businesses that contribute to Fayetteville’s vibrant culture.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about local deals and events in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekly deals & more: Wine dinner, Dr. Pepper tenders, Brides of Funkenstein, and more",
+    "source_url": "https://fayettevilleflyer.com/2026/10/05/weekly-deals-more-wine-dinner-dr-pepper-tenders-brides-of-funkenstein-and-more/",
+    "published_at": "2026-10-05T23:28:22+00:00",
+    "categories": [
+      "Featured 3",
+      "Weekly Deals"
+    ]
+  }
+}

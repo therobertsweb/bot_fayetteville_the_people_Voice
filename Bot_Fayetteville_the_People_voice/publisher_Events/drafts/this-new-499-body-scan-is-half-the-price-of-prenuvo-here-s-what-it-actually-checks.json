@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-06T20:41:46.255325+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 10,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-06T20:25:27.313035+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/this-new-499-body-scan-is-half-the-price-of-prenuvo-heres-what-it-actually-checks/ar-AA2dH5jH?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=This+New+%24499+Body+Scan+Is+Half+the+Price+of+Prenuvo.+Here%27s+What+It+Actually+Checks.&cc=US",
+      "news": "https://www.bing.com/news/search?q=This+New+%24499+Body+Scan+Is+Half+the+Price+of+Prenuvo.+Here%27s+What+It+Actually+Checks.&cc=US"
+    },
+    "publisher": "Women's Health on MSN",
+    "query": "This New $499 Body Scan Is Half the Price of Prenuvo. Here's What It Actually Checks.",
+    "score": 10
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=This+New+%24499+Body+Scan+Is+Half+the+Price+of+Prenuvo.+Here%27s+What+It+Actually+Checks.&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/this-new-499-body-scan-is-half-the-price-of-prenuvo-heres-what-it-actually-checks/ar-AA2dH5jH?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "This New $499 Body Scan Is Half the Price of Prenuvo. Here's What It Actually Checks.",
+    "title_2": "Affordable Body Scan Offers Health Insights",
+    "subtitle": "A new body scan priced at $499 provides a cost-effective alternative to Prenuvo, offering insights into various health conditions.",
+    "tag_1": "#HealthTech",
+    "tag_2": "#BodyScan",
+    "content_html": "<h2>Introduction to the New Body Scan</h2><p>A recently introduced body scan priced at $499 is gaining attention as a more affordable alternative to the Prenuvo scan, which is known for its higher cost. This new option aims to make health screenings more accessible to a broader audience.</p><h2>What the Body Scan Checks</h2><p>The body scan is designed to detect a range of health issues, including potential tumors and other abnormalities. It utilizes advanced imaging technology to provide detailed insights into the body’s internal structures.</p><h2>Comparison with Prenuvo</h2><p>Prenuvo has been recognized for its comprehensive health assessments but comes with a significantly higher price tag. The introduction of this new scan at half the price could appeal to individuals seeking preventive health measures without the financial burden.</p><h2>Potential Impact on Health Screenings</h2><p>By offering a more budget-friendly option, this body scan may encourage more people to undergo regular health screenings. Early detection of health issues can lead to better outcomes and more effective treatment options.</p><h2>Conclusion</h2><p>As healthcare costs continue to rise, innovations like this affordable body scan could play a crucial role in promoting preventive care. Individuals interested in their health may find this option to be a valuable tool in monitoring their well-being.</p>",
+    "fact_check_notes": "The article discusses a new body scan priced at $499, which is half the cost of Prenuvo, and outlines its purpose and potential impact on health screenings."
+  }
+}

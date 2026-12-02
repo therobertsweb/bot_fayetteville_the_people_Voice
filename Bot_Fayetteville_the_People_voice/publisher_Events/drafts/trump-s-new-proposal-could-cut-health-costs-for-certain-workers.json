@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-03T13:15:18.146886+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 10,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-03T11:02:06.911512+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/trump-s-new-proposal-could-cut-health-costs-for-certain-workers/ar-AA2dpXKO?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Trump%E2%80%99s+new+proposal+could+cut+health+costs+for+certain+workers&cc=US",
+      "news": "https://www.bing.com/news/search?q=Trump%E2%80%99s+new+proposal+could+cut+health+costs+for+certain+workers&cc=US"
+    },
+    "publisher": "FinanceBuzz on MSN",
+    "query": "Trump’s new proposal could cut health costs for certain workers",
+    "score": 10
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Trump%E2%80%99s+new+proposal+could+cut+health+costs+for+certain+workers&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/trump-s-new-proposal-could-cut-health-costs-for-certain-workers/ar-AA2dpXKO?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Trump’s New Proposal Could Cut Health Costs for Certain Workers",
+    "title_2": "Trump Proposes Health Cost Cuts for Specific Workers",
+    "subtitle": "The proposal aims to reduce healthcare expenses for certain employee groups, potentially impacting their financial burden.",
+    "tag_1": "#HealthCare",
+    "tag_2": "#TrumpProposal",
+    "content_html": "<h2>Overview of the Proposal</h2><p>Former President Donald Trump has introduced a new proposal aimed at reducing healthcare costs for specific groups of workers. This initiative is part of his broader strategy to address healthcare affordability in the United States.</p><h2>Targeted Worker Groups</h2><p>The proposal specifically focuses on employees in sectors that have been historically burdened by high healthcare expenses. By targeting these groups, the plan seeks to alleviate some of the financial pressures they face.</p><h2>Potential Impact on Healthcare Costs</h2><p>If implemented, the proposal could lead to significant reductions in out-of-pocket healthcare costs for the affected workers. This could enhance their overall financial well-being and access to necessary medical services.</p><h2>Context and Considerations</h2><p>While the proposal has garnered attention, it remains to be seen how it will be received by lawmakers and whether it will gain traction in the current political climate. The effectiveness of such measures in achieving lasting healthcare reform is also a topic of debate.</p><p>As discussions continue, stakeholders in the healthcare sector will be closely monitoring the developments surrounding this proposal. The implications for both workers and employers could be substantial, depending on the final outcomes.</p>",
+    "fact_check_notes": "The analysis is based on the proposal's intent and potential impact as reported, without speculation on political reception or outcomes."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-30T09:18:20.609249+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "How powerful is Elon Musk? How his political influence compares to past U.S. moguls",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/30/nx-s1-6019325/elon-musk-power-moguls-politics"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/30/nx-s1-6019325/elon-musk-power-moguls-politics",
+      "title": "How powerful is Elon Musk? How his political influence compares to past U.S. moguls",
+      "text": "Published: 2026-10-30T05:00:00-04:00. Feed description: Critics say the tech entrepreneur's enormous wealth has given him too much political power. But when stacked up against other notable American moguls, historians say he's not unique.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+powerful+is+Elon+Musk%3F+How+his+political+influence+compares+to+past+U.S.+moguls&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/30/nx-s1-6019325/elon-musk-power-moguls-politics",
+      "title": "How powerful is Elon Musk? How his political influence compares to past U.S. moguls",
+      "text": "Published: 2026-10-30T05:00:00-04:00. Feed description: Critics say the tech entrepreneur's enormous wealth has given him too much political power. But when stacked up against other notable American moguls, historians say he's not unique.",
+      "image_url": "news-image:df3709e29a0e1df92daac6fb10e3d4d53f42653cf0e515c36a42ad70e83a12d9"
+    }
+  ],
+  "draft": {
+    "title": "How powerful is Elon Musk? How his political influence compares to past U.S. moguls",
+    "title_2": "Elon Musk's Political Influence Compared to Past Moguls",
+    "subtitle": "Critics argue that Elon Musk's wealth grants him excessive political power, yet historians suggest his influence mirrors that of previous American moguls.",
+    "tag_1": "#ElonMusk",
+    "tag_2": "#PoliticalInfluence",
+    "content_html": "<p>Elon Musk, the tech entrepreneur known for his vast wealth, has come under scrutiny for the political power that some critics believe he wields. His financial resources and public persona have led to concerns about the extent of his influence in political matters.</p><p>However, historians note that Musk's situation is not unprecedented. When compared to other influential American moguls throughout history, his political clout appears to be consistent with patterns observed in the past. This perspective suggests that while Musk's wealth is significant, it does not set him apart from his predecessors in terms of political engagement.</p><p>As the debate continues, the implications of Musk's influence on politics remain a topic of interest for both supporters and critics alike.</p><p>Sources: <a href=\"https://www.npr.org/2026/10/30/nx-s1-6019325/elon-musk-power-moguls-politics\">NPR</a></p>",
+    "fact_check_notes": "The analysis is based on the NPR article discussing Elon Musk's political influence in comparison to historical American moguls.",
+    "_url": "source-df3709e29a0e1df92daac6fb10e3d4d53f42653c"
+  }
+}

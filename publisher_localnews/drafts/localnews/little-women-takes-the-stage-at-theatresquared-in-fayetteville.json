@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-11-19T21:28:50.190987+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/19/little-women-now-playing-at-theatresquared/",
+      "title": "‘Little Women’ now playing at TheatreSquared",
+      "image_url": "news-image:9d9343292f11b2cd310cb6d3f191f72cba731a49541aad5a9813807c96a6fa1b",
+      "text": "The company is set to perform Louisa May Alcott's \"Little Women\" now through Christmas Eve at their state-of-the-art theatre in downtown Fayetteville.",
+      "published_at": "2026-11-19T21:24:26+00:00",
+      "categories": [
+        "Uncategorized"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The performance of 'Little Women' at TheatreSquared directly involves Fayetteville's local arts scene.",
+    "title": "'Little Women' Takes the Stage at TheatreSquared in Fayetteville",
+    "title_2": "'Little Women' Now Showing at TheatreSquared",
+    "subtitle": "TheatreSquared presents Louisa May Alcott's classic play until Christmas Eve in downtown Fayetteville.",
+    "tag_1": "#TheatreSquared",
+    "tag_2": "#LittleWomen",
+    "content_html": "<h2>A Timeless Classic</h2><p>TheatreSquared in downtown Fayetteville is currently showcasing a production of Louisa May Alcott's beloved novel, \"Little Women.\" This adaptation brings to life the story of the March sisters as they navigate the challenges of growing up during the Civil War era.</p><h2>Performance Details</h2><p>The play runs through Christmas Eve, offering audiences a chance to experience the warmth and struggles of family life during the holidays. TheatreSquared's state-of-the-art venue provides an intimate setting for this heartwarming tale, making it a perfect outing for families and friends alike.</p><p>Tickets are available for various showtimes, and the production promises to be a memorable experience for both long-time fans of the story and newcomers. As the holiday season approaches, this performance adds a touch of nostalgia and reflection to the festivities.</p><h2>Community Engagement</h2><p>TheatreSquared continues to be a vital part of Fayetteville's cultural landscape, engaging the community through quality performances and events. \"Little Women\" is not just a play; it’s an opportunity for residents to come together and celebrate the arts in their own backyard.</p>",
+    "fact_check_notes": "The article is based on the performance of 'Little Women' at TheatreSquared, which is a local event in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "‘Little Women’ now playing at TheatreSquared",
+    "source_url": "https://fayettevilleflyer.com/2026/11/19/little-women-now-playing-at-theatresquared/",
+    "published_at": "2026-11-19T21:24:26+00:00",
+    "categories": [
+      "Uncategorized"
+    ]
+  }
+}

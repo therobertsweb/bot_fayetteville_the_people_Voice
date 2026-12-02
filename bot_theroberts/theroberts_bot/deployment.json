@@ -1,0 +1,10 @@
+{
+  "THEROBERTS_BASE_URL": "https://theroberts.io",
+  "THEROBERTS_AUTH": "dashboard",
+  "THEROBERTS_PUBLISH_PATH": "/dashboard/articles/new",
+  "THEROBERTS_PUBLISH_FORMAT": "form",
+  "THEROBERTS_LOGIN_PATH": "/dashboard/login",
+  "BUFFER_ENABLED": "true",
+  "BUFFER_MODE": "shareNow",
+  "BUFFER_CHANNEL_IDS": "6a668ab54b2d03035f4765b9,6944f65f251ee1e7366f14c6,6944f4ce251ee1e7366f1222"
+}

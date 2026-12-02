@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-19T19:46:24.062250+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Anthropic raises more than $100B in IPO. And, Dems nominate Jeffries for House speaker",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/19/g-s1-154344/up-first-newsletter-house-democrats-trump-xi-putin-anthropic"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/19/g-s1-154344/up-first-newsletter-house-democrats-trump-xi-putin-anthropic",
+      "title": "Anthropic raises more than $100B in IPO. And, Dems nominate Jeffries for House speaker",
+      "text": "Published: 2026-11-19T07:26:01-05:00. Feed description: Despite growing concern over a possible AI bubble, Anthropic had a record-breaking initial public offering. And, Hakeem Jeffries could become the first Black Speaker of the House.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Anthropic+raises+more+than+%24100B+in+IPO.+And%2C+Dems+nominate+Jeffries+for+House+speaker&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/19/g-s1-154344/up-first-newsletter-house-democrats-trump-xi-putin-anthropic",
+      "title": "Anthropic raises more than $100B in IPO. And, Dems nominate Jeffries for House speaker",
+      "text": "Published: 2026-11-19T07:26:01-05:00. Feed description: Despite growing concern over a possible AI bubble, Anthropic had a record-breaking initial public offering. And, Hakeem Jeffries could become the first Black Speaker of the House.",
+      "image_url": "news-image:8bb330a5cfc1fee19bf4e3af664809607475dd1b444171f1f6cb93c1ff7e0326"
+    }
+  ],
+  "draft": {
+    "title": "Anthropic Raises More Than $100B in IPO; Dems Nominate Jeffries for House Speaker",
+    "title_2": "Anthropic's IPO Surpasses $100B; Jeffries Nominated for Speaker",
+    "subtitle": "Anthropic's IPO marks a significant milestone in the tech industry, while Hakeem Jeffries is poised to make history as the first Black Speaker of the House.",
+    "tag_1": "#Business",
+    "tag_2": "#Politics",
+    "content_html": "<p>In a remarkable development, Anthropic has successfully raised over $100 billion in its initial public offering (IPO), setting a new record in the tech sector. This achievement comes amid increasing concerns regarding a potential bubble in the artificial intelligence market, which has led to heightened scrutiny of tech valuations.</p><p>Simultaneously, House Democrats have nominated Hakeem Jeffries for the position of Speaker of the House. If confirmed, Jeffries would become the first Black individual to hold this prestigious role, marking a significant moment in U.S. political history.</p>",
+    "fact_check_notes": "The IPO amount and Jeffries' nomination are confirmed facts from the source material.",
+    "_url": "source-8bb330a5cfc1fee19bf4e3af664809607475dd1b"
+  }
+}

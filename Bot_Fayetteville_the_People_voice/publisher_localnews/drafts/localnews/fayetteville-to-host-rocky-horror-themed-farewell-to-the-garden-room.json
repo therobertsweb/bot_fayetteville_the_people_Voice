@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-13T20:10:20.826809+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/13/local-organizations-to-say-goodbye-to-the-garden-room-with-rocky-horror-themed-public-radio-benefit/",
+      "title": "Local organizations to say goodbye to the Garden Room with Rocky Horror-themed public radio benefit",
+      "image_url": "news-image:e33de32061ec190d362004a16fc64a8f4e53fd32f90ec40b5f8d86b80854e711",
+      "text": "A Rocky Horror Picture Show-themed Halloween dance party, concert, costume party, Tim Curry Tribute, public radio tribute, and farewell party to the Garden Room is coming up in Fayetteville this month.",
+      "published_at": "2026-10-13T20:09:59+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event directly involves Fayetteville organizations and is taking place in the city.",
+    "title": "Fayetteville to Host Rocky Horror-Themed Farewell to the Garden Room",
+    "title_2": "Garden Room Bids Farewell with Rocky Horror Celebration",
+    "subtitle": "A Halloween-themed event featuring music, costumes, and tributes will celebrate the Garden Room's legacy in Fayetteville.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#RockyHorror",
+    "content_html": "<h2>Celebrating a Local Landmark</h2><p>This month, Fayetteville will host a unique farewell event for the Garden Room, a beloved venue known for its vibrant atmosphere and community gatherings. The celebration will feature a Rocky Horror Picture Show theme, inviting attendees to embrace the spirit of Halloween with a dance party, concert, and costume contest.</p><h2>A Tribute to Tim Curry and Public Radio</h2><p>The event will also pay tribute to Tim Curry, the iconic star of the original Rocky Horror Picture Show, and will serve as a benefit for local public radio. Organizers are encouraging participants to come dressed in their best costumes, with prizes for the most creative outfits. This gathering promises to be a memorable night filled with music, laughter, and a sense of community.</p><h2>Details for Attendees</h2><p>As the Garden Room prepares to close its doors, this event aims to celebrate its impact on Fayetteville's cultural landscape. Residents and visitors alike are invited to join in this festive farewell, ensuring that the spirit of the Garden Room lives on in the hearts of those who cherished it.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about a local event in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Local organizations to say goodbye to the Garden Room with Rocky Horror-themed public radio benefit",
+    "source_url": "https://fayettevilleflyer.com/2026/10/13/local-organizations-to-say-goodbye-to-the-garden-room-with-rocky-horror-themed-public-radio-benefit/",
+    "published_at": "2026-10-13T20:09:59+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

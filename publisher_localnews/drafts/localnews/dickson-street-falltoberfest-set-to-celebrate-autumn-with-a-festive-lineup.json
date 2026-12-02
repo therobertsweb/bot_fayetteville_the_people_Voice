@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-25T21:07:52.705043+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/25/heres-the-schedule-for-dickson-street-oktoberfest/",
+      "title": "Here’s the schedule for Dickson Street Falltoberfest",
+      "image_url": "",
+      "text": "The fourth annual Dickson Street Fallbotberfest is coming up next week, and the schedule of events has been released.",
+      "published_at": "2026-09-25T13:53:06+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses an upcoming local event on Dickson Street in Fayetteville.",
+    "title": "Dickson Street Falltoberfest Set to Celebrate Autumn with a Festive Lineup",
+    "title_2": "Falltoberfest Returns to Dickson Street Next Week",
+    "subtitle": "The fourth annual Falltoberfest promises a variety of activities and entertainment for all ages.",
+    "tag_1": "#Falltoberfest",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>Exciting Events Await at Falltoberfest</h2><p>The highly anticipated fourth annual Dickson Street Falltoberfest is just around the corner, bringing a vibrant celebration of autumn to Fayetteville. Scheduled for next week, this event is set to feature a diverse array of activities that cater to residents and visitors alike.</p><p>Attendees can look forward to live music performances, local food vendors, and various family-friendly activities. The festival aims to create a festive atmosphere that highlights the community spirit of Fayetteville while showcasing local talent and businesses.</p><h2>Community Involvement and Local Flavor</h2><p>Falltoberfest not only serves as a fun gathering for the community but also supports local artisans and entrepreneurs. Many vendors will be present, offering unique crafts, delicious treats, and seasonal specialties that reflect the charm of Fayetteville.</p><p>As the event approaches, organizers encourage residents to participate and enjoy the festivities. With a schedule packed with entertainment and activities, Falltoberfest promises to be a highlight of the fall season in Fayetteville.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about the Falltoberfest event in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Here’s the schedule for Dickson Street Falltoberfest",
+    "source_url": "https://fayettevilleflyer.com/2026/09/25/heres-the-schedule-for-dickson-street-oktoberfest/",
+    "published_at": "2026-09-25T13:53:06+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

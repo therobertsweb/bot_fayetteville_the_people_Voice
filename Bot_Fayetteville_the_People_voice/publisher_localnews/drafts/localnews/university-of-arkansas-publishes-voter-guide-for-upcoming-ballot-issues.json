@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-01T16:56:42.961374+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/01/ua-center-releases-voter-guide-to-2026-ballot-issues/",
+      "title": "UA center releases voter guide to 2026 ballot issues",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/ballot-crop.jpg",
+      "text": "The Public Policy Center at the UA has once again created a handy guide to help voters make more informed choices at the polls on four ballot issues this year.",
+      "published_at": "2026-10-01T16:54:06+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a voter guide created by the University of Arkansas, which is relevant to Fayetteville residents.",
+    "title": "University of Arkansas Publishes Voter Guide for Upcoming Ballot Issues",
+    "title_2": "UA's Voter Guide Aims to Inform Fayetteville Residents",
+    "subtitle": "The Public Policy Center at the University of Arkansas has released a comprehensive guide to assist voters in understanding key ballot issues for the upcoming election.",
+    "tag_1": "#FayettevilleVoting",
+    "tag_2": "#UAVoterGuide",
+    "content_html": "<h2>Empowering Voters in Fayetteville</h2><p>The Public Policy Center at the University of Arkansas has unveiled a new voter guide designed to help residents of Fayetteville and surrounding areas navigate the complexities of the upcoming ballot issues. This guide aims to provide clear and concise information on four significant measures that will be presented to voters this election cycle.</p><p>As the election date approaches, the importance of being well-informed cannot be overstated. The guide breaks down each ballot issue, offering insights into what they entail and how they may impact the community. This initiative reflects the center's commitment to fostering civic engagement and ensuring that voters are equipped to make educated decisions.</p><h2>Accessible Information for All</h2><p>The voter guide is available online and can be accessed easily by anyone interested in understanding the implications of the ballot measures. By presenting the information in an accessible format, the Public Policy Center hopes to encourage higher voter turnout and participation in the democratic process.</p><p>Fayetteville residents are encouraged to utilize this resource as they prepare for the polls. With the guide's help, voters can feel more confident in their choices, ultimately contributing to a more informed electorate.</p>",
+    "fact_check_notes": "The article is based on the release of a voter guide by the University of Arkansas, which is relevant to Fayetteville residents."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "UA center releases voter guide to 2026 ballot issues",
+    "source_url": "https://fayettevilleflyer.com/2026/10/01/ua-center-releases-voter-guide-to-2026-ballot-issues/",
+    "published_at": "2026-10-01T16:54:06+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

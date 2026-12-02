@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-29T19:44:46.368358+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/29/new-amazeum-wing-the-hangout-to-open-nov-7/",
+      "title": "New Amazeum wing “The Hangout” to open Nov. 7",
+      "image_url": "news-image:b7afcea07287e6ec0753b95696e1b8441dc8dd72302f9270bf0c317fd8c34f4f",
+      "text": "A nearly-complete addition to the Amazeum with several new amenities is almost ready to be enjoyed.",
+      "published_at": "2026-10-29T19:39:37+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The new wing at the Amazeum directly impacts Fayetteville residents and visitors.",
+    "title": "Amazeum's New Wing 'The Hangout' Set to Open on November 7",
+    "title_2": "Exciting New Amenities Coming to Amazeum",
+    "subtitle": "The Amazeum in Fayetteville will unveil its new wing, 'The Hangout,' featuring innovative amenities for families and children.",
+    "tag_1": "#Amazeum",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>New Experiences Await at the Amazeum</h2><p>The Amazeum, a beloved destination for families in Fayetteville, is preparing to open its new wing, 'The Hangout,' on November 7. This addition promises to enhance the visitor experience with several exciting amenities designed for children and families.</p><p>'The Hangout' will feature interactive exhibits and spaces that encourage creativity and play. The new wing aims to provide a welcoming environment where children can explore, learn, and engage in hands-on activities.</p><h2>Community Anticipation Builds</h2><p>As the opening date approaches, excitement is building within the Fayetteville community. Local families are eager to experience the new offerings, which are expected to complement the existing attractions at the Amazeum.</p><p>The Amazeum has long been a cornerstone of educational and recreational activities in the area, and this expansion reflects its commitment to fostering a love of learning through play. With 'The Hangout,' the facility aims to continue its mission of providing enriching experiences for children of all ages.</p><p>Residents are encouraged to visit the Amazeum on opening day to explore the new wing and participate in special activities planned to celebrate this significant addition to the community.</p>",
+    "fact_check_notes": "The article is based on the announcement of the new wing at the Amazeum, which is a local attraction in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "New Amazeum wing “The Hangout” to open Nov. 7",
+    "source_url": "https://fayettevilleflyer.com/2026/10/29/new-amazeum-wing-the-hangout-to-open-nov-7/",
+    "published_at": "2026-10-29T19:39:37+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

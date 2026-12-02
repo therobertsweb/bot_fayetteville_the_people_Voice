@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-09-24T23:51:16.061207+00:00",
+  "category": "technology",
+  "trend": {
+    "appearances": 4,
+    "change": 14,
+    "engine": "bing",
+    "is_new": true,
+    "links": {
+      "article": "https://www.androidauthority.com/grapheneos-motorola-signature-27-support-3714885/",
+      "bing": "https://www.bing.com/search?q=GrapheneOS+just+confirmed+its+first+supported+non-Pixel+phone&cc=US",
+      "news": "https://www.bing.com/news/search?q=GrapheneOS+just+confirmed+its+first+supported+non-Pixel+phone&cc=US"
+    },
+    "publisher": "Android Authority",
+    "query": "GrapheneOS just confirmed its first supported non-Pixel phone",
+    "score": 14
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=GrapheneOS+just+confirmed+its+first+supported+non-Pixel+phone&geo=US",
+  "sources": [
+    {
+      "url": "https://www.androidauthority.com/grapheneos-motorola-signature-27-support-3714885/",
+      "title": "GrapheneOS just confirmed its first supported non-Pixel phone",
+      "image_url": "https://www.androidauthority.com/wp-content/uploads/2026/09/Motorola-Signature-27-6-of-6.jpg",
+      "text": "Affiliate links on Android Authority may earn us a commission. Learn more. Sep 24, 2026 — 3:01 AM ET For years, wanting GrapheneOS meant accepting one hardware choice: you needed a Google Pixel. Motorola’s partnership with the privacy-focused project promised to break that lock-in, but until now, we didn’t know which phone would go first. Following this week’s Signature 27 unveiling , GrapheneOS has answered that question directly: Motorola’s new flagship will be the first phone supported under the partnership. The confirmation came after an X user asked whether the Signature 27 would support GrapheneOS. “Yes, that will be the initial supported phone. Wait for official news about it,” the project replied . That last sentence matters, since GrapheneOS has not yet announced when support will arrive or whether Motorola will offer the OS preinstalled. Still, the choice makes sense. GrapheneOS previously explained what’s finally making Motorola support possible , noting that its first Motorola devices would be high-end flagships because Qualcomm’s top Snapdragon platforms currently provide the security features and long-term support it requires. The project has highlighted hardware memory tagging, stronger secure-element integration, and seven years of proper updates as key requirements. The Signature 27 checks those boxes on paper. Motorola has equipped it with Qualcomm’s Snapdragon 8 Elite Extreme Gen 6 and promised seven OS upgrades plus up to seven years of security updates. That lines up with GrapheneOS’s earlier roadmap, which pointed to a regular, non-folding flagship as the starting point before support expands to Motorola foldables. The timing is especially interesting given GrapheneOS’s growing friction with Google. The project recently hit roadblocks bringing GrapheneOS to the Pixel 11 over MTE support. It has also criticized Google’s new manual process for accessing Pixel driver source code and accused the company of gatekeeping some Android 17 APIs and security fixes . GrapheneOS is also preparing for life beyond Pixels on the software side. It is overhauling its Messaging app and planning native RCS support to reduce dependence on Google Messages, replacing aging AOSP apps, and rolling out privacy features such as secure paste. So for anyone waiting for a serious non-Pixel GrapheneOS phone, the mystery is finally over. The Signature 27 is first in line. Thank you for being part of our community. Read our Comment Policy before posting."
+    }
+  ],
+  "draft": {
+    "title": "GrapheneOS just confirmed its first supported non-Pixel phone",
+    "title_2": "GrapheneOS Announces Support for Motorola's Signature 27",
+    "subtitle": "GrapheneOS has confirmed that Motorola's Signature 27 will be the first non-Pixel phone to support its privacy-focused operating system.",
+    "tag_1": "#GrapheneOS",
+    "tag_2": "#Motorola",
+    "content_html": "<h2>Introduction to GrapheneOS's New Partnership</h2><p>For years, users interested in GrapheneOS had limited options, as the operating system was exclusively available on Google Pixel devices. However, a recent partnership with Motorola has opened the door for new hardware options.</p><h2>Motorola's Signature 27 as the First Supported Device</h2><p>GrapheneOS has officially confirmed that Motorola's new flagship phone, the Signature 27, will be the first non-Pixel device to support its operating system. This announcement came in response to inquiries from users, indicating a significant step forward for the project.</p><p>While the confirmation is a positive development, details regarding the timeline for support and whether the OS will come preinstalled on the Signature 27 remain unclear. GrapheneOS has not yet provided specific dates for when users can expect to access the operating system on this device.</p><h2>Technical Specifications and Requirements</h2><p>The decision to support the Signature 27 aligns with GrapheneOS's requirements for high-end hardware. The phone is equipped with Qualcomm's Snapdragon 8 Elite Extreme Gen 6, which meets the security and long-term support criteria set by GrapheneOS.</p><p>Motorola has committed to providing seven OS upgrades and up to seven years of security updates for the Signature 27, which is crucial for maintaining the integrity and security of the operating system over time.</p><h2>Context of the Announcement</h2><p>This announcement comes at a time when GrapheneOS has faced challenges with Google, particularly regarding support for the Pixel 11 and access to necessary driver source code. The friction between GrapheneOS and Google has prompted the project to seek alternatives beyond Pixel devices.</p><p>In addition to expanding hardware support, GrapheneOS is also enhancing its software offerings. The project is working on overhauling its Messaging app and introducing native RCS support, which will reduce reliance on Google services.</p><h2>Conclusion</h2><p>The confirmation of the Signature 27 as the first non-Pixel phone to support GrapheneOS marks a significant milestone for the privacy-focused operating system. As users await further details, the partnership with Motorola may pave the way for a broader range of devices in the future.</p>",
+    "fact_check_notes": "The article confirms that GrapheneOS will support Motorola's Signature 27 as its first non-Pixel device, but does not provide specific dates for availability or preinstallation details."
+  }
+}

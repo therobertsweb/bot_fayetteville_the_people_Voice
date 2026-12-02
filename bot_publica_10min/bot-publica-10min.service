@@ -1,0 +1,14 @@
+[Unit]
+Description=Bot de publicacion cada 10 minutos
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Desktop/bot_publica_10min
+ExecStart=/usr/bin/python3 -u %h/Desktop/bot_publica_10min/bot.py --run
+Restart=always
+RestartSec=600
+
+[Install]
+WantedBy=default.target

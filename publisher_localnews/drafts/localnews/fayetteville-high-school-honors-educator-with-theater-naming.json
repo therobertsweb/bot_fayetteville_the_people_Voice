@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-09-25T21:07:47.701402+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/25/fayetteville-high-school-theater-named-for-longtime-educator-warren-rosenaur/",
+      "title": "Fayetteville High School theater named for longtime educator Warren Rosenaur",
+      "image_url": "",
+      "text": "The space will be known as the W. Warren Rosenaur Theatre in recognition of Rosenaur’s decades of service to Fayetteville Public Schools.",
+      "published_at": "2026-09-25T14:01:20+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the naming of a theater at Fayetteville High School after a local educator, establishing a direct connection to Fayetteville.",
+    "title": "Fayetteville High School Honors Educator with Theater Naming",
+    "title_2": "Theater at Fayetteville High School named after Warren Rosenaur",
+    "subtitle": "The W. Warren Rosenaur Theatre will celebrate the contributions of a dedicated educator to Fayetteville Public Schools.",
+    "tag_1": "#FayettevilleEducation",
+    "tag_2": "#CommunityHonors",
+    "content_html": "<h2>Celebrating a Legacy</h2><p>Fayetteville High School has officially named its theater the W. Warren Rosenaur Theatre, honoring the significant contributions of Warren Rosenaur, a longtime educator in the Fayetteville Public Schools system. This recognition comes as a testament to Rosenaur's dedication and impact on generations of students.</p><h2>A Lasting Impact on Students</h2><p>Rosenaur's career spanned several decades, during which he played a pivotal role in shaping the educational landscape of Fayetteville. His commitment to fostering a love for the arts among students has left an indelible mark on the community.</p><p>The naming ceremony is expected to draw attention to the importance of arts education and the role of dedicated educators in nurturing talent and creativity within the school system.</p><h2>Community Support</h2><p>The decision to name the theater after Rosenaur reflects the community's appreciation for his service and dedication. Local officials and educators have expressed their support for this initiative, emphasizing the importance of recognizing those who contribute significantly to the educational environment.</p><p>The W. Warren Rosenaur Theatre will serve not only as a venue for performances but also as a reminder of the lasting influence that passionate educators can have on their students and the broader community.</p>",
+    "fact_check_notes": "The article is based on the naming of a theater at Fayetteville High School after Warren Rosenaur, a local educator, which is a factual event."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville High School theater named for longtime educator Warren Rosenaur",
+    "source_url": "https://fayettevilleflyer.com/2026/09/25/fayetteville-high-school-theater-named-for-longtime-educator-warren-rosenaur/",
+    "published_at": "2026-09-25T14:01:20+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T01:20:38.512354+00:00",
+  "category": "business",
+  "trend": {
+    "query": "As crypto and prediction markets expand, their regulator shrinks",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/08/nx-s1-5903204/crypto-prediction-markets-cftc-weakens"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/08/nx-s1-5903204/crypto-prediction-markets-cftc-weakens",
+      "title": "As crypto and prediction markets expand, their regulator shrinks",
+      "text": "Published: 2026-10-08T05:00:00-04:00. Feed description: Even as the agency is tasked with drawing up new rules for crypto and prediction markets, its staffing and enforcement actions have dropped precipitously during the second Trump administration.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=As+crypto+and+prediction+markets+expand%2C+their+regulator+shrinks&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/08/nx-s1-5903204/crypto-prediction-markets-cftc-weakens",
+      "title": "As crypto and prediction markets expand, their regulator shrinks",
+      "text": "Published: 2026-10-08T05:00:00-04:00. Feed description: Even as the agency is tasked with drawing up new rules for crypto and prediction markets, its staffing and enforcement actions have dropped precipitously during the second Trump administration.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  ],
+  "draft": {
+    "title": "As Crypto and Prediction Markets Expand, Their Regulator Shrinks",
+    "title_2": "Regulatory Challenges for Crypto and Prediction Markets",
+    "subtitle": "Despite the growing landscape of crypto and prediction markets, the CFTC faces significant staffing and enforcement declines during the second Trump administration.",
+    "tag_1": "#CryptoRegulation",
+    "tag_2": "#PredictionMarkets",
+    "content_html": "<p>The landscape of cryptocurrency and prediction markets is rapidly evolving, yet the regulatory body overseeing these sectors, the Commodity Futures Trading Commission (CFTC), is experiencing notable reductions in both staffing and enforcement capabilities. This trend has emerged during the second term of the Trump administration, raising concerns about the agency's ability to effectively manage and regulate these expanding markets.</p><p>As the CFTC is tasked with developing new regulations to address the complexities of crypto and prediction markets, the decrease in resources may hinder its effectiveness. Observers are questioning how the agency will navigate the challenges posed by these innovative financial instruments while facing internal constraints.</p><p>For more information, visit the source: <a href=\"https://www.npr.org/2026/10/08/nx-s1-5903204/crypto-prediction-markets-cftc-weakens\">NPR</a>.</p>",
+    "fact_check_notes": "The article discusses the CFTC's staffing and enforcement challenges amid the growth of crypto and prediction markets, specifically during the second Trump administration."
+  }
+}

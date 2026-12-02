@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-09-27T03:57:41.456087+00:00",
+  "category": "Events",
+  "source_type": "experience",
+  "sources": [
+    {
+      "url": "https://www.experiencefayetteville.com/event-detail/?event_id=4cd2cc21-ebd6-442c-9a08-dc1b4eaeacff&theme=fayetteville",
+      "title": "Wild Hog After Party featuring Funk Factory",
+      "image_url": "https://ik.imagekit.io/vibemap/original_images_image_XwTrGb_sV.jpg?updatedAt=1788887227591",
+      "text": "The Razorbacks take on Tulsa, and when the game is over, we’re keeping the night going on Dickson Street. Join us at George’s Majestic Lounge for the Wild Hog After Party featuring Funk Factory, one of the region’s premier party bands. If you’ve seen Funk Factory before, you already know what kind of night this is. Top 40, soul, rock & roll, dance favorites, and the songs everybody knows. Come ready to sing, dance, and party with us. With Tulsa just a short drive away, we’re expecting fans from both sides to be in Fayetteville for game weekend. After the game, everybody is invited to meet us at George’s for a big night of live music on Dickson. We’ll also have some familiar faces in the building, including Razorback basketball legends Lee Mayberry and Corey Beck, along with other former athletes and special guests in town for the weekend. Arkansas vs. Tulsa. Then Funk Factory at George’s. Come ready to party. We’ll see you on Dickson for the Wild Hog After Party.",
+      "event": {
+        "date": "Saturday, September 26, 2026",
+        "time": "09:00 PM – September 26, 2026 11:30 PM CDT",
+        "location": "George's Majestic Lounge, 519 W Dickson St, Fayetteville, AR, 72701",
+        "room": null,
+        "registration_url": null,
+        "website_url": "https://stubs.net/event/8216/wild-hog-after-party-featuring-funk-factory",
+        "organizer": "George's Majestic Lounge",
+        "price": null
+      }
+    }
+  ],
+  "draft": {
+    "title": "Join the Wild Hog After Party Featuring Funk Factory at George's Majestic Lounge",
+    "title_2": "Don't Miss the Wild Hog After Party with Funk Factory!",
+    "subtitle": "Celebrate the Razorbacks vs. Tulsa game at the Wild Hog After Party on September 26, 2026.",
+    "tag_1": "#WildHogAfterParty",
+    "tag_2": "#FunkFactory",
+    "content_html": "<h2>Get Ready for a Night of Fun!</h2><p>As the Razorbacks take on Tulsa, the excitement continues at George's Majestic Lounge with the Wild Hog After Party featuring Funk Factory. This event promises to be a lively celebration on Dickson Street, starting at 9:00 PM and running until 11:30 PM on September 26, 2026.</p><p>Funk Factory, known as one of the region's premier party bands, will be taking the stage to deliver an unforgettable night filled with Top 40 hits, soul, rock & roll, and dance favorites. Whether you're a long-time fan of the band or experiencing their energy for the first time, you can expect a night full of singing, dancing, and pure enjoyment.</p><h2>Meet Special Guests!</h2><p>In addition to the fantastic music, attendees will have the chance to mingle with some familiar faces, including Razorback basketball legends Lee Mayberry and Corey Beck, along with other former athletes and special guests who will be in town for the weekend. This is a unique opportunity to celebrate not only the game but also the spirit of the Razorbacks.</p><p>With fans from both sides of the Arkansas vs. Tulsa matchup expected to join the festivities, the Wild Hog After Party is set to be a highlight of the game weekend. So gather your friends, come ready to party, and make your way to George's Majestic Lounge for an evening you won't forget!</p><p>For more information about the event, visit the official website at <a href=\"https://stubs.net/event/8216/wild-hog-after-party-featuring-funk-factory\">George's Majestic Lounge</a>. We look forward to seeing you there!</p>",
+    "fact_check_notes": "Event details were provided and verified for accuracy.",
+    "source_slug": "experience-3b7659053e689597"
+  },
+  "event": {
+    "id": "experience:4cd2cc21-ebd6-442c-9a08-dc1b4eaeacff:2026-09-26T21:00:00-05:00",
+    "title": "Wild Hog After Party featuring Funk Factory",
+    "description": "<p><span>The Razorbacks take on Tulsa, and when the game is over, we’re keeping the night going on Dickson Street.</span><br clear=\"none\"><br clear=\"none\"><span>Join us at George’s Majestic Lounge for the Wild Hog After Party featuring Funk Factory, one of the region’s premier party bands.</span><br clear=\"none\"><br clear=\"none\"><span>If you’ve seen Funk Factory before, you already know what kind of night this is. Top 40, soul, rock & roll, dance favorites, and the songs everybody knows. Come ready to sing, dance, and party with us.</span><br clear=\"none\"><br clear=\"none\"><span>With Tulsa just a short drive away, we’re expecting fans from both sides to be in Fayetteville for game weekend. After the game, everybody is invited to meet us at George’s for a big night of live music on Dickson.</span><br clear=\"none\"><br clear=\"none\"><span>We’ll also have some familiar faces in the building, including Razorback basketball legends Lee Mayberry and Corey Beck, along with other former athletes and special guests in town for the weekend.</span><br clear=\"none\"><br clear=\"none\"><span>Arkansas vs. Tulsa. Then Funk Factory at George’s.</span><br clear=\"none\"><br clear=\"none\"><span>Come ready to party. We’ll see you on Dickson for the Wild Hog After Party.</span></p>",
+    "event_start": "2026-09-26T21:00:00-05:00",
+    "event_end": "2026-09-26T23:30:00-05:00",
+    "datestring": "Saturday, September 26, 2026",
+    "time_string": "09:00 PM – September 26, 2026 11:30 PM CDT",
+    "location": "George's Majestic Lounge, 519 W Dickson St, Fayetteville, AR, 72701",
+    "url": "https://www.experiencefayetteville.com/event-detail/?event_id=4cd2cc21-ebd6-442c-9a08-dc1b4eaeacff&theme=fayetteville",
+    "website_url": "https://stubs.net/event/8216/wild-hog-after-party-featuring-funk-factory",
+    "image_candidates": [
+      "https://ik.imagekit.io/vibemap/original_images_image_XwTrGb_sV.jpg?updatedAt=1788887227591"
+    ],
+    "organizer": "George's Majestic Lounge",
+    "price": null,
+    "provider": "Experience Fayetteville"
+  },
+  "remote_id": 329,
+  "remote_status": "draft"
+}

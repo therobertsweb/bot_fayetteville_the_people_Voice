@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-23T15:44:06.228661+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/23/flyer-homes-presents-two-fayetteville-homes-with-a-thing-for-the-outdoors/",
+      "title": "Sponsored Flyer Homes presents: Two Fayetteville homes with a thing for the outdoors",
+      "image_url": "news-image:b7f4937592a8a68bcd928922c4c96ca120f7e51dae1be671dc1bd7c798268c09",
+      "text": "One puts the trail practically at your front door. The other brings backyard wildlife, garden space and Razorback baseball into the picture. Both make a pretty good case for staying close to home.",
+      "published_at": "2026-10-23T15:43:52+00:00",
+      "categories": [
+        "Featured 3",
+        "Paid posts"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article highlights two homes in Fayetteville that emphasize outdoor living and local amenities.",
+    "title": "Explore Two Fayetteville Homes Perfect for Outdoor Enthusiasts",
+    "title_2": "Fayetteville Homes Emphasizing Outdoor Living",
+    "subtitle": "These two Fayetteville properties offer unique outdoor features and proximity to local attractions.",
+    "tag_1": "#FayettevilleHomes",
+    "tag_2": "#OutdoorLiving",
+    "content_html": "<h2>Homes Designed for Nature Lovers</h2><p>Fayetteville is known for its beautiful landscapes and outdoor activities, and two homes currently on the market exemplify this connection to nature. One property boasts direct access to local trails, making it an ideal choice for those who enjoy hiking or biking right from their front door.</p><p>The second home offers a different kind of outdoor appeal, featuring a spacious backyard that attracts local wildlife. This property also includes ample garden space, perfect for those looking to cultivate their green thumb. Additionally, it is conveniently located near Razorback baseball, providing a vibrant community atmosphere.</p><h2>Community and Convenience</h2><p>Both homes not only highlight the beauty of Fayetteville's outdoor lifestyle but also emphasize the importance of community. Living in these areas means being close to local parks, recreational facilities, and the lively culture that Fayetteville has to offer.</p><p>For potential buyers, these homes present an opportunity to enjoy the best of both worlds: a serene outdoor environment combined with the conveniences of city living. Whether you are an avid outdoors person or simply looking for a peaceful retreat, these properties make a compelling case for staying close to home.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about homes in Fayetteville emphasizing outdoor features."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Sponsored Flyer Homes presents: Two Fayetteville homes with a thing for the outdoors",
+    "source_url": "https://fayettevilleflyer.com/2026/10/23/flyer-homes-presents-two-fayetteville-homes-with-a-thing-for-the-outdoors/",
+    "published_at": "2026-10-23T15:43:52+00:00",
+    "categories": [
+      "Featured 3",
+      "Paid posts"
+    ]
+  }
+}

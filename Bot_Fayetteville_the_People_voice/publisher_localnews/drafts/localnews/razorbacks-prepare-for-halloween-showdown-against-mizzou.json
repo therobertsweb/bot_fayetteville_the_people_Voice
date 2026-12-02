@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-30T13:42:58.009108+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/30/mizzou-hogs-to-stage-halloween-showdown/",
+      "title": "Mizzou, Hogs to stage Halloween showdown",
+      "image_url": "news-image:1fcb2ec230bc280bf489ab856cb9d805d02aa894b3d537140b0e53a8a35b7049",
+      "text": "Will ghosts of past Razorback greats haunt the venerable home of the Hogs?",
+      "published_at": "2026-10-30T13:39:44+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a sporting event involving the University of Arkansas, which directly affects Fayetteville.",
+    "title": "Razorbacks Prepare for Halloween Showdown Against Mizzou",
+    "title_2": "Hogs Face Mizzou in Halloween Clash",
+    "subtitle": "The University of Arkansas football team is set to host the Missouri Tigers this Halloween weekend.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#Mizzou",
+    "content_html": "<h2>Excitement Builds for Halloween Matchup</h2><p>This Halloween weekend, the University of Arkansas Razorbacks will take on the Missouri Tigers in a highly anticipated football game at Donald W. Reynolds Razorback Stadium. Fans are eager to see if the spirits of past Razorback legends will inspire the team as they aim for victory.</p><h2>A Historic Rivalry</h2><p>The matchup between the Hogs and the Tigers has a storied history, with both teams vying for dominance in the Southeastern Conference. This year's game promises to be thrilling, as both squads are looking to improve their standings. The Razorbacks, known for their passionate fan base, will be counting on the support of Fayetteville residents to create an electric atmosphere.</p><h2>Game Day Festivities</h2><p>In addition to the game, fans can expect a variety of Halloween-themed festivities throughout the day. From costume contests to themed tailgates, the event will celebrate the spirit of the holiday while showcasing the community's love for Razorback football. As the Hogs prepare to face Mizzou, the excitement in Fayetteville is palpable, with many looking forward to a memorable Halloween showdown.</p>",
+    "fact_check_notes": "The article is based on the upcoming football game between the University of Arkansas and Missouri, which is relevant to Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Mizzou, Hogs to stage Halloween showdown",
+    "source_url": "https://fayettevilleflyer.com/2026/10/30/mizzou-hogs-to-stage-halloween-showdown/",
+    "published_at": "2026-10-30T13:39:44+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

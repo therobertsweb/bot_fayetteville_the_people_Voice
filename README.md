@@ -82,8 +82,9 @@ según el bot. El modo de observación puede consultar fuentes, generar texto y
 guardar archivos locales; también puede consumir API. Si aparece **Sin
 configurar** o una advertencia de acceso, resuélvela antes de activar el bot.
 El panel muestra solo los bots principales que cumplen sus comprobaciones;
-las copias y versiones antiguas no aparecen. Para tenerlos todos funcionando,
-activa cada bot que necesites desde su ficha. No hay un botón de inicio masivo.
+las copias y versiones antiguas no aparecen. Para iniciar todos los bots desde
+la terminal usa `bots.py start-all`; también puedes activarlos individualmente
+desde sus fichas.
 
 ### Bots gestionados por el panel
 

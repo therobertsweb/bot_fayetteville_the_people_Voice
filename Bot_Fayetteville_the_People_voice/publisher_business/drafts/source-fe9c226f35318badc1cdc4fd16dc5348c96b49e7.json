@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-18T23:11:54.929862+00:00",
+  "category": "business",
+  "trend": {
+    "appearances": 15,
+    "change": 135,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-18T23:05:47.445685+00:00",
+    "links": {
+      "article": "https://www.forbes.com/personal-finance/",
+      "bing": "https://www.bing.com/search?q=Personal+Finance&cc=US",
+      "news": "https://www.bing.com/news/search?q=Personal+Finance&cc=US"
+    },
+    "publisher": "Forbes",
+    "query": "Personal Finance",
+    "score": 135
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Personal+Finance&geo=US",
+  "sources": [
+    {
+      "url": "https://www.forbes.com/personal-finance/",
+      "title": "Personal Finance",
+      "image_url": "news-image:fe9c226f35318badc1cdc4fd16dc5348c96b49e74b7f008b3da8030f4b36e38d",
+      "text": "By Nathan Goldman , Contributor By Adam S. Minsky , Senior Contributor By Lisa Chambers , Staff Writer By Erik Sherman , Senior Contributor By John Schroyer , Staff Writer By Christine Michel Carter , Senior Contributor By Jeff Kauflin , Senior Editor Criminals obtained master keys that unlocked corner mail boxes on Manhattan’s Upper East Side. By Adam S. Minsky , Senior Contributor By Howard Gleckman , Senior Contributor By Adam S. Minsky , Senior Contributor Fractional leaders earn from several clients, but no employer helps pay for or manage family health insurance. Why the benefits gap persists and what could fix it. By Henrik Totterman, D.Sc. , Contributor New 401(k) auto-enrollment rules could affect your paycheck and retirement savings. Learn who is covered, how contributions work and what you can do. By Nathan Goldman , Contributor A petition calling for a nationwide payment and interest pause on student loans has now garnered more than 220,000 signatures as borrower frustrations mount. By Adam S. Minsky , Senior Contributor A well-designed VAT could fund new health and LTC benefits, encourage medical cost containment, lower income taxes, and leverage support for dedicated taxes. By Howard Gleckman , Senior Contributor The Education Department has been ramping up pressure against millions of student loan borrowers. But now, as key deadlines pass, nothing seems to be happening. By Adam S. Minsky , Senior Contributor Even in a strong year, losing positions can trim your tax bill without adding risk to your portfolio. Ask your CFP pro how muc you could save from tax loss harvesting By David Rae , Contributor Braden and Cooper Weissman, 23 and 21, turned a $20,000 credit card gamble into a venture-backed AI startup to help students discover possibilities for their futures. By Lisa Chambers , Staff Writer Nvidia faces pressure to bring Jensen Huang back as questions about corporate governance, conflicts and national security remain unresolved. By Erik Sherman , Senior Contributor Jeff’s Bagel Run, specializing in New York style bagels, expects to have 100 bagel shops open by the end of 2027, thanks to a deal with a Forbes 30 Under 30 alumnus. By John Schroyer , Staff Writer From hacked supermarket refrigeration systems in Europe to attacks on municipal water systems, vulnerable Internet of Things devices create big national security risks. By Steve Weisman , Contributor Eldercare costs Americans far more than the price of care itself. From public funding to caregiver wages and lost income, here's where the money goes and why the burden… By Christine Michel Carter , Senior Contributor Democratic lawmakers are focusing on two popular economic fixes: capping interest rates on credit cards and student loans. Will President Trump be supportive? By Adam S. Minsky , Senior Contributor Jensen Huang built Nvidia into an AI powerhouse. But how much does its future depend on him? Experts explain why his departure may not derail the company's success. By Erik Sherman , Senior Contributor Learn how your retirement savings compares to average retirement savings by age in 2027. Expert strategies highlight priorities for your age group and how to catch up. By True Tamplin , Contributor The winter months are statistically best for striking a great deal on a pre-owned ride. By Jim Gorzelany , Senior Contributor Learn the 2027 retirement contribution limits for 401(k)s and IRAs, what changed from 2026 and how savers can prepare for the new rules. By Nathan Goldman , Contributor Anthropic's IPO faces unprecedented trillion-dollar liability risks from AI misuse that exceed global insurance markets, making shares unsafe without congressional tort… By Jay Adkisson , Contributor Lawmakers have three choices: Retain Medicaid, shift the primary responsibility for long-term care to Medicare, or create a public insurance program. By Howard Gleckman , Senior Contributor In the wake of last week’s seismic election results, some borrower advocacy groups are pushing harder for a national pause on payments for student loans. By Adam S. Minsky , Senior Contributor A top state official issued an urgent bulletin last week, warning borrowers not to make a terrible mistake with their student loans following recent legal changes. By Adam S. Minsky , Senior Contributor"
+    }
+  ],
+  "draft": {
+    "title": "Personal Finance: Key Insights and Trends Impacting Borrowers and Savers",
+    "title_2": "Insights on Personal Finance Trends and Borrower Concerns",
+    "subtitle": "Recent developments in personal finance highlight borrower frustrations, retirement savings changes, and the impact of new regulations on financial planning.",
+    "tag_1": "#PersonalFinance",
+    "tag_2": "#FinancialTrends",
+    "content_html": "<p>Recent discussions in personal finance reveal significant trends affecting borrowers and savers alike. A petition advocating for a nationwide pause on student loan payments has attracted over 220,000 signatures, reflecting growing frustrations among borrowers as they navigate changing regulations and deadlines. This movement underscores the urgency for reform in student loan policies.</p><p>Additionally, new rules regarding 401(k) auto-enrollment are set to influence paycheck deductions and retirement savings strategies. Understanding these changes is crucial for individuals planning their financial futures. As the landscape of personal finance evolves, staying informed about these developments can help consumers make better financial decisions.</p><p>For more insights, visit <a href=\"https://www.forbes.com/personal-finance/\">Forbes Personal Finance</a>.</p>",
+    "fact_check_notes": "The article summarizes trends and developments in personal finance, including the petition for a student loan payment pause and new 401(k) rules, based on verified information from Forbes.",
+    "_url": "source-fe9c226f35318badc1cdc4fd16dc5348c96b49e7"
+  }
+}

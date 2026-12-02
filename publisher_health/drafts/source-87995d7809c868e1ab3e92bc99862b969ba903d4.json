@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-04T14:59:00.831545+00:00",
+  "category": "health",
+  "trend": {
+    "query": "How does this fluoride-free toothpaste compare when it comes to oral health?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/02/nx-s1-5955806/fluoride-toothpaste-hydroxyapatite-dental-oral-health"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/02/nx-s1-5955806/fluoride-toothpaste-hydroxyapatite-dental-oral-health",
+      "title": "How does this fluoride-free toothpaste compare when it comes to oral health?",
+      "text": "Published: 2026-11-02T05:00:00-05:00. Feed description: Many people are swapping out their fluoride dental products for ones made with a mineral called hydroxyapatite. What do dentists say about it?",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+does+this+fluoride-free+toothpaste+compare+when+it+comes+to+oral+health%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/02/nx-s1-5955806/fluoride-toothpaste-hydroxyapatite-dental-oral-health",
+      "title": "How does this fluoride-free toothpaste compare when it comes to oral health?",
+      "text": "Published: 2026-11-02T05:00:00-05:00. Feed description: Many people are swapping out their fluoride dental products for ones made with a mineral called hydroxyapatite. What do dentists say about it?",
+      "image_url": "news-image:87995d7809c868e1ab3e92bc99862b969ba903d4bee32f0059c02c29428c0040"
+    }
+  ],
+  "draft": {
+    "title": "How does this fluoride-free toothpaste compare when it comes to oral health?",
+    "title_2": "Fluoride-Free Toothpaste: A Comparison for Oral Health",
+    "subtitle": "As fluoride toothpaste usage declines, hydroxyapatite-based products are gaining attention. Dentists weigh in on their effectiveness for oral health.",
+    "tag_1": "#OralHealth",
+    "tag_2": "#FluorideFree",
+    "content_html": "<p>In recent years, there has been a noticeable shift among consumers moving away from traditional fluoride toothpaste in favor of products containing hydroxyapatite, a mineral that is naturally found in teeth and bones. This change has sparked discussions within the dental community regarding the efficacy of hydroxyapatite compared to fluoride.</p><p>Dentists have expressed varying opinions on the effectiveness of hydroxyapatite in preventing cavities and promoting overall oral health. While some studies suggest that hydroxyapatite can remineralize enamel and reduce sensitivity, others emphasize the long-established benefits of fluoride in cavity prevention.</p><p>As more individuals consider fluoride-free options, it is essential to consult dental professionals to understand the best choices for maintaining oral health.</p><p>Sources: <a href=\"https://www.npr.org/2026/11/02/nx-s1-5955806/fluoride-toothpaste-hydroxyapatite-dental-oral-health\">NPR</a></p>",
+    "fact_check_notes": "The article discusses the trend of using hydroxyapatite toothpaste as an alternative to fluoride, highlighting differing opinions among dentists regarding their effectiveness.",
+    "_url": "source-87995d7809c868e1ab3e92bc99862b969ba903d4"
+  }
+}

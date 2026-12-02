@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-14T21:06:43.443963+00:00",
+  "category": "business",
+  "trend": {
+    "query": "The Chicago Fed President answers questions on inflation numbers",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/14/nx-s1-6000584/the-chicago-fed-president-answers-questions-on-inflation-numbers"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/14/nx-s1-6000584/the-chicago-fed-president-answers-questions-on-inflation-numbers",
+      "title": "The Chicago Fed President answers questions on inflation numbers",
+      "text": "Published: 2026-10-14T16:27:56-04:00. Feed description: NPR's Scott Detrow speaks with Austan Goolsbee, president of the Federal Reserve Bank of Chicago, about the inflation data that was released on Wednesday.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=The+Chicago+Fed+President+answers+questions+on+inflation+numbers&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/14/nx-s1-6000584/the-chicago-fed-president-answers-questions-on-inflation-numbers",
+      "title": "The Chicago Fed President answers questions on inflation numbers",
+      "text": "Published: 2026-10-14T16:27:56-04:00. Feed description: NPR's Scott Detrow speaks with Austan Goolsbee, president of the Federal Reserve Bank of Chicago, about the inflation data that was released on Wednesday.",
+      "image_url": "news-image:af5dd8376c3bfd22c960b0d336ff7c788c1990861758b01896a9982d4d45e77b"
+    }
+  ],
+  "draft": {
+    "title": "The Chicago Fed President answers questions on inflation numbers",
+    "title_2": "Chicago Fed President Discusses Inflation Data",
+    "subtitle": "Austan Goolsbee, president of the Federal Reserve Bank of Chicago, addresses recent inflation data in a discussion with NPR's Scott Detrow.",
+    "tag_1": "#Inflation",
+    "tag_2": "#FederalReserve",
+    "content_html": "<p>Austan Goolsbee, the president of the Federal Reserve Bank of Chicago, recently engaged in a conversation regarding the latest inflation figures released on Wednesday. This discussion, conducted by NPR's Scott Detrow, focused on the implications of these numbers for economic policy and the broader financial landscape.</p><p>During the interview, Goolsbee provided insights into how the Federal Reserve is interpreting the inflation data and its potential impact on future monetary policy decisions. The conversation highlighted the ongoing challenges that policymakers face in managing inflation while supporting economic growth.</p><p>For more details, you can listen to the full interview on NPR's website.</p>",
+    "fact_check_notes": "The analysis is based on the conversation between Austan Goolsbee and Scott Detrow regarding inflation data. No additional context or speculation was included.",
+    "_url": "source-af5dd8376c3bfd22c960b0d336ff7c788c199086"
+  }
+}

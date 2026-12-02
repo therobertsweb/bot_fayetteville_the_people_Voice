@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-02T02:36:51.827743+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "David Foster discusses his career and the Kennedy Center Honors",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/12/01/nx-s1-6032783/david-foster-discusses-his-career-and-the-kennedy-center-honors"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6032783/david-foster-discusses-his-career-and-the-kennedy-center-honors",
+      "title": "David Foster discusses his career and the Kennedy Center Honors",
+      "text": "Published: 2026-12-01T04:45:14-05:00. Feed description: NPR's A Martinez talks to one of this year's Kennedy Center Honorees, David Foster. As a songwriter and music producer, he worked on hits by Earth, Wind & Fire, Chicago, and Whitney Houston.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=David+Foster+discusses+his+career+and+the+Kennedy+Center+Honors&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6032783/david-foster-discusses-his-career-and-the-kennedy-center-honors",
+      "title": "David Foster discusses his career and the Kennedy Center Honors",
+      "text": "Published: 2026-12-01T04:45:14-05:00. Feed description: NPR's A Martinez talks to one of this year's Kennedy Center Honorees, David Foster. As a songwriter and music producer, he worked on hits by Earth, Wind & Fire, Chicago, and Whitney Houston.",
+      "image_url": "news-image:a87625b879f24705ba4d71f357420f997331b7450e4e2b258bb3dd65d92c26b3"
+    }
+  ],
+  "draft": {
+    "type": "json_object",
+    "title": "David Foster, Kennedy Center Honoree, Reflects on a Career Behind the Hits",
+    "title_2": "David Foster Reflects on Career, Kennedy Center Honor",
+    "subtitle": "NPR's A Martinez interviews David Foster, one of this year's Kennedy Center Honorees, about a career that produced hits for Earth, Wind & Fire, Chicago and Whitney Houston.",
+    "tag_1": "#KennedyCenterHonors",
+    "tag_2": "#DavidFoster",
+    "content_html": "<p>David Foster is among this year's Kennedy Center Honorees, and he discussed his career in a conversation with NPR's A Martinez. The interview was published on December 1, 2026.</p><p>NPR's feed description identifies Foster as a songwriter and music producer whose work includes hits for Earth, Wind &amp; Fire, Chicago and Whitney Houston. Those three acts are the only collaborators named in the available material, and the specific songs were not listed.</p><p>The source summary does not include details of what Foster said about the honor, his career or the other honorees. The full interview is available through NPR.</p><h2>Sources</h2><ul><li><a href=\"https://www.npr.org/2026/12/01/nx-s1-6032783/david-foster-discusses-his-career-and-the-kennedy-center-honors\">NPR: David Foster discusses his career and the Kennedy Center Honors</a></li></ul>",
+    "fact_check_notes": "Verified from source: Foster is one of this year's Kennedy Center Honorees; NPR's A Martinez conducted the interview; Foster is described as a songwriter and music producer who worked on hits by Earth, Wind & Fire, Chicago and Whitney Houston; publication date December 1, 2026. Not in source: specific songs, quotes from Foster, the full list of honorees, the ceremony date, and any details of the conversation itself. The brief avoids these and notes the limits of the available material.",
+    "_url": "source-a87625b879f24705ba4d71f357420f997331b745"
+  }
+}

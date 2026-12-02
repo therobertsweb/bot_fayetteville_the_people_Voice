@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-12T17:07:19.055832+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/12/weekly-deals-more-halloween-fun-fall-flowers-happy-hours-and-more/",
+      "title": "Weekly deals & more: Halloween fun, fall flowers, happy hours, and more",
+      "image_url": "news-image:0c5722d09cd4a9c4df75770a31ad9e36398ba5e468b6350afdc025d7f79d6373",
+      "text": "Sales, specials, deals, discounts, and more from the local places that keep the Flyer alive.",
+      "published_at": "2026-10-12T17:04:30+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Weekly Deals"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses local deals and events in Fayetteville, which directly affects residents.",
+    "title": "Fayetteville's Weekly Deals: Halloween Events, Fall Flowers, and Happy Hour Specials",
+    "title_2": "Explore Local Deals for Halloween and More in Fayetteville",
+    "subtitle": "Fayetteville businesses are offering exciting deals and events this fall season.",
+    "tag_1": "#FayettevilleDeals",
+    "tag_2": "#FallEvents",
+    "content_html": "<h2>Halloween Festivities and Discounts</h2><p>As Halloween approaches, Fayetteville businesses are gearing up for the spooky season with a variety of special promotions. Local shops are offering discounts on costumes, decorations, and treats, making it easier for families to celebrate the holiday without breaking the bank.</p><h2>Fall Flowers and Seasonal Specials</h2><p>In addition to Halloween deals, many local florists are showcasing beautiful fall flowers. Residents can find seasonal arrangements perfect for home decor or gifts. These florists are also providing discounts on select bouquets, encouraging the community to embrace the autumn spirit.</p><h2>Happy Hour Highlights</h2><p>Fayetteville's dining scene is buzzing with happy hour specials at various restaurants and bars. Patrons can enjoy discounted drinks and appetizers, making it a great time to gather with friends after work. Many establishments are promoting themed nights, adding to the vibrant nightlife in the area.</p><p>These weekly deals not only support local businesses but also foster a sense of community as residents come together to enjoy the offerings. Keep an eye on local listings for the latest updates on sales and events happening around Fayetteville this fall.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about local deals and events in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekly deals & more: Halloween fun, fall flowers, happy hours, and more",
+    "source_url": "https://fayettevilleflyer.com/2026/10/12/weekly-deals-more-halloween-fun-fall-flowers-happy-hours-and-more/",
+    "published_at": "2026-10-12T17:04:30+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Weekly Deals"
+    ]
+  }
+}

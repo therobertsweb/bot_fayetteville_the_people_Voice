@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-25T21:08:07.465243+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/24/razorback-stadium-to-illuminate-the-sky-in-pink-in-memory-of-woodland-students/",
+      "title": "Razorback Stadium to illuminate the sky pink in memory of Woodland students",
+      "image_url": "",
+      "text": "The UA athletic department will illuminate the Fayetteville sky in pink Thursday in memory of two Fayetteville students who passed away tragically last weekend.",
+      "published_at": "2026-09-24T16:59:13+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event directly honors Fayetteville students and takes place in Fayetteville.",
+    "title": "Fayetteville to Shine Pink in Tribute to Fallen Students",
+    "title_2": "Razorback Stadium to Honor Memory of Local Students",
+    "subtitle": "In a heartfelt gesture, Razorback Stadium will glow pink Thursday evening to remember two Fayetteville students who tragically lost their lives last weekend.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#Razorbacks",
+    "content_html": "<h2>Community Comes Together</h2><p>The University of Arkansas athletic department has announced plans to illuminate Razorback Stadium in pink this Thursday evening. This poignant display is intended to honor the memories of two Fayetteville students who recently passed away in a tragic incident.</p><p>The decision to light up the stadium reflects the community's solidarity and support for the families affected by this heartbreaking loss. Residents and students alike are encouraged to participate in this tribute, which aims to foster a sense of unity during a difficult time.</p><h2>A Symbol of Hope</h2><p>The pink lights will serve not only as a memorial but also as a symbol of hope and resilience for the Fayetteville community. As the stadium shines brightly against the night sky, it will remind everyone of the importance of coming together in times of grief.</p><p>Local officials and community leaders have expressed their condolences and support for the families involved, emphasizing the impact of this tragedy on the Fayetteville community. The event is expected to draw attention from residents, students, and alumni, all wishing to pay their respects.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which includes specific details about the event honoring local students."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Razorback Stadium to illuminate the sky pink in memory of Woodland students",
+    "source_url": "https://fayettevilleflyer.com/2026/09/24/razorback-stadium-to-illuminate-the-sky-in-pink-in-memory-of-woodland-students/",
+    "published_at": "2026-09-24T16:59:13+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

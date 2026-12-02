@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-08T15:22:57.969586+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/08/bonnie-montgomery-melissa-carper-meadow-makers-to-play-recovery-demystified-benefit-oct-25/",
+      "title": "Bonnie Montgomery, Melissa Carper, Meadow Makers to play Recovery Demystified benefit Oct. 25",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/bonnie.jpg",
+      "text": "An all-star lineup of Arkansas musicians and songwriters will play a benefit for a local secular addiction recovery organization this month. Singer/songwriters Bonnie Montgomery, Melissa Carper, and local duo Meadow Makers will perform at a farm party fundraiser called Hair of the Frog from 5-9 p.m. on Sunday, Oct. 25 at a farm located at",
+      "published_at": "2026-10-08T15:19:48+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event features local musicians and supports a Fayetteville-based addiction recovery organization.",
+    "title": "Local Musicians Unite for Recovery Demystified Benefit Concert on October 25",
+    "title_2": "Fayetteville Benefit Concert to Support Addiction Recovery",
+    "subtitle": "An exciting evening of music featuring Bonnie Montgomery, Melissa Carper, and Meadow Makers will support a local addiction recovery organization.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#MusicForACause",
+    "content_html": "<h2>Benefit Concert to Support Local Recovery Efforts</h2><p>On October 25, Fayetteville will host a special benefit concert featuring an impressive lineup of Arkansas musicians. The event, titled Hair of the Frog, aims to raise funds for Recovery Demystified, a local secular addiction recovery organization dedicated to supporting individuals in their journey to sobriety.</p><p>The concert will take place from 5 to 9 p.m. at a local farm, providing a picturesque backdrop for an evening filled with music and community spirit. Attendees can look forward to performances by singer/songwriters Bonnie Montgomery and Melissa Carper, along with the local duo Meadow Makers, who are known for their engaging performances and heartfelt lyrics.</p><h2>Community Engagement and Support</h2><p>This event not only highlights the talent of local artists but also emphasizes the importance of community involvement in addressing addiction recovery. Recovery Demystified has been instrumental in providing resources and support for those struggling with addiction in the Fayetteville area, and this concert serves as a vital fundraising effort to continue their work.</p><p>As the date approaches, organizers encourage community members to attend and support this worthy cause. The concert promises to be a memorable evening, combining great music with a meaningful purpose, fostering a sense of unity and hope within the Fayetteville community.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, focusing on a local benefit concert and its connection to Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Bonnie Montgomery, Melissa Carper, Meadow Makers to play Recovery Demystified benefit Oct. 25",
+    "source_url": "https://fayettevilleflyer.com/2026/10/08/bonnie-montgomery-melissa-carper-meadow-makers-to-play-recovery-demystified-benefit-oct-25/",
+    "published_at": "2026-10-08T15:19:48+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

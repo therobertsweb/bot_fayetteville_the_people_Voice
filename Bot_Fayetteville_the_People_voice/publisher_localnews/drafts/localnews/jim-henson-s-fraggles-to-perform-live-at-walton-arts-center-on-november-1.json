@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-14T15:18:57.825813+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/14/fayetteville-heads-to-the-rock-jim-hensons-fraggles-make-their-walton-arts-center-debut-nov-1/",
+      "title": "Sponsored Fayetteville heads to the rock! Jim Henson’s Fraggles make their Walton Arts Center debut Nov. 1",
+      "image_url": "news-image:9ee6de7535d59c48c367dba24d3c45516abee495a74d25e02f0a1ce9f6b8c48f",
+      "text": "The all-new stage adventure Jim Henson's Fraggle Rock: Back to the Rock LIVE is bringing your favorite characters to Walton Arts Center on Sunday, Nov. 1!",
+      "published_at": "2026-10-14T15:17:15+00:00",
+      "categories": [
+        "Featured 3",
+        "Paid posts"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event features a performance at Walton Arts Center, a key venue in Fayetteville.",
+    "title": "Jim Henson's Fraggles to Perform Live at Walton Arts Center on November 1",
+    "title_2": "Fraggle Rock Live Comes to Fayetteville",
+    "subtitle": "The beloved characters from Jim Henson's Fraggle Rock will take the stage in Fayetteville this November.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#FraggleRock",
+    "content_html": "<h2>Exciting Performance at Walton Arts Center</h2><p>Fayetteville is set to welcome an exciting new stage adventure as Jim Henson's Fraggle Rock: Back to the Rock LIVE makes its debut at the Walton Arts Center on Sunday, November 1. This all-new performance promises to bring the beloved characters of Fraggle Rock to life in a vibrant and engaging way.</p><h2>A Family-Friendly Experience</h2><p>Fans of all ages can look forward to an entertaining experience filled with music, laughter, and the whimsical charm that Fraggle Rock is known for. The show aims to capture the spirit of the original series while introducing new elements that will delight both longtime fans and newcomers alike.</p><p>As the performance date approaches, families in Fayetteville are encouraged to secure their tickets early to ensure they don’t miss out on this unique opportunity to see the Fraggles live on stage. The Walton Arts Center continues to be a hub for cultural events, and this performance is expected to draw a significant crowd.</p><h2>Join the Fun</h2><p>Mark your calendars for November 1 and prepare for a memorable outing with the Fraggles. This event not only highlights the vibrant arts scene in Fayetteville but also offers a chance for community members to come together and enjoy a beloved classic in a new format.</p>",
+    "fact_check_notes": "The article is based on the event details provided in the RSS metadata."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Sponsored Fayetteville heads to the rock! Jim Henson’s Fraggles make their Walton Arts Center debut Nov. 1",
+    "source_url": "https://fayettevilleflyer.com/2026/10/14/fayetteville-heads-to-the-rock-jim-hensons-fraggles-make-their-walton-arts-center-debut-nov-1/",
+    "published_at": "2026-10-14T15:17:15+00:00",
+    "categories": [
+      "Featured 3",
+      "Paid posts"
+    ]
+  }
+}

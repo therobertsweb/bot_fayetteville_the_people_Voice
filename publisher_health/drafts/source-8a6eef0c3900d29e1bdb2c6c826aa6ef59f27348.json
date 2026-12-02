@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-20T16:36:45.993397+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Vanessa Kerry is the new WHO envoy for health resilience. What's on her to-do list?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/20/g-s1-147952/vanessa-kerry-resilience-world-health-organization"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/20/g-s1-147952/vanessa-kerry-resilience-world-health-organization",
+      "title": "Vanessa Kerry is the new WHO envoy for health resilience. What's on her to-do list?",
+      "text": "Published: 2026-10-20T12:27:01-04:00. Feed description: A respected figure in the world of global health, Dr. Kerry takes on a new responsibility. She says it's challenging but not \"daunting.\"",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Vanessa+Kerry+is+the+new+WHO+envoy+for+health+resilience.+What%27s+on+her+to-do+list%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/20/g-s1-147952/vanessa-kerry-resilience-world-health-organization",
+      "title": "Vanessa Kerry is the new WHO envoy for health resilience. What's on her to-do list?",
+      "text": "Published: 2026-10-20T12:27:01-04:00. Feed description: A respected figure in the world of global health, Dr. Kerry takes on a new responsibility. She says it's challenging but not \"daunting.\"",
+      "image_url": "news-image:8a6eef0c3900d29e1bdb2c6c826aa6ef59f2734855a2c1660cc94f5a17308c6e"
+    }
+  ],
+  "draft": {
+    "title": "Vanessa Kerry is the new WHO envoy for health resilience. What's on her to-do list?",
+    "title_2": "Vanessa Kerry Takes on WHO Health Resilience Role",
+    "subtitle": "Dr. Vanessa Kerry, a prominent global health leader, has been appointed as the WHO envoy for health resilience, facing significant challenges ahead.",
+    "tag_1": "#HealthResilience",
+    "tag_2": "#GlobalHealth",
+    "content_html": "<p>Dr. Vanessa Kerry has recently been appointed as the World Health Organization's envoy for health resilience, a role that places her at the forefront of addressing global health challenges. Known for her extensive experience in global health initiatives, Dr. Kerry acknowledges the complexities of her new position but expresses confidence in tackling these issues.</p><p>Her responsibilities will likely include enhancing health systems' resilience against future pandemics and improving global health equity. As she steps into this role, the global health community is keenly observing her strategies and initiatives aimed at strengthening health infrastructures worldwide.</p><p>For more information, visit the source: <a href='https://www.npr.org/2026/10/20/g-s1-147952/vanessa-kerry-resilience-world-health-organization'>NPR</a>.</p>",
+    "fact_check_notes": "Dr. Kerry's appointment and her acknowledgment of the challenges in her new role are confirmed facts. The specific tasks she will undertake are inferred from her position and expertise.",
+    "_url": "source-8a6eef0c3900d29e1bdb2c6c826aa6ef59f27348"
+  }
+}

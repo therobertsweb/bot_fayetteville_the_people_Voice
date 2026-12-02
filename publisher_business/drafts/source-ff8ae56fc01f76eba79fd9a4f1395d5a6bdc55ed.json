@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-14T08:01:05.204119+00:00",
+  "category": "business",
+  "trend": {
+    "query": "CNN, MS NOW and Politico prevail against White House — for now",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/14/nx-s1-6001398/white-house-media-ban"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/14/nx-s1-6001398/white-house-media-ban",
+      "title": "CNN, MS NOW and Politico prevail against White House — for now",
+      "text": "Published: 2026-10-14T03:16:02-04:00. Feed description: A federal judge ruled late Tuesday that President Trump cannot ban news organizations from covering him at the White House because he does not like the nature of their coverage - at least, not until the matter goes to a formal trial.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=CNN%2C+MS+NOW+and+Politico+prevail+against+White+House+%E2%80%94+for+now&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/14/nx-s1-6001398/white-house-media-ban",
+      "title": "CNN, MS NOW and Politico prevail against White House — for now",
+      "text": "Published: 2026-10-14T03:16:02-04:00. Feed description: A federal judge ruled late Tuesday that President Trump cannot ban news organizations from covering him at the White House because he does not like the nature of their coverage - at least, not until the matter goes to a formal trial.",
+      "image_url": "news-image:ff8ae56fc01f76eba79fd9a4f1395d5a6bdc55ed494287c24eea7b4e3d61dc08"
+    }
+  ],
+  "draft": {
+    "title": "CNN, MS NOW and Politico prevail against White House — for now",
+    "title_2": "Media Outlets Win Temporary Ruling Against White House",
+    "subtitle": "A federal judge has ruled that President Trump cannot prohibit certain news organizations from covering him at the White House, pending a formal trial.",
+    "tag_1": "#MediaFreedom",
+    "tag_2": "#WhiteHouse",
+    "content_html": "<p>A recent ruling by a federal judge has temporarily blocked President Trump's ability to ban specific news organizations from covering him at the White House. This decision came after a legal challenge from CNN, MS NOW, and Politico, who argued that the President's actions were an infringement on press freedom.</p><p>The judge's ruling indicates that the matter will proceed to a formal trial, where further examination of the implications of the President's media restrictions will take place. Until then, the current ruling allows these outlets to continue their coverage without fear of reprisal from the White House.</p>",
+    "fact_check_notes": "The ruling is temporary and subject to further legal proceedings. The implications for press freedom and the relationship between the White House and media organizations are significant.",
+    "_url": "source-ff8ae56fc01f76eba79fd9a4f1395d5a6bdc55ed"
+  }
+}

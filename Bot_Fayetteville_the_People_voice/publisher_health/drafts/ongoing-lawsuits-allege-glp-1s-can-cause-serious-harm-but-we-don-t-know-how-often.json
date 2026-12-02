@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T19:22:48.363975+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Ongoing lawsuits allege GLP-1s can cause serious harm. But we don't know how often",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/10/nx-s1-5996652/glp1-fda-naion-blind-lawsuit-ozempic"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/10/nx-s1-5996652/glp1-fda-naion-blind-lawsuit-ozempic",
+      "title": "Ongoing lawsuits allege GLP-1s can cause serious harm. But we don't know how often",
+      "text": "Published: 2026-10-10T07:00:00-04:00. Feed description: Scant data about serious adverse effects makes it harder to answer scientific and legal questions about how often the drugs might cause serious harm like blindness or pancreatitis.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Ongoing+lawsuits+allege+GLP-1s+can+cause+serious+harm.+But+we+don%27t+know+how+often&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/10/nx-s1-5996652/glp1-fda-naion-blind-lawsuit-ozempic",
+      "title": "Ongoing lawsuits allege GLP-1s can cause serious harm. But we don't know how often",
+      "text": "Published: 2026-10-10T07:00:00-04:00. Feed description: Scant data about serious adverse effects makes it harder to answer scientific and legal questions about how often the drugs might cause serious harm like blindness or pancreatitis.",
+      "image_url": "news-image:f6ee9ebc63ab68b3ddb1cfc92c5b850b46fff06f1469f79956640b19b254c176"
+    }
+  ],
+  "draft": {
+    "title": "Ongoing lawsuits allege GLP-1s can cause serious harm. But we don't know how often",
+    "title_2": "Lawsuits raise concerns over GLP-1 medications and potential risks",
+    "subtitle": "Lawsuits claim GLP-1 medications may lead to severe health issues, but data on their frequency is limited.",
+    "tag_1": "#Health",
+    "tag_2": "#GLP1",
+    "content_html": "<p>Recent lawsuits have emerged alleging that GLP-1 medications, commonly used for weight management and diabetes treatment, can lead to serious health complications, including blindness and pancreatitis. However, the available data on the frequency of these adverse effects remains sparse, complicating both scientific inquiry and legal proceedings.</p><p>The lack of comprehensive data makes it challenging to ascertain how often these medications might cause significant harm. As the legal landscape evolves, the need for more robust research into the safety of GLP-1 drugs becomes increasingly critical.</p><p>For more information, visit the source: <a href=\"https://www.npr.org/2026/10/10/nx-s1-5996652/glp1-fda-naion-blind-lawsuit-ozempic\">NPR</a>.</p>",
+    "fact_check_notes": "The article discusses ongoing lawsuits related to GLP-1 medications and highlights the lack of data on serious adverse effects."
+  }
+}

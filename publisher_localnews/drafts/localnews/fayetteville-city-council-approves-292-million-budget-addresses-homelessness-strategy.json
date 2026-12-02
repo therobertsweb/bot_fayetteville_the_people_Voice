@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-18T03:06:54.428663+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/17/fayetteville-council-approves-292-million-budget-talks-homelessness-strategy/",
+      "title": "Fayetteville council approves $292 million budget; talks homelessness strategy",
+      "image_url": "news-image:eb8ca0bac83c4dc771800db21221c5f930f4d34f532d3be3e6d8a2a7dce07a95",
+      "text": "Funding also was restored to the Fayetteville Public Library following adoption of an amendment.",
+      "published_at": "2026-11-18T03:01:43+00:00",
+      "categories": [
+        "City Hall",
+        "Featured 2",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Fayetteville city council's budget approval and its implications for local services.",
+    "title": "Fayetteville City Council Approves $292 Million Budget, Addresses Homelessness Strategy",
+    "title_2": "Council Discusses Budget and Homelessness Initiatives",
+    "subtitle": "The Fayetteville City Council has approved a $292 million budget, which includes restored funding for the public library and a focus on homelessness solutions.",
+    "tag_1": "#FayettevilleBudget",
+    "tag_2": "#HomelessnessStrategy",
+    "content_html": "<h2>Budget Approval Highlights</h2><p>The Fayetteville City Council has officially approved a budget totaling $292 million for the upcoming fiscal year. This budget reflects the city's commitment to various public services and infrastructure improvements, ensuring that essential programs continue to receive necessary funding.</p><p>Among the key highlights of the budget is the restoration of funding for the Fayetteville Public Library. This decision underscores the city's dedication to supporting educational and community resources, which play a vital role in the lives of residents.</p><h2>Focus on Homelessness</h2><p>In addition to the budget approval, the council engaged in discussions regarding strategies to address homelessness in the area. City officials emphasized the importance of developing comprehensive solutions that not only provide immediate assistance but also work towards long-term stability for affected individuals.</p><p>The council's approach aims to integrate various community resources and services to create a more effective response to homelessness. This includes collaboration with local organizations and stakeholders to ensure that the needs of the homeless population are adequately met.</p><p>As Fayetteville moves forward with its budget and homelessness strategy, residents can expect ongoing updates and opportunities for community involvement in these critical initiatives.</p>",
+    "fact_check_notes": "The article is based on the approved budget and discussions from the Fayetteville City Council meeting."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville council approves $292 million budget; talks homelessness strategy",
+    "source_url": "https://fayettevilleflyer.com/2026/11/17/fayetteville-council-approves-292-million-budget-talks-homelessness-strategy/",
+    "published_at": "2026-11-18T03:01:43+00:00",
+    "categories": [
+      "City Hall",
+      "Featured 2",
+      "Featured 3"
+    ]
+  }
+}

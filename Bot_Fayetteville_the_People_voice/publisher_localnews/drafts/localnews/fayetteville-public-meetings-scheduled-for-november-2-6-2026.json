@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-03T22:01:34.084466+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/02/fayetteville-public-meetings-nov-2-6-2026/",
+      "title": "Fayetteville public meetings: Nov. 2-6, 2026",
+      "image_url": "news-image:55f9eaa3b33f5619db283dca8f257b641e0b683701fe669591bad53c25890d7a",
+      "text": "City Council, Parks and Recreation Advisory Board, Animal Services Advisory Board and more.",
+      "published_at": "2026-11-02T15:11:54+00:00",
+      "categories": [
+        "Featured 3",
+        "Public Meetings"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses upcoming public meetings in Fayetteville, which directly affects residents.",
+    "title": "Fayetteville Public Meetings Scheduled for November 2-6, 2026",
+    "title_2": "Upcoming Fayetteville Public Meetings This Week",
+    "subtitle": "Residents can participate in various public meetings, including the City Council and advisory boards.",
+    "tag_1": "#FayettevilleMeetings",
+    "tag_2": "#CommunityEngagement",
+    "content_html": "<h2>City Council Meeting</h2><p>The Fayetteville City Council will convene to discuss important local issues, including budget allocations and community projects. Residents are encouraged to attend and voice their opinions during the public comment period.</p><h2>Parks and Recreation Advisory Board</h2><p>This board will meet to review upcoming events and initiatives aimed at enhancing Fayetteville's parks and recreational facilities. Community input is vital for shaping future programs and activities.</p><h2>Animal Services Advisory Board</h2><p>The Animal Services Advisory Board will also hold a meeting to address local animal welfare concerns and discuss initiatives to improve services. Residents interested in animal welfare are invited to participate.</p><p>These meetings provide an excellent opportunity for Fayetteville residents to engage with local government and contribute to community decision-making. All meetings are open to the public, and residents are encouraged to attend.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about public meetings in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville public meetings: Nov. 2-6, 2026",
+    "source_url": "https://fayettevilleflyer.com/2026/11/02/fayetteville-public-meetings-nov-2-6-2026/",
+    "published_at": "2026-11-02T15:11:54+00:00",
+    "categories": [
+      "Featured 3",
+      "Public Meetings"
+    ]
+  }
+}

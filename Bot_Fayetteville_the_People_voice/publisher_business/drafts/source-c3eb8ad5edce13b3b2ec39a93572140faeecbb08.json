@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-04T16:59:52.351844+00:00",
+  "category": "business",
+  "trend": {
+    "appearances": 21,
+    "change": 143,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-04T16:36:53.678502+00:00",
+    "links": {
+      "article": "https://finance.yahoo.com/news/google-tests-revamped-google-finance-135043330.html",
+      "bing": "https://www.bing.com/search?q=Google+tests+revamped+Google+Finance+with+AI+upgrades%2C+live+news+feed&cc=US",
+      "news": "https://www.bing.com/news/search?q=Google+tests+revamped+Google+Finance+with+AI+upgrades%2C+live+news+feed&cc=US"
+    },
+    "publisher": "Yahoo Finance",
+    "query": "Google tests revamped Google Finance with AI upgrades, live news feed",
+    "score": 143
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Google+tests+revamped+Google+Finance+with+AI+upgrades%2C+live+news+feed&geo=US",
+  "sources": [
+    {
+      "url": "https://finance.yahoo.com/news/google-tests-revamped-google-finance-135043330.html",
+      "title": "Google tests revamped Google Finance with AI upgrades, live news feed",
+      "image_url": "news-image:c3eb8ad5edce13b3b2ec39a93572140faeecbb0817d892a53058d1aa49195796",
+      "text": "Oops, something went wrong Google announced on Friday that it's giving Google Finance , its tool that provides financial information and business news, an AI update. Users will now be able to research their financial questions with AI, access advanced charting tools, and get real-time data and news. With the update, users can now ask detailed questions about finance and get a comprehensive AI response that includes links to relevant sites. Instead of having to look up individual stock details, users can ask complex questions in one go. As for the new charting tools, Google says these \"will help you visualize financial data beyond simple asset performance. You can view technical indicators, like moving average envelopes, or adjust the display to see candlestick charts and more.\" Google Finance is also getting additional market data, including commodities and additional cryptocurrencies. Additionally, there's a new live news feed that lets you see real-time headlines. With this update, Google is looking to take on platforms like Yahoo Finance and Seeking Alpha. The company also likely hopes that by supercharging Google Finance with AI answers and charts, people are less likely to leave the service and go to an AI chatbot like ChatGPT for answers to complex questions. The tech giant says the new AI-powered Google Finance is rolling out over the coming weeks in the U.S. Users will have the option to toggle between the new and old design. Edit your Dock Sign in to access your portfolio"
+    }
+  ],
+  "draft": {
+    "title": "Google tests revamped Google Finance with AI upgrades, live news feed",
+    "title_2": "Google Finance Enhances Features with AI and Live News",
+    "subtitle": "Google is updating Google Finance with AI capabilities, advanced charting tools, and a live news feed to improve user experience and compete with other financial platforms.",
+    "tag_1": "#GoogleFinance",
+    "tag_2": "#BusinessNews",
+    "content_html": "<p>Google has announced significant updates to its Google Finance platform, introducing AI enhancements that allow users to ask complex financial questions and receive detailed responses. This new feature aims to streamline the research process, enabling users to access comprehensive information without needing to search for individual stock details.</p><p>In addition to AI capabilities, Google Finance will now include advanced charting tools that provide users with a more in-depth view of financial data. These tools will allow for the visualization of technical indicators and various chart types, enhancing the overall user experience. Furthermore, the platform will feature a live news feed, delivering real-time financial headlines directly to users.</p><p>This update is part of Google's strategy to compete with established financial information services like Yahoo Finance and Seeking Alpha. The new AI-powered features are expected to roll out in the U.S. over the coming weeks, with users having the option to switch between the updated and traditional interface.</p>",
+    "fact_check_notes": "The information is based on Google's announcement regarding updates to Google Finance, including AI features, advanced charting tools, and a live news feed.",
+    "_url": "source-c3eb8ad5edce13b3b2ec39a93572140faeecbb08"
+  }
+}

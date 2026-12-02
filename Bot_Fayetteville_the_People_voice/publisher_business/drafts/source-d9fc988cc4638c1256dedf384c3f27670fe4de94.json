@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-03T22:10:49.225052+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Mixed economic forecast weighs heavy ahead of midterms",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/31/nx-s1-6022285/mixed-economic-forecast-weighs-heavy-ahead-of-midterms"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/31/nx-s1-6022285/mixed-economic-forecast-weighs-heavy-ahead-of-midterms",
+      "title": "Mixed economic forecast weighs heavy ahead of midterms",
+      "text": "Published: 2026-10-31T17:14:35-04:00. Feed description: There was a mixed Halloween bag of economic news this week. GDP growth is up, but so are prices.  For now at least, interest rates are staying the same.  What does that mean for the midterm elections?",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Mixed+economic+forecast+weighs+heavy+ahead+of+midterms&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/31/nx-s1-6022285/mixed-economic-forecast-weighs-heavy-ahead-of-midterms",
+      "title": "Mixed economic forecast weighs heavy ahead of midterms",
+      "text": "Published: 2026-10-31T17:14:35-04:00. Feed description: There was a mixed Halloween bag of economic news this week. GDP growth is up, but so are prices.  For now at least, interest rates are staying the same.  What does that mean for the midterm elections?",
+      "image_url": "news-image:d9fc988cc4638c1256dedf384c3f27670fe4de94b3500f877f08edc88afc64bc"
+    }
+  ],
+  "draft": {
+    "title": "Mixed economic forecast weighs heavy ahead of midterms",
+    "title_2": "Economic Outlook Complicates Midterm Elections",
+    "subtitle": "As midterm elections approach, a mixed economic forecast presents challenges, with GDP growth rising but prices also increasing, leaving voters uncertain.",
+    "tag_1": "#Economy",
+    "tag_2": "#Midterms",
+    "content_html": "<p>This week, economic indicators have presented a mixed picture as the midterm elections draw near. On one hand, the Gross Domestic Product (GDP) has shown signs of growth, suggesting a potential strengthening of the economy. However, this positive news is tempered by rising prices, which could impact consumer sentiment and spending.</p><p>Additionally, interest rates remain unchanged for the time being, which may provide some stability in the financial markets. Yet, the combination of growth and inflation raises questions about the overall economic health and how it might influence voter behavior in the upcoming elections. As candidates prepare for the midterms, the economic landscape will likely play a significant role in shaping their campaigns and strategies.</p>",
+    "fact_check_notes": "The analysis is based on confirmed economic indicators and their potential impact on the midterm elections as reported by NPR.",
+    "_url": "source-d9fc988cc4638c1256dedf384c3f27670fe4de94"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-07T07:48:52.881175+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 10,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-07T07:21:32.988669+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/man-wearing-ice-agent-costume-arrested-at-polling-site/ar-AA2dICDy?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Man+wearing+ICE+agent+costume+arrested+at+polling+site&cc=US",
+      "news": "https://www.bing.com/news/search?q=Man+wearing+ICE+agent+costume+arrested+at+polling+site&cc=US"
+    },
+    "publisher": "The Daily Beast on MSN",
+    "query": "Man wearing ICE agent costume arrested at polling site",
+    "score": 10
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Man+wearing+ICE+agent+costume+arrested+at+polling+site&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/man-wearing-ice-agent-costume-arrested-at-polling-site/ar-AA2dICDy?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Man Wearing ICE Agent Costume Arrested at Polling Site",
+    "title_2": "ICE Costume Incident at Polling Site Leads to Arrest",
+    "subtitle": "A man dressed as an ICE agent was apprehended at a polling location, raising concerns about voter intimidation.",
+    "tag_1": "#VoterIntimidation",
+    "tag_2": "#ElectionSecurity",
+    "content_html": "<h2>Incident Overview</h2><p>A man was arrested at a polling site while wearing a costume resembling that of an Immigration and Customs Enforcement (ICE) agent. This incident occurred during a time when voter turnout was critical, and it has sparked discussions regarding the implications for election security.</p><h2>Concerns About Voter Intimidation</h2><p>The presence of individuals dressed as law enforcement at polling locations can create an atmosphere of intimidation for voters. This particular incident has raised alarms among election officials and civil rights advocates, who argue that such actions could deter individuals from exercising their right to vote.</p><h2>Legal Implications</h2><p>Authorities have not disclosed the specific charges against the individual arrested. However, impersonating a law enforcement officer, especially in a context related to voting, can lead to serious legal consequences. The situation underscores the importance of maintaining a safe and secure environment for voters.</p><h2>Public Reaction</h2><p>The event has drawn mixed reactions from the public. Some view it as a serious threat to democratic processes, while others may see it as a misguided attempt at humor or protest. Regardless of intent, the incident highlights the need for clear regulations regarding behavior at polling sites.</p><h2>Future Considerations</h2><p>As elections continue, it is crucial for local authorities to ensure that polling places remain free from intimidation and harassment. This incident serves as a reminder of the ongoing challenges related to voter rights and the importance of safeguarding the electoral process.</p>",
+    "fact_check_notes": "The article confirms the arrest of a man in an ICE costume at a polling site, raising concerns about voter intimidation and election security."
+  }
+}

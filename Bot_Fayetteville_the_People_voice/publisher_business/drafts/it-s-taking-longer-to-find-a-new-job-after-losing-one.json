@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T02:20:55.545444+00:00",
+  "category": "business",
+  "trend": {
+    "query": "It's taking longer to find a new job after losing one",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/11/nx-s1-5995238/jobs-employment-economy-unemployment-benefits"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/11/nx-s1-5995238/jobs-employment-economy-unemployment-benefits",
+      "title": "It's taking longer to find a new job after losing one",
+      "text": "Published: 2026-10-11T05:00:00-04:00. Feed description: People who lose their jobs in this economy are taking longer to find new work. Nearly four in ten people exhaust their unemployment benefits before they land a new job.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=It%27s+taking+longer+to+find+a+new+job+after+losing+one&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/11/nx-s1-5995238/jobs-employment-economy-unemployment-benefits",
+      "title": "It's taking longer to find a new job after losing one",
+      "text": "Published: 2026-10-11T05:00:00-04:00. Feed description: People who lose their jobs in this economy are taking longer to find new work. Nearly four in ten people exhaust their unemployment benefits before they land a new job.",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png"
+    }
+  ],
+  "draft": {
+    "title": "It's Taking Longer to Find a New Job After Losing One",
+    "title_2": "Job Seekers Face Lengthy Search for New Employment",
+    "subtitle": "In today's economy, many individuals are struggling to secure new jobs, with nearly 40% exhausting their unemployment benefits before finding work.",
+    "tag_1": "#JobMarket",
+    "tag_2": "#Unemployment",
+    "content_html": "<p>Recent analysis reveals that job seekers in the current economy are facing significant challenges in securing new employment after losing their jobs. A notable trend indicates that nearly 40% of individuals exhaust their unemployment benefits before successfully landing a new position.</p><p>This situation highlights the difficulties many are encountering in a competitive job market, where the search for employment is taking longer than in previous years. The prolonged duration of job searches raises concerns about the overall health of the economy and the support systems in place for those affected by job loss.</p><p>As the landscape of employment continues to evolve, understanding these trends is crucial for both job seekers and policymakers.</p>",
+    "fact_check_notes": "The analysis is based on data from NPR, which reports on the increasing duration of job searches and the percentage of individuals exhausting unemployment benefits."
+  }
+}

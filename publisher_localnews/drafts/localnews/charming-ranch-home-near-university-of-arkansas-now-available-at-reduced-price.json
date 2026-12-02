@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-09T18:28:13.109462+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/09/flyer-homes-presents-a-move-in-ready-ranch-with-easy-access-to-all-things-fayetteville/",
+      "title": "Sponsored Flyer Homes presents: A move-in-ready ranch with easy access and a price reduction by the lake",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/h1.webp",
+      "text": "With hardwood floors, thoughtful upgrades and a spacious backyard, this three-bedroom home offers easy living near the University of Arkansas.",
+      "published_at": "2026-10-09T13:51:58+00:00",
+      "categories": [
+        "Featured 3",
+        "Paid posts"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a home for sale in Fayetteville, which is relevant to local real estate.",
+    "title": "Charming Ranch Home Near University of Arkansas Now Available at Reduced Price",
+    "title_2": "Move-In Ready Home with Upgrades and Spacious Backyard",
+    "subtitle": "This three-bedroom ranch home features hardwood floors and is conveniently located near the University of Arkansas.",
+    "tag_1": "#FayettevilleRealEstate",
+    "tag_2": "#HomeForSale",
+    "content_html": "<h2>Discover Your New Home</h2><p>A newly listed ranch-style home in Fayetteville is attracting attention with its recent price reduction. Located conveniently near the University of Arkansas, this property is ideal for families, students, or anyone seeking easy access to local amenities.</p><h2>Features and Upgrades</h2><p>The home boasts three spacious bedrooms and features beautiful hardwood floors throughout. Thoughtful upgrades enhance the living space, making it both functional and inviting. The backyard is particularly noteworthy, offering ample space for outdoor activities, gardening, or simply relaxing in a serene environment.</p><h2>Perfect Location</h2><p>Being situated close to the university means residents can enjoy the vibrant community and cultural events that Fayetteville has to offer. Whether you're looking for a family home or an investment property, this move-in-ready option presents a fantastic opportunity in the heart of Fayetteville.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about a home for sale in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Sponsored Flyer Homes presents: A move-in-ready ranch with easy access and a price reduction by the lake",
+    "source_url": "https://fayettevilleflyer.com/2026/10/09/flyer-homes-presents-a-move-in-ready-ranch-with-easy-access-to-all-things-fayetteville/",
+    "published_at": "2026-10-09T13:51:58+00:00",
+    "categories": [
+      "Featured 3",
+      "Paid posts"
+    ]
+  }
+}

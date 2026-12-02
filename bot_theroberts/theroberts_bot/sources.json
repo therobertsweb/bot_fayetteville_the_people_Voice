@@ -1,0 +1,157 @@
+[
+  {
+    "name": "CISA Cybersecurity Advisories",
+    "topic": "cybersecurity",
+    "feed": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
+    "primary": true
+  },
+  {
+    "name": "CERT/CC Vulnerability Notes",
+    "topic": "cybersecurity",
+    "feed": "https://www.kb.cert.org/vuls/atomfeed/",
+    "primary": true
+  },
+  {
+    "name": "SANS Internet Storm Center",
+    "topic": "cybersecurity",
+    "feed": "https://isc.sans.edu/rssfeed_full.xml",
+    "primary": true
+  },
+  {
+    "name": "Krebs on Security",
+    "topic": "cybersecurity",
+    "feed": "https://krebsonsecurity.com/feed/"
+  },
+  {
+    "name": "BleepingComputer",
+    "topic": "cybersecurity",
+    "feed": "https://www.bleepingcomputer.com/feed/"
+  },
+  {
+    "name": "The Hacker News",
+    "topic": "cybersecurity",
+    "feed": "https://feeds.feedburner.com/TheHackersNews"
+  },
+  {
+    "name": "SecurityWeek",
+    "topic": "cybersecurity",
+    "feed": "https://www.securityweek.com/feed/"
+  },
+  {
+    "name": "Dark Reading",
+    "topic": "cybersecurity",
+    "feed": "https://www.darkreading.com/rss.xml"
+  },
+  {
+    "name": "W3C",
+    "topic": "web_design",
+    "feed": "https://www.w3.org/blog/feed/",
+    "primary": true
+  },
+  {
+    "name": "MDN Web Docs",
+    "topic": "web_design",
+    "feed": "https://developer.mozilla.org/en-US/blog/rss.xml",
+    "primary": true
+  },
+  {
+    "name": "web.dev",
+    "topic": "web_design",
+    "feed": "https://web.dev/feed.xml",
+    "primary": true
+  },
+  {
+    "name": "Smashing Magazine",
+    "topic": "web_design",
+    "feed": "https://www.smashingmagazine.com/feed/"
+  },
+  {
+    "name": "CSS-Tricks",
+    "topic": "web_design",
+    "feed": "https://css-tricks.com/feed/"
+  },
+  {
+    "name": "A List Apart",
+    "topic": "web_design",
+    "feed": "https://alistapart.com/main/feed/"
+  },
+  {
+    "name": "Search Engine Land",
+    "topic": "marketing",
+    "feed": "https://searchengineland.com/feed"
+  },
+  {
+    "name": "Search Engine Journal",
+    "topic": "marketing",
+    "feed": "https://www.searchenginejournal.com/feed/"
+  },
+  {
+    "name": "Marketing Dive",
+    "topic": "marketing",
+    "feed": "https://www.marketingdive.com/feeds/news/"
+  },
+  {
+    "name": "TechCrunch",
+    "topic": "technology",
+    "feed": "https://techcrunch.com/feed/"
+  },
+  {
+    "name": "Ars Technica",
+    "topic": "technology",
+    "feed": "https://feeds.arstechnica.com/arstechnica/index"
+  },
+  {
+    "name": "Microsoft Security Blog",
+    "topic": "cybersecurity",
+    "feed": "https://www.microsoft.com/en-us/security/blog/feed/",
+    "primary": true
+  },
+  {
+    "name": "Cisco Talos",
+    "topic": "cybersecurity",
+    "feed": "https://blog.talosintelligence.com/rss/",
+    "primary": true
+  },
+  {
+    "name": "Wordfence",
+    "topic": "cybersecurity",
+    "feed": "https://www.wordfence.com/blog/feed/",
+    "primary": true
+  },
+  {
+    "name": "Schneier on Security",
+    "topic": "cybersecurity",
+    "feed": "https://www.schneier.com/feed/atom/",
+    "primary": false
+  },
+  {
+    "name": "Security Affairs",
+    "topic": "cybersecurity",
+    "feed": "https://securityaffairs.com/feed",
+    "primary": false
+  },
+  {
+    "name": "HackRead",
+    "topic": "cybersecurity",
+    "feed": "https://hackread.com/feed/",
+    "primary": false
+  },
+  {
+    "name": "Nielsen Norman Group",
+    "topic": "web_design",
+    "feed": "https://www.nngroup.com/feed/rss/",
+    "primary": true
+  },
+  {
+    "name": "Chrome Developers",
+    "topic": "web_design",
+    "feed": "https://developer.chrome.com/static/blog/feed.xml",
+    "primary": true
+  },
+  {
+    "name": "WebKit",
+    "topic": "web_design",
+    "feed": "https://webkit.org/feed/",
+    "primary": true
+  }
+]

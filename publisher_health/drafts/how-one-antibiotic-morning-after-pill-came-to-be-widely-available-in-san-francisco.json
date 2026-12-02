@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T19:22:25.792814+00:00",
+  "category": "health",
+  "trend": {
+    "query": "How one antibiotic morning-after pill came to be widely available in San Francisco",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/11/nx-s1-5913852/how-one-antibiotic-morning-after-pill-came-to-be-widely-available-in-san-francisco"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/11/nx-s1-5913852/how-one-antibiotic-morning-after-pill-came-to-be-widely-available-in-san-francisco",
+      "title": "How one antibiotic morning-after pill came to be widely available in San Francisco",
+      "text": "Published: 2026-10-11T08:03:51-04:00. Feed description: An antibiotic morning-after pill has been shown to be effective for preventing STIs among gay men, but some doctors worry about antibiotic resistance. This story discusses STIs and their symptoms.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+one+antibiotic+morning-after+pill+came+to+be+widely+available+in+San+Francisco&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/11/nx-s1-5913852/how-one-antibiotic-morning-after-pill-came-to-be-widely-available-in-san-francisco",
+      "title": "How one antibiotic morning-after pill came to be widely available in San Francisco",
+      "text": "Published: 2026-10-11T08:03:51-04:00. Feed description: An antibiotic morning-after pill has been shown to be effective for preventing STIs among gay men, but some doctors worry about antibiotic resistance. This story discusses STIs and their symptoms.",
+      "image_url": "news-image:53f9553108ffc71bf5db2b0840a959abe17153bb7eacc7652290af8cb83651e4"
+    }
+  ],
+  "draft": {
+    "title": "How One Antibiotic Morning-After Pill Came to Be Widely Available in San Francisco",
+    "title_2": "Antibiotic Morning-After Pill Gains Popularity in San Francisco",
+    "subtitle": "An antibiotic morning-after pill has emerged as a preventive measure against STIs among gay men, raising concerns about antibiotic resistance among healthcare professionals.",
+    "tag_1": "#Health",
+    "tag_2": "#STIs",
+    "content_html": "<p>In San Francisco, an antibiotic morning-after pill has gained traction as an effective option for preventing sexually transmitted infections (STIs), particularly among gay men. This development highlights a significant shift in sexual health practices, as the pill offers a new layer of protection against STIs.</p><p>However, the introduction of this antibiotic treatment has sparked concerns among some healthcare providers regarding the potential for increased antibiotic resistance. As the medical community weighs the benefits of this pill against the risks of overusing antibiotics, the conversation around sexual health continues to evolve.</p><p>For more information, visit the full article on NPR: <a href=\"https://www.npr.org/2026/10/11/nx-s1-5913852/how-one-antibiotic-morning-after-pill-came-to-be-widely-available-in-san-francisco\">NPR</a>.</p>",
+    "fact_check_notes": "The article discusses the effectiveness of an antibiotic morning-after pill for preventing STIs and mentions concerns about antibiotic resistance among doctors."
+  }
+}

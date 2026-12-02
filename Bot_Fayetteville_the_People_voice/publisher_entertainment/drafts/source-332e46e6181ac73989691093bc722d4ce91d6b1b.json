@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-21T21:44:50.131747+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "This was once Edison Day. We re-visit his creepy talking doll",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/21/nx-s1-6003572/this-was-once-edison-day-we-re-visit-his-creepy-talking-doll"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/21/nx-s1-6003572/this-was-once-edison-day-we-re-visit-his-creepy-talking-doll",
+      "title": "This was once Edison Day. We re-visit his creepy talking doll",
+      "text": "Published: 2026-10-21T16:42:38-04:00. Feed description: For years, the country celebrated Oct. 21 as \"Edison Day,\" throwing parades for the famous inventor whose devices changed the world. His phonograph was the first device to play back a recorded human voice--and that invention led to his creepy talking doll, which is now considered one of his biggest failures.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=This+was+once+Edison+Day.+We+re-visit+his+creepy+talking+doll&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/21/nx-s1-6003572/this-was-once-edison-day-we-re-visit-his-creepy-talking-doll",
+      "title": "This was once Edison Day. We re-visit his creepy talking doll",
+      "text": "Published: 2026-10-21T16:42:38-04:00. Feed description: For years, the country celebrated Oct. 21 as \"Edison Day,\" throwing parades for the famous inventor whose devices changed the world. His phonograph was the first device to play back a recorded human voice--and that invention led to his creepy talking doll, which is now considered one of his biggest failures.",
+      "image_url": "news-image:332e46e6181ac73989691093bc722d4ce91d6b1b2e511d58118c23e8bf700706"
+    }
+  ],
+  "draft": {
+    "title": "This was once Edison Day. We re-visit his creepy talking doll",
+    "title_2": "Edison Day and the Legacy of His Talking Doll",
+    "subtitle": "Once celebrated as Edison Day, October 21 highlights Thomas Edison's legacy, including his infamous talking doll, a notable failure in his innovative career.",
+    "tag_1": "#EdisonDay",
+    "tag_2": "#TalkingDoll",
+    "content_html": "<p>October 21 was historically recognized as Edison Day, honoring Thomas Edison, a pivotal figure in American innovation. This day was marked by celebrations and parades, reflecting on Edison's contributions to technology, particularly his invention of the phonograph, which was the first device capable of playing back recorded human voices.</p><p>However, one of Edison's lesser-known creations, a talking doll, is often viewed as a significant misstep in his career. While the doll aimed to captivate children with its ability to speak, it ultimately failed to meet expectations and is now remembered more for its eerie nature than its intended charm. This juxtaposition of Edison's celebrated successes and notable failures offers a nuanced perspective on his legacy in the realm of invention.</p>",
+    "fact_check_notes": "The article discusses the historical significance of Edison Day and the legacy of Edison's talking doll, emphasizing its status as a failure in contrast to his other inventions.",
+    "_url": "source-332e46e6181ac73989691093bc722d4ce91d6b1b"
+  }
+}

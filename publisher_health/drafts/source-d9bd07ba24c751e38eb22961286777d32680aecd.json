@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-02T02:37:09.097909+00:00",
+  "category": "health",
+  "trend": {
+    "query": "How American Thanksgiving took root — and evolved — in Liberia",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/25/nx-s1-6048614/thanksgiving-liberia-gratitude-prayer"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/25/nx-s1-6048614/thanksgiving-liberia-gratitude-prayer",
+      "title": "How American Thanksgiving took root — and evolved — in Liberia",
+      "text": "Published: 2026-11-25T09:14:34-05:00. Feed description: The first settlers of Liberia were African Americans who brought along the holiday of Thanksgiving — which has evolved to reflect the history and identity of this new nation.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+American+Thanksgiving+took+root+%E2%80%94+and+evolved+%E2%80%94+in+Liberia&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/25/nx-s1-6048614/thanksgiving-liberia-gratitude-prayer",
+      "title": "How American Thanksgiving took root — and evolved — in Liberia",
+      "text": "Published: 2026-11-25T09:14:34-05:00. Feed description: The first settlers of Liberia were African Americans who brought along the holiday of Thanksgiving — which has evolved to reflect the history and identity of this new nation.",
+      "image_url": "news-image:d9bd07ba24c751e38eb22961286777d32680aecda0b7e1002d3025da51878ab9"
+    }
+  ],
+  "draft": {
+    "type": "json_object",
+    "title": "Thanksgiving in Liberia: How an American Holiday Took Root and Changed",
+    "title_2": "Liberia's Thanksgiving: An American Holiday, Reshaped",
+    "subtitle": "NPR reports that African American settlers brought Thanksgiving to Liberia, where the holiday has since evolved to reflect the nation's own history and identity.",
+    "tag_1": "#Liberia",
+    "tag_2": "#Thanksgiving",
+    "content_html": "<p>Thanksgiving in Liberia traces back to the African American settlers who founded the country, according to an NPR report. They carried the holiday with them, and it has since changed to reflect the history and identity of the new nation rather than simply mirroring the American version.</p><p>NPR's feed description frames the story around that evolution: the observance was transplanted by settlers and then adapted over time. The available material does not detail specific Liberian customs, dates, or the holiday's current form, so those particulars remain outside what can be confirmed here.</p><p>The piece is dated November 25, 2026, and appears in NPR's coverage of the holiday. Readers wanting the full account of how the observance developed should consult the original report.</p><h3>Sources</h3><ul><li><a href=\"https://www.npr.org/2026/11/25/nx-s1-6048614/thanksgiving-liberia-gratitude-prayer\">NPR: How American Thanksgiving took root — and evolved — in Liberia</a></li></ul>",
+    "fact_check_notes": "Only the following are supported by the supplied source: that African American settlers of Liberia brought Thanksgiving with them; that the holiday has evolved to reflect Liberia's history and identity; the publication date (2026-11-25) and publisher (NPR). No specific Liberian customs, dates, names, quotes, or statistics were provided, so none are included. The headline's reference to 'gratitude' and 'prayer' appears only in the source URL slug and is not treated as confirmed content. No claims about current observance practices are made.",
+    "_url": "source-d9bd07ba24c751e38eb22961286777d32680aecd"
+  }
+}

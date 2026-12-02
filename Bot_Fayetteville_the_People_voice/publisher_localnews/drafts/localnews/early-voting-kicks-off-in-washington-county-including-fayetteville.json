@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-10-19T12:45:36.123448+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/19/early-voting-begins-in-washington-county-2/",
+      "title": "Early voting begins in Washington County",
+      "image_url": "news-image:d29c92e9cda36e3ef0756ff01baebe7dfb45cafb82dcd44c937d3cbceb32a8f3",
+      "text": "Most early voting locations are open from 8 a.m. to 6 p.m. on weekdays, although dates and hours vary by location.",
+      "published_at": "2026-10-19T12:44:49+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Local News",
+        "Vote 2026"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses early voting in Washington County, which includes Fayetteville.",
+    "title": "Early Voting Kicks Off in Washington County, Including Fayetteville",
+    "title_2": "Fayetteville Residents Can Start Voting Early",
+    "subtitle": "Early voting in Washington County has begun, with various locations available for Fayetteville residents.",
+    "tag_1": "#EarlyVoting",
+    "tag_2": "#Fayetteville",
+    "content_html": "<h2>Voting Hours and Locations</h2><p>Early voting has officially started in Washington County, providing Fayetteville residents with the opportunity to cast their ballots ahead of the general election. Most early voting sites are open from 8 a.m. to 6 p.m. on weekdays, although specific hours and locations may vary.</p><h2>Participating Locations</h2><p>Voters in Fayetteville can check local resources for the exact locations where early voting is taking place. It's important for residents to confirm their designated polling places, as some may differ from their usual voting locations.</p><h2>Importance of Early Voting</h2><p>Early voting allows residents to avoid long lines and potential scheduling conflicts on Election Day. This option is particularly beneficial for those with work commitments or other obligations that may prevent them from voting on the official date.</p><p>As the election approaches, community members are encouraged to take advantage of this early voting period to ensure their voices are heard.</p>",
+    "fact_check_notes": "The article is based on the provided metadata regarding early voting in Washington County."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Early voting begins in Washington County",
+    "source_url": "https://fayettevilleflyer.com/2026/10/19/early-voting-begins-in-washington-county-2/",
+    "published_at": "2026-10-19T12:44:49+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Local News",
+      "Vote 2026"
+    ]
+  }
+}

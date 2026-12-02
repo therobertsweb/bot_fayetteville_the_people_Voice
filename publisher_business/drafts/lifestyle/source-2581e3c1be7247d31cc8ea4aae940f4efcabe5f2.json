@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-03T22:08:45.121342+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "6 books you won't want to miss in November",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/03/nx-s1-6027314/new-books-november"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/03/nx-s1-6027314/new-books-november",
+      "title": "6 books you won't want to miss in November",
+      "text": "Published: 2026-11-03T09:24:28-05:00. Feed description: This month's books we're noting, from authors including Daisy Johnson and Louise Kennedy, tell stories of star-crossed romance, hard-won redemption and high-stakes struggle.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=6+books+you+won%27t+want+to+miss+in+November&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/03/nx-s1-6027314/new-books-november",
+      "title": "6 books you won't want to miss in November",
+      "text": "Published: 2026-11-03T09:24:28-05:00. Feed description: This month's books we're noting, from authors including Daisy Johnson and Louise Kennedy, tell stories of star-crossed romance, hard-won redemption and high-stakes struggle.",
+      "image_url": "news-image:2581e3c1be7247d31cc8ea4aae940f4efcabe5f2dfb9d671c2ff7462c05db364"
+    }
+  ],
+  "draft": {
+    "title": "6 Books You Won't Want to Miss in November",
+    "title_2": "Must-Read Books for November",
+    "subtitle": "This November, explore new releases featuring themes of romance, redemption, and struggle from notable authors.",
+    "tag_1": "#Books",
+    "tag_2": "#NovemberReads",
+    "content_html": "<p>As November unfolds, several new book releases are capturing attention. Among them are works by authors Daisy Johnson and Louise Kennedy, who delve into themes of star-crossed romance, redemption, and high-stakes struggles. These narratives promise to engage readers with their compelling storytelling and rich character development.</p><p>Each book offers a unique perspective, making them noteworthy additions to any reading list this month. Whether you are seeking emotional depth or thrilling plots, these selections cater to a variety of literary tastes.</p><p>For more details on these exciting new titles, visit NPR's full article.</p>",
+    "fact_check_notes": "The analysis is based on the NPR article detailing new book releases for November.",
+    "_url": "source-2581e3c1be7247d31cc8ea4aae940f4efcabe5f2"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-15T17:28:14.497419+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Inside the race between Elon Musk and Jeff Bezos for control of outer space",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/15/nx-s1-6002922/inside-the-race-between-elon-musk-and-jeff-bezos-for-control-of-outer-space"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/15/nx-s1-6002922/inside-the-race-between-elon-musk-and-jeff-bezos-for-control-of-outer-space",
+      "title": "Inside the race between Elon Musk and Jeff Bezos for control of outer space",
+      "text": "Published: 2026-10-15T12:45:02-04:00. Feed description: The Atlantic writer Josh Tyrangiel says Musk and Bezos each want to colonize the moon, mine its resources and launch thousands more satellites. He says their only real competition is each other.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Inside+the+race+between+Elon+Musk+and+Jeff+Bezos+for+control+of+outer+space&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/15/nx-s1-6002922/inside-the-race-between-elon-musk-and-jeff-bezos-for-control-of-outer-space",
+      "title": "Inside the race between Elon Musk and Jeff Bezos for control of outer space",
+      "text": "Published: 2026-10-15T12:45:02-04:00. Feed description: The Atlantic writer Josh Tyrangiel says Musk and Bezos each want to colonize the moon, mine its resources and launch thousands more satellites. He says their only real competition is each other.",
+      "image_url": "news-image:4f022f1bb495706ec93573a80f0cfbadb0bdf98d060082ddb25fd8b5b289d61a"
+    }
+  ],
+  "draft": {
+    "title": "Inside the race between Elon Musk and Jeff Bezos for control of outer space",
+    "title_2": "Musk vs. Bezos: The Space Race Heats Up",
+    "subtitle": "Elon Musk and Jeff Bezos are in a fierce competition to dominate space exploration, focusing on lunar colonization and satellite deployment.",
+    "tag_1": "#SpaceRace",
+    "tag_2": "#ElonMusk",
+    "content_html": "<p>The competition between Elon Musk and Jeff Bezos has intensified as both billionaires aim to establish dominance in outer space. Their ambitions include colonizing the moon, exploiting its resources, and launching extensive satellite networks.</p><p>According to insights from The Atlantic, the rivalry is primarily between Musk and Bezos, as they each pursue similar goals in space exploration. This race not only highlights their individual visions for the future of humanity in space but also raises questions about the implications of private control over extraterrestrial resources.</p>",
+    "fact_check_notes": "The analysis is based on the NPR article detailing the competition between Musk and Bezos in space exploration, focusing on their goals and the nature of their rivalry.",
+    "_url": "source-4f022f1bb495706ec93573a80f0cfbadb0bdf98d"
+  }
+}

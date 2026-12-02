@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-12-02T02:36:39.451059+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "In case your to-read pile wasn't tall enough, these great books are coming in December",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/12/01/nx-s1-6058240/new-books-december"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6058240/new-books-december",
+      "title": "In case your to-read pile wasn't tall enough, these great books are coming in December",
+      "text": "Published: 2026-12-01T13:18:41-05:00. Feed description: Books that caught our eye this month include: tours of the Earth's coldest regions, portraits of our future artificial intelligence overlords and a moving meditation on grief.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=In+case+your+to-read+pile+wasn%27t+tall+enough%2C+these+great+books+are+coming+in+December&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6058240/new-books-december",
+      "title": "In case your to-read pile wasn't tall enough, these great books are coming in December",
+      "text": "Published: 2026-12-01T13:18:41-05:00. Feed description: Books that caught our eye this month include: tours of the Earth's coldest regions, portraits of our future artificial intelligence overlords and a moving meditation on grief.",
+      "image_url": "news-image:523fac8588f9f53d93296ed09354afeaf0ccceed9569aa9b919b38147e411268"
+    }
+  ],
+  "draft": {
+    "title": "December Book Picks: NPR Highlights New Titles for Your To-Read Pile",
+    "title_2": "NPR's December Book Picks: Cold Regions, AI, and Grief",
+    "subtitle": "NPR's December book roundup features tours of Earth's coldest regions, portraits of future AI, and a meditation on grief.",
+    "tag_1": "#Books",
+    "tag_2": "#NPR",
+    "content_html": "<p>NPR has published its December book recommendations, highlighting titles that explore some of the planet's coldest environments, the potential future of artificial intelligence, and a reflective work on grief. The roundup, released on December 1, 2026, is intended for readers looking to add to their to-read piles.</p><p>The featured books include tours of the Earth's coldest regions, portraits of our future artificial intelligence overlords, and a moving meditation on grief. These descriptions come directly from NPR's feed summary, which provides a glimpse into the themes without naming specific authors or titles.</p><p>As with any monthly book list, the selections reflect NPR's editorial perspective. Readers interested in the full list and detailed reviews should visit the original article.</p><h3>Sources</h3><ul><li><a href=\"https://www.npr.org/2026/12/01/nx-s1-6058240/new-books-december\">NPR: In case your to-read pile wasn't tall enough, these great books are coming in December</a></li></ul>",
+    "fact_check_notes": "Confirmed: NPR published a book roundup on December 1, 2026, with the headline and feed description as quoted. The feed description mentions tours of Earth's coldest regions, portraits of future AI, and a meditation on grief. No specific book titles, authors, or additional details were provided in the source material, so the brief avoids naming them. The article is attributed to NPR and links to the source URL.",
+    "_url": "source-523fac8588f9f53d93296ed09354afeaf0ccceed"
+  }
+}

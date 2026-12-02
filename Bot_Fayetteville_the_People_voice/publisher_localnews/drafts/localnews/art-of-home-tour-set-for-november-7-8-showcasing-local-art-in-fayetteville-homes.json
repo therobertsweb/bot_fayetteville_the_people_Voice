@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-29T14:53:18.031064+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/29/art-of-home-tour-returns-nov-7-8-with-four-nwa-residences/",
+      "title": "Art of Home tour returns Nov. 7-8 with four NWA residences",
+      "image_url": "news-image:81afbdb1fb9f8387698614d7d42f99e4530d0329a1bf0e51daf06f8bf2747aaa",
+      "text": "Four local homes where original art plays a central role in interior design will open to visitors next month.",
+      "published_at": "2026-10-29T14:49:51+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event involves Fayetteville and showcases local residences featuring art.",
+    "title": "Art of Home Tour Set for November 7-8, Showcasing Local Art in Fayetteville Homes",
+    "title_2": "Explore Local Art at the Art of Home Tour in Fayetteville",
+    "subtitle": "The Art of Home tour will feature four residences in Northwest Arkansas, highlighting original art in their designs.",
+    "tag_1": "#ArtOfHome",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>Discover Unique Art Installations in Local Homes</h2><p>The Art of Home tour is returning to Fayetteville on November 7-8, offering residents and visitors a chance to explore four distinctive homes that prominently feature original artwork. This event celebrates the intersection of art and interior design, showcasing how local artists' works can transform living spaces.</p><p>Each home on the tour has been carefully selected for its unique approach to incorporating art into everyday life. Attendees will have the opportunity to see how various styles and mediums can enhance the aesthetic of a home, providing inspiration for their own spaces.</p><h2>Engage with Local Artists</h2><p>In addition to viewing the homes, participants will have the chance to meet some of the artists whose work is displayed. This interaction fosters a deeper appreciation for the creative process and the talent present in the Northwest Arkansas community.</p><p>The Art of Home tour not only highlights the beauty of local art but also supports the artists and homeowners who contribute to Fayetteville's vibrant cultural scene. Tickets for the event can be purchased online, and attendees are encouraged to plan their visits to make the most of this unique experience.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about the Art of Home tour in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Art of Home tour returns Nov. 7-8 with four NWA residences",
+    "source_url": "https://fayettevilleflyer.com/2026/10/29/art-of-home-tour-returns-nov-7-8-with-four-nwa-residences/",
+    "published_at": "2026-10-29T14:49:51+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

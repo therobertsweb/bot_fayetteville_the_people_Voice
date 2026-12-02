@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-09-25T21:07:55.952800+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/24/judge-dismisses-fayettevilles-request-to-throw-out-student-housing-developer-lawsuit/",
+      "title": "Judge denies Fayetteville’s request to throw out student housing developer lawsuit",
+      "image_url": "",
+      "text": "The case is scheduled to go to a jury trial in October.",
+      "published_at": "2026-09-24T21:01:48+00:00",
+      "categories": [
+        "Featured",
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a legal case involving Fayetteville's request related to a student housing developer, which directly affects the community.",
+    "title": "Fayetteville's Legal Challenge Against Student Housing Developer Moves Forward",
+    "title_2": "Fayetteville's lawsuit against developer to proceed to trial",
+    "subtitle": "A judge has ruled against Fayetteville's attempt to dismiss a lawsuit from a student housing developer, with a jury trial set for next month.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#LocalNews",
+    "content_html": "<h2>Legal Proceedings Continue</h2><p>In a significant legal development for Fayetteville, a judge has denied the city's request to dismiss a lawsuit filed by a student housing developer. This ruling allows the case to proceed to a jury trial, which is scheduled for October.</p><p>The lawsuit centers around the city's regulatory actions concerning the development of student housing, an issue that has garnered attention from local residents and officials alike. The outcome of this trial could have implications for future housing projects in the area.</p><h2>Community Impact</h2><p>As Fayetteville continues to grow, the demand for student housing remains a pressing concern. The city's response to this lawsuit reflects its ongoing efforts to manage development while addressing the needs of its residents and the student population.</p><p>Local leaders are closely monitoring the situation, as the trial's outcome may influence housing policies and development strategies in Fayetteville. Stakeholders are encouraged to stay informed as the case unfolds in the coming weeks.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which includes a legal case involving Fayetteville and a student housing developer."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Judge denies Fayetteville’s request to throw out student housing developer lawsuit",
+    "source_url": "https://fayettevilleflyer.com/2026/09/24/judge-dismisses-fayettevilles-request-to-throw-out-student-housing-developer-lawsuit/",
+    "published_at": "2026-09-24T21:01:48+00:00",
+    "categories": [
+      "Featured",
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

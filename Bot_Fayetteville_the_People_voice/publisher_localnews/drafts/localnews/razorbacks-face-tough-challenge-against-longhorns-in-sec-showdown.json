@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-20T14:11:24.408863+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/20/secs-top-and-bottom-nil-budgets-on-display-when-texas-hosts-the-hogs/",
+      "title": "SEC’s top and bottom NIL budgets on display when Texas hosts the Hogs",
+      "image_url": "news-image:2f4aeb2cb1ca646ec314a61d29b3545c8fecfdf5937a05baf9b411835ca51dc3",
+      "text": "Improved play isn’t a victory, but right now that might be the most we can expect from the Razorbacks against a team like the Longhorns.",
+      "published_at": "2026-11-20T14:10:36+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Razorbacks, which directly impacts Fayetteville residents and fans.",
+    "title": "Razorbacks Face Tough Challenge Against Longhorns in SEC Showdown",
+    "title_2": "Razorbacks Prepare for SEC Matchup with Texas",
+    "subtitle": "The Arkansas Razorbacks are set to compete against the Texas Longhorns in a highly anticipated SEC matchup this weekend.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#SEC",
+    "content_html": "<h2>Razorbacks Gear Up for Texas Showdown</h2><p>The Arkansas Razorbacks are preparing for a challenging game against the Texas Longhorns, a matchup that has fans buzzing with excitement. As part of the Southeastern Conference (SEC), this game is crucial for both teams as they navigate their respective seasons.</p><p>Despite recent improvements in their performance, the Razorbacks face a formidable opponent in Texas. The Longhorns have consistently demonstrated their strength in the SEC, making this game a significant test for Arkansas. Fans are hopeful that the Razorbacks can build on their recent progress and put forth a competitive effort.</p><h2>Community Support for the Team</h2><p>Fayetteville residents are rallying behind the Razorbacks, with local businesses and schools showing their support. Many establishments are hosting watch parties, and schools are encouraging students to wear their Razorback gear in solidarity. This community spirit adds an extra layer of excitement to the game.</p><p>As the Razorbacks take the field, the focus will be on their ability to execute their game plan effectively against a tough Texas squad. While a victory may be a tall order, fans are eager to see how the team performs and what lessons can be learned from this high-stakes matchup.</p>",
+    "fact_check_notes": "The article is based on the Razorbacks' upcoming game against Texas, which is relevant to Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "SEC’s top and bottom NIL budgets on display when Texas hosts the Hogs",
+    "source_url": "https://fayettevilleflyer.com/2026/11/20/secs-top-and-bottom-nil-budgets-on-display-when-texas-hosts-the-hogs/",
+    "published_at": "2026-11-20T14:10:36+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-12-02T02:36:23.544762+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/30/ramblin-road-brings-intimate-house-concerts-to-fayetteville/",
+      "title": "Ramblin’ Road brings intimate house concerts to Fayetteville",
+      "image_url": "news-image:a066bea46a414abed2d6cc6d6c2fe80152b45e7b8e99073f22a45e75c1491c97",
+      "text": "Some of the touring musicians making their way through Fayetteville these days are performing not in bars, theaters or traditional music venues.",
+      "published_at": "2026-11-30T14:29:37+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured",
+        "Featured 3",
+        "Only In Arkansas"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The RSS headline and excerpt explicitly mention Fayetteville and describe a local music event (house concerts), establishing a direct local connection.",
+    "title": "House concert series Ramblin’ Road offers intimate shows in Fayetteville",
+    "title_2": "Ramblin’ Road brings house concerts to Fayetteville",
+    "subtitle": "Touring musicians are performing in Fayetteville living rooms rather than traditional venues, according to the series.",
+    "tag_1": "#FayettevilleMusic",
+    "tag_2": "#HouseConcerts",
+    "content_html": "<p>Some touring artists passing through Fayetteville are skipping bars and theaters in favor of a more personal setting. A series called Ramblin’ Road is organizing house concerts in the city, according to its organizers.</p>\n<h2>An alternative to traditional stages</h2>\n<p>The concept places musicians in private homes, creating a close-up experience for both performers and listeners. While the RSS excerpt does not specify which artists are participating or where the concerts take place, it notes that these shows are an alternative to conventional music venues.</p>\n<p>House concerts have become a small but growing part of the live music landscape, offering artists a way to connect with audiences in a quieter, more intimate environment. For Fayetteville, the series adds another layer to a local music scene that already includes clubs, listening rooms, and festival stages.</p>\n<h2>Details remain limited</h2>\n<p>Specific information about upcoming Ramblin’ Road performances, including dates, locations, and participating musicians, was not included in the available metadata. Those interested in attending should look for announcements from the series or check local listings for further details.</p>\n<p>The Flyer will update this story if more information becomes available.</p>",
+    "fact_check_notes": "Verified facts from RSS: series name Ramblin’ Road; brings intimate house concerts to Fayetteville; touring musicians perform not in bars, theaters, or traditional venues. No names, dates, locations, or statistics were invented. The article avoids speculation about specific artists or venues."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Ramblin’ Road brings intimate house concerts to Fayetteville",
+    "source_url": "https://fayettevilleflyer.com/2026/11/30/ramblin-road-brings-intimate-house-concerts-to-fayetteville/",
+    "published_at": "2026-11-30T14:29:37+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured",
+      "Featured 3",
+      "Only In Arkansas"
+    ]
+  }
+}

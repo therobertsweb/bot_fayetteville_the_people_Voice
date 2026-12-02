@@ -1,0 +1,16 @@
+[Unit]
+Description=TheRoberts editorial bot - one article per cycle
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+SuccessExitStatus=1
+WorkingDirectory=@PROJECT@
+ExecStart=@PYTHON@ @PROJECT@/theroberts_bot/bot.py --auto-publish --language English --limit 1 --daily-limit 144
+Environment=PYTHONUNBUFFERED=1
+TimeoutStartSec=30min
+UMask=0077
+NoNewPrivileges=true
+StandardOutput=journal
+StandardError=journal

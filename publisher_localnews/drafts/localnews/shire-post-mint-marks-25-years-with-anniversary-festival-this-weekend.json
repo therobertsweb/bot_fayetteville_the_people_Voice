@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-30T16:15:00.791864+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/30/shire-post-mint-to-celebrate-25th-anniversary-with-festival-oct-3/",
+      "title": "Shire Post Mint to celebrate 25th anniversary with festival Oct. 3",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/spm.jpg",
+      "text": "Local fantasy coining operation Shire Post Mint will celebrate its 25th anniversary with a festival this weekend.",
+      "published_at": "2026-09-30T13:42:29+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is directly related to a local business in Fayetteville celebrating a significant milestone.",
+    "title": "Shire Post Mint Marks 25 Years with Anniversary Festival This Weekend",
+    "title_2": "Fayetteville's Shire Post Mint to Host 25th Anniversary Festival",
+    "subtitle": "The local coining operation will celebrate its milestone with a festival featuring activities and special releases.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#ShirePostMint",
+    "content_html": "<h2>Celebrating a Quarter Century</h2><p>This weekend, Fayetteville's own Shire Post Mint will commemorate its 25th anniversary with a special festival. Known for its unique fantasy coins, the mint has become a beloved part of the local arts and crafts scene.</p><h2>Festival Highlights</h2><p>The anniversary celebration will include a variety of activities for attendees of all ages. Visitors can expect live music, food vendors, and opportunities to meet the artisans behind the mint's creations. Additionally, there will be exclusive coin releases available only during the festival, making it a must-visit for collectors and fans alike.</p><h2>A Local Treasure</h2><p>Shire Post Mint has gained recognition not just in Fayetteville but also among fantasy enthusiasts worldwide. Its commitment to quality and creativity has helped it thrive over the years. The festival promises to be a fitting tribute to the hard work and dedication that has defined the mint's journey.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about Shire Post Mint's anniversary festival."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Shire Post Mint to celebrate 25th anniversary with festival Oct. 3",
+    "source_url": "https://fayettevilleflyer.com/2026/09/30/shire-post-mint-to-celebrate-25th-anniversary-with-festival-oct-3/",
+    "published_at": "2026-09-30T13:42:29+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

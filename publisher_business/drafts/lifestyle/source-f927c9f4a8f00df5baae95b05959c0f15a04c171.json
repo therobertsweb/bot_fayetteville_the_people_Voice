@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-10-14T23:08:06.304928+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "appearances": 105,
+    "change": 845,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-14T21:45:18.941880+00:00",
+    "links": {
+      "article": "https://www.nature.com/subjects/food-webs",
+      "bing": "https://www.bing.com/search?q=Food+webs+articles+from+across+Nature+Portfolio&cc=US",
+      "news": "https://www.bing.com/news/search?q=Food+webs+articles+from+across+Nature+Portfolio&cc=US"
+    },
+    "publisher": "Nature",
+    "query": "Food webs articles from across Nature Portfolio",
+    "score": 845
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Food+webs+articles+from+across+Nature+Portfolio&geo=US",
+  "sources": [
+    {
+      "url": "https://www.nature.com/subjects/food-webs",
+      "title": "Food webs - Latest research and news | Nature",
+      "image_url": "news-image:f927c9f4a8f00df5baae95b05959c0f15a04c1719409e11ce4372be1723a6a6a",
+      "text": "Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain\n            the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in\n            Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles\n            and JavaScript. Advertisement Food webs are ecological networks of consumption interactions, including the relationships between different trophic levels such as primary producers, herbivores, predators and decomposers. Key areas of the study of food webs are their stability and how energy and nutrients flow through them. The interaction matrix is a widely used tool in community ecology. In this Review, the authors outline this approach and discuss how to tackle its challenges. Tree diversity and mycorrhizal dominance are considered major drivers of multitrophic diversity and ecosystem functioning in forests. Here the authors disentangle the effects of these factors on above- and belowground trophic levels in a tree diversity–mycorrhiza diversity experiment. Habitat loss can disrupt mutualistic interactions that sustain biodiversity. This study shows that larger habitat islands support more persistent plant-frugivore and plant-pollinator assemblages, linked to network modularity and nestedness. Foraging species create locations of high concentration and mobilization of energy and nutrients as they move across landscapes. This Perspective discusses how these trophic hotspots are generated and how they contribute to ecosystem function. Analyses of the relationship between taxon richness and multi-trophic ecosystem functioning across marine, lake, stream and soil ecosystems show that food web complexity underlies biodiversity effects on ecosystem functioning. When the temperature increases, so do the energetic requirements of species. We find that the energetic stress caused by increases in temperature pushes fish species to consume the first prey they encounter to fulfil their immediate needs, rather than focusing on more energetically rewarding prey. This behaviour increases the vulnerability of communities to climate change. Climate warming can impact predators directly as well as indirectly by affecting their prey and habitat. How predators respond to such changes is largely unknown. Now, experimental work shows the ability of spiders to adjust their webs in response to warming-induced changes in plant communities that alter prey size distributions. Data from 5,525 in-water reef fish surveys conducted between 1- and 30-m depth reveal predictable depth-dependent zonation across the Pacific Ocean, particularly in the absence of a local human population. By contrast, relationships between depth and biomass were reduced or absent at populated islands, which suggests a human impact on depth-dependent ecological organization. Sign up for the Nature Briefing newsletter — what matters in science, free to your inbox daily."
+    }
+  ],
+  "draft": {
+    "title": "Food webs - Latest research and news | Nature",
+    "title_2": "Exploring the Dynamics of Food Webs in Ecosystems",
+    "subtitle": "Recent studies highlight the complexity of food webs, their stability, and the impact of climate change on ecological interactions.",
+    "tag_1": "#FoodWebs",
+    "tag_2": "#Ecosystems",
+    "content_html": "<p>Food webs represent intricate ecological networks that illustrate the consumption interactions among various organisms, including primary producers, herbivores, predators, and decomposers. Recent research emphasizes the importance of these networks in understanding ecosystem stability and the flow of energy and nutrients.</p><p>Key findings indicate that tree diversity and mycorrhizal dominance significantly influence multitrophic diversity and overall ecosystem functioning. Additionally, habitat loss poses a threat to mutualistic relationships that are vital for maintaining biodiversity. Studies suggest that larger habitat islands foster more stable plant-frugivore and plant-pollinator interactions, which are crucial for ecological balance.</p><p>Moreover, the effects of climate change on food webs are becoming increasingly evident. For instance, rising temperatures can lead to heightened energetic demands for species, prompting behavioral changes that may increase their vulnerability. Research also shows that predators, such as spiders, can adapt their hunting strategies in response to environmental shifts, further illustrating the dynamic nature of these ecological networks.</p><p>For more insights into food webs and their implications for ecosystems, visit the Nature Portfolio.</p>",
+    "fact_check_notes": "The article summarizes findings from recent studies on food webs, their ecological significance, and the impact of climate change, based on information from Nature's website.",
+    "_url": "source-f927c9f4a8f00df5baae95b05959c0f15a04c171"
+  }
+}

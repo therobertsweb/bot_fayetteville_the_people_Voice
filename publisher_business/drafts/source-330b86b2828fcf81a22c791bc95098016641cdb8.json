@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-02T02:36:43.669502+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+      "text": "Published: 2026-11-29T08:31:15-05:00. Feed description: Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Thriftmas%3A+Holiday+shoppers+are+choosing+second-hand+stores+to+save+money+this+year&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+      "title": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+      "text": "Published: 2026-11-29T08:31:15-05:00. Feed description: Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+      "image_url": "news-image:330b86b2828fcf81a22c791bc95098016641cdb8b51ed2e2c0dc89358c6701bb"
+    }
+  ],
+  "draft": {
+    "type": "json_object",
+    "title": "Thriftmas Trend: Second-Hand Stores Draw Holiday Shoppers Looking to Cut Costs",
+    "title_2": "Thriftmas: Second-Hand Shopping Gains Ground This Holiday Season",
+    "subtitle": "An NPR segment visits a Washington, D.C. thrift store to examine why some holiday shoppers are turning to resale amid high prices.",
+    "tag_1": "#Thriftmas",
+    "tag_2": "#SecondHandShopping",
+    "content_html": "<p>Some holiday shoppers are sidestepping high retail prices this season by buying gifts in thrift stores, a pattern NPR highlighted in a segment published November 29, 2026. The report, built around a visit to Fia Thomas's thrift store in Washington, D.C., pairs NPR's Emily Feng with Post reporter Maggie Penman.</p><p>The available source material confirms the setting and the participants but offers little detail on sales figures, shopper counts or the size of the shift toward resale. What it does establish is the framing: cost pressure is pushing at least some gift buyers toward second-hand options, a habit the segment labels \"Thriftmas.\"</p><p>Whether the trend represents a broad change in holiday spending or a smaller, localized response to prices is not settled by the source. Readers should treat the segment as a snapshot of one store and its shoppers rather than a measure of the wider market.</p><h3>Sources</h3><ul><li><a href=\"https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year\">NPR: Thriftmas — Holiday shoppers are choosing second-hand stores to save money this year</a></li></ul>",
+    "fact_check_notes": "Confirmed from source: publication date (2026-11-29), publisher (NPR), the segment's focus on holiday shoppers using thrift stores to save money, the visit to Fia Thomas's thrift store in Washington, D.C., and the involvement of NPR's Emily Feng and Post reporter Maggie Penman. Not confirmed by source: any sales data, shopper counts, national trend statistics, quotes, or the scale of the shift toward second-hand gifting. The brief avoids attributing motives beyond cost savings and flags the single-store scope as a limitation.",
+    "_url": "source-330b86b2828fcf81a22c791bc95098016641cdb8"
+  }
+}

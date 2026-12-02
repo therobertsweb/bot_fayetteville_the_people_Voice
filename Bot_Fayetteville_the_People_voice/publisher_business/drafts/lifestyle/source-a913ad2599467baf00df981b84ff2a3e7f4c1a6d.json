@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-19T20:34:27.852884+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "How the Steadicam sprinted up the stairs along with Rocky",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/19/nx-s1-6027243/rocky-steadicam-garrett-brown"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/19/nx-s1-6027243/rocky-steadicam-garrett-brown",
+      "title": "How the Steadicam sprinted up the stairs along with Rocky",
+      "text": "Published: 2026-11-19T15:12:34-05:00. Feed description: A new movie about the making of Sylvester Stallone's 1976 film Rocky opens nationwide this week. It made him a star and helped revolutionize cinematography — including technology still used today.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+the+Steadicam+sprinted+up+the+stairs+along+with+Rocky&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/19/nx-s1-6027243/rocky-steadicam-garrett-brown",
+      "title": "How the Steadicam sprinted up the stairs along with Rocky",
+      "text": "Published: 2026-11-19T15:12:34-05:00. Feed description: A new movie about the making of Sylvester Stallone's 1976 film Rocky opens nationwide this week. It made him a star and helped revolutionize cinematography — including technology still used today.",
+      "image_url": "news-image:a913ad2599467baf00df981b84ff2a3e7f4c1a6db6742feddf2a1ddd6a987440"
+    }
+  ],
+  "draft": {
+    "title": "How the Steadicam sprinted up the stairs along with Rocky",
+    "title_2": "The Steadicam's Role in Rocky's Cinematic Legacy",
+    "subtitle": "A new film about the making of Rocky highlights the Steadicam's impact on cinematography and its lasting influence on the industry.",
+    "tag_1": "#Cinematography",
+    "tag_2": "#Rocky",
+    "content_html": "<p>A new movie exploring the creation of Sylvester Stallone's iconic 1976 film, <em>Rocky</em>, is set to debut nationwide this week. This film not only propelled Stallone to stardom but also marked a significant turning point in the world of cinematography.</p><p>One of the standout innovations introduced in <em>Rocky</em> was the Steadicam, a device that allowed for smooth, fluid camera movements, even during dynamic scenes. This technology has since become a staple in filmmaking, influencing countless productions and enhancing the visual storytelling experience.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed details regarding the new film about Rocky and the significance of the Steadicam in cinematography as reported by NPR.",
+    "_url": "source-a913ad2599467baf00df981b84ff2a3e7f4c1a6d"
+  }
+}

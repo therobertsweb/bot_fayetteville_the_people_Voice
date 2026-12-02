@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-09-30T08:26:50.050617+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/29/fayetteville-council-to-consider-ban-on-city-use-of-automatic-license-plate-readers/",
+      "title": "Fayetteville council to consider ban on city use of automatic license plate readers",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/05/cityhall2025.webp",
+      "text": "The council member sponsoring the ordinance described the proposal as a preemptive measure.",
+      "published_at": "2026-09-30T01:24:18+00:00",
+      "categories": [
+        "City Hall",
+        "Featured 2",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a proposed ordinance by the Fayetteville council regarding automatic license plate readers, which directly affects local governance and public policy.",
+    "title": "Fayetteville Council to Debate Potential Ban on Automatic License Plate Readers",
+    "title_2": "Council to Discuss Automatic License Plate Readers Ban",
+    "subtitle": "A proposed ordinance aimed at restricting the use of automatic license plate readers in Fayetteville will be reviewed by the city council.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#CityCouncil",
+    "content_html": "<h2>Proposed Ordinance Overview</h2><p>The Fayetteville City Council is set to review a new ordinance that seeks to ban the use of automatic license plate readers (ALPRs) within the city. This proposal has been brought forth by a council member who describes it as a proactive measure to address concerns related to privacy and surveillance.</p><h2>Implications for Local Law Enforcement</h2><p>If enacted, the ordinance would significantly impact how local law enforcement agencies operate, particularly in their ability to monitor and track vehicles. Supporters of the ban argue that it is essential to protect citizens' privacy rights, while opponents may contend that such technology is crucial for public safety and crime prevention.</p><h2>Next Steps for the Council</h2><p>The council meeting, where this ordinance will be discussed, is expected to draw attention from community members and advocacy groups. As the council deliberates, the outcome could set a precedent for how Fayetteville approaches technology and privacy in the future.</p>",
+    "fact_check_notes": "The article is based on a proposed ordinance by the Fayetteville council regarding automatic license plate readers, which is a relevant local issue."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville council to consider ban on city use of automatic license plate readers",
+    "source_url": "https://fayettevilleflyer.com/2026/09/29/fayetteville-council-to-consider-ban-on-city-use-of-automatic-license-plate-readers/",
+    "published_at": "2026-09-30T01:24:18+00:00",
+    "categories": [
+      "City Hall",
+      "Featured 2",
+      "Featured 3"
+    ]
+  }
+}

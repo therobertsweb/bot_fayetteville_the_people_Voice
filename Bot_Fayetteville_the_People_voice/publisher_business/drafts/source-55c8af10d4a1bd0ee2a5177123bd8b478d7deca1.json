@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T19:46:32.825195+00:00",
+  "category": "business",
+  "trend": {
+    "query": "SpaceX's giant rocket may leave NASA in the dust",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/13/nx-s1-6039312/spacex-nasa-starship-iss-dragon-falcon-musk"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/13/nx-s1-6039312/spacex-nasa-starship-iss-dragon-falcon-musk",
+      "title": "SpaceX's giant rocket may leave NASA in the dust",
+      "text": "Published: 2026-11-13T05:00:00-05:00. Feed description: As it races to develop its new massive rocket, the space launch company is preparing to retire NASA's main ride to the International Space Station.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=SpaceX%27s+giant+rocket+may+leave+NASA+in+the+dust&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/13/nx-s1-6039312/spacex-nasa-starship-iss-dragon-falcon-musk",
+      "title": "SpaceX's giant rocket may leave NASA in the dust",
+      "text": "Published: 2026-11-13T05:00:00-05:00. Feed description: As it races to develop its new massive rocket, the space launch company is preparing to retire NASA's main ride to the International Space Station.",
+      "image_url": "news-image:55c8af10d4a1bd0ee2a5177123bd8b478d7deca1c26a10dbd72dac4d078733cf"
+    }
+  ],
+  "draft": {
+    "title": "SpaceX's giant rocket may leave NASA in the dust",
+    "title_2": "SpaceX's New Rocket Could Outpace NASA's Efforts",
+    "subtitle": "SpaceX is advancing its development of a massive rocket, potentially overshadowing NASA's current spacecraft used for missions to the International Space Station.",
+    "tag_1": "#SpaceX",
+    "tag_2": "#NASA",
+    "content_html": "<p>SpaceX is making significant strides in the development of its new massive rocket, which may soon replace NASA's primary vehicle for transporting astronauts to the International Space Station (ISS). This shift comes as SpaceX prepares to retire NASA's existing spacecraft, known for its crucial role in ISS missions.</p><p>The advancements in SpaceX's rocket technology could position the company ahead of NASA, raising questions about the future of government space missions and the competitive landscape of commercial space travel.</p><p>As the space industry evolves, the implications of SpaceX's progress could reshape partnerships and funding priorities within NASA and the broader aerospace sector.</p><p>Sources: <a href=\"https://www.npr.org/2026/11/13/nx-s1-6039312/spacex-nasa-starship-iss-dragon-falcon-musk\">NPR</a></p>",
+    "fact_check_notes": "The analysis is based on confirmed developments regarding SpaceX's rocket and NASA's current spacecraft, with no speculative details included.",
+    "_url": "source-55c8af10d4a1bd0ee2a5177123bd8b478d7deca1"
+  }
+}

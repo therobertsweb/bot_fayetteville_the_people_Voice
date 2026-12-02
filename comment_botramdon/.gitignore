@@ -1,0 +1,8 @@
+.env
+config.json
+urls.txt
+accounts.txt
+processed.json
+.venv/
+__pycache__/
+*.py[cod]

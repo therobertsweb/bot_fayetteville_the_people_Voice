@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-09T00:05:15.142253+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/08/revised-map-for-south-fayetteville-historic-district-sent-back-to-city-council/",
+      "title": "Revised map for South Fayetteville historic district sent back to City Council",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/sfhd.jpg",
+      "text": "Representatives with Potter's House said the nonprofit is working on a deed restriction that would protect the former Jefferson Elementary building.",
+      "published_at": "2026-10-08T23:59:33+00:00",
+      "categories": [
+        "City Hall",
+        "Featured 2",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a revised map for a historic district in South Fayetteville and involves local nonprofit efforts.",
+    "title": "Revised Historic District Map for South Fayetteville Presented to City Council",
+    "title_2": "New Map for South Fayetteville's Historic District Under Review",
+    "subtitle": "The City Council is reviewing a revised map for the South Fayetteville historic district, which includes efforts to protect the former Jefferson Elementary building.",
+    "tag_1": "#FayettevilleHistory",
+    "tag_2": "#CityCouncil",
+    "content_html": "<h2>City Council Reviews Revised Historic District Map</h2><p>The Fayetteville City Council is currently evaluating a newly revised map for the South Fayetteville historic district. This updated proposal aims to better define the boundaries and enhance the preservation efforts of the area.</p><p>Representatives from the local nonprofit organization, Potter's House, have been actively involved in this process. They are working on establishing a deed restriction that would ensure the protection of the former Jefferson Elementary building, a significant landmark in the community.</p><h2>Community Involvement and Preservation Efforts</h2><p>The efforts to revise the historic district map reflect a growing commitment among local stakeholders to preserve Fayetteville's rich history. The involvement of nonprofits like Potter's House highlights the collaborative approach being taken to safeguard important structures and promote community heritage.</p><p>As the City Council considers the revised map, residents are encouraged to participate in discussions about the future of South Fayetteville's historic district. Public input will play a crucial role in shaping the final decision and ensuring that the community's historical assets are protected for future generations.</p>",
+    "fact_check_notes": "The article is based on the provided metadata regarding the revised map and nonprofit efforts, ensuring factual accuracy."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Revised map for South Fayetteville historic district sent back to City Council",
+    "source_url": "https://fayettevilleflyer.com/2026/10/08/revised-map-for-south-fayetteville-historic-district-sent-back-to-city-council/",
+    "published_at": "2026-10-08T23:59:33+00:00",
+    "categories": [
+      "City Hall",
+      "Featured 2",
+      "Featured 3"
+    ]
+  }
+}

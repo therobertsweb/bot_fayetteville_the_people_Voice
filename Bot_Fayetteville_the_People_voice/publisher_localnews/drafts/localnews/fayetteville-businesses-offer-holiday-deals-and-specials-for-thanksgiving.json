@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-16T19:55:03.783598+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/16/weekly-deals-more-thanksgiving-centerpieces-holiday-meal-help-frozen-hot-chocolate-and-more/",
+      "title": "Weekly deals & more: Thanksgiving centerpieces, holiday meal help, frozen hot chocolate, and more",
+      "image_url": "news-image:627efbd2423f91e8408b11478d88be6de836374c29bfac89dbb57cc5b21d0e4f",
+      "text": "Sales, specials, deals, discounts, and more from the local places that keep the Flyer alive.",
+      "published_at": "2026-11-16T17:24:10+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Weekly Deals"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses local deals and specials relevant to Fayetteville residents during the holiday season.",
+    "title": "Fayetteville Businesses Offer Holiday Deals and Specials for Thanksgiving",
+    "title_2": "Thanksgiving Deals from Local Fayetteville Businesses",
+    "subtitle": "Local shops and restaurants in Fayetteville are rolling out special offers for Thanksgiving preparations.",
+    "tag_1": "#FayettevilleDeals",
+    "tag_2": "#Thanksgiving2026",
+    "content_html": "<h2>Local Offers for Thanksgiving</h2><p>As Thanksgiving approaches, Fayetteville businesses are gearing up to provide residents with a variety of deals and specials. From unique centerpieces to holiday meal assistance, local shops are making it easier for families to celebrate the season.</p><p>Many local florists are showcasing beautiful Thanksgiving centerpieces, perfect for adding a festive touch to any dining table. These arrangements not only enhance the holiday atmosphere but also support local artisans.</p><h2>Meal Preparation Assistance</h2><p>Restaurants and grocery stores in Fayetteville are also stepping up with meal preparation help. Some eateries are offering pre-prepared holiday meals, allowing families to enjoy traditional dishes without the stress of cooking. Meanwhile, local grocery stores are providing discounts on essential ingredients for those who prefer to cook at home.</p><p>Additionally, several cafes are introducing seasonal beverages, including frozen hot chocolate, to warm up the chilly November days. These delightful drinks are a perfect treat for those shopping for Thanksgiving essentials.</p><p>Residents are encouraged to explore these local offerings and support Fayetteville businesses this holiday season. By shopping locally, community members can enjoy unique products while contributing to the local economy.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about local deals and specials for Thanksgiving in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekly deals & more: Thanksgiving centerpieces, holiday meal help, frozen hot chocolate, and more",
+    "source_url": "https://fayettevilleflyer.com/2026/11/16/weekly-deals-more-thanksgiving-centerpieces-holiday-meal-help-frozen-hot-chocolate-and-more/",
+    "published_at": "2026-11-16T17:24:10+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Weekly Deals"
+    ]
+  }
+}

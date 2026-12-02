@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-28T13:40:23.764966+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Are you an organ donor? Here are some rule changes you may want to know",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/28/nx-s1-6019613/organ-donor-ethics-risk"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/28/nx-s1-6019613/organ-donor-ethics-risk",
+      "title": "Are you an organ donor? Here are some rule changes you may want to know",
+      "text": "Published: 2026-10-28T05:00:00-04:00. Feed description: Transplant teams can talk to families about organ donation before they've decided whether to continue life-sustaining medical care for loved ones. Until now, that has been forbidden.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Are+you+an+organ+donor%3F+Here+are+some+rule+changes+you+may+want+to+know&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/28/nx-s1-6019613/organ-donor-ethics-risk",
+      "title": "Are you an organ donor? Here are some rule changes you may want to know",
+      "text": "Published: 2026-10-28T05:00:00-04:00. Feed description: Transplant teams can talk to families about organ donation before they've decided whether to continue life-sustaining medical care for loved ones. Until now, that has been forbidden.",
+      "image_url": "news-image:e6bc56689e7d47b3a018eb664065e8df04b7b02588a59a135a3a7fdd9ada0505"
+    }
+  ],
+  "draft": {
+    "title": "Are you an organ donor? Here are some rule changes you may want to know",
+    "title_2": "New Rules for Organ Donation Discussions",
+    "subtitle": "Recent changes allow transplant teams to discuss organ donation with families earlier in the process.",
+    "tag_1": "#OrganDonation",
+    "tag_2": "#HealthPolicy",
+    "content_html": "<p>Recent changes in organ donation protocols have sparked discussions about the ethics and timing of conversations surrounding organ donation. Under the new rules, transplant teams are now permitted to approach families about organ donation before they have made decisions regarding life-sustaining medical care for their loved ones. Previously, such discussions were not allowed until after these critical decisions were made.</p><p>This shift aims to facilitate timely conversations about organ donation, potentially increasing the number of available organs for transplant. However, it raises important ethical questions about the emotional burden placed on families during an already difficult time.</p><p>As these changes take effect, it will be crucial to monitor their impact on both families and the organ donation process.</p>",
+    "fact_check_notes": "The article outlines new rules regarding organ donation discussions, emphasizing the change in timing for when families can be approached by transplant teams.",
+    "_url": "source-e6bc56689e7d47b3a018eb664065e8df04b7b025"
+  }
+}

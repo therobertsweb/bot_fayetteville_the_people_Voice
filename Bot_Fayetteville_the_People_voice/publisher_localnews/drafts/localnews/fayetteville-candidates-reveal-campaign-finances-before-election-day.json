@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-11-03T22:00:57.049198+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/02/fayetteville-candidates-disclose-campaign-finances-ahead-of-election-day/",
+      "title": "Fayetteville candidates disclose campaign finances ahead of Election Day",
+      "image_url": "news-image:15ca3078ae6f7fe4fcdc956ae54b26f4b9fc3ecb337dff025f76ab1026110793",
+      "text": "The Flyer has compiled a breakdown of fundraising and spending in each race, along with lists of reported contributors linked below.",
+      "published_at": "2026-11-02T20:55:07+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Local News",
+        "Vote 2026"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses campaign finance disclosures for Fayetteville candidates ahead of the election.",
+    "title": "Fayetteville Candidates Reveal Campaign Finances Before Election Day",
+    "title_2": "Campaign Finance Disclosures Released for Fayetteville Candidates",
+    "subtitle": "As Election Day approaches, Fayetteville candidates have disclosed their campaign finances, detailing fundraising and spending.",
+    "tag_1": "#FayettevilleElections",
+    "tag_2": "#CampaignFinance",
+    "content_html": "<h2>Overview of Campaign Finances</h2><p>With Election Day on the horizon, candidates running for office in Fayetteville have submitted their campaign finance reports. These disclosures provide insight into the fundraising efforts and expenditures of each candidate, allowing voters to better understand the financial backing behind their campaigns.</p><h2>Breakdown of Contributions</h2><p>The Flyer has compiled a detailed breakdown of the financial activities for each race, highlighting the sources of contributions and how funds are being allocated. This information is crucial for voters who wish to make informed decisions based on the financial dynamics of the candidates.</p><h2>Importance of Transparency</h2><p>Transparency in campaign financing is essential for maintaining trust in the electoral process. By making these reports available, Fayetteville candidates are contributing to a more informed electorate, which is vital for the health of local democracy. Voters are encouraged to review these disclosures to understand the influences shaping their candidates' platforms.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, focusing on campaign finance disclosures relevant to Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville candidates disclose campaign finances ahead of Election Day",
+    "source_url": "https://fayettevilleflyer.com/2026/11/02/fayetteville-candidates-disclose-campaign-finances-ahead-of-election-day/",
+    "published_at": "2026-11-02T20:55:07+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Local News",
+      "Vote 2026"
+    ]
+  }
+}

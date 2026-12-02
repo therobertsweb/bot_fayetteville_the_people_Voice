@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-03T22:09:35.043059+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "6 books you won't want to miss in November",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/03/nx-s1-6027314/new-books-november"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/03/nx-s1-6027314/new-books-november",
+      "title": "6 books you won't want to miss in November",
+      "text": "Published: 2026-11-03T09:24:28-05:00. Feed description: This month's books we're noting, from authors including Daisy Johnson and Louise Kennedy, tell stories of star-crossed romance, hard-won redemption and high-stakes struggle.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=6+books+you+won%27t+want+to+miss+in+November&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/03/nx-s1-6027314/new-books-november",
+      "title": "6 books you won't want to miss in November",
+      "text": "Published: 2026-11-03T09:24:28-05:00. Feed description: This month's books we're noting, from authors including Daisy Johnson and Louise Kennedy, tell stories of star-crossed romance, hard-won redemption and high-stakes struggle.",
+      "image_url": "news-image:2581e3c1be7247d31cc8ea4aae940f4efcabe5f2dfb9d671c2ff7462c05db364"
+    }
+  ],
+  "draft": {
+    "title": "6 Books You Won't Want to Miss in November",
+    "title_2": "Must-Read November Books",
+    "subtitle": "This November, discover compelling narratives from authors like Daisy Johnson and Louise Kennedy, exploring themes of romance, redemption, and struggle.",
+    "tag_1": "#Books",
+    "tag_2": "#NovemberReads",
+    "content_html": "<p>NPR highlights six notable books to look out for this November, featuring a diverse range of narratives. Among the authors are Daisy Johnson and Louise Kennedy, who delve into themes of star-crossed romance, redemption, and high-stakes struggles.</p><p>These selections promise to engage readers with their rich storytelling and emotional depth, making them worthy additions to your reading list this month.</p><p>For more details on these upcoming titles, visit NPR's full article.</p>",
+    "fact_check_notes": "The article is based on NPR's listing of notable books for November, focusing on themes and authors without providing specific titles or publication details.",
+    "_url": "source-2581e3c1be7247d31cc8ea4aae940f4efcabe5f2"
+  }
+}

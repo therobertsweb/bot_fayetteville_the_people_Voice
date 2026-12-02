@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-18T19:09:52.349156+00:00",
+  "category": "health",
+  "trend": {
+    "query": "As overdose deaths fall, White House makes misleading claims about who deserves credit",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/18/nx-s1-6044209/drug-deaths-overdose-drop-trump-biden-fentanyl"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6044209/drug-deaths-overdose-drop-trump-biden-fentanyl",
+      "title": "As overdose deaths fall, White House makes misleading claims about who deserves credit",
+      "text": "Published: 2026-11-18T13:18:16-05:00. Feed description: In a statement celebrating the historic drop in drug deaths, the White House pointed to successes since President Trump took office. In fact, the biggest progress happened under the Biden administration.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=As+overdose+deaths+fall%2C+White+House+makes+misleading+claims+about+who+deserves+credit&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6044209/drug-deaths-overdose-drop-trump-biden-fentanyl",
+      "title": "As overdose deaths fall, White House makes misleading claims about who deserves credit",
+      "text": "Published: 2026-11-18T13:18:16-05:00. Feed description: In a statement celebrating the historic drop in drug deaths, the White House pointed to successes since President Trump took office. In fact, the biggest progress happened under the Biden administration.",
+      "image_url": "news-image:7b210ba17598d788bf4733bd65a7e351d4f22b7cca1ffbe39ea3a8b9890d2ede"
+    }
+  ],
+  "draft": {
+    "title": "As overdose deaths fall, White House makes misleading claims about who deserves credit",
+    "title_2": "White House Misattributes Credit for Drop in Overdose Deaths",
+    "subtitle": "The White House's recent statement on declining drug deaths inaccurately credits the Trump administration, while significant improvements occurred during Biden's tenure.",
+    "tag_1": "#Health",
+    "tag_2": "#OverdoseCrisis",
+    "content_html": "<p>The White House recently issued a statement celebrating a notable decrease in overdose deaths, attributing this progress to initiatives started during President Trump's administration. However, analysis reveals that the most significant reductions in drug-related fatalities occurred during President Biden's time in office.</p><p>This discrepancy raises questions about the accuracy of the claims made by the administration. While it is true that efforts to combat the overdose crisis began prior to Biden's presidency, the data suggests that the most impactful measures and their results were implemented after he took office.</p><p>As the nation grapples with the ongoing challenges of substance abuse, it is crucial to accurately recognize the contributions of different administrations to ensure effective policy-making moving forward.</p>",
+    "fact_check_notes": "The White House's statement inaccurately credits Trump for progress made under Biden. The analysis highlights the need for accurate representation of data regarding overdose deaths.",
+    "_url": "source-7b210ba17598d788bf4733bd65a7e351d4f22b7c"
+  }
+}

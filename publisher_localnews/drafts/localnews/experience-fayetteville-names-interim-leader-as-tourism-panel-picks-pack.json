@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-12-02T02:11:38.719940+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/30/tourism-panel-selects-pack-as-interim-ceo-for-experience-fayetteville/",
+      "title": "Tourism panel selects Pack as interim CEO for Experience Fayetteville",
+      "image_url": "news-image:01f02d9dfd165757221f3060e918136a2690bed02a94fa073645c65eda6237fd",
+      "text": "Pack began work as Experience Fayetteville's VP of marketing in January, previously serving as the organization's cycling director.",
+      "published_at": "2026-11-30T20:46:26+00:00",
+      "categories": [
+        "Featured",
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The item is directly about Experience Fayetteville, the city's tourism organization, and its interim leadership appointment, which is a concrete local matter for Fayetteville.",
+    "title": "Experience Fayetteville names interim leader as tourism panel picks Pack",
+    "title_2": "Tourism panel taps Pack as interim CEO of Experience Fayetteville",
+    "subtitle": "Pack joined Experience Fayetteville as vice president of marketing in January after previously serving as the organization's cycling director.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#LocalNews",
+    "content_html": "<p>Experience Fayetteville will be led on an interim basis by Pack, following a selection by the city's tourism panel. The organization is the destination marketing group for Fayetteville.</p>\n<h2>A recent arrival in the marketing role</h2>\n<p>Pack started at Experience Fayetteville as vice president of marketing in January. Before that, Pack worked within the organization as its cycling director.</p>\n<h2>What the interim role covers</h2>\n<p>The panel's choice places Pack at the head of the organization on a temporary basis. The available announcement does not specify a timeline for the interim appointment or the process for choosing a permanent CEO.</p>\n<p>Experience Fayetteville's work centers on promoting the city to visitors and supporting the local tourism economy. Leadership changes at the organization are watched by hospitality businesses, event organizers and others who rely on visitor traffic.</p>\n<h2>Details still to come</h2>\n<p>Further information about the transition, including any formal start date for the interim role, was not included in the initial announcement. This story will be updated as more details become available.</p>",
+    "fact_check_notes": "Verified from RSS metadata only: the tourism panel selected Pack as interim CEO of Experience Fayetteville; Pack began as VP of marketing in January; Pack previously served as the organization's cycling director. No names beyond 'Pack,' dates, vote counts, quotes, or transition timelines were provided, so none were added. The description of Experience Fayetteville as the city's destination marketing group reflects the organization's stated public role; the article avoids specifics about budget, board composition, or permanent-search plans because the metadata does not include them."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Tourism panel selects Pack as interim CEO for Experience Fayetteville",
+    "source_url": "https://fayettevilleflyer.com/2026/11/30/tourism-panel-selects-pack-as-interim-ceo-for-experience-fayetteville/",
+    "published_at": "2026-11-30T20:46:26+00:00",
+    "categories": [
+      "Featured",
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-03T22:11:32.298743+00:00",
+  "category": "health",
+  "trend": {
+    "query": "A lot of Floridians lost their healthcare this year. Now, they're heading to the polls",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/30/nx-s1-5995422/2026-midterms-florida-healthcare-aca"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/30/nx-s1-5995422/2026-midterms-florida-healthcare-aca",
+      "title": "A lot of Floridians lost their healthcare this year. Now, they're heading to the polls",
+      "text": "Published: 2026-10-31T07:46:45-04:00. Feed description: When federal subsidies for Affordable Care Act health insurance expired last year, Florida was hit particularly hard. Now, as the election and open enrollment coincide, healthcare is a major issue.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=A+lot+of+Floridians+lost+their+healthcare+this+year.+Now%2C+they%27re+heading+to+the+polls&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/30/nx-s1-5995422/2026-midterms-florida-healthcare-aca",
+      "title": "A lot of Floridians lost their healthcare this year. Now, they're heading to the polls",
+      "text": "Published: 2026-10-31T07:46:45-04:00. Feed description: When federal subsidies for Affordable Care Act health insurance expired last year, Florida was hit particularly hard. Now, as the election and open enrollment coincide, healthcare is a major issue.",
+      "image_url": "news-image:6c5031b01fb8bb499bc29bbd2d4b3b32677225c4946004b9bbaba3ad380f1fa7"
+    }
+  ],
+  "draft": {
+    "title": "A lot of Floridians lost their healthcare this year. Now, they're heading to the polls",
+    "title_2": "Floridians Face Healthcare Crisis Ahead of Elections",
+    "subtitle": "With the expiration of federal subsidies for the Affordable Care Act, many Floridians are without healthcare as they approach the polls.",
+    "tag_1": "#Healthcare",
+    "tag_2": "#FloridaElections",
+    "content_html": "<p>In Florida, the expiration of federal subsidies for the Affordable Care Act (ACA) has left many residents without health insurance. This situation has intensified as the state approaches the upcoming elections and the open enrollment period for health plans.</p><p>The loss of coverage has become a significant concern for voters, influencing their decisions at the polls. As healthcare remains a critical issue, candidates are likely to address the challenges faced by Floridians in accessing affordable medical care.</p>",
+    "fact_check_notes": "The article discusses the impact of the expiration of ACA subsidies on Floridians and its relevance to the upcoming elections.",
+    "_url": "source-6c5031b01fb8bb499bc29bbd2d4b3b32677225c4"
+  }
+}

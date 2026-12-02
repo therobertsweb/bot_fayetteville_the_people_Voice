@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-09-27T03:57:31.844694+00:00",
+  "category": "Events",
+  "source_type": "experience",
+  "sources": [
+    {
+      "url": "https://www.experiencefayetteville.com/event-detail/?event_id=fdad4d81-71e5-4e58-b2ab-7ea3de58c5bc&theme=fayetteville",
+      "title": "Rumwolf & the Schmucks | Liquid Courage | Whoopsie Digit",
+      "image_url": "https://ik.imagekit.io/vibemap/original_images_image_YNUGEmhg7.jpeg?updatedAt=1789403723870",
+      "text": "Punk rock at Nomads + a special one night only reunion of Whoopsie Digit Rumwolf & the Schmucks | Liquid Courage | Whoopsie Digit Doors at 7pm, Show starts at 8pm",
+      "event": {
+        "date": "Saturday, September 26, 2026",
+        "time": "07:00 PM – September 26, 2026 11:00 PM CDT",
+        "location": "Nomads Trailside, 1863 N Pluto Dr, Fayetteville, AR",
+        "room": null,
+        "registration_url": null,
+        "website_url": "https://www.instagram.com/nomadstrailside/",
+        "organizer": "Nomads Trailside",
+        "price": null
+      }
+    }
+  ],
+  "draft": {
+    "title": "Join Us for a Night of Punk Rock with Rumwolf & the Schmucks at Nomads Trailside",
+    "title_2": "Punk Rock Reunion at Nomads Trailside",
+    "subtitle": "Experience a special one-night-only reunion of Whoopsie Digit on September 26, 2026.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#PunkRock",
+    "content_html": "<h2>Exciting Night of Music Awaits</h2><p>Mark your calendars for a thrilling evening of punk rock at Nomads Trailside on Saturday, September 26, 2026. The event will feature an electrifying lineup including Rumwolf & the Schmucks, Liquid Courage, and a special one-night-only reunion of Whoopsie Digit.</p><p>The doors will open at 7:00 PM, giving attendees a chance to settle in before the show kicks off at 8:00 PM. This is a unique opportunity to enjoy live music from some of the most exciting bands in the punk rock scene.</p><h2>Location Details</h2><p>Nomads Trailside is located at 1863 N Pluto Dr, Fayetteville, AR. This venue is known for its vibrant atmosphere and commitment to showcasing local talent, making it the perfect setting for a night filled with high-energy performances.</p><p>Whether you're a long-time fan of the bands or new to the punk rock genre, this event promises to deliver an unforgettable experience. Gather your friends and get ready to rock out!</p><h2>Don't Miss Out!</h2><p>Be sure to join us for this exciting event. For more information and updates, visit the official Nomads Trailside Instagram page at <a href=\"https://www.instagram.com/nomadstrailside/\">https://www.instagram.com/nomadstrailside/</a>. We look forward to seeing you there!</p>",
+    "fact_check_notes": "Event details were provided, including date, time, location, and participating bands.",
+    "source_slug": "experience-7a39da411a9399c2"
+  },
+  "event": {
+    "id": "experience:fdad4d81-71e5-4e58-b2ab-7ea3de58c5bc:2026-09-26T19:00:00-05:00",
+    "title": "Rumwolf & the Schmucks | Liquid Courage | Whoopsie Digit",
+    "description": "<p>Punk rock at Nomads + a special one night only reunion of Whoopsie Digit</p>\n<p>Rumwolf & the Schmucks | Liquid Courage | Whoopsie Digit</p>\n<p>Doors at 7pm, Show starts at 8pm</p>",
+    "event_start": "2026-09-26T19:00:00-05:00",
+    "event_end": "2026-09-26T23:00:00-05:00",
+    "datestring": "Saturday, September 26, 2026",
+    "time_string": "07:00 PM – September 26, 2026 11:00 PM CDT",
+    "location": "Nomads Trailside, 1863 N Pluto Dr, Fayetteville, AR",
+    "url": "https://www.experiencefayetteville.com/event-detail/?event_id=fdad4d81-71e5-4e58-b2ab-7ea3de58c5bc&theme=fayetteville",
+    "website_url": "https://www.instagram.com/nomadstrailside/",
+    "image_candidates": [
+      "https://ik.imagekit.io/vibemap/original_images_image_YNUGEmhg7.jpeg?updatedAt=1789403723870"
+    ],
+    "organizer": "Nomads Trailside",
+    "price": null,
+    "provider": "Experience Fayetteville"
+  },
+  "remote_id": 327,
+  "remote_status": "draft"
+}

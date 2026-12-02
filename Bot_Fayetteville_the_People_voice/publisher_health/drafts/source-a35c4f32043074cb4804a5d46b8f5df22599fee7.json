@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-23T13:01:46.813133+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Authorities investigating whether first Kenyan and Nigerian Ebola cases crossed paths",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/23/g-s1-149515/africa-ebola-outbreak"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/23/g-s1-149515/africa-ebola-outbreak",
+      "title": "Authorities investigating whether first Kenyan and Nigerian Ebola cases crossed paths",
+      "text": "Published: 2026-10-23T08:41:39-04:00. Feed description: Nigeria this week recorded its first case of Ebola in the current outbreak, which has spread from the epicenter in Congo to several other African countries.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Authorities+investigating+whether+first+Kenyan+and+Nigerian+Ebola+cases+crossed+paths&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/23/g-s1-149515/africa-ebola-outbreak",
+      "title": "Authorities investigating whether first Kenyan and Nigerian Ebola cases crossed paths",
+      "text": "Published: 2026-10-23T08:41:39-04:00. Feed description: Nigeria this week recorded its first case of Ebola in the current outbreak, which has spread from the epicenter in Congo to several other African countries.",
+      "image_url": "news-image:a35c4f32043074cb4804a5d46b8f5df22599fee79e147b06e409568f2ecc80f9"
+    }
+  ],
+  "draft": {
+    "title": "Authorities investigating whether first Kenyan and Nigerian Ebola cases crossed paths",
+    "title_2": "Kenya and Nigeria's First Ebola Cases Under Investigation",
+    "subtitle": "Health officials are examining the potential link between the first reported Ebola cases in Kenya and Nigeria amid a wider outbreak originating in Congo.",
+    "tag_1": "#EbolaOutbreak",
+    "tag_2": "#PublicHealth",
+    "content_html": "<p>This week, Nigeria confirmed its first case of Ebola in the ongoing outbreak, which has its origins in the Democratic Republic of Congo. Health authorities are now investigating whether this case is connected to the first reported Ebola case in Kenya.</p><p>The outbreak has raised concerns as it spreads to multiple African nations, prompting health officials to trace the movements and contacts of the infected individuals. The investigation aims to determine if there is a direct link between the two cases, which could have significant implications for public health responses in the region.</p><p>As the situation develops, health agencies are on high alert, emphasizing the importance of monitoring and containment measures to prevent further spread of the virus.</p>",
+    "fact_check_notes": "The information is based on the latest reports from NPR regarding the Ebola outbreak in Africa.",
+    "_url": "source-a35c4f32043074cb4804a5d46b8f5df22599fee7"
+  }
+}

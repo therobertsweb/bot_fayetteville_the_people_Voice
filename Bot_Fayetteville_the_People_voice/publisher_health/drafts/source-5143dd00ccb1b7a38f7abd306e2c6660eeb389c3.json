@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-21T15:43:12.726511+00:00",
+  "category": "health",
+  "trend": {
+    "query": "New human data hints at psychedelics' potential to combat inflammation",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/21/nx-s1-6009441/psychedelics-brain-inflammation-immune-system"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/21/nx-s1-6009441/psychedelics-brain-inflammation-immune-system",
+      "title": "New human data hints at psychedelics' potential to combat inflammation",
+      "text": "Published: 2026-10-21T11:33:18-04:00. Feed description: Lab studies have shown that psychedelics like psilocybin can lower inflammation and may be protective for a range of illnesses. Now, researchers are publishing some of the first data in humans that signals this holds potential for patients with neurodegenerative diseases like Parkinson's disease.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=New+human+data+hints+at+psychedelics%27+potential+to+combat+inflammation&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/21/nx-s1-6009441/psychedelics-brain-inflammation-immune-system",
+      "title": "New human data hints at psychedelics' potential to combat inflammation",
+      "text": "Published: 2026-10-21T11:33:18-04:00. Feed description: Lab studies have shown that psychedelics like psilocybin can lower inflammation and may be protective for a range of illnesses. Now, researchers are publishing some of the first data in humans that signals this holds potential for patients with neurodegenerative diseases like Parkinson's disease.",
+      "image_url": "news-image:5143dd00ccb1b7a38f7abd306e2c6660eeb389c393633a966599648b930c812a"
+    }
+  ],
+  "draft": {
+    "title": "New Human Data Hints at Psychedelics' Potential to Combat Inflammation",
+    "title_2": "Psychedelics Show Promise in Reducing Inflammation",
+    "subtitle": "Recent research suggests psychedelics may help lower inflammation, offering hope for patients with neurodegenerative diseases.",
+    "tag_1": "#Health",
+    "tag_2": "#Psychedelics",
+    "content_html": "<p>Recent studies indicate that psychedelics, particularly psilocybin, may have a significant impact on reducing inflammation in the human body. This research builds on previous lab studies that demonstrated the anti-inflammatory properties of these substances.</p><p>As scientists continue to explore the therapeutic potential of psychedelics, the latest findings could be particularly beneficial for patients suffering from neurodegenerative diseases such as Parkinson's disease. The emerging data marks a promising step forward in understanding how these compounds might be utilized in medical treatments.</p><p>For more information, visit <a href='https://www.npr.org/2026/10/21/nx-s1-6009441/psychedelics-brain-inflammation-immune-system'>NPR</a>.</p>",
+    "fact_check_notes": "The analysis is based on confirmed findings regarding the effects of psychedelics on inflammation and their potential applications in treating neurodegenerative diseases.",
+    "_url": "source-5143dd00ccb1b7a38f7abd306e2c6660eeb389c3"
+  }
+}

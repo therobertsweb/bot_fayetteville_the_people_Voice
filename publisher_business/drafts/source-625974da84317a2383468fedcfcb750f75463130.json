@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-12-02T02:36:31.488262+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Nvidia CEO Huang tells Congress he didn't compromise national security",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "title": "Nvidia CEO Huang tells Congress he didn't compromise national security",
+      "text": "Published: 2026-12-01T05:00:00-05:00. Feed description: Jensen Huang said he did not give sensitive information to a woman he was having an affair with, whom U.S. officials link to Chinese intelligence.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Nvidia+CEO+Huang+tells+Congress+he+didn%27t+compromise+national+security&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+      "title": "Nvidia CEO Huang tells Congress he didn't compromise national security",
+      "text": "Published: 2026-12-01T05:00:00-05:00. Feed description: Jensen Huang said he did not give sensitive information to a woman he was having an affair with, whom U.S. officials link to Chinese intelligence.",
+      "image_url": "news-image:625974da84317a2383468fedcfcb750f754631308db1fa8527117285a2d4cf2e"
+    }
+  ],
+  "draft": {
+    "type": "json_object",
+    "title": "Nvidia CEO Jensen Huang Denies Compromising National Security in Testimony to Congress",
+    "title_2": "Huang Denies Security Breach in Congressional Testimony",
+    "subtitle": "Nvidia's chief executive told lawmakers he did not share sensitive information with a woman linked by U.S. officials to Chinese intelligence.",
+    "tag_1": "#Nvidia",
+    "tag_2": "#NationalSecurity",
+    "content_html": "<p>Nvidia CEO Jensen Huang told Congress that he did not compromise national security, according to NPR. The statement came in response to questions about a woman with whom he has acknowledged an affair and whom U.S. officials link to Chinese intelligence.</p><p>Huang said he did not give sensitive information to the woman. The report does not detail what, if anything, lawmakers presented as evidence, nor does it describe the scope of the committee's inquiry or any next steps. Those points remain unconfirmed in the available material.</p><p>The appearance puts the head of one of the world's most valuable chip companies before lawmakers at a time of close scrutiny of the semiconductor industry's ties abroad. Nvidia's chips are central to the artificial intelligence buildout, and its access to overseas markets has drawn congressional attention. What the hearing produces beyond Huang's denial is not yet known.</p><h2>Sources</h2><ul><li><a href=\"https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings\">NPR: Nvidia CEO Huang tells Congress he didn't compromise national security</a></li></ul>",
+    "fact_check_notes": "All claims are drawn from the supplied NPR feed description and headline. Confirmed: Huang told Congress he did not compromise national security; he said he did not give sensitive information to a woman with whom he was having an affair; U.S. officials link that woman to Chinese intelligence. Not confirmed or not provided: the committee involved, specific allegations or evidence, dates of the affair, the woman's identity, any legal or ethics proceedings, and any outcome of the hearing. The article avoids asserting that a security breach occurred or that Huang's account has been independently verified. The reference to congressional scrutiny of the semiconductor industry and AI chips is general context, not a specific claim from the source.",
+    "_url": "source-625974da84317a2383468fedcfcb750f75463130"
+  }
+}

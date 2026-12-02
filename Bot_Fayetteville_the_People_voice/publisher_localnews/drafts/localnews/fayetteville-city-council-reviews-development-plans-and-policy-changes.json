@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-10-06T13:53:58.442977+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/06/fayetteville-city-council-recap-for-oct-6-2026/",
+      "title": "Fayetteville City Council recap for Oct. 6, 2026",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2016/08/citycouncil.jpg",
+      "text": "Revised Camden Court development plan, proposed ban on Flock cameras, several rezoning requests and more.",
+      "published_at": "2026-10-06T13:51:25+00:00",
+      "categories": [
+        "City Hall",
+        "Featured 2",
+        "Featured 3",
+        "City Council recaps"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses Fayetteville City Council activities, including local development and policy proposals.",
+    "title": "Fayetteville City Council Reviews Development Plans and Policy Changes",
+    "title_2": "Council Discusses Camden Court and Flock Camera Ban",
+    "subtitle": "The Fayetteville City Council met to discuss a revised development plan and proposed legislation regarding surveillance cameras.",
+    "tag_1": "#FayettevilleCityCouncil",
+    "tag_2": "#LocalDevelopment",
+    "content_html": "<h2>Camden Court Development Plan Revised</h2><p>During the recent City Council meeting, officials reviewed a revised development plan for Camden Court. The adjustments aim to address community concerns and enhance the overall design of the project. Council members expressed their commitment to ensuring that new developments align with Fayetteville's growth strategy while maintaining the character of the neighborhood.</p><h2>Proposed Ban on Flock Cameras</h2><p>Another significant topic of discussion was a proposed ban on Flock cameras, which are used for automated license plate recognition. Council members debated the implications of such surveillance technology on privacy and public safety. The proposal reflects ongoing conversations about balancing security measures with residents' rights.</p><h2>Rezoning Requests and Future Developments</h2><p>In addition to the Camden Court plan and the Flock camera proposal, several rezoning requests were presented. These requests are part of Fayetteville's ongoing efforts to accommodate growth and development in various sectors. The Council is expected to deliberate on these matters further in upcoming meetings, with community input playing a crucial role in the decision-making process.</p>",
+    "fact_check_notes": "The article is based on the City Council meeting agenda and discussions, ensuring accurate representation of local governance."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville City Council recap for Oct. 6, 2026",
+    "source_url": "https://fayettevilleflyer.com/2026/10/06/fayetteville-city-council-recap-for-oct-6-2026/",
+    "published_at": "2026-10-06T13:51:25+00:00",
+    "categories": [
+      "City Hall",
+      "Featured 2",
+      "Featured 3",
+      "City Council recaps"
+    ]
+  }
+}

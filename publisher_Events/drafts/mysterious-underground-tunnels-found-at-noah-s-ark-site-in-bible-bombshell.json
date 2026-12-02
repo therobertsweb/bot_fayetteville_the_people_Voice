@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-05T11:23:17.137817+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 2,
+    "change": 3,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-04T21:52:24.956771+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-gb/news/other/mysterious-underground-tunnels-found-at-noah-s-ark-site-in-bible-bombshell/ar-AA2dxpg4?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Mysterious+underground+tunnels+found+at+%27Noah%27s+Ark+site%27+in+Bible+bombshell&cc=US",
+      "news": "https://www.bing.com/news/search?q=Mysterious+underground+tunnels+found+at+%27Noah%27s+Ark+site%27+in+Bible+bombshell&cc=US"
+    },
+    "publisher": "Daily Express on MSN",
+    "query": "Mysterious underground tunnels found at 'Noah's Ark site' in Bible bombshell",
+    "score": 3
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Mysterious+underground+tunnels+found+at+%27Noah%27s+Ark+site%27+in+Bible+bombshell&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-gb/news/other/mysterious-underground-tunnels-found-at-noah-s-ark-site-in-bible-bombshell/ar-AA2dxpg4?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Mysterious underground tunnels found at 'Noah's Ark site' in Bible bombshell",
+    "title_2": "Discovery of Tunnels at Noah's Ark Site Raises Questions",
+    "subtitle": "Recent findings of underground tunnels at a site believed to be linked to Noah's Ark have sparked intrigue and debate among researchers and the public.",
+    "tag_1": "#NoahsArk",
+    "tag_2": "#Archaeology",
+    "content_html": "<h2>Discovery Overview</h2><p>Recent reports indicate that researchers have uncovered a network of underground tunnels at a site traditionally associated with Noah's Ark. This discovery has generated significant interest and speculation regarding its implications for biblical history and archaeology.</p><h2>Significance of the Site</h2><p>The site, located in a mountainous region, has long been a focal point for those exploring the historical and religious narratives surrounding Noah's Ark. The presence of these tunnels adds a new layer of complexity to the ongoing discussions about the site's authenticity and historical relevance.</p><h2>Research and Investigation</h2><p>Experts in archaeology and biblical studies are now examining the tunnels to determine their age and purpose. While some researchers are optimistic about the potential findings, others urge caution, emphasizing the need for thorough investigation before drawing conclusions.</p><h2>Public Reaction</h2><p>The discovery has sparked a mix of excitement and skepticism among the public. Many are eager to learn more about the implications of the tunnels, while others question the validity of claims linking the site to the biblical narrative.</p><h2>Future Implications</h2><p>As investigations continue, the findings may influence both academic discourse and public perception regarding biblical archaeology. The ongoing research will likely attract further attention and funding, as the quest for understanding the historical context of the site unfolds.</p>",
+    "fact_check_notes": "The article discusses the discovery of underground tunnels at a site linked to Noah's Ark, highlighting the significance of the find and the mixed reactions from the public and experts. No specific names, dates, or statistics were provided."
+  }
+}

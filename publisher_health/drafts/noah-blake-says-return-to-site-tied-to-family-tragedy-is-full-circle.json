@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-05T07:33:50.605640+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 2,
+    "change": 16,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-04T19:35:21.588795+00:00",
+    "links": {
+      "article": "https://www.foxnews.com/video/6406123736112",
+      "bing": "https://www.bing.com/search?q=Noah+Blake+says+return+to+site+tied+to+family+tragedy+is+%27full+circle%27&cc=US",
+      "news": "https://www.bing.com/news/search?q=Noah+Blake+says+return+to+site+tied+to+family+tragedy+is+%27full+circle%27&cc=US"
+    },
+    "publisher": "Fox News",
+    "query": "Noah Blake says return to site tied to family tragedy is 'full circle'",
+    "score": 16
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Noah+Blake+says+return+to+site+tied+to+family+tragedy+is+%27full+circle%27&geo=US",
+  "sources": [
+    {
+      "url": "https://www.foxnews.com/video/6406123736112",
+      "title": "Noah Blake says return to site tied to family tragedy is 'full circle' | Fox News Video",
+      "image_url": "https://a57.foxnews.com/cf-images.us-east-1.prod.boltdns.net/v1/static/694940094001/41fa0401-b8fc-4bec-9040-61eae94b8078/e9b55681-4e9e-4ab2-bfc0-a40e9ed8a958/1280x720/match/1024/512/image.jpg?ve=1&tl=1",
+      "text": "Log in to comment on videos and join in on the fun. Watch the live stream of Fox News and full episodes. Reduce eye strain and focus on the content that matters. Actor Noah Blake returns to Vitello’s with a new murder mystery show. The \"Teen Witch\" alum says it marks a personal step toward healing and forging an identity beyond his family’s past."
+    }
+  ],
+  "draft": {
+    "title": "Noah Blake says return to site tied to family tragedy is 'full circle'",
+    "title_2": "Noah Blake Reflects on Healing Through Return to Vitello’s",
+    "subtitle": "Actor Noah Blake discusses his return to Vitello’s as a step toward personal healing and identity.",
+    "tag_1": "#NoahBlake",
+    "tag_2": "#HealingJourney",
+    "content_html": "<h2>Return to Vitello's</h2><p>Actor Noah Blake has made a significant return to Vitello’s, a venue that holds personal meaning for him. This visit is tied to a family tragedy, marking a poignant moment in his life.</p><h2>Personal Healing</h2><p>Blake describes this return as a 'full circle' experience, indicating that it represents a step toward healing from past events. His journey reflects a desire to forge a new identity that transcends his family's history.</p><h2>New Beginnings</h2><p>In conjunction with his return, Blake is involved in a new murder mystery show, suggesting a professional reinvention alongside his personal growth. This dual focus on career and healing highlights the complexities of navigating personal and public life.</p><h2>Impact of Family Legacy</h2><p>The actor's reflections underscore the impact of family legacy on individual identity. By addressing his past and embracing new opportunities, Blake aims to redefine his narrative in the entertainment industry.</p>",
+    "fact_check_notes": "Noah Blake's return to Vitello's is linked to a family tragedy, and he expresses that it is a step toward healing and personal identity. He is also involved in a new murder mystery show."
+  }
+}

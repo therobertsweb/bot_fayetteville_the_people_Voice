@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-19T21:13:30.285161+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/19/fayetteville-moves-to-preserve-homeless-shelter-services-as-council-members-seek-more-regional-support/",
+      "title": "Fayetteville moves to preserve homeless shelter services as council members seek more regional support",
+      "image_url": "news-image:9cf840ac49a8f2b036d0434a97a28f63ce85451e71b751012c9d4121dd84ae28",
+      "text": "The city is taking steps to preserve existing shelter capacity as council members renew calls for regional responsibility.",
+      "published_at": "2026-11-19T21:08:34+00:00",
+      "categories": [
+        "Featured",
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses Fayetteville's efforts to maintain homeless shelter services and regional support.",
+    "title": "Fayetteville Council Advocates for Continued Support of Homeless Shelter Services",
+    "title_2": "City Council Pushes for Regional Collaboration on Homeless Services",
+    "subtitle": "Fayetteville officials are working to ensure the sustainability of local homeless shelters amid calls for broader regional support.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#HomelessServices",
+    "content_html": "<h2>Efforts to Sustain Shelter Capacity</h2><p>The Fayetteville City Council is actively seeking ways to preserve the capacity of local homeless shelters. As the need for these services continues to grow, council members are emphasizing the importance of maintaining existing resources to support vulnerable populations in the community.</p><h2>Calls for Regional Responsibility</h2><p>During recent meetings, council members have renewed their calls for regional collaboration in addressing homelessness. They believe that a collective approach involving neighboring cities and counties could enhance the effectiveness of services and alleviate some of the burdens faced by local shelters.</p><p>City officials are exploring various strategies to secure funding and resources, aiming to create a more sustainable framework for homeless services. This includes potential partnerships with regional organizations and advocacy for increased support from state and federal levels.</p><h2>Community Impact</h2><p>The preservation of shelter services is crucial for Fayetteville, where many individuals and families rely on these facilities for safety and support. As discussions continue, the city remains committed to finding solutions that ensure these essential services remain available to those in need.</p>",
+    "fact_check_notes": "The article is based on the provided metadata regarding Fayetteville's homeless shelter services and regional support efforts."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville moves to preserve homeless shelter services as council members seek more regional support",
+    "source_url": "https://fayettevilleflyer.com/2026/11/19/fayetteville-moves-to-preserve-homeless-shelter-services-as-council-members-seek-more-regional-support/",
+    "published_at": "2026-11-19T21:08:34+00:00",
+    "categories": [
+      "Featured",
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

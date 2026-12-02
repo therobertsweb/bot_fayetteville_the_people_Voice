@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-19T19:46:47.947868+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Anthropic IPO raises record $81.3 billion on strong AI demand",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/18/nx-s1-6046212/anthropic-record-ipo-price"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6046212/anthropic-record-ipo-price",
+      "title": "Anthropic IPO raises record $81.3 billion on strong AI demand",
+      "text": "Published: 2026-11-18T18:54:56-05:00. Feed description: The five-year-old artificial intelligence powerhouse priced its initial public offering at $83 a share, shrugging off growing concern about a possible AI bubble and volatility in tech stocks.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Anthropic+IPO+raises+record+%2481.3+billion+on+strong+AI+demand&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6046212/anthropic-record-ipo-price",
+      "title": "Anthropic IPO raises record $81.3 billion on strong AI demand",
+      "text": "Published: 2026-11-18T18:54:56-05:00. Feed description: The five-year-old artificial intelligence powerhouse priced its initial public offering at $83 a share, shrugging off growing concern about a possible AI bubble and volatility in tech stocks.",
+      "image_url": "news-image:f076e31fc5e3654f5814fac91af22c174c17fdcfabadd6097b8849316e837ebf"
+    }
+  ],
+  "draft": {
+    "title": "Anthropic IPO raises record $81.3 billion on strong AI demand",
+    "title_2": "Anthropic's IPO sets record amid AI market enthusiasm",
+    "subtitle": "Anthropic's initial public offering priced at $83 per share, reflecting robust demand for AI despite market volatility.",
+    "tag_1": "#AI",
+    "tag_2": "#IPO",
+    "content_html": "<p>Anthropic, a five-year-old leader in artificial intelligence, has made headlines with its initial public offering (IPO), which raised an impressive $81.3 billion. The company priced its shares at $83 each, indicating strong investor interest in the AI sector, even as concerns about a potential AI bubble loom and the technology market experiences fluctuations.</p><p>This record-setting IPO highlights the growing confidence in AI technologies and their applications, suggesting that investors are willing to overlook some of the risks associated with the tech industry. The demand for AI solutions continues to surge, positioning Anthropic as a key player in this evolving landscape.</p>",
+    "fact_check_notes": "The article is based on confirmed facts regarding Anthropic's IPO pricing and market context. No speculative statements or unverified information were included.",
+    "_url": "source-f076e31fc5e3654f5814fac91af22c174c17fdcf"
+  }
+}

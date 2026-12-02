@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-23T09:59:54.240439+00:00",
+  "category": "health",
+  "trend": {
+    "query": "What if you gave yourself a day to cancel all the plans you dread?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/23/nx-s1-6011089/how-to-plan-a-say-no-retreat"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/23/nx-s1-6011089/how-to-plan-a-say-no-retreat",
+      "title": "What if you gave yourself a day to cancel all the plans you dread?",
+      "text": "Published: 2026-10-23T05:00:00-04:00. Feed description: It's a day to think about all the upcoming appointments and commitments you're dreading — and then decline some of them. Writer Caroline Sylge shares a suggested schedule for the day.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=What+if+you+gave+yourself+a+day+to+cancel+all+the+plans+you+dread%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/23/nx-s1-6011089/how-to-plan-a-say-no-retreat",
+      "title": "What if you gave yourself a day to cancel all the plans you dread?",
+      "text": "Published: 2026-10-23T05:00:00-04:00. Feed description: It's a day to think about all the upcoming appointments and commitments you're dreading — and then decline some of them. Writer Caroline Sylge shares a suggested schedule for the day.",
+      "image_url": "news-image:985b42cd91c2776dcc4208bad28f2fac49d7d4062cb49ab032e6bd4fece004a4"
+    }
+  ],
+  "draft": {
+    "title": "What if you gave yourself a day to cancel all the plans you dread?",
+    "title_2": "A Day to Decline Dreaded Commitments",
+    "subtitle": "A new approach encourages individuals to take a day to evaluate and cancel unwanted commitments, promoting mental well-being.",
+    "tag_1": "#MentalHealth",
+    "tag_2": "#SelfCare",
+    "content_html": "<p>A recent article from NPR explores the concept of dedicating a day to cancel plans that cause stress or anxiety. This practice, suggested by writer Caroline Sylge, aims to help individuals reassess their commitments and prioritize their mental health.</p><p>The article outlines a proposed schedule for this 'say no' retreat, encouraging readers to reflect on their upcoming appointments and obligations. By taking the time to evaluate these commitments, individuals can make more informed decisions about what to keep and what to let go, ultimately fostering a healthier lifestyle.</p>",
+    "fact_check_notes": "The article discusses a suggested practice for mental well-being without specific statistics or personal anecdotes.",
+    "_url": "source-985b42cd91c2776dcc4208bad28f2fac49d7d406"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-08T16:58:29.082735+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/08/nwa-gridiron-show-set-for-oct-29-30-at-the-jones-center/",
+      "title": "NWA Gridiron Show set for Oct. 29-30 at the Jones Center",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/gridiron.jpg",
+      "text": "Local journalists from around the region will take the stage in Springdale this month to bring headlines to life and raise funds for local scholarships as part of the annual NWA Gridiron Show.",
+      "published_at": "2026-10-08T16:54:05+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The NWA Gridiron Show involves local journalists and raises funds for scholarships, which impacts the Fayetteville community.",
+    "title": "NWA Gridiron Show to Feature Local Journalists and Support Scholarships",
+    "title_2": "Annual NWA Gridiron Show to Benefit Local Scholarships",
+    "subtitle": "The upcoming NWA Gridiron Show will showcase local journalism talent and support scholarships for students in the region.",
+    "tag_1": "#NWAEvents",
+    "tag_2": "#LocalJournalism",
+    "content_html": "<h2>Local Journalists Take the Stage</h2><p>The NWA Gridiron Show is set to take place on October 29-30 at the Jones Center in Springdale, featuring a lineup of local journalists who will bring regional headlines to life through performance. This annual event not only entertains but also serves a greater purpose by raising funds for scholarships aimed at supporting students in the area.</p><h2>Supporting Education Through Entertainment</h2><p>As part of the show, attendees can expect a mix of humor, satire, and insightful commentary on current events, all delivered by familiar faces from the local media landscape. Proceeds from the event will directly contribute to scholarship funds, helping to ensure that local students have access to educational opportunities.</p><p>The NWA Gridiron Show has become a staple in the community, drawing in audiences from Fayetteville and surrounding areas. It highlights the importance of local journalism while fostering a spirit of community support for education.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which confirms the event's details and its relevance to the Fayetteville community."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "NWA Gridiron Show set for Oct. 29-30 at the Jones Center",
+    "source_url": "https://fayettevilleflyer.com/2026/10/08/nwa-gridiron-show-set-for-oct-29-30-at-the-jones-center/",
+    "published_at": "2026-10-08T16:54:05+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

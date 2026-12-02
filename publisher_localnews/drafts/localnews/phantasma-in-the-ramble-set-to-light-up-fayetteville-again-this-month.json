@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-12T19:35:02.194659+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/12/phantasma-in-the-ramble-to-return-oct-23-24/",
+      "title": "Phantasma in the Ramble to return Oct. 23-24",
+      "image_url": "news-image:e9be5ed7121549188965c77cddb2f2b9bedf9744a491f4148f27e27179df8072",
+      "text": "A semi-annual event featuring a laser light show and a dance party that has made its way to Fayetteville in recent years will return later this month.",
+      "published_at": "2026-10-12T19:32:31+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is taking place in Fayetteville and directly involves the community.",
+    "title": "Phantasma in the Ramble Set to Light Up Fayetteville Again This Month",
+    "title_2": "Popular Fayetteville Event Returns for a Spooktacular Weekend",
+    "subtitle": "The beloved Phantasma in the Ramble event will feature a laser light show and dance party on October 23-24.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#PhantasmaInTheRamble",
+    "content_html": "<h2>Exciting Return of Phantasma in the Ramble</h2><p>Fayetteville is gearing up for the return of Phantasma in the Ramble, a semi-annual event that has quickly become a favorite among locals. Scheduled for October 23-24, this year's festivities promise to be bigger and brighter than ever.</p><p>The event will feature a captivating laser light show that will illuminate the night sky, creating a magical atmosphere for attendees. In addition to the light show, a lively dance party will invite guests to let loose and enjoy the festive spirit.</p><h2>A Community Celebration</h2><p>Phantasma in the Ramble is not just an entertainment event; it serves as a gathering point for the Fayetteville community. Families, friends, and neighbors come together to celebrate the season, making it a cherished occasion for many.</p><p>As the date approaches, local organizers are encouraging residents to mark their calendars and prepare for an unforgettable experience. With its unique blend of art, music, and community spirit, Phantasma in the Ramble is set to be a highlight of Fayetteville's fall festivities.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata about the event in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Phantasma in the Ramble to return Oct. 23-24",
+    "source_url": "https://fayettevilleflyer.com/2026/10/12/phantasma-in-the-ramble-to-return-oct-23-24/",
+    "published_at": "2026-10-12T19:32:31+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

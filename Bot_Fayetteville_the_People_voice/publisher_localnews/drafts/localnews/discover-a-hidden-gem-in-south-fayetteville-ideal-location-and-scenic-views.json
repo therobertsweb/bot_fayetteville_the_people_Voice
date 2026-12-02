@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-02T13:51:09.917768+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/02/flyer-homes-presents-a-tucked-away-fayetteville-home-close-to-just-about-everything/",
+      "title": "Sponsored Flyer Homes presents: A tucked-away Fayetteville home close to just about everything",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/cd.jpg",
+      "text": "A quiet cul-de-sac, sunset views and quick access to downtown, trails and Razorback country define this south Fayetteville property.",
+      "published_at": "2026-10-02T12:44:00+00:00",
+      "categories": [
+        "Featured 3",
+        "Paid posts"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a property in Fayetteville, highlighting its location and features.",
+    "title": "Discover a Hidden Gem in South Fayetteville: Ideal Location and Scenic Views",
+    "title_2": "Charming South Fayetteville Home with Great Access",
+    "subtitle": "This south Fayetteville residence offers tranquility, stunning sunset views, and proximity to local attractions.",
+    "tag_1": "#FayettevilleHomes",
+    "tag_2": "#RealEstate",
+    "content_html": "<h2>Serene Living in a Prime Location</h2><p>Nestled in a peaceful cul-de-sac, this charming home in south Fayetteville is perfect for those seeking a blend of tranquility and convenience. Residents can enjoy stunning sunset views while being just a short drive away from downtown Fayetteville, local trails, and the vibrant Razorback community.</p><h2>Access to Nature and City Life</h2><p>The property’s location allows for quick access to various outdoor activities, making it an ideal spot for nature enthusiasts. With nearby trails, parks, and recreational areas, residents can easily immerse themselves in the natural beauty of the region.</p><h2>A Perfect Fit for Families and Professionals</h2><p>This home is not only suitable for families looking for a quiet neighborhood but also for professionals who desire easy access to the city's amenities. The combination of a serene environment and proximity to essential services makes this property a desirable option for many.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about a property in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Sponsored Flyer Homes presents: A tucked-away Fayetteville home close to just about everything",
+    "source_url": "https://fayettevilleflyer.com/2026/10/02/flyer-homes-presents-a-tucked-away-fayetteville-home-close-to-just-about-everything/",
+    "published_at": "2026-10-02T12:44:00+00:00",
+    "categories": [
+      "Featured 3",
+      "Paid posts"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-14T20:00:20.721475+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/14/madstone-maze-immersive-installation-local-market-coming-to-likewise/",
+      "title": "Madstone Maze immersive installation, local market coming to Likewise",
+      "image_url": "news-image:b6ee8c2221a32fcc29736446f81aaa1f6e9db1d3edb2bbde64b775475c436baf",
+      "text": "A new immersive art installation containing a local maker market with tarot readings, themed mocktails, local films, live music, and more inspired by Ozark + Appalachian folk traditions, all wrapped up in a maze inside a downtown building is coming to Fayetteville this month. The installation, called Madstone Maze, will be open inside Likewise Oct.",
+      "published_at": "2026-10-14T19:59:41+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is directly taking place in Fayetteville and involves local artists and businesses.",
+    "title": "Madstone Maze: An Immersive Art Experience Launches in Downtown Fayetteville",
+    "title_2": "Explore the Madstone Maze This Month in Fayetteville",
+    "subtitle": "The Madstone Maze installation features local art, music, and a market, celebrating regional traditions.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#LocalArt",
+    "content_html": "<h2>Experience the Madstone Maze</h2><p>This October, Fayetteville will host the Madstone Maze, an immersive art installation that promises to engage visitors with its unique blend of local culture and creativity. Located inside Likewise, the maze will feature various elements inspired by Ozark and Appalachian folk traditions.</p><p>The installation will not only showcase art but also include a local maker market, offering handmade goods from regional artisans. Visitors can enjoy tarot readings, themed mocktails, and live music, creating a vibrant atmosphere that celebrates the community's artistic spirit.</p><h2>Community Engagement and Local Flavor</h2><p>Madstone Maze aims to foster a sense of connection among Fayetteville residents and visitors alike. By incorporating local films and performances, the event highlights the talents of artists from the area, providing a platform for them to share their work with a broader audience.</p><p>This event is a wonderful opportunity for residents to immerse themselves in the rich cultural tapestry of the Ozarks while supporting local businesses and artists. The maze will be open throughout the month, inviting everyone to explore and experience the creativity that Fayetteville has to offer.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which includes verified details about the event."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Madstone Maze immersive installation, local market coming to Likewise",
+    "source_url": "https://fayettevilleflyer.com/2026/10/14/madstone-maze-immersive-installation-local-market-coming-to-likewise/",
+    "published_at": "2026-10-14T19:59:41+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

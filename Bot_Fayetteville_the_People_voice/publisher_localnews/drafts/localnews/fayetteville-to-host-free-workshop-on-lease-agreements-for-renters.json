@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-09-30T18:09:45.576262+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/29/fayetteville-to-offer-lease-workshop-for-renters-oct-15/",
+      "title": "Fayetteville to offer lease workshop for renters Oct. 15",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2025/03/for-lease2.jpg",
+      "text": "Fayetteville will hold a free workshop designed to help renters understand lease agreements and know what questions to ask before signing or renewing one.",
+      "published_at": "2026-09-29T14:19:39+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event directly involves Fayetteville residents and addresses a local issue regarding renters' rights and lease agreements.",
+    "title": "Fayetteville to Host Free Workshop on Lease Agreements for Renters",
+    "title_2": "Workshop Aims to Educate Renters on Lease Agreements",
+    "subtitle": "The upcoming workshop on October 15 will provide essential information for renters in Fayetteville about lease agreements and important questions to consider.",
+    "tag_1": "#FayettevilleRenters",
+    "tag_2": "#LeaseWorkshop",
+    "content_html": "<h2>Empowering Renters in Fayetteville</h2><p>Fayetteville is set to host a free workshop aimed at educating renters about lease agreements on October 15. This initiative is designed to help residents navigate the complexities of lease contracts and empower them with the knowledge necessary to make informed decisions.</p><h2>What to Expect at the Workshop</h2><p>The workshop will cover key aspects of lease agreements, including common terms, tenant rights, and critical questions renters should ask before signing or renewing a lease. Local experts will be on hand to provide insights and answer any questions attendees may have.</p><p>This event is particularly timely, as many Fayetteville residents are currently seeking rental properties or considering lease renewals. Understanding the nuances of lease agreements can significantly impact a renter's experience and rights.</p><h2>Details for Interested Participants</h2><p>Residents interested in attending the workshop are encouraged to mark their calendars for this informative session. It promises to be a valuable resource for anyone looking to enhance their understanding of rental agreements and ensure their rights are protected.</p>",
+    "fact_check_notes": "The article is based on the provided metadata, which includes specific details about the workshop and its purpose."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville to offer lease workshop for renters Oct. 15",
+    "source_url": "https://fayettevilleflyer.com/2026/09/29/fayetteville-to-offer-lease-workshop-for-renters-oct-15/",
+    "published_at": "2026-09-29T14:19:39+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

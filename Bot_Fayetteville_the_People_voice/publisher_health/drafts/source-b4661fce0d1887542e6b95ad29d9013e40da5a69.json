@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T20:45:23.393143+00:00",
+  "category": "health",
+  "trend": {
+    "query": "US has lost measles elimination status, global health authorities say",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/14/nx-s1-6041119/us-measles-elimination-status-vaccines-cdc-paho"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/14/nx-s1-6041119/us-measles-elimination-status-vaccines-cdc-paho",
+      "title": "US has lost measles elimination status, global health authorities say",
+      "text": "Published: 2026-11-14T17:15:02-05:00. Feed description: The U.S. has lost its status as a country where measles is eliminated, according to researchers with direct knowledge of the deliberations at the Pan American Health Organization.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=US+has+lost+measles+elimination+status%2C+global+health+authorities+say&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/14/nx-s1-6041119/us-measles-elimination-status-vaccines-cdc-paho",
+      "title": "US has lost measles elimination status, global health authorities say",
+      "text": "Published: 2026-11-14T17:15:02-05:00. Feed description: The U.S. has lost its status as a country where measles is eliminated, according to researchers with direct knowledge of the deliberations at the Pan American Health Organization.",
+      "image_url": "news-image:b4661fce0d1887542e6b95ad29d9013e40da5a6958844c6e74728c63999c0e92"
+    }
+  ],
+  "draft": {
+    "title": "US has lost measles elimination status, global health authorities say",
+    "title_2": "US Loses Measles Elimination Status",
+    "subtitle": "The U.S. is no longer considered a country where measles is eliminated, according to health authorities.",
+    "tag_1": "#PublicHealth",
+    "tag_2": "#Vaccination",
+    "content_html": "<p>Recent reports indicate that the United States has lost its designation as a country where measles is eliminated. This change comes from findings by researchers associated with the Pan American Health Organization (PAHO), who have been closely monitoring vaccination rates and disease outbreaks.</p><p>The loss of this status highlights ongoing concerns about vaccination coverage in the U.S. and the potential for measles outbreaks, which can have serious health implications. Health officials emphasize the importance of maintaining high vaccination rates to prevent the resurgence of this highly contagious disease.</p><p>For more information, visit the source: <a href=\"https://www.npr.org/2026/11/14/nx-s1-6041119/us-measles-elimination-status-vaccines-cdc-paho\">NPR</a>.</p>",
+    "fact_check_notes": "The U.S. has officially lost its measles elimination status as reported by PAHO researchers.",
+    "_url": "source-b4661fce0d1887542e6b95ad29d9013e40da5a69"
+  }
+}

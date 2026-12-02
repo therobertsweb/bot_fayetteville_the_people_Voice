@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-23T15:18:50.420150+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/23/hoop-hogs-host-zags-for-tantalizing-exhibition-tilt/",
+      "title": "Hoop Hogs host Zags for tantalizing exhibition tilt",
+      "image_url": "news-image:7e3d15198d594fb982e018d32fa7e17763feb0ab79e9de99a3967c6e4ce7ee92",
+      "text": "Few and Calipari agreed to play man-to-man defense exclusively for the contest since neither had installed their zone defenses at the time of their call.",
+      "published_at": "2026-10-23T15:07:06+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The exhibition basketball game involves the University of Arkansas, which is directly relevant to Fayetteville.",
+    "title": "University of Arkansas Basketball Team to Face Gonzaga in Exhibition Game",
+    "title_2": "Hogs Set for Exciting Matchup Against Zags",
+    "subtitle": "The University of Arkansas Razorbacks will host Gonzaga in an exhibition game, showcasing their man-to-man defense strategy.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#ExhibitionGame",
+    "content_html": "<h2>Exciting Matchup Ahead</h2><p>The University of Arkansas Razorbacks are gearing up for an exciting exhibition basketball game against Gonzaga. This matchup promises to be a thrilling event for fans and players alike, as both teams prepare to showcase their skills on the court.</p><h2>Defensive Strategy in Focus</h2><p>In a unique twist, both coaches have agreed to play exclusively man-to-man defense during the game. This decision comes as neither team has implemented their zone defenses yet, allowing for a more straightforward and competitive atmosphere. Fans can expect to see intense one-on-one matchups as players test their abilities against each other.</p><p>The exhibition game not only serves as a preparation for the upcoming season but also as an opportunity for the Razorbacks to build chemistry and refine their strategies. With the support of the Fayetteville community, the team aims to make a strong impression against a formidable opponent like Gonzaga.</p><h2>Community Engagement</h2><p>As the game approaches, local fans are encouraged to show their support for the Razorbacks. This event is a chance for the community to come together and rally behind their team, fostering a sense of pride and unity in Fayetteville. The excitement surrounding the game is palpable, and many look forward to witnessing the talent on display.</p>",
+    "fact_check_notes": "The article is based on the provided metadata regarding the exhibition game between the University of Arkansas and Gonzaga."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Hoop Hogs host Zags for tantalizing exhibition tilt",
+    "source_url": "https://fayettevilleflyer.com/2026/10/23/hoop-hogs-host-zags-for-tantalizing-exhibition-tilt/",
+    "published_at": "2026-10-23T15:07:06+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

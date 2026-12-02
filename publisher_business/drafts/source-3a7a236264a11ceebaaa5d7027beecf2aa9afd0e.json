@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-03T22:10:58.056396+00:00",
+  "category": "business",
+  "trend": {
+    "query": "A simple explainer of the massive $6.3 billion crypto heist at Binance",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/31/nx-s1-6024426/binance-crypto-heist-cyber-criminals-north-korea"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/31/nx-s1-6024426/binance-crypto-heist-cyber-criminals-north-korea",
+      "title": "A simple explainer of the massive $6.3 billion crypto heist at Binance",
+      "text": "Published: 2026-10-31T14:11:02-04:00. Feed description: Here are five things to know about the massive hack of the crypto exchange Binance — from how it happened to what it means for the sector.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=A+simple+explainer+of+the+massive+%246.3+billion+crypto+heist+at+Binance&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/31/nx-s1-6024426/binance-crypto-heist-cyber-criminals-north-korea",
+      "title": "A simple explainer of the massive $6.3 billion crypto heist at Binance",
+      "text": "Published: 2026-10-31T14:11:02-04:00. Feed description: Here are five things to know about the massive hack of the crypto exchange Binance — from how it happened to what it means for the sector.",
+      "image_url": "news-image:3a7a236264a11ceebaaa5d7027beecf2aa9afd0eeb636806c7f828c3a62d99b6"
+    }
+  ],
+  "draft": {
+    "title": "A simple explainer of the massive $6.3 billion crypto heist at Binance",
+    "title_2": "Understanding the $6.3 billion Binance crypto heist",
+    "subtitle": "The recent $6.3 billion hack of Binance raises significant concerns about security in the cryptocurrency sector.",
+    "tag_1": "#CryptoHeist",
+    "tag_2": "#Binance",
+    "content_html": "<p>The cryptocurrency exchange Binance recently suffered a staggering $6.3 billion heist, marking one of the largest cyber thefts in the digital currency sector. This incident has drawn attention to the vulnerabilities within cryptocurrency exchanges and the ongoing threat posed by cybercriminals.</p><p>Experts indicate that the hack was orchestrated by a group linked to North Korea, highlighting the geopolitical dimensions of cybercrime. The breach not only affects Binance but also raises questions about the security measures in place across the entire cryptocurrency industry, prompting calls for enhanced protections and regulatory scrutiny.</p><p>As the investigation unfolds, the implications of this heist could reshape the landscape of cryptocurrency trading and security protocols.</p><p>Sources: <a href=\"https://www.npr.org/2026/10/31/nx-s1-6024426/binance-crypto-heist-cyber-criminals-north-korea\">NPR</a></p>",
+    "fact_check_notes": "The article summarizes the details of the Binance hack, including its scale and implications for the cryptocurrency sector.",
+    "_url": "source-3a7a236264a11ceebaaa5d7027beecf2aa9afd0e"
+  }
+}

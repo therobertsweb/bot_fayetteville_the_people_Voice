@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T19:20:52.512349+00:00",
+  "category": "business",
+  "trend": {
+    "query": "How the oil industry is preparing for Hurricane Isaias",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/09/nx-s1-5995417/hurricane-isaias-oil-refineries-diesel-gasoline-prices"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5995417/hurricane-isaias-oil-refineries-diesel-gasoline-prices",
+      "title": "How the oil industry is preparing for Hurricane Isaias",
+      "text": "Published: 2026-10-09T12:03:32-04:00. Feed description: Hurricane Isaias is this season's first Atlantic hurricane, and is on a path to hit the northern Gulf Coast. How is the oil industry preparing?",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+the+oil+industry+is+preparing+for+Hurricane+Isaias&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5995417/hurricane-isaias-oil-refineries-diesel-gasoline-prices",
+      "title": "How the oil industry is preparing for Hurricane Isaias",
+      "text": "Published: 2026-10-09T12:03:32-04:00. Feed description: Hurricane Isaias is this season's first Atlantic hurricane, and is on a path to hit the northern Gulf Coast. How is the oil industry preparing?",
+      "image_url": "news-image:29ef1ab0ee787595f7b46c09d25b6d6c2b69641c5782201279708e935af7ea7a"
+    }
+  ],
+  "draft": {
+    "title": "How the oil industry is preparing for Hurricane Isaias",
+    "title_2": "Oil Industry Readies for Hurricane Isaias Impact",
+    "subtitle": "As Hurricane Isaias approaches the northern Gulf Coast, the oil industry is taking proactive measures to mitigate potential disruptions to operations and supply.",
+    "tag_1": "#HurricaneIsaias",
+    "tag_2": "#OilIndustry",
+    "content_html": "<p>Hurricane Isaias, the first Atlantic hurricane of the season, is projected to impact the northern Gulf Coast. In anticipation of the storm, the oil industry is implementing various strategies to safeguard operations and maintain supply chains.</p><p>Refineries are closely monitoring the storm's trajectory and are prepared to adjust production levels as necessary. Companies are also assessing their infrastructure to ensure resilience against potential flooding and high winds. These preparations are crucial, as disruptions in oil production and refining can lead to fluctuations in fuel prices, affecting consumers and businesses alike.</p><p>As the situation develops, the oil sector's response will be critical in determining the extent of any impact on fuel availability and pricing in the region.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed facts regarding Hurricane Isaias and the oil industry's preparations as reported by NPR."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-09-30T11:00:53.477438+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 9,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-09-30T10:48:53.559671+00:00",
+    "links": {
+      "article": "https://www.bbc.com/news/articles/c84gknpz6r07o",
+      "bing": "https://www.bing.com/search?q=Office+blocks+plan+for+former+newspaper+site&cc=US",
+      "news": "https://www.bing.com/news/search?q=Office+blocks+plan+for+former+newspaper+site&cc=US"
+    },
+    "publisher": "BBC",
+    "query": "Office blocks plan for former newspaper site",
+    "score": 9
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Office+blocks+plan+for+former+newspaper+site&geo=US",
+  "sources": [
+    {
+      "url": "https://www.bbc.com/news/articles/c84gknpz6r07o",
+      "title": "Office blocks plan for former Yorkshire Post site in Leeds",
+      "image_url": "https://ichef.bbci.co.uk/news/1024/branded_news/f6b8/live/7c6f65a0-bbeb-11f1-9fdf-af86d88579d6.png",
+      "text": "Multi-storey office blocks could be built on the former Yorkshire Post site in Leeds after student accommodation plans stalled. A revised scheme has been drawn up for the land on Wellington Street which would see two blocks of 15 and 17 storeys built if given the go-ahead. Previous permission allowed for residential tower blocks of 42, 32 and 25 storeys but a planning report by the applicant, Urbanite Leeds Ltd, said the student housing scheme ran into complications. A report said the current proposals for the site, which was demolished in 2014, could deliver more than 4,000 jobs and about £2.65m in developer contributions to the city's infrastructure. The report outlined plans which could see the building of office space, a drinking establishment and health clinic on the northern parts of the site, known as blocks A and B. A third plot near Armley Gyratory and the River Aire could be built on by another developer, the report added. It said: \"Block C and the riverside area would be subject to a separate planning application by a different applicant in due course.\" A build-to-rent housing scheme of 242 flats, called the Headline, has already been developed on the eastern side, according to the Local Democracy Reporting Service . The report said: \"The proposals will continue the wider regeneration of the area and help catalyse further investment. \"The development will maximise opportunities for residents of the city to access jobs during the construction phase, including apprenticeships and general training to up-skill new employees, as well as end-user jobs.\" Leeds City Council is considering a full planning application which is out for consultation until 13 October. Listen to highlights from West Yorkshire on BBC Sounds , catch up with the latest episode of Look North ."
+    }
+  ],
+  "draft": {
+    "title": "Office blocks plan for former Yorkshire Post site in Leeds",
+    "title_2": "New office blocks proposed for former newspaper site in Leeds",
+    "subtitle": "Plans for multi-storey office blocks on the former Yorkshire Post site have emerged after previous student accommodation proposals faced challenges.",
+    "tag_1": "#LeedsDevelopment",
+    "tag_2": "#UrbanRegeneration",
+    "content_html": "<h2>Proposed Development Overview</h2><p>Plans have been unveiled for the construction of multi-storey office blocks on the site of the former Yorkshire Post in Leeds. This development comes after previous proposals for student accommodation encountered complications.</p><h2>Details of the New Proposal</h2><p>The revised scheme includes two office blocks, one standing at 15 storeys and the other at 17 storeys. These plans are currently under consideration by Leeds City Council, which is seeking public feedback until 13 October.</p><h2>Economic Impact</h2><p>The applicant, Urbanite Leeds Ltd, has indicated that the new office blocks could create over 4,000 jobs and contribute approximately £2.65 million to the local infrastructure. This development is seen as a significant step in the ongoing regeneration of the area.</p><h2>Additional Features and Future Plans</h2><p>In addition to office space, the proposal includes plans for a drinking establishment and a health clinic on the northern part of the site. A separate planning application for a third plot near Armley Gyratory and the River Aire is expected to be submitted by another developer in the future.</p><p>Moreover, a build-to-rent housing scheme, known as the Headline, has already been completed on the eastern side of the site, adding to the area's residential offerings.</p><h2>Community Benefits</h2><p>The development aims to provide job opportunities during the construction phase, including apprenticeships and training programs to enhance the skills of new employees. This focus on community engagement is a key aspect of the proposal.</p><p>As the planning process unfolds, the local community and stakeholders will have the opportunity to weigh in on the proposed changes to this significant site in Leeds.</p>",
+    "fact_check_notes": "The article discusses a proposed development on the former Yorkshire Post site, including details about the office blocks, economic impact, and community benefits. All information is based on the provided source."
+  }
+}

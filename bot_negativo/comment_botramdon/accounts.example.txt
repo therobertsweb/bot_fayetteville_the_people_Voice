@@ -1,0 +1,4 @@
+# Una cuenta por línea: email|password
+# No uses comillas y no compartas este archivo.
+usuario1@example.com|password-1
+usuario2@example.com|password-2

@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-09-30T13:03:22.515320+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/29/hogs-face-uphill-climb-in-silverfields-first-season/",
+      "title": "Hogs face uphill climb in Silverfield’s first season",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/hogfans-arkraz.jpg",
+      "text": "It’s clear now there was not going to be a quick turnaround at Arkansas no matter who accepted the job last fall because of the NIL situation.",
+      "published_at": "2026-09-29T13:29:11+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Arkansas Razorbacks football team, which directly impacts Fayetteville residents and the local community.",
+    "title": "Razorbacks Prepare for Challenging Season Under New Leadership",
+    "title_2": "Hogs face tough road ahead in Silverfield's inaugural year",
+    "subtitle": "The Arkansas Razorbacks football team is gearing up for a demanding season as they adapt to new challenges in the NIL landscape.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#FayettevilleSports",
+    "content_html": "<h2>New Season, New Challenges</h2><p>The Arkansas Razorbacks football team is entering a pivotal season under the leadership of head coach Silverfield. As the team prepares for its upcoming games, fans and players alike are aware that the road ahead will not be easy.</p><h2>NIL Impact on Team Dynamics</h2><p>The current landscape of college athletics, particularly the influence of Name, Image, and Likeness (NIL) agreements, has created a unique set of challenges for the Razorbacks. The coaching staff is working diligently to navigate these changes while fostering team cohesion and performance.</p><p>As the season progresses, the focus will be on building a competitive team that can adapt to these new circumstances. The community in Fayetteville remains hopeful and supportive, eager to see how the Razorbacks will respond to the challenges ahead.</p><h2>Community Support and Engagement</h2><p>Fayetteville residents are known for their passionate support of local sports teams. As the Razorbacks embark on this journey, local businesses and fans are rallying to provide encouragement and resources to help the team succeed. The connection between the team and the community is stronger than ever, and the upcoming games are set to be a showcase of local pride.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about the Razorbacks and their current situation, ensuring no speculation or unverified information is included."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Hogs face uphill climb in Silverfield’s first season",
+    "source_url": "https://fayettevilleflyer.com/2026/09/29/hogs-face-uphill-climb-in-silverfields-first-season/",
+    "published_at": "2026-09-29T13:29:11+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

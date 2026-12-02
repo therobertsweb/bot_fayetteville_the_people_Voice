@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-25T21:07:42.765052+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/25/tulsa-seeking-first-win-over-hogs-since-1976/",
+      "title": "Tulsa seeking first win over Hogs since 1976",
+      "image_url": "",
+      "text": "The last time Tulsa beat Arkansas in football, Frank Broyles was in his final of 19 seasons as the Hogs’ head coach.",
+      "published_at": "2026-09-25T14:32:44+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a football matchup involving the University of Arkansas, which is directly relevant to Fayetteville.",
+    "title": "University of Arkansas Football Team Faces Tulsa in Long-Awaited Showdown",
+    "title_2": "Hogs look to maintain dominance over Tulsa in upcoming game",
+    "subtitle": "The Arkansas Razorbacks prepare to take on the Tulsa Golden Hurricane, aiming to extend their winning streak against them since 1976.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#CollegeFootball",
+    "content_html": "<h2>Historic Rivalry Renewed</h2><p>The University of Arkansas Razorbacks are gearing up for an exciting football game against the Tulsa Golden Hurricane, a matchup that has not seen a Tulsa victory since 1976. This long-standing rivalry has been marked by the Hogs' consistent dominance over the Golden Hurricane, and fans are eager to see if that trend will continue.</p><h2>Looking Back at the Last Encounter</h2><p>The last time Tulsa emerged victorious against Arkansas, legendary coach Frank Broyles was leading the Razorbacks in his final season. Since then, the Hogs have established a strong record against Tulsa, making this upcoming game a significant event for both teams.</p><h2>Community Anticipation</h2><p>As the game approaches, excitement is building within the Fayetteville community. Local businesses and fans are preparing to support the Razorbacks, showcasing the deep-rooted passion for college football in the area. With the Hogs looking to secure another win, the atmosphere in Fayetteville is sure to be electric on game day.</p>",
+    "fact_check_notes": "The article is based on the historical context of the football rivalry between Arkansas and Tulsa, which is relevant to Fayetteville due to the Razorbacks' home base."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Tulsa seeking first win over Hogs since 1976",
+    "source_url": "https://fayettevilleflyer.com/2026/09/25/tulsa-seeking-first-win-over-hogs-since-1976/",
+    "published_at": "2026-09-25T14:32:44+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

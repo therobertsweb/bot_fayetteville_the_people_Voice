@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T20:21:29.432224+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Why American investors love European defense startups",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
+      "title": "Why American investors love European defense startups",
+      "text": "Published: 2026-10-09T07:00:00-04:00. Feed description: As European defense spending takes off, just about half of the funding in Europe's defense tech industry is coming from American investors this year. One reason why: European investment firms have restrictions on how they can invest.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Why+American+investors+love+European+defense+startups&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/sections/planet-money/2026/10/09/nx-s1-5995606/why-american-investors-love-european-defense-startups",
+      "title": "Why American investors love European defense startups",
+      "text": "Published: 2026-10-09T07:00:00-04:00. Feed description: As European defense spending takes off, just about half of the funding in Europe's defense tech industry is coming from American investors this year. One reason why: European investment firms have restrictions on how they can invest.",
+      "image_url": "news-image:01b17bcc0e0128a8d78edfdcecb0af18a1d66ed56470b3c0e692153f08cebd5f"
+    }
+  ],
+  "draft": {
+    "title": "Why American investors love European defense startups",
+    "title_2": "American Investors Favor European Defense Startups",
+    "subtitle": "American investors are increasingly funding European defense startups, driven by rising defense spending and investment restrictions faced by European firms.",
+    "tag_1": "#DefenseInvesting",
+    "tag_2": "#EuropeanStartups",
+    "content_html": "<p>In 2026, American investors are playing a significant role in the European defense technology sector, contributing to nearly half of the funding in this industry. This trend coincides with a notable increase in defense spending across Europe, which has created a fertile ground for startups focused on defense innovations.</p><p>One of the key factors driving American investment is the regulatory environment in Europe. European investment firms face various restrictions that limit their ability to invest freely in defense startups. As a result, American investors are stepping in to fill the gap, recognizing the potential for growth in this sector.</p><p>The influx of American capital into European defense startups not only supports innovation but also reflects a broader shift in the global defense landscape, where collaboration and investment are becoming increasingly international.</p>",
+    "fact_check_notes": "The analysis is based on confirmed facts regarding American investment in European defense startups and the context of European defense spending and investment restrictions."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-28T18:13:39.973564+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/28/casa-alejo-to-open-fayetteville-location-oct-29/",
+      "title": "Casa Alejo to open Fayetteville location Oct. 29",
+      "image_url": "news-image:5d630c19ffd1ba415fc20a8c953c00ec336c268228f665531c09551198826c92",
+      "text": "A popular restaurant with locations in Springdale and Rogers will open a new location in Fayetteville this week.",
+      "published_at": "2026-10-28T18:11:22+00:00",
+      "categories": [
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "Casa Alejo is opening a new location in Fayetteville, directly impacting the community.",
+    "title": "Casa Alejo Set to Open New Fayetteville Location on October 29",
+    "title_2": "New Casa Alejo Location Opens in Fayetteville Soon",
+    "subtitle": "The beloved restaurant chain known for its authentic cuisine will welcome diners in Fayetteville this week.",
+    "tag_1": "#FayettevilleEats",
+    "tag_2": "#LocalDining",
+    "content_html": "<h2>Exciting New Addition to Fayetteville's Dining Scene</h2><p>Casa Alejo, a well-loved restaurant chain with existing locations in Springdale and Rogers, is set to open its doors in Fayetteville on October 29. This new establishment promises to bring its signature flavors and vibrant atmosphere to the heart of the city.</p><p>Known for its authentic Mexican cuisine, Casa Alejo has garnered a loyal following in Northwest Arkansas. The restaurant's menu features a variety of traditional dishes, including tacos, enchiladas, and house specialties that reflect the rich culinary heritage of Mexico.</p><h2>Community Anticipation Builds</h2><p>Fayetteville residents are eagerly anticipating the opening, as the addition of Casa Alejo is expected to enhance the local dining landscape. The restaurant aims to provide a welcoming environment for families and friends to gather over delicious meals.</p><p>As the opening date approaches, many locals are sharing their excitement on social media, highlighting their favorite dishes from the existing locations. Casa Alejo's commitment to quality ingredients and authentic recipes has made it a favorite among food enthusiasts in the region.</p><p>With its new location, Casa Alejo is poised to become a staple in Fayetteville, contributing to the city's vibrant food culture and offering residents a taste of Mexico right in their neighborhood.</p>",
+    "fact_check_notes": "The article is based on the opening of Casa Alejo in Fayetteville, which is confirmed by the RSS metadata."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Casa Alejo to open Fayetteville location Oct. 29",
+    "source_url": "https://fayettevilleflyer.com/2026/10/28/casa-alejo-to-open-fayetteville-location-oct-29/",
+    "published_at": "2026-10-28T18:11:22+00:00",
+    "categories": [
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

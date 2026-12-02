@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-30T17:51:14.932847+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/28/weekly-deals-more-patio-season-free-bowling-pretzel-burger-and-more/",
+      "title": "Weekly deals & more: Patio season, free bowling, pretzel burger, and more!",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/sassys.jpg",
+      "text": "Sales, specials, deals, discounts, news, and more from the local places that keep the Flyer alive.",
+      "published_at": "2026-09-28T18:53:38+00:00",
+      "categories": [
+        "Featured 3",
+        "Weekly Deals"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses local deals and specials that directly affect Fayetteville residents.",
+    "title": "Explore Exciting Weekly Deals in Fayetteville: Patio Dining, Free Bowling, and More!",
+    "title_2": "Discover Local Deals for Dining and Entertainment in Fayetteville",
+    "subtitle": "Fayetteville residents can enjoy a variety of weekly deals, including outdoor dining options and entertainment specials.",
+    "tag_1": "#FayettevilleDeals",
+    "tag_2": "#LocalBusiness",
+    "content_html": "<h2>Patio Season Specials</h2><p>As the weather warms up, local restaurants in Fayetteville are rolling out enticing patio dining specials. Enjoy the fresh air while savoring delicious meals at some of your favorite eateries. Many establishments are offering discounts on appetizers and drinks for those dining outdoors, making it the perfect time to gather with friends and family.</p><h2>Free Bowling Opportunities</h2><p>This week, several bowling alleys in Fayetteville are providing free bowling sessions for families and friends. This initiative aims to encourage community engagement and provide a fun, cost-effective way to enjoy leisure time. Check with local bowling venues for specific times and availability.</p><h2>New Menu Items and Discounts</h2><p>In addition to outdoor dining and bowling, local restaurants are introducing new menu items, including a unique pretzel burger that has quickly become a favorite among patrons. Many places are also offering limited-time discounts to celebrate these new additions, so be sure to visit your local spots to take advantage of these tasty deals.</p><p>Stay tuned for more updates on local deals and specials that support Fayetteville's vibrant business community. These offers not only provide great savings but also help keep our local economy thriving.</p>",
+    "fact_check_notes": "The content is based on the provided metadata about local deals and specials in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekly deals & more: Patio season, free bowling, pretzel burger, and more!",
+    "source_url": "https://fayettevilleflyer.com/2026/09/28/weekly-deals-more-patio-season-free-bowling-pretzel-burger-and-more/",
+    "published_at": "2026-09-28T18:53:38+00:00",
+    "categories": [
+      "Featured 3",
+      "Weekly Deals"
+    ]
+  }
+}

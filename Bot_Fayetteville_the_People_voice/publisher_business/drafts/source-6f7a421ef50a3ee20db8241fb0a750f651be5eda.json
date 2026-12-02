@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-29T09:12:58.782643+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Business as a liberal art? Some high schools say yes",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/29/nx-s1-6017795/ap-business-personal-finance-course-high-school"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/29/nx-s1-6017795/ap-business-personal-finance-course-high-school",
+      "title": "Business as a liberal art? Some high schools say yes",
+      "text": "Published: 2026-10-29T05:00:00-04:00. Feed description: Learning about money is becoming a growing part of the high school curriculum.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Business+as+a+liberal+art%3F+Some+high+schools+say+yes&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/29/nx-s1-6017795/ap-business-personal-finance-course-high-school",
+      "title": "Business as a liberal art? Some high schools say yes",
+      "text": "Published: 2026-10-29T05:00:00-04:00. Feed description: Learning about money is becoming a growing part of the high school curriculum.",
+      "image_url": "news-image:6f7a421ef50a3ee20db8241fb0a750f651be5eda6a1409d46b092d588d09d510"
+    }
+  ],
+  "draft": {
+    "title": "Business as a liberal art? Some high schools say yes",
+    "title_2": "High Schools Embrace Business Education as Liberal Arts",
+    "subtitle": "High schools are increasingly incorporating business education into their curricula, reflecting a shift towards financial literacy as a key component of liberal arts education.",
+    "tag_1": "#BusinessEducation",
+    "tag_2": "#FinancialLiteracy",
+    "content_html": "<p>In recent years, high schools across the United States have begun to integrate business education into their curricula, viewing it as an essential aspect of a well-rounded liberal arts education. This trend highlights the growing recognition of financial literacy as a vital skill for students.</p><p>As schools adapt to the changing economic landscape, courses on personal finance and business principles are becoming more prevalent. This shift aims to equip students with the knowledge necessary to navigate financial challenges and make informed decisions in their personal and professional lives.</p>",
+    "fact_check_notes": "The analysis is based on the NPR article discussing the integration of business education in high schools, emphasizing the importance of financial literacy.",
+    "_url": "source-6f7a421ef50a3ee20db8241fb0a750f651be5eda"
+  }
+}

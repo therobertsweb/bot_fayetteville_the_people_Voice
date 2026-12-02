@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-02T13:15:36.750151+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/02/struggling-hogs-and-aggies-to-duel-at-college-station/",
+      "title": "Struggling Hogs and Aggies to duel at College Station",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/arkraz-tunnel.jpg",
+      "text": "There is a ton of history between the Arkansas Razorbacks and Texas A&M Aggies.",
+      "published_at": "2026-10-02T13:11:38+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Arkansas Razorbacks, a key local sports team, and their matchup against Texas A&M, which is of significant interest to Fayetteville residents.",
+    "title": "Razorbacks Prepare for Crucial Showdown Against Texas A&M",
+    "title_2": "Hogs Face Aggies in Important SEC Clash",
+    "subtitle": "The Arkansas Razorbacks are set to take on the Texas A&M Aggies in a highly anticipated SEC matchup this weekend.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#CollegeFootball",
+    "content_html": "<h2>Historic Rivalry Renewed</h2><p>This weekend, the Arkansas Razorbacks will face off against the Texas A&M Aggies in a matchup that carries significant implications for both teams. The history between these two programs adds an extra layer of excitement to the game, as they have battled on the field numerous times over the years.</p><p>Fans in Fayetteville are gearing up for the game, with many planning to watch from local sports bars or gather with friends at home. The Razorbacks, representing the University of Arkansas, have a passionate following, and this game is expected to draw considerable attention from the community.</p><h2>Current Season Challenges</h2><p>As the Razorbacks navigate a challenging season, this game against the Aggies presents an opportunity to turn things around. The team has faced some struggles, and a victory could provide a much-needed boost in morale and standings within the SEC.</p><p>Local coaches and analysts are closely monitoring the team's performance, looking for key players to step up in this crucial matchup. The outcome could have lasting effects on the Razorbacks' season and their aspirations for a bowl game.</p><h2>Community Engagement</h2><p>In anticipation of the game, local businesses are promoting Razorback-themed events and specials, encouraging residents to show their support. The excitement surrounding the game is palpable, with many hoping for a strong showing from their team.</p><p>As kickoff approaches, the Fayetteville community is rallying behind the Razorbacks, ready to cheer them on in what promises to be an exhilarating contest against Texas A&M.</p>",
+    "fact_check_notes": "The article is based on the rivalry between the Razorbacks and Aggies, a relevant topic for Fayetteville sports fans."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Struggling Hogs and Aggies to duel at College Station",
+    "source_url": "https://fayettevilleflyer.com/2026/10/02/struggling-hogs-and-aggies-to-duel-at-college-station/",
+    "published_at": "2026-10-02T13:11:38+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-20T21:41:38.398996+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "How Orchestra Noir turned classical music into a cultural movement",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/20/g-s1-154644/orchestra-noir-black-musical-tour-classical-music"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/20/g-s1-154644/orchestra-noir-black-musical-tour-classical-music",
+      "title": "How Orchestra Noir turned classical music into a cultural movement",
+      "text": "Published: 2026-11-20T11:12:18-05:00. Feed description: Orchestra Noir is back on tour, selling out stages across the country and proving classical music can be anything you want it to be.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+Orchestra+Noir+turned+classical+music+into+a+cultural+movement&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/20/g-s1-154644/orchestra-noir-black-musical-tour-classical-music",
+      "title": "How Orchestra Noir turned classical music into a cultural movement",
+      "text": "Published: 2026-11-20T11:12:18-05:00. Feed description: Orchestra Noir is back on tour, selling out stages across the country and proving classical music can be anything you want it to be.",
+      "image_url": "news-image:5ae7e60ab34ec67ee8d7acae64634d0c4e50280258b82a3cf81e1c0fe1c19abb"
+    }
+  ],
+  "draft": {
+    "title": "How Orchestra Noir turned classical music into a cultural movement",
+    "title_2": "Orchestra Noir: Redefining Classical Music",
+    "subtitle": "Orchestra Noir's recent tour showcases its ability to transform classical music into a vibrant cultural experience, appealing to diverse audiences nationwide.",
+    "tag_1": "#OrchestraNoir",
+    "tag_2": "#ClassicalMusic",
+    "content_html": "<p>Orchestra Noir is currently on tour, captivating audiences across the United States with its unique approach to classical music. The ensemble has gained recognition for its ability to blend traditional classical elements with contemporary cultural influences, creating a dynamic performance experience.</p><p>As the tour progresses, Orchestra Noir continues to sell out venues, demonstrating a growing interest in its innovative style. This movement not only highlights the versatility of classical music but also emphasizes its relevance in today's cultural landscape.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed facts from the NPR article regarding Orchestra Noir's tour and its impact on classical music.",
+    "_url": "source-5ae7e60ab34ec67ee8d7acae64634d0c4e502802"
+  }
+}

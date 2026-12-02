@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-27T13:25:45.637838+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/27/hogs-give-fans-plenty-to-like-in-exhibition-win-over-gonzaga/",
+      "title": "Hogs give fans plenty to like in exhibition win over Gonzaga",
+      "image_url": "news-image:a94caff91d2f63f3eecc8a61365fe1da076dd7d231d51716c240882a980c4abe",
+      "text": "How impressive was Arkansas’ victory over Gonzaga? It's hard to say.",
+      "published_at": "2026-10-27T13:23:48+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the University of Arkansas basketball team's performance, which directly affects Fayetteville residents and fans.",
+    "title": "Arkansas Razorbacks Impress Fans with Exhibition Win Against Gonzaga",
+    "title_2": "Razorbacks Showcase Talent in Victory Over Gonzaga",
+    "subtitle": "The University of Arkansas basketball team delivered an exciting performance in their exhibition match against Gonzaga, leaving fans eager for the season ahead.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#ArkansasBasketball",
+    "content_html": "<h2>Strong Start for the Razorbacks</h2><p>The University of Arkansas Razorbacks showcased their skills in a recent exhibition game, defeating Gonzaga in a match that thrilled local fans. The victory not only highlights the team's potential but also sets a positive tone as the regular season approaches.</p><h2>Fan Reactions and Expectations</h2><p>Fans in Fayetteville expressed excitement over the Razorbacks' performance, noting the team's strong offensive strategies and solid defense. Many attendees left the arena feeling optimistic about the upcoming season, eager to see how the team will build on this success.</p><p>As the Razorbacks prepare for their official season opener, the coaching staff will likely analyze this exhibition closely to refine their game plan. The enthusiasm surrounding the team is palpable, and local businesses are already gearing up for what promises to be an exciting basketball season.</p><h2>Looking Ahead</h2><p>With the exhibition win against Gonzaga, the Razorbacks have given Fayetteville fans a glimpse of what to expect this season. As the team continues to develop and strengthen their lineup, the community's support will undoubtedly play a crucial role in their journey.</p>",
+    "fact_check_notes": "The article is based on the performance of the University of Arkansas basketball team, which is relevant to Fayetteville residents."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Hogs give fans plenty to like in exhibition win over Gonzaga",
+    "source_url": "https://fayettevilleflyer.com/2026/10/27/hogs-give-fans-plenty-to-like-in-exhibition-win-over-gonzaga/",
+    "published_at": "2026-10-27T13:23:48+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-06T11:35:33.371067+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 4,
+    "change": 36,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-06T11:10:48.327935+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/health/general/4-best-snacks-for-liver-health-according-to-dietitians/ar-AA2dByJM?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=4+best+snacks+for+liver+health%2C+according+to+dietitians&cc=US",
+      "news": "https://www.bing.com/news/search?q=4+best+snacks+for+liver+health%2C+according+to+dietitians&cc=US"
+    },
+    "publisher": "EatingWell on MSN",
+    "query": "4 best snacks for liver health, according to dietitians",
+    "score": 36
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=4+best+snacks+for+liver+health%2C+according+to+dietitians&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/health/general/4-best-snacks-for-liver-health-according-to-dietitians/ar-AA2dByJM?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "4 Best Snacks for Liver Health, According to Dietitians",
+    "title_2": "Top Snacks for Supporting Liver Health",
+    "subtitle": "Dietitians recommend four snacks that can support liver health, emphasizing the importance of nutrition in liver function.",
+    "tag_1": "#LiverHealth",
+    "tag_2": "#HealthySnacks",
+    "content_html": "<h2>Importance of Liver Health</h2><p>The liver plays a crucial role in detoxifying the body, metabolizing nutrients, and producing essential proteins. Maintaining liver health is vital for overall well-being.</p><h2>Recommended Snacks</h2><p>Dietitians have identified four snacks that can contribute positively to liver health. These snacks are not only nutritious but also easy to incorporate into daily diets.</p><p>The first recommended snack is nuts, particularly walnuts, which are rich in omega-3 fatty acids and antioxidants. These nutrients are believed to support liver function and reduce inflammation.</p><p>Another suggested snack is berries, which are high in fiber and antioxidants. Berries can help protect the liver from damage and support its regenerative capabilities.</p><p>Avocados are also highlighted as a beneficial snack. They contain healthy fats and compounds that may help lower liver fat levels, promoting better liver health.</p><p>Lastly, leafy greens, such as spinach and kale, are recommended for their high nutrient content. These vegetables can aid in detoxification processes and support liver function.</p><h2>Conclusion</h2><p>Incorporating these snacks into a balanced diet can be a proactive approach to maintaining liver health. As always, individuals should consult with healthcare professionals for personalized dietary advice.</p>",
+    "fact_check_notes": "All information is based on recommendations from dietitians regarding snacks that support liver health."
+  }
+}

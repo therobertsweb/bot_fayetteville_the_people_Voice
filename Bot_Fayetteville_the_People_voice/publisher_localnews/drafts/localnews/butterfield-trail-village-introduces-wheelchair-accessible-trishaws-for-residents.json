@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-15T18:18:30.980653+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/15/new-wheelchair-accessible-trishaws-unveiled-at-butterfield-trail-village/",
+      "title": "New wheelchair-accessible trishaws unveiled at Butterfield Trail Village",
+      "image_url": "news-image:2a96bf8d726629f2ec436685f32942a9d4c508f83e99d1b2f2751e40f0d5a401",
+      "text": "A local retirement community has partnered with a cycling advocacy organization and a local bike manufacturer to expand access to cycling and the local trail system for its residents. Butterfield Trail Village this month unveiled two new wheelchair-accessible trishaw-style bikes for use for their residents, created by NWA-based bicycle company Gnargo Bike Co. The new",
+      "published_at": "2026-10-15T18:13:47+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a local initiative at Butterfield Trail Village in Fayetteville.",
+    "title": "Butterfield Trail Village Introduces Wheelchair-Accessible Trishaws for Residents",
+    "title_2": "New Trishaws Enhance Mobility for Residents at Butterfield Trail Village",
+    "subtitle": "Butterfield Trail Village has launched two wheelchair-accessible trishaws to improve cycling access for residents.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#Accessibility",
+    "content_html": "<h2>Enhancing Mobility for Residents</h2><p>This month, Butterfield Trail Village, a retirement community in Fayetteville, has taken a significant step to enhance mobility for its residents by unveiling two new wheelchair-accessible trishaw-style bikes. These innovative vehicles were developed in collaboration with a local cycling advocacy organization and Gnargo Bike Co., a bicycle manufacturer based in Northwest Arkansas.</p><p>The introduction of these trishaws aims to provide residents with greater access to cycling and the extensive local trail system. This initiative not only promotes physical activity but also fosters social interaction among residents, allowing them to enjoy the outdoors in a new way.</p><h2>Community Collaboration</h2><p>The partnership between Butterfield Trail Village and local organizations underscores a commitment to inclusivity and accessibility within the community. By offering these specially designed bikes, the retirement community is addressing the needs of residents who may have mobility challenges, ensuring that everyone can participate in recreational activities.</p><p>Residents and staff at Butterfield Trail Village are excited about the potential of these trishaws. They represent a new opportunity for engagement and enjoyment, allowing residents to explore the beautiful trails of Fayetteville while remaining comfortable and secure.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which includes verified details about the trishaws and their purpose."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "New wheelchair-accessible trishaws unveiled at Butterfield Trail Village",
+    "source_url": "https://fayettevilleflyer.com/2026/10/15/new-wheelchair-accessible-trishaws-unveiled-at-butterfield-trail-village/",
+    "published_at": "2026-10-15T18:13:47+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

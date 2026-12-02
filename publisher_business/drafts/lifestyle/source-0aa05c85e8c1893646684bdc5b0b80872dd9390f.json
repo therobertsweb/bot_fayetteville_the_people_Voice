@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-19T00:12:34.944140+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "appearances": 18,
+    "change": 58,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-19T00:07:16.309745+00:00",
+    "links": {
+      "article": "https://www.businessinsider.com/category/fast-food",
+      "bing": "https://www.bing.com/search?q=Fast+Food&cc=US",
+      "news": "https://www.bing.com/news/search?q=Fast+Food&cc=US"
+    },
+    "publisher": "Insider",
+    "query": "Fast Food",
+    "score": 58
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Fast+Food&geo=US",
+  "sources": [
+    {
+      "url": "https://www.businessinsider.com/category/fast-food",
+      "title": "Fast Food - Business Insider",
+      "image_url": "news-image:0aa05c85e8c1893646684bdc5b0b80872dd9390f4b6de0e00fb21cedce223531",
+      "text": "No comments right now, check back later. Comments are unavailable right now."
+    }
+  ],
+  "draft": {
+    "title": "Fast Food Trends: Insights into Consumer Preferences and Industry Changes",
+    "title_2": "Exploring Current Fast Food Trends in America",
+    "subtitle": "An analysis of the evolving landscape of fast food in the U.S., highlighting consumer preferences and industry shifts.",
+    "tag_1": "#FastFood",
+    "tag_2": "#Lifestyle",
+    "content_html": "<p>The fast food industry in the United States continues to evolve, reflecting changing consumer preferences and market dynamics. Recent trends indicate a growing demand for healthier options, sustainability, and convenience among consumers.</p><p>As fast food chains adapt to these preferences, many are introducing menu items that cater to health-conscious customers, including plant-based options and meals with fewer calories. Additionally, the emphasis on sustainability is prompting companies to rethink their sourcing and packaging practices.</p><p>Overall, the fast food landscape is shifting, with companies striving to balance traditional offerings with innovative, health-oriented choices to meet the demands of a more discerning customer base.</p><p>Sources: <a href=\"https://www.businessinsider.com/category/fast-food\">Business Insider</a></p>",
+    "fact_check_notes": "The analysis is based on observed trends in the fast food industry, with no specific data or quotes provided.",
+    "_url": "source-0aa05c85e8c1893646684bdc5b0b80872dd9390f"
+  }
+}

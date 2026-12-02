@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T20:45:13.652466+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Laws limiting coal miners' exposure to toxic dust are in danger of being rolled back",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/15/nx-s1-6039311/laws-limiting-coal-miners-exposure-to-toxic-dust-are-in-danger-of-being-rolled-back"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/15/nx-s1-6039311/laws-limiting-coal-miners-exposure-to-toxic-dust-are-in-danger-of-being-rolled-back",
+      "title": "Laws limiting coal miners' exposure to toxic dust are in danger of being rolled back",
+      "text": "Published: 2026-11-15T08:11:30-05:00. Feed description: Coal miners who are exposed to silica dust are at a higher risk of black lung disease. Despite decades of advocacy, new efforts to regulate the toxic dust are under threat.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Laws+limiting+coal+miners%27+exposure+to+toxic+dust+are+in+danger+of+being+rolled+back&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/15/nx-s1-6039311/laws-limiting-coal-miners-exposure-to-toxic-dust-are-in-danger-of-being-rolled-back",
+      "title": "Laws limiting coal miners' exposure to toxic dust are in danger of being rolled back",
+      "text": "Published: 2026-11-15T08:11:30-05:00. Feed description: Coal miners who are exposed to silica dust are at a higher risk of black lung disease. Despite decades of advocacy, new efforts to regulate the toxic dust are under threat.",
+      "image_url": "news-image:9173f13e03ef1ff7e1b2214140f5082ff8ca3ca69f94553bfa064174ae5cc597"
+    }
+  ],
+  "draft": {
+    "title": "Laws Limiting Coal Miners' Exposure to Toxic Dust Are in Danger of Being Rolled Back",
+    "title_2": "Coal Miners Face Potential Rollback of Dust Exposure Laws",
+    "subtitle": "Coal miners are at increased risk of black lung disease due to silica dust exposure, and recent regulatory efforts to protect them are now facing significant challenges.",
+    "tag_1": "#CoalMining",
+    "tag_2": "#PublicHealth",
+    "content_html": "<p>Recent developments indicate that laws designed to limit coal miners' exposure to harmful silica dust are at risk of being weakened. This poses a serious concern for the health of miners, who are already at a heightened risk for black lung disease due to prolonged exposure to this toxic substance.</p><p>Despite years of advocacy aimed at improving safety regulations, the current political climate suggests that new measures intended to protect miners may not be implemented as planned. The rollback of these protections could have dire consequences for the health and safety of those working in the coal mining industry.</p>",
+    "fact_check_notes": "Confirmed facts include the increased risk of black lung disease among coal miners due to silica dust exposure and the current threat to existing regulations aimed at limiting this exposure.",
+    "_url": "source-9173f13e03ef1ff7e1b2214140f5082ff8ca3ca6"
+  }
+}

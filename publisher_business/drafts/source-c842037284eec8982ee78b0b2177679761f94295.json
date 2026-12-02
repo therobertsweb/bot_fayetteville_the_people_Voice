@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T20:47:48.050428+00:00",
+  "category": "business",
+  "trend": {
+    "query": "CEO Jensen Huang resigns from chip giant Nvidia",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/12/nx-s1-6038865/ceo-jensen-huang-resigns-from-chip-giant-nvidia"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/12/nx-s1-6038865/ceo-jensen-huang-resigns-from-chip-giant-nvidia",
+      "title": "CEO Jensen Huang resigns from chip giant Nvidia",
+      "text": "Published: 2026-11-12T17:02:44-05:00. Feed description: The chip giant Nvidia announced that CEO Jensen Huang was stepping down following allegations that he'd had extramarital affairs, including one with a woman suspected of being a Chinese spy.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=CEO+Jensen+Huang+resigns+from+chip+giant+Nvidia&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/12/nx-s1-6038865/ceo-jensen-huang-resigns-from-chip-giant-nvidia",
+      "title": "CEO Jensen Huang resigns from chip giant Nvidia",
+      "text": "Published: 2026-11-12T17:02:44-05:00. Feed description: The chip giant Nvidia announced that CEO Jensen Huang was stepping down following allegations that he'd had extramarital affairs, including one with a woman suspected of being a Chinese spy.",
+      "image_url": "news-image:c842037284eec8982ee78b0b2177679761f9429557cb2e11f64791daa055a95e"
+    }
+  ],
+  "draft": {
+    "title": "CEO Jensen Huang resigns from chip giant Nvidia",
+    "title_2": "Nvidia CEO Jensen Huang steps down amid allegations",
+    "subtitle": "Nvidia's CEO Jensen Huang has resigned following allegations of extramarital affairs, raising concerns about corporate governance.",
+    "tag_1": "#Nvidia",
+    "tag_2": "#LeadershipChange",
+    "content_html": "<p>Jensen Huang, the CEO of Nvidia, has announced his resignation amid serious allegations regarding his personal conduct. Reports indicate that Huang faced accusations of engaging in extramarital affairs, one of which allegedly involved a woman suspected of having ties to Chinese espionage.</p><p>This development has sparked discussions about the implications for Nvidia, a leading player in the semiconductor industry. Huang's leadership has been pivotal in driving the company's growth and innovation, particularly in artificial intelligence and graphics processing technologies.</p><p>The circumstances surrounding his departure raise questions about corporate governance and the potential impact on Nvidia's future direction. As the company navigates this transition, stakeholders will be closely monitoring how it addresses these challenges.</p><p>For further details, visit the source: <a href=\"https://www.npr.org/2026/11/12/nx-s1-6038865/ceo-jensen-huang-resigns-from-chip-giant-nvidia\">NPR</a>.</p>",
+    "fact_check_notes": "The article is based on confirmed reports regarding Jensen Huang's resignation and the allegations leading to it.",
+    "_url": "source-c842037284eec8982ee78b0b2177679761f94295"
+  }
+}

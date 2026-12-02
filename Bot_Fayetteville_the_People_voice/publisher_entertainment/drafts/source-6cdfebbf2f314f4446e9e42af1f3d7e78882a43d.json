@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-19T02:13:12.619216+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "appearances": 8,
+    "change": 58,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-19T02:09:02.758343+00:00",
+    "links": {
+      "article": "https://www.npr.org/2026/11/18/nx-s1-6044673/alt-latino-rosalia-the-latin-grammys-and-new-music",
+      "bing": "https://www.bing.com/search?q=Alt.Latino%3A+Rosal%C3%ADa%2C+the+Latin+Grammys+and+new+music&cc=US",
+      "news": "https://www.bing.com/news/search?q=Alt.Latino%3A+Rosal%C3%ADa%2C+the+Latin+Grammys+and+new+music&cc=US"
+    },
+    "publisher": "NPR",
+    "query": "Alt.Latino: Rosalía, the Latin Grammys and new music",
+    "score": 58
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Alt.Latino%3A+Rosal%C3%ADa%2C+the+Latin+Grammys+and+new+music&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6044673/alt-latino-rosalia-the-latin-grammys-and-new-music",
+      "title": "Alt.Latino: Rosalía, the Latin Grammys and new music : NPR Music",
+      "image_url": "news-image:6cdfebbf2f314f4446e9e42af1f3d7e78882a43d88012ff34a8bdfffe9764a05",
+      "text": "By Anamaria Artemisa Sayre , Felix Contreras The new album from Paloma Morphy is called Morphys. Ruido Management hide caption What is the new sound of Mexico City? A strong case could be made — as Anamaria does in this episode — for the R&B inflections of Paloma Morphy and Karina Galicia, both of whom are releasing new projects that challenge musical expectations about the city. This week's new music show also features Spanish vocalists Rita Payés and Lucia Fumero, Guadalajara hardcore band Etérea Letal and more. Plus, Ana gives a recap of the Latin Grammys. Artists, albums and songs featured in this episode: This podcast was produced by Noah Caldwell and Christina Cala, and edited by Otis Hart, who is also the executive producer of the NPR Music podcast. Support public media with NPR+ and enjoy perks for over 25 podcasts like this one. This show's perks include bonus episodes and sponsor-free listening. Learn more at plus.npr.org . NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR. Sponsor Message Become an NPR sponsor"
+    }
+  ],
+  "draft": {
+    "title": "Alt.Latino: Rosalía, the Latin Grammys and new music",
+    "title_2": "Exploring New Sounds in Latin Music",
+    "subtitle": "The latest episode of Alt.Latino highlights new music from Mexico City and recaps the Latin Grammys.",
+    "tag_1": "#LatinMusic",
+    "tag_2": "#Rosalía",
+    "content_html": "<p>The recent episode of NPR's Alt.Latino showcases the evolving sound of Mexico City, emphasizing the R&B influences of artists like Paloma Morphy and Karina Galicia. Both musicians are set to release new projects that push the boundaries of traditional musical expectations.</p><p>Additionally, the episode features performances from Spanish vocalists Rita Payés and Lucia Fumero, along with the hardcore band Etérea Letal from Guadalajara. A recap of the Latin Grammys is also included, highlighting significant moments from the event.</p><p>Listeners can expect a rich exploration of contemporary Latin music, reflecting the diverse influences shaping the genre today.</p>",
+    "fact_check_notes": "The information presented is based on the NPR article detailing the latest episode of Alt.Latino, focusing on new music and the Latin Grammys.",
+    "_url": "source-6cdfebbf2f314f4446e9e42af1f3d7e78882a43d"
+  }
+}

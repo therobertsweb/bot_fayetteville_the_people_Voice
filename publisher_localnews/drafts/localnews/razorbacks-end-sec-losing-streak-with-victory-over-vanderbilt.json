@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-19T14:22:09.572093+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/19/thatll-do-pig-hogs-finally-get-one/",
+      "title": "That’ll do, Pig! Hogs finally get one",
+      "image_url": "news-image:26d7e6bb306f9c5bc3bfa3ab049c341af8e0e4499a84379bd68e0e74ecabe199",
+      "text": "The Razorbacks trampled their 14-game SEC losing streak underfoot with a 31-21 victory over Vanderbilt.",
+      "published_at": "2026-10-19T14:17:33+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Razorbacks' victory, which is significant for Fayetteville residents and the local sports community.",
+    "title": "Razorbacks End SEC Losing Streak with Victory Over Vanderbilt",
+    "title_2": "Hogs Celebrate a Much-Needed Win Against Vanderbilt",
+    "subtitle": "The University of Arkansas Razorbacks secured a 31-21 win, breaking their 14-game SEC losing streak.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#SECfootball",
+    "content_html": "<h2>Razorbacks Triumph in SEC Showdown</h2><p>In a much-anticipated matchup, the University of Arkansas Razorbacks defeated the Vanderbilt Commodores 31-21, marking a significant turning point for the team. This victory not only ended a frustrating 14-game losing streak in the Southeastern Conference but also reignited hope among fans and players alike.</p><p>The game, held at Donald W. Reynolds Razorback Stadium, showcased the Razorbacks' determination and skill. With a strong performance from both the offense and defense, the team was able to maintain control throughout the match, ultimately securing the win.</p><h2>Community Response</h2><p>Fans in Fayetteville celebrated the victory, with many expressing their relief and excitement on social media. The win is seen as a crucial step forward for the Razorbacks as they aim to improve their standing in the SEC. Local businesses are also expected to benefit from the renewed enthusiasm surrounding the team.</p><p>As the Razorbacks look ahead to their next games, the community's support remains strong. This victory not only boosts team morale but also strengthens the bond between the Razorbacks and their loyal fan base in Fayetteville.</p>",
+    "fact_check_notes": "The article is based on the Razorbacks' recent game results and their significance to the local community."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "That’ll do, Pig! Hogs finally get one",
+    "source_url": "https://fayettevilleflyer.com/2026/10/19/thatll-do-pig-hogs-finally-get-one/",
+    "published_at": "2026-10-19T14:17:33+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

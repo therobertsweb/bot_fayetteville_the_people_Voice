@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-17T10:05:49.820138+00:00",
+  "category": "health",
+  "trend": {
+    "query": "More people are getting the flu. Should you get a flu shot before you travel?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/17/nx-s1-6043086/thanksgiving-travel-cold-flu-vaccine-shot-booster"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6043086/thanksgiving-travel-cold-flu-vaccine-shot-booster",
+      "title": "More people are getting the flu. Should you get a flu shot before you travel?",
+      "text": "Published: 2026-11-17T05:00:00-05:00. Feed description: Thanksgiving is just around the corner, just as millions of Americans are expected to travel for the holidays. Another thing that's upon us? Cold and flu season.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=More+people+are+getting+the+flu.+Should+you+get+a+flu+shot+before+you+travel%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6043086/thanksgiving-travel-cold-flu-vaccine-shot-booster",
+      "title": "More people are getting the flu. Should you get a flu shot before you travel?",
+      "text": "Published: 2026-11-17T05:00:00-05:00. Feed description: Thanksgiving is just around the corner, just as millions of Americans are expected to travel for the holidays. Another thing that's upon us? Cold and flu season.",
+      "image_url": "news-image:f1f51159da1049fb5693b2df3f4e3a6cb89dcdeb1be7ddb51f7de1047b532227"
+    }
+  ],
+  "draft": {
+    "title": "More people are getting the flu. Should you get a flu shot before you travel?",
+    "title_2": "Flu Season Approaches: Consider Vaccination Before Travel",
+    "subtitle": "As Thanksgiving travel approaches, health experts advise considering flu vaccinations amid rising flu cases.",
+    "tag_1": "#FluSeason",
+    "tag_2": "#Vaccination",
+    "content_html": "<p>With Thanksgiving approaching, millions of Americans are preparing to travel, coinciding with the onset of cold and flu season. Health officials are noting an increase in flu cases, prompting discussions about the importance of flu vaccinations.</p><p>Experts recommend that travelers consider getting a flu shot to protect themselves and others during the holiday season. Vaccination can help reduce the risk of contracting the flu, especially in crowded travel settings.</p><p>For those planning to travel, staying informed about flu activity and vaccination options is crucial for maintaining health during the holidays.</p><p>Sources: <a href=\"https://www.npr.org/2026/11/17/nx-s1-6043086/thanksgiving-travel-cold-flu-vaccine-shot-booster\">NPR</a></p>",
+    "fact_check_notes": "The article discusses the rise in flu cases and the recommendation for vaccinations as Thanksgiving travel approaches.",
+    "_url": "source-f1f51159da1049fb5693b2df3f4e3a6cb89dcdeb"
+  }
+}

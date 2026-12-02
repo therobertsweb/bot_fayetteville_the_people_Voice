@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-17T23:09:42.961656+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Nvidia tries to get back to business",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/17/nx-s1-6044197/nvidia-tries-to-get-back-to-business"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6044197/nvidia-tries-to-get-back-to-business",
+      "title": "Nvidia tries to get back to business",
+      "text": "Published: 2026-11-17T17:18:51-05:00. Feed description: Nvidia quarterly earnings are in. But the biggest question isn't about past business performance it's about the company's future leadership.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Nvidia+tries+to+get+back+to+business&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6044197/nvidia-tries-to-get-back-to-business",
+      "title": "Nvidia tries to get back to business",
+      "text": "Published: 2026-11-17T17:18:51-05:00. Feed description: Nvidia quarterly earnings are in. But the biggest question isn't about past business performance it's about the company's future leadership.",
+      "image_url": "news-image:38428dc583c924f5e21a9767612af58a3e1a147bea61d273c8b09abba82f7712"
+    }
+  ],
+  "draft": {
+    "title": "Nvidia Tries to Get Back to Business",
+    "title_2": "Nvidia's Future Leadership in Question Amid Earnings Report",
+    "subtitle": "Nvidia's latest quarterly earnings raise concerns about its future leadership and direction, overshadowing past performance.",
+    "tag_1": "#Nvidia",
+    "tag_2": "#BusinessNews",
+    "content_html": "<p>Nvidia has recently released its quarterly earnings report, which has sparked discussions about the company's future leadership. While the report provides insights into past business performance, the focus has shifted to the uncertainties surrounding who will lead the company moving forward.</p><p>The leadership question comes at a critical time for Nvidia, as it navigates a competitive landscape and seeks to maintain its position in the tech industry. Stakeholders are keenly observing how these leadership dynamics will influence the company's strategic direction and operational effectiveness.</p><p>For more details, visit the full article on NPR.</p>",
+    "fact_check_notes": "The analysis is based on Nvidia's quarterly earnings report and the implications for its leadership, as reported by NPR.",
+    "_url": "source-38428dc583c924f5e21a9767612af58a3e1a147b"
+  }
+}

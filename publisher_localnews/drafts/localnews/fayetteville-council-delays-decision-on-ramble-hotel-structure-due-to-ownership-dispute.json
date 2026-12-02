@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-07T02:58:43.430281+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/06/request-for-structure-serving-ramble-hotel-held-over-property-ownership-issue/",
+      "title": "Request for structure serving Ramble hotel held over property ownership issue",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/camdenfront-page-001.jpg",
+      "text": "Ownership of a portion of the property is in question, prompting council members to push the request into January.",
+      "published_at": "2026-10-07T02:55:08+00:00",
+      "categories": [
+        "City Hall",
+        "Featured 2",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a request related to property ownership that affects Fayetteville's city council decisions.",
+    "title": "Fayetteville Council Delays Decision on Ramble Hotel Structure Due to Ownership Dispute",
+    "title_2": "Council Postpones Ramble Hotel Structure Request Amid Ownership Concerns",
+    "subtitle": "A request concerning a structure serving the Ramble hotel has been postponed until January due to questions about property ownership.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#CityCouncil",
+    "content_html": "<h2>Ownership Issues Prompt Delay</h2><p>The Fayetteville City Council has decided to postpone a request regarding a structure that serves the Ramble hotel, citing ongoing questions about the ownership of a portion of the property. This decision was made during a recent council meeting, where members expressed the need for clarity before moving forward.</p><p>Council members emphasized the importance of resolving the ownership dispute to ensure that any decisions made regarding the structure are legally sound and in the best interest of the community. The request will now be revisited in January, allowing time for further investigation into the property ownership issues.</p><h2>Impact on Local Development</h2><p>The Ramble hotel, a significant establishment in Fayetteville, plays a crucial role in the local economy and tourism sector. Delays in decisions regarding its associated structures could have implications for future development plans in the area.</p><p>City officials are committed to addressing the ownership concerns promptly, as they recognize the importance of the hotel to the city's growth and appeal. Stakeholders are encouraged to stay informed as the situation develops over the coming months.</p>",
+    "fact_check_notes": "The article is based on a council meeting discussing property ownership related to the Ramble hotel."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Request for structure serving Ramble hotel held over property ownership issue",
+    "source_url": "https://fayettevilleflyer.com/2026/10/06/request-for-structure-serving-ramble-hotel-held-over-property-ownership-issue/",
+    "published_at": "2026-10-07T02:55:08+00:00",
+    "categories": [
+      "City Hall",
+      "Featured 2",
+      "Featured 3"
+    ]
+  }
+}

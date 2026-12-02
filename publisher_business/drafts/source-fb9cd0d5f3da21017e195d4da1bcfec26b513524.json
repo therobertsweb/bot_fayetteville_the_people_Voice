@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-27T11:24:34.940079+00:00",
+  "category": "business",
+  "trend": {
+    "query": "How Aldi is pushing down grocery prices",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/sections/planet-money/2026/10/27/g-s1-149358/how-aldi-is-pushing-down-grocery-prices"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/sections/planet-money/2026/10/27/g-s1-149358/how-aldi-is-pushing-down-grocery-prices",
+      "title": "How Aldi is pushing down grocery prices",
+      "text": "Published: 2026-10-27T06:30:00-04:00. Feed description: The German-owned chain's low prices are winning over shoppers — and pushing competitors to respond.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+Aldi+is+pushing+down+grocery+prices&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/sections/planet-money/2026/10/27/g-s1-149358/how-aldi-is-pushing-down-grocery-prices",
+      "title": "How Aldi is pushing down grocery prices",
+      "text": "Published: 2026-10-27T06:30:00-04:00. Feed description: The German-owned chain's low prices are winning over shoppers — and pushing competitors to respond.",
+      "image_url": "news-image:fb9cd0d5f3da21017e195d4da1bcfec26b5135242bca800d46e13bc32a0b581a"
+    }
+  ],
+  "draft": {
+    "title": "How Aldi is pushing down grocery prices",
+    "title_2": "Aldi's Impact on Grocery Prices",
+    "subtitle": "Aldi's competitive pricing strategy is attracting shoppers and prompting rival grocery stores to adjust their pricing.",
+    "tag_1": "#GroceryPrices",
+    "tag_2": "#Aldi",
+    "content_html": "<p>Aldi, the German-owned grocery chain, is gaining popularity among consumers due to its consistently low prices. This pricing strategy not only appeals to budget-conscious shoppers but also pressures competing grocery stores to lower their prices in response.</p><p>The impact of Aldi's pricing model is significant, as it forces other retailers to reconsider their pricing strategies to maintain customer loyalty. As a result, the grocery market is experiencing a shift, with many stores adjusting their prices to remain competitive.</p>",
+    "fact_check_notes": "The analysis is based on the NPR article discussing Aldi's influence on grocery prices and its competitive impact on other retailers.",
+    "_url": "source-fb9cd0d5f3da21017e195d4da1bcfec26b513524"
+  }
+}

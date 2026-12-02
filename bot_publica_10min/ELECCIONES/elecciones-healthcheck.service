@@ -1,0 +1,9 @@
+[Unit]
+Description=Comprobación diaria del recopilador electoral
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/Desktop/bot_publica_10min
+ExecStart=/usr/bin/python3 -u %h/Desktop/bot_publica_10min/ELECCIONES/supervisar.py
+UMask=0077
+NoNewPrivileges=true

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-26T15:18:35.700802+00:00",
+  "category": "business",
+  "trend": {
+    "query": "AI giant Anthropic files for an IPO that could break records",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/26/nx-s1-6014772/anthropic-ai-ipo-could-break-records"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/26/nx-s1-6014772/anthropic-ai-ipo-could-break-records",
+      "title": "AI giant Anthropic files for an IPO that could break records",
+      "text": "Published: 2026-10-26T10:16:23-04:00. Feed description: The AI company, which makes the popular Claude chatbot, has filed for an initial public offering that could be one of the biggest ever.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=AI+giant+Anthropic+files+for+an+IPO+that+could+break+records&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/26/nx-s1-6014772/anthropic-ai-ipo-could-break-records",
+      "title": "AI giant Anthropic files for an IPO that could break records",
+      "text": "Published: 2026-10-26T10:16:23-04:00. Feed description: The AI company, which makes the popular Claude chatbot, has filed for an initial public offering that could be one of the biggest ever.",
+      "image_url": "news-image:b4d20aefa8c3aa9f6f1c0411075999eabbba2ca8ffbab809842906d8c3154af2"
+    }
+  ],
+  "draft": {
+    "title": "AI giant Anthropic files for an IPO that could break records",
+    "title_2": "Anthropic's IPO Could Set New Records",
+    "subtitle": "Anthropic, known for its Claude chatbot, has submitted paperwork for an initial public offering that may become one of the largest in history.",
+    "tag_1": "#IPO",
+    "tag_2": "#AI",
+    "content_html": "<p>Anthropic, the company behind the widely used Claude chatbot, has officially filed for an initial public offering (IPO). This move has generated significant attention as it is anticipated to be one of the largest IPOs in the technology sector.</p><p>The filing comes at a time when interest in artificial intelligence companies is surging, reflecting the growing demand for AI technologies across various industries. As Anthropic prepares for this major financial step, analysts are closely watching how it could reshape the market landscape.</p><p>For more information, visit <a href=\"https://www.npr.org/2026/10/26/nx-s1-6014772/anthropic-ai-ipo-could-break-records\">NPR</a>.</p>",
+    "fact_check_notes": "The article confirms that Anthropic has filed for an IPO and highlights its significance in the AI sector. No speculative details or unverifiable claims are included.",
+    "_url": "source-b4d20aefa8c3aa9f6f1c0411075999eabbba2ca8"
+  }
+}

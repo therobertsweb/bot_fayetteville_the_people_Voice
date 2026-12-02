@@ -1,0 +1,53 @@
+{
+  "created_at": "2026-09-27T03:57:26.755081+00:00",
+  "category": "Events",
+  "source_type": "experience",
+  "sources": [
+    {
+      "url": "https://www.experiencefayetteville.com/event-detail/?event_id=12448c6d-046f-4e9b-9741-184816b8e1b1&theme=fayetteville",
+      "title": "Nightmare on Block Street",
+      "image_url": "https://ik.imagekit.io/vibemap/original_images_image_RAhTHNLzK.jpg?updatedAt=1790089120450",
+      "text": "Ready for the ultimate spooky season experience? Welcome to Nightmare on Block Street , Northwest Arkansas’s premier month-long Halloween pop-up bar! Created by visionary Bo Counts and nationally recognized by Food & Wine , we’ve been delivering movie-magic Halloween thrills to NWA for 17 epic years. Step inside an immersive haunted wonderland packed with spine-chilling decor, thrilling pinball machines, and wickedly delicious craft cocktails. Whether you're planning a fun night out with friends or searching for the best Halloween events in Arkansas, this is the legendary party you can't miss. 21+ only.",
+      "event": {
+        "date": "Saturday, September 26, 2026",
+        "time": "04:00 PM – September 26, 2026 11:55 PM CDT",
+        "location": "Pinpoint, 23 Block Ave, Fayetteville, AR 72701 USA",
+        "room": null,
+        "registration_url": null,
+        "website_url": "https://www.nightmareonblockstreet.com/about",
+        "organizer": "Pinpoint Fayetteville",
+        "price": null
+      }
+    }
+  ],
+  "draft": {
+    "title": "Experience the Thrills of Nightmare on Block Street This Halloween Season",
+    "title_2": "Join the Spooktacular Fun at Nightmare on Block Street",
+    "subtitle": "Nightmare on Block Street is a month-long Halloween pop-up bar in Fayetteville, AR, starting September 26, 2026.",
+    "tag_1": "#NightmareOnBlockStreet",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>Get Ready for a Spooktacular Experience</h2><p>As the Halloween season approaches, Fayetteville invites you to immerse yourself in the ultimate spooky experience at Nightmare on Block Street. This month-long Halloween pop-up bar promises to deliver thrills and chills like never before, starting on Saturday, September 26, 2026.</p><p>Located at Pinpoint on Block Avenue, this event has become a beloved tradition in Northwest Arkansas, captivating locals and visitors alike for 17 years. Created by the visionary Bo Counts and recognized nationally by Food & Wine, Nightmare on Block Street transforms the venue into an immersive haunted wonderland.</p><h2>What Awaits You</h2><p>Step inside and be greeted by spine-chilling decor that sets the perfect atmosphere for a night of frightful fun. Enjoy thrilling pinball machines and indulge in wickedly delicious craft cocktails that will tantalize your taste buds. This is the ideal destination for anyone looking to celebrate Halloween in style.</p><p>Whether you’re planning a night out with friends or seeking the best Halloween events in Arkansas, Nightmare on Block Street is the legendary party you simply cannot miss. Please note that this event is for guests aged 21 and over only.</p><h2>Mark Your Calendars</h2><p>Don’t miss out on the excitement! Mark your calendars for September 26, 2026, and prepare for an unforgettable Halloween experience at Nightmare on Block Street. For more information, visit the official website at <a href=\"https://www.nightmareonblockstreet.com/about\">Nightmare on Block Street</a>.</p>",
+    "fact_check_notes": "Event details were provided by Experience Fayetteville, including date, location, and description.",
+    "source_slug": "experience-bde58ed0260c5d99"
+  },
+  "event": {
+    "id": "experience:12448c6d-046f-4e9b-9741-184816b8e1b1:2026-09-26T16:00:00-05:00",
+    "title": "Nightmare on Block Street",
+    "description": "<p>Ready for the ultimate spooky season experience? Welcome to <strong>Nightmare on Block Street</strong>, Northwest Arkansas’s premier month-long Halloween pop-up bar! Created by visionary Bo Counts and nationally recognized by <a href=\"https://www.foodandwine.com/halloween-themed-pop-up-bars-8727151\">Food &amp; Wine</a>, we’ve been delivering movie-magic Halloween thrills to NWA for 17 epic years.</p>\n<p>Step inside an immersive haunted wonderland packed with spine-chilling decor, thrilling pinball machines, and wickedly delicious craft cocktails. Whether you're planning a fun night out with friends or searching for the best Halloween events in Arkansas, this is the legendary party you can't miss.</p>\n<p><strong>21+ only.</strong></p>",
+    "event_start": "2026-09-26T16:00:00-05:00",
+    "event_end": "2026-09-26T23:55:00-05:00",
+    "datestring": "Saturday, September 26, 2026",
+    "time_string": "04:00 PM – September 26, 2026 11:55 PM CDT",
+    "location": "Pinpoint, 23 Block Ave, Fayetteville, AR 72701 USA",
+    "url": "https://www.experiencefayetteville.com/event-detail/?event_id=12448c6d-046f-4e9b-9741-184816b8e1b1&theme=fayetteville",
+    "website_url": "https://www.nightmareonblockstreet.com/about",
+    "image_candidates": [
+      "https://ik.imagekit.io/vibemap/original_images_image_RAhTHNLzK.jpg?updatedAt=1790089120450"
+    ],
+    "organizer": "Pinpoint Fayetteville",
+    "price": null,
+    "provider": "Experience Fayetteville"
+  },
+  "remote_id": 326,
+  "remote_status": "draft"
+}

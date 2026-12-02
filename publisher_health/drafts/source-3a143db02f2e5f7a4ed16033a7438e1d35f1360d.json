@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-17T10:06:13.102937+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Health organization to announce that the U.S. has lost its measles elimination status",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/17/nx-s1-6042892/health-organization-to-announce-that-the-u-s-has-lost-its-measles-elimination-status"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6042892/health-organization-to-announce-that-the-u-s-has-lost-its-measles-elimination-status",
+      "title": "Health organization to announce that the U.S. has lost its measles elimination status",
+      "text": "Published: 2026-11-17T04:46:43-05:00. Feed description: The Pan American Health Organization is expected to announce that measles is no longer eliminated in the U.S. Record cases, lower vaccination rates and uncontained outbreaks led to the resurgence.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Health+organization+to+announce+that+the+U.S.+has+lost+its+measles+elimination+status&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6042892/health-organization-to-announce-that-the-u-s-has-lost-its-measles-elimination-status",
+      "title": "Health organization to announce that the U.S. has lost its measles elimination status",
+      "text": "Published: 2026-11-17T04:46:43-05:00. Feed description: The Pan American Health Organization is expected to announce that measles is no longer eliminated in the U.S. Record cases, lower vaccination rates and uncontained outbreaks led to the resurgence.",
+      "image_url": "news-image:3a143db02f2e5f7a4ed16033a7438e1d35f1360d6ae9daada61128bc5d0fb3e8"
+    }
+  ],
+  "draft": {
+    "title": "Health Organization to Announce That the U.S. Has Lost Its Measles Elimination Status",
+    "title_2": "U.S. Loses Measles Elimination Status Amid Rising Cases",
+    "subtitle": "The Pan American Health Organization is set to declare that the U.S. has lost its measles elimination status due to rising cases and declining vaccination rates.",
+    "tag_1": "#Health",
+    "tag_2": "#Measles",
+    "content_html": "<p>The Pan American Health Organization (PAHO) is preparing to announce that the United States has officially lost its status of measles elimination. This significant development is attributed to a troubling increase in measles cases, coupled with a decline in vaccination rates across the country.</p><p>Experts have noted that the resurgence of measles is linked to uncontained outbreaks, which have raised concerns about public health safety. The loss of elimination status highlights the challenges faced in maintaining herd immunity and the importance of vaccination in preventing such diseases.</p><p>As this announcement approaches, it serves as a critical reminder of the ongoing need for public health initiatives aimed at increasing vaccination coverage and addressing misinformation surrounding vaccines.</p>",
+    "fact_check_notes": "The information is based on an upcoming announcement by the Pan American Health Organization regarding measles elimination status in the U.S., linked to rising cases and vaccination rates.",
+    "_url": "source-3a143db02f2e5f7a4ed16033a7438e1d35f1360d"
+  }
+}

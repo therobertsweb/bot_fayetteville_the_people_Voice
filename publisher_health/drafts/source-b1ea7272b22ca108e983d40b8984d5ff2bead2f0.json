@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-28T13:40:09.244711+00:00",
+  "category": "health",
+  "trend": {
+    "query": "What's gone up even faster than gas or rent? The cost of caregiving",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/28/nx-s1-6019319/caregiving-costs-aarp-affordability"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/28/nx-s1-6019319/caregiving-costs-aarp-affordability",
+      "title": "What's gone up even faster than gas or rent? The cost of caregiving",
+      "text": "Published: 2026-10-28T09:05:33-04:00. Feed description: A new study from AARP shows caregivers' out-of-pocket costs rose about 60% in the last five years.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=What%27s+gone+up+even+faster+than+gas+or+rent%3F+The+cost+of+caregiving&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/28/nx-s1-6019319/caregiving-costs-aarp-affordability",
+      "title": "What's gone up even faster than gas or rent? The cost of caregiving",
+      "text": "Published: 2026-10-28T09:05:33-04:00. Feed description: A new study from AARP shows caregivers' out-of-pocket costs rose about 60% in the last five years.",
+      "image_url": "news-image:b1ea7272b22ca108e983d40b8984d5ff2bead2f0d382135afe2bbf20d68e8650"
+    }
+  ],
+  "draft": {
+    "title": "What's gone up even faster than gas or rent? The cost of caregiving",
+    "title_2": "Rising Costs of Caregiving Outpace Gas and Rent",
+    "subtitle": "A recent AARP study reveals that out-of-pocket expenses for caregivers have surged by approximately 60% over the past five years.",
+    "tag_1": "#CaregivingCosts",
+    "tag_2": "#HealthCare",
+    "content_html": "<p>A new analysis from AARP highlights a significant increase in the financial burden faced by caregivers in the United States. Over the last five years, out-of-pocket costs for caregivers have escalated by about 60%, surpassing the rate of inflation for both gas and rent.</p><p>This trend raises concerns about the sustainability of caregiving, as many individuals are already balancing their own financial responsibilities alongside the demands of caring for family members or friends. The findings suggest that the economic pressures on caregivers are becoming increasingly severe, potentially impacting their ability to provide necessary support.</p><p>As the costs continue to rise, it is crucial for policymakers and communities to address the challenges faced by caregivers, ensuring they receive the support and resources needed to manage these escalating expenses.</p>",
+    "fact_check_notes": "The analysis is based on a study published by AARP, which indicates a 60% increase in caregivers' out-of-pocket costs over five years.",
+    "_url": "source-b1ea7272b22ca108e983d40b8984d5ff2bead2f0"
+  }
+}

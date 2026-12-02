@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-14T21:06:58.350854+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "Why should the CIA should spy on companies abroad?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/14/nx-s1-5996830/why-should-the-cia-should-spy-on-companies-abroad"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/14/nx-s1-5996830/why-should-the-cia-should-spy-on-companies-abroad",
+      "title": "Why should the CIA should spy on companies abroad?",
+      "text": "Published: 2026-10-14T16:27:55-04:00. Feed description: NPR's Mary Louise Kelly speaks with David S. Cohen, former deputy director of the CIA, about his piece in Foreign Affairs entitled \"The Case for Economic Espionage.\"",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Why+should+the+CIA+should+spy+on+companies+abroad%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/14/nx-s1-5996830/why-should-the-cia-should-spy-on-companies-abroad",
+      "title": "Why should the CIA should spy on companies abroad?",
+      "text": "Published: 2026-10-14T16:27:55-04:00. Feed description: NPR's Mary Louise Kelly speaks with David S. Cohen, former deputy director of the CIA, about his piece in Foreign Affairs entitled \"The Case for Economic Espionage.\"",
+      "image_url": "news-image:de2b77cb878fee86ac959cee657ad1b2a53ce923948ec627b95f69e57b93236b"
+    }
+  ],
+  "draft": {
+    "title": "Why should the CIA spy on companies abroad?",
+    "title_2": "The Case for Economic Espionage",
+    "subtitle": "A discussion on the rationale behind the CIA's potential economic espionage efforts.",
+    "tag_1": "#EconomicEspionage",
+    "tag_2": "#CIA",
+    "content_html": "<p>In a recent NPR segment, former CIA deputy director David S. Cohen discussed the controversial topic of economic espionage. He argues that the CIA's involvement in spying on foreign companies could be justified to protect U.S. economic interests.</p><p>Cohen's insights stem from his article in Foreign Affairs, where he outlines the potential benefits of such actions. He suggests that gathering intelligence on foreign businesses could help the U.S. maintain a competitive edge in the global market. This perspective raises important questions about the balance between national security and corporate privacy.</p><p>The conversation highlights the complexities of modern espionage, where economic factors increasingly influence national security strategies. As global competition intensifies, the role of intelligence agencies in safeguarding economic interests may become more pronounced.</p>",
+    "fact_check_notes": "The analysis is based on a discussion featuring David S. Cohen regarding economic espionage and its implications for U.S. interests.",
+    "_url": "source-de2b77cb878fee86ac959cee657ad1b2a53ce923"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-18T23:09:52.732038+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "appearances": 13,
+    "change": 130,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-18T23:05:47.583856+00:00",
+    "links": {
+      "article": "https://www.cnbc.com/2026/11/18/booking-holdings-enterprise.html",
+      "bing": "https://www.bing.com/search?q=Booking+Holdings+creates+new+enterprise+division+as+AI+reshapes+travel+planning&cc=US",
+      "news": "https://www.bing.com/news/search?q=Booking+Holdings+creates+new+enterprise+division+as+AI+reshapes+travel+planning&cc=US"
+    },
+    "publisher": "CNBC",
+    "query": "Booking Holdings creates new enterprise division as AI reshapes travel planning",
+    "score": 130
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Booking+Holdings+creates+new+enterprise+division+as+AI+reshapes+travel+planning&geo=US",
+  "sources": [
+    {
+      "url": "https://www.cnbc.com/2026/11/18/booking-holdings-enterprise.html",
+      "title": "Booking Holdings creates new enterprise division as AI reshapes travel planning",
+      "image_url": "news-image:4d789d26e8cd11c9aee6a03d1f6dda2b121e9e1cc5741af00c4e4a3a49348853",
+      "text": "In this article Booking Holdings is bringing together two of its business-to-business travel operations in a new division it hopes will be transformational, betting that a larger, coordinated partner platform can generate growth as artificial intelligence changes how travelers discover and book trips. The new enterprise unit, dubbed Booking Partner Division, will combine Booking.com Strategic Partnerships with Rocket Travel by Agoda, and is set to begin operating in January. Agoda CEO Omri Morgenshtern will lead the unit, which aims to help businesses such as banks, airlines and online travel companies sell trips or build branded experiences for their customers. \"We realize that if we focus our efforts both on the product side, but also on the go-to-market side, then we can potentially grow faster and serve better partners,\" Morgenshtern told CNBC in an exclusive interview. He said existing partners will find new and better products, which will also help grow the partner base. The move gives Booking a single organization to coordinate technology, travel supply and commercial expertise across business relationships. The company says partners will be able to use its global supply and technology through white-label platforms, integrated applications, branded solutions and hotel-chain rate distribution. The portfolio includes more than 4.7 million properties, 33 million accommodation listings, more than 500 airlines and more than 200 car rental providers, according to the company. Competitor Expedia Group has seen notable growth by prioritizing its enterprise efforts, including a strategy launched in 2022 to make its technology platform available to business partners looking to add travel to their own offerings. From 2018 to 2023, Expedia’s business-to-business revenue grew at a 16% compound annual rate, while adjusted earnings before interest, taxes, depreciation and amortization, or EBITDA, for the division grew at a 28% rate, the company said in 2024. In 2025, Expedia’s B2B revenue rose 18% to $4.8 billion, and its segment adjusted EBITDA increased 22% to $1.26 billion. Those figures represented about a third of Expedia’s total revenue and more than a third of its adjusted EBITDA for the full year. Morgenshtern declined to say how much the new division is expected to contribute to Booking Holdings' overall revenue and profit, but he said the opportunity for growth is immense, estimating the total addressable market at $2 trillion. Online travel agencies have been pressured this year as investors scrutinize how AI will change the way customers search for and then book their travel. Companies that offer lodging, experiences and other travel and leisure are grappling with how to stay visible if AI tools become the new starting point for planning and reservations. Disney CEO Josh D’Amaro said on the company’s earnings call Tuesday that guests already use AI to discover and plan Disney trips, and that some are using the tools to book. “Ultimately, we want Disney to show up in those tools,” he said, adding that Disney is exploring ways to let guests make reservations directly from them. Booking anticipates offering partners AI capabilities that draw on the company's existing travel know-how while minimizing token costs, it said. \"I see a lot of AI demos,\" Morgenshtern said, drawing a distinction between a product that caters to a few customers and one that's scalable and works even when overloaded by travel emergencies. He said he's \"super optimistic\" about the bespoke product — a vertical agent — that Booking will offer to its partners."
+    }
+  ],
+  "draft": {
+    "title": "Booking Holdings creates new enterprise division as AI reshapes travel planning",
+    "title_2": "Booking Holdings Launches New Division Amid AI Travel Changes",
+    "subtitle": "Booking Holdings is launching a new enterprise division to enhance its B2B travel operations, aiming to leverage AI for growth and improved partner services.",
+    "tag_1": "#TravelTech",
+    "tag_2": "#AIInnovation",
+    "content_html": "<p>Booking Holdings is set to launch a new enterprise division, the Booking Partner Division, which will merge its business-to-business travel operations. This strategic move aims to capitalize on the growing influence of artificial intelligence in travel planning and booking. The division will officially begin operations in January, led by Agoda CEO Omri Morgenshtern.</p><p>The new unit is designed to assist businesses, including banks and airlines, in selling travel experiences and enhancing customer engagement through branded solutions. Morgenshtern emphasized the importance of integrating product development with market strategies to foster growth and improve partner offerings. The division will provide access to Booking's extensive portfolio, which includes over 4.7 million properties and numerous travel service providers.</p><p>As the travel industry adapts to AI advancements, Booking Holdings aims to remain competitive by offering partners innovative tools and capabilities. This initiative follows a trend seen in competitors like Expedia Group, which has successfully expanded its B2B revenue through similar strategies. While specific revenue expectations for the new division remain undisclosed, the potential market for growth is estimated at $2 trillion.</p>",
+    "fact_check_notes": "The article is based on a CNBC report detailing Booking Holdings' new enterprise division and its strategic focus on AI in travel planning.",
+    "_url": "source-4d789d26e8cd11c9aee6a03d1f6dda2b121e9e1c"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-19T16:21:38.702272+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "appearances": 57,
+    "change": 156,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-19T16:19:47.333982+00:00",
+    "links": {
+      "article": "https://www.npr.org/2026/11/19/nx-s1-6018590/joshua-redman-pays-tribute-to-fellow-saxophonist-sonny-rollins-with-new-album",
+      "bing": "https://www.bing.com/search?q=Joshua+Redman+pays+tribute+to+fellow+saxophonist+Sonny+Rollins+with+new+album&cc=US",
+      "news": "https://www.bing.com/news/search?q=Joshua+Redman+pays+tribute+to+fellow+saxophonist+Sonny+Rollins+with+new+album&cc=US"
+    },
+    "publisher": "NPR",
+    "query": "Joshua Redman pays tribute to fellow saxophonist Sonny Rollins with new album",
+    "score": 156
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Joshua+Redman+pays+tribute+to+fellow+saxophonist+Sonny+Rollins+with+new+album&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/19/nx-s1-6018590/joshua-redman-pays-tribute-to-fellow-saxophonist-sonny-rollins-with-new-album",
+      "title": "Joshua Redman pays tribute to fellow saxophonist Sonny Rollins with new album",
+      "image_url": "news-image:b95e21ede0a42b0eb7cab4ccf4372b1529a8e181ae541fb28b4794a6525c1531",
+      "text": "A Martínez NPR's A Martinez speaks with saxophonist Joshua Redman about recording the album in tribute to fellow sax artist Sonny Rollins, who passed away in May. It's called \"If Ever You Would Leave Us.\" NPR does not offer or accept money for coverage or interviews. Anyone who makes such an offer or request is not an NPR employee and does not represent NPR. Sponsor Message Become an NPR sponsor"
+    }
+  ],
+  "draft": {
+    "title": "Joshua Redman Pays Tribute to Fellow Saxophonist Sonny Rollins with New Album",
+    "title_2": "Joshua Redman Honors Sonny Rollins with New Album",
+    "subtitle": "Saxophonist Joshua Redman discusses his new album, a tribute to the late Sonny Rollins, who passed away in May.",
+    "tag_1": "#JoshuaRedman",
+    "tag_2": "#SonnyRollins",
+    "content_html": "<p>Joshua Redman, a prominent saxophonist, has released a new album titled \"If Ever You Would Leave Us\" as a tribute to the legendary Sonny Rollins, who died in May. In an interview with NPR's A Martínez, Redman shared insights into the creative process behind the album and the impact Rollins had on his music.</p><p>The album serves not only as a homage to Rollins but also reflects Redman's deep respect for the jazz tradition and its influential figures. Redman’s work continues to resonate within the jazz community, highlighting the enduring legacy of Rollins.</p><p>For more details, listen to the full interview on NPR.</p>",
+    "fact_check_notes": "The article confirms that Joshua Redman has released a tribute album for Sonny Rollins, who passed away in May. The album is titled \"If Ever You Would Leave Us.\"",
+    "_url": "source-b95e21ede0a42b0eb7cab4ccf4372b1529a8e181"
+  }
+}

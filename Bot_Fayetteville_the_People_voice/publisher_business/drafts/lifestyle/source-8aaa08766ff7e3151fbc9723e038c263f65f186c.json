@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-23T16:58:07.252161+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "'Clayface' is underbaked body horror",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/23/nx-s1-6010511/clayface-review"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/23/nx-s1-6010511/clayface-review",
+      "title": "'Clayface' is underbaked body horror",
+      "text": "Published: 2026-10-23T12:37:34-04:00. Feed description: Like its protagonist, the film shoots out its goopy, mud-brown, protoplasmic feelers into the undiscovered territory of horror, but it does so too tentatively.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=%27Clayface%27+is+underbaked+body+horror&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/23/nx-s1-6010511/clayface-review",
+      "title": "'Clayface' is underbaked body horror",
+      "text": "Published: 2026-10-23T12:37:34-04:00. Feed description: Like its protagonist, the film shoots out its goopy, mud-brown, protoplasmic feelers into the undiscovered territory of horror, but it does so too tentatively.",
+      "image_url": "news-image:8aaa08766ff7e3151fbc9723e038c263f65f186c82b11393050d1b003f6c74a9"
+    }
+  ],
+  "draft": {
+    "title": "'Clayface' is underbaked body horror",
+    "title_2": "'Clayface' Lacks Depth in Horror Exploration",
+    "subtitle": "The film 'Clayface' attempts to explore body horror but falls short in execution, leaving audiences wanting more.",
+    "tag_1": "#Clayface",
+    "tag_2": "#BodyHorror",
+    "content_html": "<p>'Clayface' ventures into the realm of body horror, presenting a protagonist that embodies the genre's unsettling themes. However, critics note that the film's execution is lacking, resulting in a narrative that feels hesitant and underdeveloped.</p><p>While the film aims to explore the grotesque and transformative aspects of its character, it does so with a level of caution that diminishes its impact. The visual elements, described as goopy and protoplasmic, suggest a creative ambition that ultimately does not translate into a compelling horror experience.</p>",
+    "fact_check_notes": "The analysis is based on the review from NPR, which highlights the film's shortcomings in exploring body horror effectively.",
+    "_url": "source-8aaa08766ff7e3151fbc9723e038c263f65f186c"
+  }
+}

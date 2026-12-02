@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-20T18:27:01.867200+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/20/portion-of-skillern-road-to-close-oct-26-29-for-maintenance/",
+      "title": "Portion of Skillern Road to close Oct. 26-29 for maintenance",
+      "image_url": "news-image:aca01d032d249ffabd47a63d3bcfd94c6a090158951d9fccbccb977dd304629a",
+      "text": "A portion of Skillern Road in Fayetteville will be closed Oct. 26-29 while crews inspect underground infrastructure and perform maintenance as needed.",
+      "published_at": "2026-10-20T18:23:19+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a road closure in Fayetteville, impacting local traffic.",
+    "title": "Skillern Road to Close for Maintenance from October 26-29",
+    "title_2": "Skillern Road Closure Scheduled for Late October",
+    "subtitle": "Fayetteville residents should prepare for a temporary road closure on Skillern Road for maintenance work.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#RoadClosure",
+    "content_html": "<h2>Maintenance Work Scheduled</h2><p>A section of Skillern Road in Fayetteville will be closed from October 26 to October 29. This closure is necessary for crews to inspect underground infrastructure and carry out any required maintenance.</p><p>During this period, drivers are advised to seek alternative routes to avoid delays. The city aims to minimize inconvenience while ensuring that essential maintenance is completed efficiently.</p><h2>Impact on Local Traffic</h2><p>Residents and commuters should plan ahead, as the closure may affect traffic patterns in the area. Local authorities will provide updates as the work progresses, and detour signs will be posted to guide drivers around the closed section.</p><p>For further information, residents can check the city’s official website or contact local public works for any specific inquiries regarding the maintenance schedule.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata regarding the road closure."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Portion of Skillern Road to close Oct. 26-29 for maintenance",
+    "source_url": "https://fayettevilleflyer.com/2026/10/20/portion-of-skillern-road-to-close-oct-26-29-for-maintenance/",
+    "published_at": "2026-10-20T18:23:19+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

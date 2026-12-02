@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-17T20:20:46.930149+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/17/restaurants-open-on-thanksgiving-day-in-fayetteville-3/",
+      "title": "Restaurants open on Thanksgiving Day in Fayetteville",
+      "image_url": "news-image:867cd216e455b0a7423f0a3d2147a22ac17e5d6038c68d335a04d76e187314b3",
+      "text": "Our annual list of local restaurants that will actually be open and serving food on Thanksgiving Day in and around Fayetteville.",
+      "published_at": "2026-11-17T20:17:50+00:00",
+      "categories": [
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article provides a list of local restaurants in Fayetteville that will be open on Thanksgiving Day, directly impacting residents' dining options.",
+    "title": "Thanksgiving Dining: Fayetteville Restaurants Open on the Holiday",
+    "title_2": "Where to Eat in Fayetteville This Thanksgiving",
+    "subtitle": "Several Fayetteville restaurants will welcome diners on Thanksgiving Day, offering a variety of meal options.",
+    "tag_1": "#Thanksgiving2026",
+    "tag_2": "#FayettevilleEats",
+    "content_html": "<h2>Thanksgiving Dining Options in Fayetteville</h2><p>As Thanksgiving approaches, many residents in Fayetteville are looking for dining options that allow them to enjoy the holiday without the hassle of cooking. Fortunately, several local restaurants have announced they will be open on Thanksgiving Day, ready to serve delicious meals to those who prefer dining out.</p><p>This year, a variety of eateries will offer special Thanksgiving menus, featuring traditional dishes such as turkey, stuffing, and pumpkin pie. Whether you’re looking for a casual meal with family or a more upscale dining experience, Fayetteville has options to suit different tastes and budgets.</p><h2>Local Favorites Open for Thanksgiving</h2><p>Among the restaurants that will be open, some well-known local favorites are expected to participate. Diners can enjoy a festive atmosphere while indulging in a hearty meal prepared by skilled chefs. Many establishments recommend making reservations in advance, as seating may be limited due to the holiday.</p><p>In addition to traditional fare, some restaurants may offer unique twists on Thanksgiving classics, providing an opportunity for diners to try something new. This is a great chance for residents to support local businesses while enjoying a stress-free holiday.</p><h2>Plan Ahead for a Memorable Thanksgiving</h2><p>As Thanksgiving Day approaches, it’s advisable for Fayetteville residents to check with their favorite restaurants for specific hours and menu offerings. With a variety of options available, families can create memorable experiences without the need for extensive preparation at home.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about restaurants open on Thanksgiving in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Restaurants open on Thanksgiving Day in Fayetteville",
+    "source_url": "https://fayettevilleflyer.com/2026/11/17/restaurants-open-on-thanksgiving-day-in-fayetteville-3/",
+    "published_at": "2026-11-17T20:17:50+00:00",
+    "categories": [
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

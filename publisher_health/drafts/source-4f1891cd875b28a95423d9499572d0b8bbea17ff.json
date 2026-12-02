@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-22T09:48:15.004212+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Can a dream help you solve a problem? Here's how to try tonight",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/22/nx-s1-6008129/dream-incubation-research-self-discovery"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/22/nx-s1-6008129/dream-incubation-research-self-discovery",
+      "title": "Can a dream help you solve a problem? Here's how to try tonight",
+      "text": "Published: 2026-10-22T05:00:00-04:00. Feed description: What can you learn from dreams and how can you remember them and steer them to the topics you wish to dream about. Allison Aubrey and A Martinez discuss the resurgance in dream research and how dreams are a tool for self-discovery.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Can+a+dream+help+you+solve+a+problem%3F+Here%27s+how+to+try+tonight&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/22/nx-s1-6008129/dream-incubation-research-self-discovery",
+      "title": "Can a dream help you solve a problem? Here's how to try tonight",
+      "text": "Published: 2026-10-22T05:00:00-04:00. Feed description: What can you learn from dreams and how can you remember them and steer them to the topics you wish to dream about. Allison Aubrey and A Martinez discuss the resurgance in dream research and how dreams are a tool for self-discovery.",
+      "image_url": "news-image:4f1891cd875b28a95423d9499572d0b8bbea17ff341175d1a632c2dadf7049d9"
+    }
+  ],
+  "draft": {
+    "title": "Can a dream help you solve a problem? Here's how to try tonight",
+    "title_2": "Exploring Dream Incubation for Problem Solving",
+    "subtitle": "Recent discussions highlight the potential of dreams as a tool for self-discovery and problem-solving.",
+    "tag_1": "#DreamResearch",
+    "tag_2": "#SelfDiscovery",
+    "content_html": "<p>Recent conversations have reignited interest in the concept of dream incubation, where individuals can focus on specific problems before sleep to potentially find solutions in their dreams. This practice is rooted in the idea that dreams can serve as a medium for self-discovery and creativity.</p><p>Experts suggest that by consciously directing thoughts towards a particular issue before bedtime, individuals may enhance their chances of dreaming about that topic. Techniques for improving dream recall and steering dreams are also discussed, emphasizing the importance of intention in the dream process.</p><p>As research in this area continues to evolve, many are encouraged to explore their dreams as a valuable resource for personal insight and problem-solving.</p>",
+    "fact_check_notes": "The analysis is based on the NPR article discussing dream incubation and its potential benefits for self-discovery.",
+    "_url": "source-4f1891cd875b28a95423d9499572d0b8bbea17ff"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-30T09:18:30.649989+00:00",
+  "category": "business",
+  "trend": {
+    "query": "'Affordability? For who?' Voters decide between helping homeowners or public services",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/30/nx-s1-6018258/affordability-florida-amendment-3"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/30/nx-s1-6018258/affordability-florida-amendment-3",
+      "title": "'Affordability? For who?' Voters decide between helping homeowners or public services",
+      "text": "Published: 2026-10-30T05:00:00-04:00. Feed description: Candidates across the U.S. have paid lip service to affordability issues. In Florida, the question of how to save voters money, and at what cost, is literally on the ballot.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=%27Affordability%3F+For+who%3F%27+Voters+decide+between+helping+homeowners+or+public+services&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/30/nx-s1-6018258/affordability-florida-amendment-3",
+      "title": "'Affordability? For who?' Voters decide between helping homeowners or public services",
+      "text": "Published: 2026-10-30T05:00:00-04:00. Feed description: Candidates across the U.S. have paid lip service to affordability issues. In Florida, the question of how to save voters money, and at what cost, is literally on the ballot.",
+      "image_url": "news-image:72a42f4720d1bef582d8a5e0c4039a74317a60b2c33acf1b4558414e9abeb1b9"
+    }
+  ],
+  "draft": {
+    "title": "'Affordability? For who?' Voters decide between helping homeowners or public services",
+    "title_2": "Voters weigh homeowner aid against public service funding",
+    "subtitle": "In Florida, voters face a critical decision on balancing homeowner assistance with funding for essential public services, reflecting broader affordability concerns nationwide.",
+    "tag_1": "#Affordability",
+    "tag_2": "#PublicServices",
+    "content_html": "<p>As voters head to the polls in Florida, they are confronted with a pivotal choice that could reshape the landscape of affordability in the state. The ballot presents a proposal aimed at providing financial relief to homeowners, raising questions about the implications for public services that rely on stable funding.</p><p>This decision is not isolated to Florida; it mirrors a national dialogue where candidates frequently address affordability but often fail to present clear solutions. The tension between supporting homeowners and maintaining robust public services highlights the complexities of fiscal policy and its impact on communities.</p><p>As the election approaches, the outcomes of such measures will be closely watched, potentially setting precedents for how states manage the balance between individual financial relief and the collective needs of their populations.</p>",
+    "fact_check_notes": "The article discusses a Florida ballot measure regarding homeowner assistance and its potential impact on public services, reflecting broader affordability issues in the U.S.",
+    "_url": "source-72a42f4720d1bef582d8a5e0c4039a74317a60b2"
+  }
+}

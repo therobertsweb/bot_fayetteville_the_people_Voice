@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-15T18:13:19.765187+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/15/flyer-homes-presents-rooftop-views-in-fayetteville-and-parkside-living-in-springdale/",
+      "title": "Sponsored Flyer Homes Presents: Rooftop views in Fayetteville and parkside living in Springdale",
+      "image_url": "news-image:039f8695b56150e09a975755db096b7998d08dc465eac10cd4e6f991d91be4d5",
+      "text": "From a low-maintenance retreat near Shaw Family Park to a Fayetteville home with a rooftop deck, this week's featured properties offer plenty of room to make yourself at home.",
+      "published_at": "2026-10-15T18:12:51+00:00",
+      "categories": [
+        "Featured 3",
+        "Paid posts"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a Fayetteville home with a rooftop deck, making it relevant to local real estate.",
+    "title": "Explore Fayetteville's Rooftop Living and Nearby Parks",
+    "title_2": "Discover Fayetteville Homes with Stunning Views",
+    "subtitle": "This week's featured properties highlight a Fayetteville home with a rooftop deck and a low-maintenance retreat near Shaw Family Park.",
+    "tag_1": "#FayettevilleRealEstate",
+    "tag_2": "#HomeSweetHome",
+    "content_html": "<h2>Rooftop Decks and Scenic Views</h2><p>This week, Fayetteville's real estate market showcases a unique property featuring a rooftop deck, perfect for those who enjoy outdoor living with stunning views of the surrounding area. This home not only offers a stylish living space but also provides an ideal spot for entertaining guests or simply relaxing while taking in the scenery.</p><h2>Low-Maintenance Living Near Shaw Family Park</h2><p>In addition to the rooftop property, there is a low-maintenance retreat located near Shaw Family Park. This home is designed for those seeking convenience without sacrificing comfort. With easy access to the park, residents can enjoy outdoor activities and community events just a short walk away.</p><p>Both properties reflect the growing trend in Fayetteville for homes that blend modern amenities with outdoor living spaces. As the city continues to develop, these types of homes are becoming increasingly desirable for families and individuals alike.</p><p>For anyone interested in exploring these featured properties, now is a great time to consider making a move in Fayetteville's vibrant real estate market.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about featured properties in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Sponsored Flyer Homes Presents: Rooftop views in Fayetteville and parkside living in Springdale",
+    "source_url": "https://fayettevilleflyer.com/2026/10/15/flyer-homes-presents-rooftop-views-in-fayetteville-and-parkside-living-in-springdale/",
+    "published_at": "2026-10-15T18:12:51+00:00",
+    "categories": [
+      "Featured 3",
+      "Paid posts"
+    ]
+  }
+}

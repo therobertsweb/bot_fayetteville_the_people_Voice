@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-21T16:37:18.623914+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/21/lights-of-the-ozarks-to-return-nov-20-for-33rd-season/",
+      "title": "Lights of the Ozarks to return Nov. 20 for 33rd season",
+      "image_url": "news-image:9bb4a725a703af361d0f1d2b22bb3d75a67372510a81197c1547f700865732f6",
+      "text": "The free display, which includes 47 miles of light strands and a 20-foot Christmas tree, will be on from 5 p.m. to 1 a.m. each night.",
+      "published_at": "2026-10-21T16:35:00+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is a local tradition in Fayetteville, directly involving the community.",
+    "title": "Fayetteville's Lights of the Ozarks Set to Illuminate the Square This November",
+    "title_2": "Annual Lights of the Ozarks Returns for 33rd Season",
+    "subtitle": "The beloved holiday display will feature 47 miles of lights and a towering Christmas tree.",
+    "tag_1": "#LightsOfTheOzarks",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>Celebrating a Local Tradition</h2><p>The annual Lights of the Ozarks festival is set to return to Fayetteville on November 20, marking its 33rd season. This cherished holiday event transforms the downtown square into a winter wonderland, attracting residents and visitors alike.</p><p>Each evening from 5 p.m. to 1 a.m., attendees can enjoy the dazzling display, which features an impressive 47 miles of light strands. A highlight of the festival is the 20-foot Christmas tree that stands proudly in the center of the square, surrounded by festive decorations and displays.</p><h2>Community Engagement and Festivities</h2><p>The Lights of the Ozarks not only provide a stunning visual experience but also foster community spirit. Local businesses often participate by hosting events and activities that coincide with the festival, creating a lively atmosphere throughout the downtown area.</p><p>As the holiday season approaches, the festival serves as a reminder of the joy and togetherness that the community shares. Residents are encouraged to come out, enjoy the lights, and participate in the various activities planned throughout the season.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about the Lights of the Ozarks event."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Lights of the Ozarks to return Nov. 20 for 33rd season",
+    "source_url": "https://fayettevilleflyer.com/2026/10/21/lights-of-the-ozarks-to-return-nov-20-for-33rd-season/",
+    "published_at": "2026-10-21T16:35:00+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

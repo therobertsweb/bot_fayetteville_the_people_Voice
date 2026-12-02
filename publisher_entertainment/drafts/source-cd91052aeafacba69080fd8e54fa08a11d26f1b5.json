@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-18T11:08:22.790408+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "Greetings from a Berlin square, where an artist's statue watches over children at play",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/18/nx-s1-6043021/berlin-kollwitzplatz-statue"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6043021/berlin-kollwitzplatz-statue",
+      "title": "Greetings from a Berlin square, where an artist's statue watches over children at play",
+      "text": "Published: 2026-11-18T06:00:00-05:00. Feed description: Children frolic around the ever-watchful and calm Käthe Kollwitz cast in bronze, in a square named after the German artist, whose work often depicted children in the wake of World War I.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Greetings+from+a+Berlin+square%2C+where+an+artist%27s+statue+watches+over+children+at+play&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/18/nx-s1-6043021/berlin-kollwitzplatz-statue",
+      "title": "Greetings from a Berlin square, where an artist's statue watches over children at play",
+      "text": "Published: 2026-11-18T06:00:00-05:00. Feed description: Children frolic around the ever-watchful and calm Käthe Kollwitz cast in bronze, in a square named after the German artist, whose work often depicted children in the wake of World War I.",
+      "image_url": "news-image:cd91052aeafacba69080fd8e54fa08a11d26f1b55d10ad1eb0aa5390ef42e991"
+    }
+  ],
+  "draft": {
+    "title": "Greetings from a Berlin square, where an artist's statue watches over children at play",
+    "title_2": "Käthe Kollwitz's Statue Observes Children in Berlin Square",
+    "subtitle": "In a Berlin square named after Käthe Kollwitz, a bronze statue of the artist watches over children, reflecting her legacy of depicting youth in post-war Germany.",
+    "tag_1": "#BerlinArt",
+    "tag_2": "#KätheKollwitz",
+    "content_html": "<p>In Berlin, a square named after the renowned artist Käthe Kollwitz serves as a vibrant playground for children. The centerpiece of this space is a bronze statue of Kollwitz herself, who is known for her poignant representations of children, particularly in the context of the aftermath of World War I.</p><p>The statue stands as a guardian figure, embodying the artist's deep empathy for youth and their experiences during tumultuous times. As children play around the statue, it symbolizes not only the joy of childhood but also the enduring impact of Kollwitz's work on contemporary society.</p>",
+    "fact_check_notes": "The article discusses the significance of Käthe Kollwitz's statue in a Berlin square, emphasizing her artistic legacy and its relevance to children today.",
+    "_url": "source-cd91052aeafacba69080fd8e54fa08a11d26f1b5"
+  }
+}

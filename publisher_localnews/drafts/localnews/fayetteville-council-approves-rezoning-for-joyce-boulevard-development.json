@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-22T22:50:50.877140+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/22/rezoning-at-joyce-boulevard-and-old-missouri-road-approved-unanimously-by-council/",
+      "title": "Rezoning at Joyce Boulevard and Old Missouri Road approved unanimously by council",
+      "image_url": "news-image:ee9feacc765c6a18c5150232de3262dce34236289334af9181257295712b78e7",
+      "text": "Conceptual plans indicate a bank and drive-through restaurant may inhabit the property, along with residences.",
+      "published_at": "2026-10-22T22:44:04+00:00",
+      "categories": [
+        "City Hall",
+        "Featured 2",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a rezoning decision in Fayetteville that could impact local development.",
+    "title": "Fayetteville Council Approves Rezoning for Joyce Boulevard Development",
+    "title_2": "New plans for Joyce Boulevard include bank and restaurant",
+    "subtitle": "The Fayetteville City Council has unanimously approved a rezoning request for property at Joyce Boulevard and Old Missouri Road, paving the way for new commercial and residential developments.",
+    "tag_1": "#FayettevilleDevelopment",
+    "tag_2": "#CityCouncil",
+    "content_html": "<h2>Unanimous Decision by City Council</h2><p>In a recent meeting, the Fayetteville City Council voted unanimously to approve a rezoning request for a parcel of land located at the intersection of Joyce Boulevard and Old Missouri Road. This decision marks a significant step towards new development in the area, which has been under consideration for some time.</p><h2>Future Plans for the Site</h2><p>Conceptual plans for the site indicate that it will host a bank and a drive-through restaurant, alongside residential units. This mixed-use development aims to enhance the local economy while providing residents with convenient access to essential services and dining options.</p><p>The approval reflects the council's commitment to fostering growth and improving infrastructure in Fayetteville. As the city continues to expand, such developments are crucial for meeting the needs of its growing population.</p><h2>Community Impact</h2><p>Residents and local business owners are optimistic about the potential benefits of this project. The addition of new commercial establishments is expected to create job opportunities and stimulate further economic activity in the surrounding neighborhoods.</p><p>As plans move forward, the city will continue to engage with the community to ensure that the development aligns with the needs and desires of Fayetteville residents.</p>",
+    "fact_check_notes": "The article is based on the approved rezoning decision and its implications for local development."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Rezoning at Joyce Boulevard and Old Missouri Road approved unanimously by council",
+    "source_url": "https://fayettevilleflyer.com/2026/10/22/rezoning-at-joyce-boulevard-and-old-missouri-road-approved-unanimously-by-council/",
+    "published_at": "2026-10-22T22:44:04+00:00",
+    "categories": [
+      "City Hall",
+      "Featured 2",
+      "Featured 3"
+    ]
+  }
+}

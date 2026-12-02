@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-12-02T02:01:19.558706+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/12/01/13th-annual-black-eyed-pea-run-set-for-jan-1/",
+      "title": "13th annual Black Eyed Pea run set for Jan. 1",
+      "image_url": "news-image:b2af2cc4c9767808bd5415b556c51dff7fd5e3782a02b44e61b8a64961216ddb",
+      "text": "The 13th annual Black Eyed Pea New Year’s Run is set for Friday, Jan. 1 along Mud Creek Trail in Fayetteville.",
+      "published_at": "2026-12-01T21:33:43+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The item is a Fayetteville event, with the run taking place on Mud Creek Trail in Fayetteville, and the metadata provides enough verified facts for a short brief.",
+    "title": "Black Eyed Pea New Year's Run returns to Mud Creek Trail for 13th year",
+    "title_2": "13th Black Eyed Pea New Year's Run set for Jan. 1 on Mud Creek Trail",
+    "subtitle": "The 13th annual Black Eyed Pea New Year's Run is scheduled for Friday, Jan. 1 along Mud Creek Trail in Fayetteville.",
+    "tag_1": "#FayettevilleAR",
+    "tag_2": "#NewYearsRun",
+    "content_html": "<p>Fayetteville's Black Eyed Pea New Year's Run will mark its 13th year on Friday, Jan. 1, with the route set along Mud Creek Trail.</p>\n<h2>What's known so far</h2>\n<p>The event is billed as the 13th annual edition of the New Year's Day run. Organizers have set the date for Friday, Jan. 1, and named Mud Creek Trail as the location.</p>\n<p>Details beyond the date and venue — such as start time, registration, course distance, and entry fees — were not included in the initial announcement. Residents interested in taking part should watch for further information from the organizers as the date approaches.</p>\n<h2>A New Year's tradition on the trail</h2>\n<p>New Year's Day runs have become a familiar way for communities to start the calendar, and this one has now reached its 13th consecutive year in Fayetteville. The choice of Mud Creek Trail puts the event on one of the city's established multi-use paths.</p>\n<p>The Fayetteville Flyer will update this story if additional details about the run are released.</p>",
+    "fact_check_notes": "Verified from RSS metadata only: event name (Black Eyed Pea New Year's Run), 13th annual edition, date Friday, Jan. 1, location Mud Creek Trail in Fayetteville. No start time, distance, registration details, fees, organizer names, or attendance figures were provided, so none are stated. The reference to New Year's Day runs as a general tradition is framing, not a factual claim about this specific event."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "13th annual Black Eyed Pea run set for Jan. 1",
+    "source_url": "https://fayettevilleflyer.com/2026/12/01/13th-annual-black-eyed-pea-run-set-for-jan-1/",
+    "published_at": "2026-12-01T21:33:43+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

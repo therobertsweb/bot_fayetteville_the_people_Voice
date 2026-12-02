@@ -1,0 +1,15 @@
+{
+  "base_url": "https://fayettevillethepeoplevoice.com",
+  "admin_account": {"email": "admin@example.com", "display_name": "FTPV", "password_env": "FTPV_ADMIN_PASSWORD"},
+  "article_urls": [],
+  "role_selector": ".user-info [data-role]",
+  "admin_role_selector": "[data-current-user-role] [data-role]",
+  "welcome_template": "Welcome to FTPV, {author}!",
+  "reply_template": "Thank you for sharing: “{excerpt}”. What would you like the FTPV community to explore further about this?",
+  "database": "welcome.sqlite3",
+  "max_articles": 10,
+  "max_replies_per_run": 5,
+  "interval_seconds": 300,
+  "watch_seconds": 900,
+  "excerpt_length": 160
+}

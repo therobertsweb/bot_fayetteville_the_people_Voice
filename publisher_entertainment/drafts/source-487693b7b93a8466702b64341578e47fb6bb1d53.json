@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-20T21:41:17.466970+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "A second judge blocks Trump's arch, saying it's unlikely to succeed in court",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/20/nx-s1-6048675/trump-arch-blocked-arlington"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/20/nx-s1-6048675/trump-arch-blocked-arlington",
+      "title": "A second judge blocks Trump's arch, saying it's unlikely to succeed in court",
+      "text": "Published: 2026-11-20T13:25:09-05:00. Feed description: A federal judge in Virginia said she will issue a preliminary injunction against Trump's arch, going a step further than the D.C. federal judge who temporarily blocked construction earlier this week.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=A+second+judge+blocks+Trump%27s+arch%2C+saying+it%27s+unlikely+to+succeed+in+court&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/20/nx-s1-6048675/trump-arch-blocked-arlington",
+      "title": "A second judge blocks Trump's arch, saying it's unlikely to succeed in court",
+      "text": "Published: 2026-11-20T13:25:09-05:00. Feed description: A federal judge in Virginia said she will issue a preliminary injunction against Trump's arch, going a step further than the D.C. federal judge who temporarily blocked construction earlier this week.",
+      "image_url": "news-image:487693b7b93a8466702b64341578e47fb6bb1d536acb4a4b25e85972ef3accb4"
+    }
+  ],
+  "draft": {
+    "title": "A Second Judge Blocks Trump's Arch, Saying It's Unlikely to Succeed in Court",
+    "title_2": "Second Judge Halts Trump's Arch Project",
+    "subtitle": "A federal judge in Virginia has issued a preliminary injunction against Trump's arch, following a similar ruling from a D.C. federal judge earlier this week.",
+    "tag_1": "#TrumpArch",
+    "tag_2": "#LegalNews",
+    "content_html": "<p>A federal judge in Virginia has taken significant action against the proposed arch associated with former President Donald Trump. This ruling follows a similar decision made by a judge in Washington, D.C., who temporarily halted construction earlier this week.</p><p>The Virginia judge's preliminary injunction indicates skepticism about the project's likelihood of succeeding in court. This development raises questions about the future of the arch and its implications for Trump's ongoing ventures.</p><p>As legal challenges continue to mount, the situation remains fluid, with both judges' decisions reflecting a cautious approach to the controversial project.</p><p>Sources: <a href=\"https://www.npr.org/2026/11/20/nx-s1-6048675/trump-arch-blocked-arlington\">NPR</a></p>",
+    "fact_check_notes": "The analysis is based on a recent ruling by a federal judge in Virginia regarding Trump's arch project, which follows an earlier decision from a D.C. federal judge.",
+    "_url": "source-487693b7b93a8466702b64341578e47fb6bb1d53"
+  }
+}

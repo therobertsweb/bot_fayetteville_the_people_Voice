@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-21T06:43:34.611017+00:00",
+  "category": "business",
+  "trend": {
+    "appearances": 1,
+    "change": 9,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-21T06:20:22.356736+00:00",
+    "links": {
+      "article": "https://www.engadget.com/2310182/claude-vs-chatgpt-personal-finance-comparison/",
+      "bing": "https://www.bing.com/search?q=Claude+Personal+Finance+vs.+ChatGPT+Finances%3A+What+sets+them+apart%3F&cc=US",
+      "news": "https://www.bing.com/news/search?q=Claude+Personal+Finance+vs.+ChatGPT+Finances%3A+What+sets+them+apart%3F&cc=US"
+    },
+    "publisher": "Engadget",
+    "query": "Claude Personal Finance vs. ChatGPT Finances: What sets them apart?",
+    "score": 9
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Claude+Personal+Finance+vs.+ChatGPT+Finances%3A+What+sets+them+apart%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.engadget.com/2310182/claude-vs-chatgpt-personal-finance-comparison/",
+      "title": "Claude Personal Finance vs. ChatGPT Finances: What sets them apart? - Engadget",
+      "image_url": "news-image:66bfadd4517696280a717a531261b42d2b40a1a128f02194e9130fb1e3fe5503",
+      "text": "Both AI tools offer to delve deep into your bank accounts, but they differ in privacy settings. Ahead of its plans to go public with a potentially record-breaking valuation, Anthropic recently announced a new feature for Claude called Personal Finance . It's an obvious rival to OpenAI's Finances feature within ChatGPT, which debuted in May. Both options from these AI giants are meant to provide users with a better understanding of their finances and are not designed to offer expert financial advice, but there are slight variations in how they do it that might make you lean towards one or the other. To help you decide which AI chatbot to go with for more clarity on your finances, we've laid out the major similarities and differences of Claude's Personal Finance and ChatGPT's Finances features. Covering a broad spectrum of personal finance topics, there's a lot of crossover in what both OpenAI and Anthropic's offerings can do. Both of their AI chatbots can address general questions about financial goals, like buying a house, planning an expensive family vacation or creating a savings plan. Claude and ChatGPT will also generate dashboards to offer users better visuals at things like monthly expenses, investments and spending habits. To activate either Claude's Personal Finance tool or ChatGPT's Finances feature, you have to link your bank account. Both AI companies partnered with Plaid to make this happen, allowing connections with the most popular financial institutions, like Bank of America, Capital One or Chase. Once set up, both Claude and ChatGPT only have \"read-only\" access to your financial accounts, meaning they can only view the info provided and would not be able to make any changes. Anthropic specified that Claude's Personal Finance feature can only see your bank name, account name, account type, last four account digits, balances, credit limits and up to two years of transactions. Similarly, OpenAI said that its Finances tool can see balances, transactions, investments and liabilities. While the core function of Anthropic's Personal Finance and OpenAI's Finances are very similar, the major difference between the two has to do with privacy settings. By default, Anthropic said, \"when you chat with Claude in the Personal Finance hub, those conversations aren't used to train our models.\" Anthropic added that Claude will no longer see any data that you previously provided to its Personal Finance feature if you unlink your bank account. On the other hand, OpenAI said that \"your conversations with connected financial accounts follow the same model training settings you choose across ChatGPT.\" In this case, you have to opt out of your data being used by navigating to Data controls in ChatGPT's settings and turning off the option called Improve the model for everyone , which is on by default. When you disconnect your bank accounts from OpenAI, the company said that \"your synced account data will be deleted from OpenAI's systems within 30 days.\" To differentiate itself from OpenAI's alternative, Anthropic said that its Personal Finance feature \"has no ads or sponsored recommendations, and it doesn't offer credit cards, loans or savings accounts of its own.\" While OpenAI doesn't explicitly mention ads with ChatGPT Finances, the company has been testing out ads for its cheaper tiers as of January. OpenAI said it's looking to bring more features to ChatGPT's Finances by partnering with Intuit to cover more bases like credit card applications or tax questions. As for Anthropic's next steps with Personal Finance, the company wants to hear from banks, wealth managers and financial services companies to help improve the AI tool."
+    }
+  ],
+  "draft": {
+    "title": "Claude Personal Finance vs. ChatGPT Finances: What sets them apart?",
+    "title_2": "Comparing Claude and ChatGPT Personal Finance Features",
+    "subtitle": "Claude and ChatGPT offer personal finance tools with distinct privacy settings and features, catering to users' financial understanding.",
+    "tag_1": "#PersonalFinance",
+    "tag_2": "#AIComparison",
+    "content_html": "<p>In the evolving landscape of personal finance management, Claude's Personal Finance feature and ChatGPT's Finances tool present users with innovative options for understanding their financial situations. Both tools require users to link their bank accounts through Plaid, ensuring compatibility with major financial institutions. Once connected, they provide insights into monthly expenses, investments, and spending habits, but they differ significantly in their privacy policies.</p><p>Claude's Personal Finance feature prioritizes user privacy by ensuring that conversations within the tool are not used for model training by default. If users choose to unlink their bank accounts, Claude will no longer retain any previously provided data. In contrast, OpenAI's ChatGPT Finances operates under a model where user conversations may be utilized for training unless users actively opt out. This fundamental difference in data handling may influence users' choices between the two services.</p><p>Moreover, while both AI tools aim to assist users in achieving financial goals, Claude emphasizes a no-ads experience and does not offer financial products like credit cards or loans, distinguishing itself from ChatGPT, which has been exploring ad placements in its lower-tier offerings. As both companies continue to develop their features, user feedback will play a crucial role in shaping the future of these personal finance tools.</p>",
+    "fact_check_notes": "The analysis is based on the comparison of Claude's Personal Finance and ChatGPT's Finances features as reported by Engadget. Key differences include privacy settings and data usage policies.",
+    "_url": "source-66bfadd4517696280a717a531261b42d2b40a1a1"
+  }
+}

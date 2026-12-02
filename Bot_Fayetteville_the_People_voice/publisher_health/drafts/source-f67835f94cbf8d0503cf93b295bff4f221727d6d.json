@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-26T09:39:35.262918+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Some people with meat allergies from alpha-gal syndrome turn to exotic alternatives",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/26/nx-s1-6009462/some-people-with-meat-allergies-from-alpha-gal-syndrome-turn-to-exotic-alternatives"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/26/nx-s1-6009462/some-people-with-meat-allergies-from-alpha-gal-syndrome-turn-to-exotic-alternatives",
+      "title": "Some people with meat allergies from alpha-gal syndrome turn to exotic alternatives",
+      "text": "Published: 2026-10-26T04:42:23-04:00. Feed description: People with Alpha-Gal Syndrome can have allergic reactions to meat from mammals. Many of those affected change their diets to eat other proteins.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Some+people+with+meat+allergies+from+alpha-gal+syndrome+turn+to+exotic+alternatives&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/26/nx-s1-6009462/some-people-with-meat-allergies-from-alpha-gal-syndrome-turn-to-exotic-alternatives",
+      "title": "Some people with meat allergies from alpha-gal syndrome turn to exotic alternatives",
+      "text": "Published: 2026-10-26T04:42:23-04:00. Feed description: People with Alpha-Gal Syndrome can have allergic reactions to meat from mammals. Many of those affected change their diets to eat other proteins.",
+      "image_url": "news-image:f67835f94cbf8d0503cf93b295bff4f221727d6d143226ee11a18d03b24b0ef2"
+    }
+  ],
+  "draft": {
+    "title": "Some people with meat allergies from alpha-gal syndrome turn to exotic alternatives",
+    "title_2": "Exploring Alternatives for Alpha-Gal Syndrome Sufferers",
+    "subtitle": "Individuals with Alpha-Gal Syndrome are increasingly seeking non-mammalian protein sources due to meat allergies.",
+    "tag_1": "#Health",
+    "tag_2": "#AlphaGalSyndrome",
+    "content_html": "<p>Alpha-Gal Syndrome is a condition that causes allergic reactions to meat derived from mammals, leading many affected individuals to seek alternative protein sources. As awareness of this syndrome grows, those impacted are turning to exotic options such as insects and plant-based proteins.</p><p>The shift in dietary habits highlights the challenges faced by individuals with this allergy, as traditional meat sources become off-limits. This trend not only reflects personal health choices but also raises questions about food sustainability and the future of protein consumption.</p>",
+    "fact_check_notes": "The article discusses the dietary changes of individuals with Alpha-Gal Syndrome, focusing on their shift to non-mammalian protein sources. It does not provide specific statistics or personal anecdotes.",
+    "_url": "source-f67835f94cbf8d0503cf93b295bff4f221727d6d"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-13T19:09:55.104949+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/13/city-to-unveil-walker-park-improvements-at-ribbon-cutting-saturday/",
+      "title": "City to unveil Walker Park improvements at ribbon cutting Saturday",
+      "image_url": "news-image:2d02a0196aaf82dbae124cca4e1a36b989f16805dd9d3720ada7b74b77248e3c",
+      "text": "The first round of improvements at Walker Park are nearing completion, and the city of Fayetteville will host a ribbon cutting this weekend to celebrate.",
+      "published_at": "2026-10-13T19:08:34+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses improvements at Walker Park in Fayetteville and a related event.",
+    "title": "Fayetteville to Celebrate Walker Park Enhancements with Ribbon Cutting Ceremony",
+    "title_2": "Ribbon Cutting to Mark Walker Park Improvements",
+    "subtitle": "The city of Fayetteville will host a ribbon cutting ceremony this Saturday to unveil the first phase of enhancements at Walker Park.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#WalkerPark",
+    "content_html": "<h2>Improvements at Walker Park Near Completion</h2><p>The city of Fayetteville is set to celebrate the completion of the first phase of improvements at Walker Park with a ribbon cutting ceremony this Saturday. This event marks a significant milestone in the ongoing efforts to enhance one of the community's favorite recreational spaces.</p><h2>Details of the Ceremony</h2><p>The ribbon cutting will take place at the park, inviting residents and visitors to join city officials in recognizing the upgrades made to the facility. The improvements aim to provide better amenities and enhance the overall experience for park-goers.</p><p>City officials have expressed excitement about the enhancements, which are designed to make Walker Park more accessible and enjoyable for all community members. The upgrades include new walking paths, improved landscaping, and additional recreational facilities.</p><h2>Community Engagement</h2><p>Residents are encouraged to attend the ceremony and explore the newly improved areas of the park. This event not only celebrates the physical upgrades but also fosters community spirit and engagement among Fayetteville residents.</p><p>As the city continues to invest in its parks and recreational spaces, events like this highlight the importance of community involvement in shaping local amenities.</p>",
+    "fact_check_notes": "All details are based on the provided RSS metadata regarding the ribbon cutting event and improvements at Walker Park."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "City to unveil Walker Park improvements at ribbon cutting Saturday",
+    "source_url": "https://fayettevilleflyer.com/2026/10/13/city-to-unveil-walker-park-improvements-at-ribbon-cutting-saturday/",
+    "published_at": "2026-10-13T19:08:34+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

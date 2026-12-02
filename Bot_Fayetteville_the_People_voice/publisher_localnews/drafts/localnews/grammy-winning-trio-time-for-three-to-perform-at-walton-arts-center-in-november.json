@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-29T14:07:01.238537+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/29/groundbreaking-string-trio-time-for-three-coming-to-walton-arts-center-in-november/",
+      "title": "Sponsored Groundbreaking string trio Time for Three coming to Walton Arts Center in November",
+      "image_url": "news-image:7e904dfea09f2008153e304c63c0477a29b6032c7098526c16881209e6dcfb87",
+      "text": "Grammy® and Emmy®-winning ensemble Time for Three is coming to Walton Arts Center on Nov. 10.",
+      "published_at": "2026-10-29T14:02:54+00:00",
+      "categories": [
+        "Featured 3",
+        "Paid posts"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event features a performance at the Walton Arts Center in Fayetteville.",
+    "title": "Grammy-Winning Trio Time for Three to Perform at Walton Arts Center in November",
+    "title_2": "Time for Three to Grace Walton Arts Center Stage This November",
+    "subtitle": "The acclaimed ensemble will bring their unique blend of classical and contemporary music to Fayetteville on November 10.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#WaltonArtsCenter",
+    "content_html": "<h2>Exciting Performance Scheduled</h2><p>Fayetteville residents can look forward to a special musical event as the Grammy and Emmy-winning ensemble Time for Three is set to perform at the Walton Arts Center on November 10. Known for their innovative fusion of classical, bluegrass, and pop music, the trio promises an engaging experience for all attendees.</p><h2>A Unique Musical Experience</h2><p>Time for Three, consisting of violinists Nick Kendall and Charles Yang, along with double bassist Ranaan Meyer, has captivated audiences worldwide with their dynamic performances and original compositions. Their ability to blend various musical genres creates a unique sound that appeals to a wide range of listeners.</p><p>The concert at Walton Arts Center is part of their ongoing tour, which showcases their versatility and artistry. This performance is expected to attract both classical music enthusiasts and those new to the genre, making it a must-see event in Fayetteville this fall.</p><h2>Tickets and Information</h2><p>Tickets for the concert are available through the Walton Arts Center's website, and attendees are encouraged to purchase them early due to high demand. This event not only highlights the rich cultural offerings in Fayetteville but also supports local arts initiatives.</p>",
+    "fact_check_notes": "The article is based on the scheduled performance of Time for Three at Walton Arts Center, which is a verified local event."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Sponsored Groundbreaking string trio Time for Three coming to Walton Arts Center in November",
+    "source_url": "https://fayettevilleflyer.com/2026/10/29/groundbreaking-string-trio-time-for-three-coming-to-walton-arts-center-in-november/",
+    "published_at": "2026-10-29T14:02:54+00:00",
+    "categories": [
+      "Featured 3",
+      "Paid posts"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T20:48:12.661865+00:00",
+  "category": "business",
+  "trend": {
+    "query": "'Punch in the gut': Homes sales fall to their lowest in 16 years",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/12/nx-s1-6038940/punch-in-the-gut-homes-sales-fall-to-their-lowest-in-16-years"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/12/nx-s1-6038940/punch-in-the-gut-homes-sales-fall-to-their-lowest-in-16-years",
+      "title": "'Punch in the gut': Homes sales fall to their lowest in 16 years",
+      "text": "Published: 2026-11-12T13:44:00-05:00. Feed description: Existing homes sales in October declined 8.8% from a year earlier, according to the National Association of Realtors.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=%27Punch+in+the+gut%27%3A+Homes+sales+fall+to+their+lowest+in+16+years&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/12/nx-s1-6038940/punch-in-the-gut-homes-sales-fall-to-their-lowest-in-16-years",
+      "title": "'Punch in the gut': Homes sales fall to their lowest in 16 years",
+      "text": "Published: 2026-11-12T13:44:00-05:00. Feed description: Existing homes sales in October declined 8.8% from a year earlier, according to the National Association of Realtors.",
+      "image_url": "news-image:94edc2cbf3b01841bbda530f0ff3b66bbc72be5aee7d695e597056408c23fe98"
+    }
+  ],
+  "draft": {
+    "title": "'Punch in the gut': Homes sales fall to their lowest in 16 years",
+    "title_2": "Home Sales Hit 16-Year Low",
+    "subtitle": "Existing home sales dropped 8.8% in October compared to the previous year, marking a significant decline.",
+    "tag_1": "#RealEstate",
+    "tag_2": "#HousingMarket",
+    "content_html": "<p>In a notable downturn for the housing market, existing home sales in the United States fell by 8.8% in October compared to the same month last year. This decline marks the lowest level of home sales recorded in 16 years, according to data from the National Association of Realtors.</p><p>The significant drop in sales reflects ongoing challenges in the housing market, including rising interest rates and affordability issues that have deterred potential buyers. As the market adjusts, many are left to ponder the implications of this trend for both homeowners and prospective buyers.</p><p>For more details, visit the source: <a href='https://www.npr.org/2026/11/12/nx-s1-6038940/punch-in-the-gut-homes-sales-fall-to-their-lowest-in-16-years'>NPR</a>.</p>",
+    "fact_check_notes": "The article reports a confirmed decline in existing home sales by 8.8% in October, the lowest in 16 years, as stated by the National Association of Realtors.",
+    "_url": "source-94edc2cbf3b01841bbda530f0ff3b66bbc72be5a"
+  }
+}

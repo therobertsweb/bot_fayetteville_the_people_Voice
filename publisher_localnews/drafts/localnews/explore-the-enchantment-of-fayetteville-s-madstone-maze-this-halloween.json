@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-10-26T13:46:55.429174+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/26/a-different-kind-of-halloween-inside-fayettevilles-madstone-maze/",
+      "title": "A different kind of Halloween: Inside Fayetteville’s Madstone Maze",
+      "image_url": "news-image:9d9b2bf921bca073c80a36c785ea1c25c70bdff79580004e88f8c8ff366f9280",
+      "text": "Madstone is an indoor maze of Ozark folklore-inspired art, plus tarot readings, local films, live music and vendors.",
+      "published_at": "2026-10-26T13:41:29+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 2",
+        "Featured 3",
+        "Flyer Q&A"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is located in Fayetteville and features local artists and activities.",
+    "title": "Explore the Enchantment of Fayetteville’s Madstone Maze This Halloween",
+    "title_2": "Fayetteville’s Madstone Maze Offers Unique Halloween Experience",
+    "subtitle": "Madstone Maze combines Ozark folklore art, tarot readings, and local entertainment for a festive Halloween.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#MadstoneMaze",
+    "content_html": "<h2>Experience a Unique Halloween Celebration</h2><p>This Halloween season, Fayetteville invites residents and visitors to explore the Madstone Maze, an indoor attraction that celebrates Ozark folklore through art and community engagement. The maze features a variety of artistic installations inspired by local legends, creating a captivating environment for all ages.</p><p>In addition to the maze, attendees can enjoy tarot readings, local film screenings, and live music performances. Local vendors will also be present, offering unique crafts and treats that reflect the spirit of the season.</p><h2>Community Involvement and Local Talent</h2><p>The Madstone Maze not only showcases the creativity of local artists but also fosters a sense of community. By bringing together various forms of entertainment and art, the event aims to create a welcoming atmosphere where people can connect and celebrate Halloween in a distinctive way.</p><p>As Fayetteville continues to embrace its rich cultural heritage, events like the Madstone Maze highlight the importance of local traditions and the arts. This Halloween, residents are encouraged to participate in this immersive experience that promises to be both fun and thought-provoking.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about the Madstone Maze event in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "A different kind of Halloween: Inside Fayetteville’s Madstone Maze",
+    "source_url": "https://fayettevilleflyer.com/2026/10/26/a-different-kind-of-halloween-inside-fayettevilles-madstone-maze/",
+    "published_at": "2026-10-26T13:41:29+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 2",
+      "Featured 3",
+      "Flyer Q&A"
+    ]
+  }
+}

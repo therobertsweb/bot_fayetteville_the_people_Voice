@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T20:45:04.355578+00:00",
+  "category": "health",
+  "trend": {
+    "query": "What's the real cost of fast fashion? Ask the people making your jeans",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/15/nx-s1-6013327/sydney-sweeney-jeans-american-eagle-garment-industry"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/15/nx-s1-6013327/sydney-sweeney-jeans-american-eagle-garment-industry",
+      "title": "What's the real cost of fast fashion? Ask the people making your jeans",
+      "text": "Published: 2026-11-15T17:07:55-05:00. Feed description: Sydney Sweeney has great jeans, American Eagle Outfitters tells us. But who made them? And what are working conditions like in the garment factories of Pakistan and Bangladesh?",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=What%27s+the+real+cost+of+fast+fashion%3F+Ask+the+people+making+your+jeans&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/15/nx-s1-6013327/sydney-sweeney-jeans-american-eagle-garment-industry",
+      "title": "What's the real cost of fast fashion? Ask the people making your jeans",
+      "text": "Published: 2026-11-15T17:07:55-05:00. Feed description: Sydney Sweeney has great jeans, American Eagle Outfitters tells us. But who made them? And what are working conditions like in the garment factories of Pakistan and Bangladesh?",
+      "image_url": "news-image:03436ed514b09073933f01291b2f85291b37b9095c3913d5640dead48508173a"
+    }
+  ],
+  "draft": {
+    "title": "What's the real cost of fast fashion? Ask the people making your jeans",
+    "title_2": "Examining the Hidden Costs of Fast Fashion",
+    "subtitle": "An exploration of the garment industry reveals the working conditions faced by those producing popular jeans.",
+    "tag_1": "#FastFashion",
+    "tag_2": "#GarmentIndustry",
+    "content_html": "<p>The fast fashion industry has come under scrutiny for its impact on workers in garment factories, particularly in countries like Pakistan and Bangladesh. A recent report highlights the conditions faced by those who produce popular jeans, including those marketed by American Eagle Outfitters.</p><p>While brands promote their products through celebrity endorsements, such as Sydney Sweeney showcasing stylish jeans, the reality for factory workers often involves long hours and low wages. This raises important questions about the ethical implications of consumer choices in the fast fashion market.</p><p>As consumers become more aware of these issues, there is a growing demand for transparency in the supply chain. Understanding who makes our clothes and under what conditions is crucial for fostering a more ethical fashion industry.</p>",
+    "fact_check_notes": "The article discusses the working conditions in garment factories and the implications of fast fashion, focusing on brands like American Eagle Outfitters and the role of celebrity endorsements.",
+    "_url": "source-03436ed514b09073933f01291b2f85291b37b909"
+  }
+}

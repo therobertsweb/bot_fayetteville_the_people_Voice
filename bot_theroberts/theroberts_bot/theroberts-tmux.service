@@ -1,0 +1,16 @@
+[Unit]
+Description=TheRoberts continuous bot in tmux
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+WorkingDirectory=@PROJECT@
+ExecStart=@PYTHON@ @PROJECT@/theroberts_bot/tmux_control.py start
+ExecStop=@PYTHON@ @PROJECT@/theroberts_bot/tmux_control.py stop
+KillMode=process
+UMask=0077
+
+[Install]
+WantedBy=default.target

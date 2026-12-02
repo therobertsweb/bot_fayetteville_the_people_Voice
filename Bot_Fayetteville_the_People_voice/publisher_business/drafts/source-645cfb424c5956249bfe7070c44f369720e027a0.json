@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-03T22:10:40.815836+00:00",
+  "category": "business",
+  "trend": {
+    "query": "'Grasping at straws': Judge dismisses Trump suit against Wall Street Journal over Epstein letter",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/01/nx-s1-6025342/judge-dismisses-trump-suit-against-wall-street-journal-epstein-letter"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/01/nx-s1-6025342/judge-dismisses-trump-suit-against-wall-street-journal-epstein-letter",
+      "title": "'Grasping at straws': Judge dismisses Trump suit against Wall Street Journal over Epstein letter",
+      "text": "Published: 2026-11-01T04:20:19-04:00. Feed description: Saying the president was \"grasping at straws,\" a federal judge on Saturday threw out Donald Trump's $10 billion lawsuit against The Wall Street Journal and media mogul Rupert Murdoch over a story reporting on his ties to Jeffrey Epstein.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=%27Grasping+at+straws%27%3A+Judge+dismisses+Trump+suit+against+Wall+Street+Journal+over+Epstein+letter&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/01/nx-s1-6025342/judge-dismisses-trump-suit-against-wall-street-journal-epstein-letter",
+      "title": "'Grasping at straws': Judge dismisses Trump suit against Wall Street Journal over Epstein letter",
+      "text": "Published: 2026-11-01T04:20:19-04:00. Feed description: Saying the president was \"grasping at straws,\" a federal judge on Saturday threw out Donald Trump's $10 billion lawsuit against The Wall Street Journal and media mogul Rupert Murdoch over a story reporting on his ties to Jeffrey Epstein.",
+      "image_url": "news-image:645cfb424c5956249bfe7070c44f369720e027a08661239fa76d3415598d53dd"
+    }
+  ],
+  "draft": {
+    "title": "'Grasping at straws': Judge dismisses Trump suit against Wall Street Journal over Epstein letter",
+    "title_2": "Judge dismisses Trump's lawsuit against Wall Street Journal",
+    "subtitle": "A federal judge has dismissed Donald Trump's $10 billion lawsuit against The Wall Street Journal regarding a report on his connections to Jeffrey Epstein.",
+    "tag_1": "#TrumpLawsuit",
+    "tag_2": "#WallStreetJournal",
+    "content_html": "<p>A federal judge has dismissed Donald Trump's $10 billion lawsuit against The Wall Street Journal and Rupert Murdoch. The lawsuit was centered on a story that detailed Trump's connections to Jeffrey Epstein, a convicted sex offender. The judge described Trump's claims as 'grasping at straws,' indicating a lack of substantial evidence to support the lawsuit.</p><p>This ruling highlights the challenges public figures face when attempting to sue media outlets for defamation, particularly when the statements in question are based on factual reporting. The dismissal of the case may have broader implications for how similar lawsuits are approached in the future.</p><p>For more details, visit the source: <a href='https://www.npr.org/2026/11/01/nx-s1-6025342/judge-dismisses-trump-suit-against-wall-street-journal-epstein-letter'>NPR</a>.</p>",
+    "fact_check_notes": "The article reports on a federal judge's dismissal of Trump's lawsuit without additional context or speculation.",
+    "_url": "source-645cfb424c5956249bfe7070c44f369720e027a0"
+  }
+}

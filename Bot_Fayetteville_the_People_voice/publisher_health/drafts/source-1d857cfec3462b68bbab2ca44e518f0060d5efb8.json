@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-30T09:58:02.948265+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Nearly 2 out of 3 teens and tweens use AI chatbots, new research shows",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/30/nx-s1-6022278/ai-artificial-intelligence-teens-jed-common-sense-media"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/30/nx-s1-6022278/ai-artificial-intelligence-teens-jed-common-sense-media",
+      "title": "Nearly 2 out of 3 teens and tweens use AI chatbots, new research shows",
+      "text": "Published: 2026-10-30T05:00:00-04:00. Feed description: Most kids say they use chatbots for help with homework and when they're stressed, lonely, or anxious. And how they use chatbots is tied to their mental health.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Nearly+2+out+of+3+teens+and+tweens+use+AI+chatbots%2C+new+research+shows&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/30/nx-s1-6022278/ai-artificial-intelligence-teens-jed-common-sense-media",
+      "title": "Nearly 2 out of 3 teens and tweens use AI chatbots, new research shows",
+      "text": "Published: 2026-10-30T05:00:00-04:00. Feed description: Most kids say they use chatbots for help with homework and when they're stressed, lonely, or anxious. And how they use chatbots is tied to their mental health.",
+      "image_url": "news-image:1d857cfec3462b68bbab2ca44e518f0060d5efb8e8eac9b0ed608b70cff7a63f"
+    }
+  ],
+  "draft": {
+    "title": "Nearly 2 out of 3 teens and tweens use AI chatbots, new research shows",
+    "title_2": "AI Chatbot Usage Among Teens and Tweens",
+    "subtitle": "A recent study reveals that a significant number of teens and tweens turn to AI chatbots for homework assistance and emotional support.",
+    "tag_1": "#AIChatbots",
+    "tag_2": "#TeenHealth",
+    "content_html": "<p>Recent research indicates that approximately 66% of teenagers and tweens are utilizing AI chatbots. The study highlights that many young users turn to these digital tools primarily for academic help, particularly with homework. Additionally, a notable portion of this demographic seeks emotional support from chatbots during times of stress, loneliness, or anxiety.</p><p>The findings suggest a correlation between the use of AI chatbots and the mental health of young users. As these tools become more integrated into daily life, understanding their impact on youth well-being is increasingly important.</p><p>For further details, visit the source: <a href=\"https://www.npr.org/2026/10/30/nx-s1-6022278/ai-artificial-intelligence-teens-jed-common-sense-media\">NPR</a>.</p>",
+    "fact_check_notes": "The analysis is based on a study published by NPR, which reports on the usage of AI chatbots among teens and tweens, focusing on their motivations and mental health implications.",
+    "_url": "source-1d857cfec3462b68bbab2ca44e518f0060d5efb8"
+  }
+}

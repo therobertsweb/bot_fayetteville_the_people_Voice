@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-30T12:15:18.976530+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/28/record-pop-up-set-for-oct-25-at-ozark-natural-foods/",
+      "title": "Record pop-up set for Oct. 25 at Ozark Natural Foods",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/records.jpg",
+      "text": "A large selection of records will be available from a variety of genres.",
+      "published_at": "2026-09-28T21:24:03+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is directly related to Fayetteville and involves a local business.",
+    "title": "Ozark Natural Foods to Host Major Record Pop-Up Event on October 25",
+    "title_2": "Record Pop-Up Event Coming to Ozark Natural Foods",
+    "subtitle": "Music enthusiasts in Fayetteville can look forward to a diverse selection of records at the upcoming pop-up event.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#VinylRecords",
+    "content_html": "<h2>Exciting Event for Music Lovers</h2><p>Fayetteville residents will have a unique opportunity to explore a wide range of music at a record pop-up event scheduled for October 25 at Ozark Natural Foods. This event promises to cater to various musical tastes, featuring a large selection of records from multiple genres.</p><h2>Supporting Local Culture</h2><p>The pop-up aims to celebrate the vibrant music scene in Fayetteville while supporting local businesses. Attendees can expect to find everything from classic rock to contemporary indie, making it a perfect outing for both avid collectors and casual listeners alike.</p><h2>Details for Attendees</h2><p>Music fans are encouraged to mark their calendars for this exciting event. With a variety of records available, it’s an excellent chance to discover new music or add to existing collections. Ozark Natural Foods, known for its commitment to community and local products, is the ideal venue for such a gathering.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about a local event at Ozark Natural Foods."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Record pop-up set for Oct. 25 at Ozark Natural Foods",
+    "source_url": "https://fayettevilleflyer.com/2026/09/28/record-pop-up-set-for-oct-25-at-ozark-natural-foods/",
+    "published_at": "2026-09-28T21:24:03+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

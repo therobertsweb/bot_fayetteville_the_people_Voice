@@ -1,0 +1,35 @@
+{
+  "created_at": "2026-10-12T19:20:47.821313+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Despite the controversy, data centers could be attractive to struggling rural towns",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/09/nx-s1-5966615/despite-the-controversy-data-centers-could-be-attractive-to-struggling-rural-towns"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5966615/despite-the-controversy-data-centers-could-be-attractive-to-struggling-rural-towns",
+      "title": "Despite the controversy, data centers could be attractive to struggling rural towns",
+      "text": "Published: 2026-10-09T16:03:15-04:00. Feed description: There's lots of debate over data centers and where they should be located. In a struggling rural town data center development can look a lot more attractive.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Despite+the+controversy%2C+data+centers+could+be+attractive+to+struggling+rural+towns&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/09/nx-s1-5966615/despite-the-controversy-data-centers-could-be-attractive-to-struggling-rural-towns",
+      "title": "Despite the controversy, data centers could be attractive to struggling rural towns",
+      "text": "Published: 2026-10-09T16:03:15-04:00. Feed description: There's lots of debate over data centers and where they should be located. In a struggling rural town data center development can look a lot more attractive.",
+      "image_url": "news-image:2073bb10b0893e709e105161bcf27e0a11feb3ab6821be65e682bc780da626a6"
+    }
+  ],
+  "draft": {
+    "title": "Despite the controversy, data centers could be attractive to struggling rural towns",
+    "title_2": "Data Centers: A Potential Boost for Rural Economies",
+    "subtitle": "As rural towns face economic challenges, the development of data centers may offer a viable solution despite ongoing debates about their impact.",
+    "tag_1": "#DataCenters",
+    "tag_2": "#RuralEconomy",
+    "content_html": "<p>The ongoing debate surrounding the establishment of data centers in rural areas highlights a complex intersection of economic opportunity and community concerns. In many struggling rural towns, the prospect of data center development presents a potential lifeline, offering job creation and increased local revenue.</p><p>While some community members express apprehension about the environmental and social implications of such facilities, proponents argue that the economic benefits could outweigh these concerns. As rural areas seek innovative solutions to combat economic decline, data centers may emerge as a compelling option, despite the controversies that accompany their development.</p>",
+    "fact_check_notes": "The analysis is based on the NPR article discussing the potential benefits and controversies surrounding data centers in rural towns."
+  }
+}

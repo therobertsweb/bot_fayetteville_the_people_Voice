@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-19T14:13:17.621024+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Inflation sizzled in September — and Social Security benefits will get a boost",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/14/nx-s1-6000593/inflation-consumer-prices-cpi-social-security-benefits"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/14/nx-s1-6000593/inflation-consumer-prices-cpi-social-security-benefits",
+      "title": "Inflation sizzled in September — and Social Security benefits will get a boost",
+      "text": "Published: 2026-10-14T09:33:44-04:00. Feed description: Consumer prices in September jumped 3.7% from a year ago.  The Social Security Administration said benefits will increase next year to help keep pace with the rising cost of living.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Inflation+sizzled+in+September+%E2%80%94+and+Social+Security+benefits+will+get+a+boost&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/14/nx-s1-6000593/inflation-consumer-prices-cpi-social-security-benefits",
+      "title": "Inflation sizzled in September — and Social Security benefits will get a boost",
+      "text": "Published: 2026-10-14T09:33:44-04:00. Feed description: Consumer prices in September jumped 3.7% from a year ago.  The Social Security Administration said benefits will increase next year to help keep pace with the rising cost of living.",
+      "image_url": "news-image:c5ab069c4a2bf9e0fbdba5282f10ad0fcac72d690abd0ae12eb7fea0f69039e5"
+    }
+  ],
+  "draft": {
+    "title": "Inflation Sizzled in September -- and Social Security Benefits Will Get a Boost",
+    "title_2": "September Inflation Leads to Social Security Benefit Increase",
+    "subtitle": "Consumer prices rose 3.7% in September, prompting an increase in Social Security benefits to match the cost of living.",
+    "tag_1": "#Inflation",
+    "tag_2": "#SocialSecurity",
+    "content_html": "<p>In September, consumer prices experienced a significant increase of 3.7% compared to the previous year. This rise in inflation has prompted the Social Security Administration to announce an increase in benefits for the upcoming year. The adjustment aims to help beneficiaries keep pace with the escalating cost of living.</p><p>The decision to boost Social Security benefits reflects ongoing economic pressures faced by many Americans as inflation continues to impact daily expenses. This adjustment is particularly crucial for retirees and individuals relying on fixed incomes, as it provides some relief amid rising prices.</p>",
+    "fact_check_notes": "Confirmed facts include the 3.7% increase in consumer prices for September and the announcement of a Social Security benefits increase. No additional context or speculation was included.",
+    "_url": "source-c5ab069c4a2bf9e0fbdba5282f10ad0fcac72d69"
+  }
+}

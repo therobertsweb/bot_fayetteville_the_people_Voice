@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-23T16:58:07.669727+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "'Clayface' is underbaked body horror",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/23/nx-s1-6010511/clayface-review"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/23/nx-s1-6010511/clayface-review",
+      "title": "'Clayface' is underbaked body horror",
+      "text": "Published: 2026-10-23T12:37:34-04:00. Feed description: Like its protagonist, the film shoots out its goopy, mud-brown, protoplasmic feelers into the undiscovered territory of horror, but it does so too tentatively.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=%27Clayface%27+is+underbaked+body+horror&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/23/nx-s1-6010511/clayface-review",
+      "title": "'Clayface' is underbaked body horror",
+      "text": "Published: 2026-10-23T12:37:34-04:00. Feed description: Like its protagonist, the film shoots out its goopy, mud-brown, protoplasmic feelers into the undiscovered territory of horror, but it does so too tentatively.",
+      "image_url": "news-image:8aaa08766ff7e3151fbc9723e038c263f65f186c82b11393050d1b003f6c74a9"
+    }
+  ],
+  "draft": {
+    "title": "'Clayface' is underbaked body horror",
+    "title_2": "'Clayface' Fails to Fully Embrace Horror Elements",
+    "subtitle": "The film 'Clayface' explores body horror but lacks the depth and intensity needed to fully engage audiences.",
+    "tag_1": "#Clayface",
+    "tag_2": "#BodyHorror",
+    "content_html": "<p>'Clayface' attempts to delve into the realm of body horror, presenting a protagonist that embodies the genre's unsettling themes. However, critics note that the film does not fully commit to its horror elements, resulting in a narrative that feels tentative and underdeveloped.</p><p>The film's visual style, described as goopy and protoplasmic, hints at a creative exploration of horror. Yet, the execution leaves much to be desired, as it fails to effectively engage viewers with its themes. This lack of depth may prevent it from resonating with audiences seeking a more intense horror experience.</p><p>Overall, while 'Clayface' has the potential to explore intriguing horror concepts, its cautious approach may limit its impact.</p>",
+    "fact_check_notes": "The analysis is based on the review from NPR, which highlights the film's tentative approach to horror and its visual style.",
+    "_url": "source-8aaa08766ff7e3151fbc9723e038c263f65f186c"
+  }
+}

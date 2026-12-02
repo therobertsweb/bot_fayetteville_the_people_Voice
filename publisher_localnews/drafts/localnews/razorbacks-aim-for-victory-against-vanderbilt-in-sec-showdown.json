@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-18T13:59:59.210567+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/16/hogs-battle-vandy-in-the-sec-cellar-dweller-bowl/",
+      "title": "Hogs battle Vandy in the SEC cellar dweller bowl",
+      "image_url": "news-image:28467f2089c9cbfb5758f82ae5cbb2684072cd7e4093e957ac38119bdc44ec07",
+      "text": "Can the Razorbacks build on the progress made last week against the Vols and parlay that into a victory over Vanderbilt?",
+      "published_at": "2026-10-16T14:10:10+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Razorbacks, a key local sports team, and their upcoming game against Vanderbilt, which is of significant interest to Fayetteville residents.",
+    "title": "Razorbacks Aim for Victory Against Vanderbilt in SEC Showdown",
+    "title_2": "Hogs Look to Build Momentum Against Commodores",
+    "subtitle": "The Arkansas Razorbacks prepare to face Vanderbilt after a promising performance against Tennessee.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#SECFootball",
+    "content_html": "<h2>Building on Recent Progress</h2><p>The Arkansas Razorbacks are gearing up for an important matchup against the Vanderbilt Commodores this weekend. After a hard-fought game against the Tennessee Volunteers, the Hogs are looking to capitalize on the momentum gained from their recent performance.</p><h2>Key Factors for Success</h2><p>Fans are hopeful that the team can translate their improvements into a victory. The coaching staff has emphasized the importance of consistency and execution, particularly in key moments of the game. With the SEC standings tight, every win is crucial for the Razorbacks as they aim to climb out of the cellar of the conference.</p><p>As the game approaches, the excitement in Fayetteville is palpable. Local supporters are rallying behind the team, eager to see if the Razorbacks can secure a much-needed win against Vanderbilt. The outcome of this game could have significant implications for the remainder of the season.</p><h2>Community Support</h2><p>The Razorbacks' performance not only impacts the team but also the community as a whole. Local businesses and fans are closely following the team's journey, with many planning to attend the game to show their support. The atmosphere in Fayetteville is expected to be electric as the Hogs take the field.</p>",
+    "fact_check_notes": "The article is based on the upcoming game between the Razorbacks and Vanderbilt, which is relevant to Fayetteville residents."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Hogs battle Vandy in the SEC cellar dweller bowl",
+    "source_url": "https://fayettevilleflyer.com/2026/10/16/hogs-battle-vandy-in-the-sec-cellar-dweller-bowl/",
+    "published_at": "2026-10-16T14:10:10+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

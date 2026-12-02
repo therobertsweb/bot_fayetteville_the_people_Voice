@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-12-02T02:36:13.841949+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+      "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
+      "text": "Published: 2026-12-01T05:00:00-05:00. Feed description: Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Even+Trump+voters+say+they+are+feeling+it%3A+the+economic+toll+of+ICE+raids&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+      "title": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
+      "text": "Published: 2026-12-01T05:00:00-05:00. Feed description: Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
+      "image_url": "news-image:0dadcb97c82e55bc2ffb208d676cf69554246c824eacfcd859fed30beb892f27"
+    }
+  ],
+  "draft": {
+    "title": "Trump Voters Feel Economic Pinch as ICE Raids Reshape Local Economies",
+    "title_2": "Trump Voters Feel Economic Pinch of ICE Raids",
+    "subtitle": "NPR reports economists are gaining a clearer picture of the costs tied to the administration's immigration crackdown, with even Trump supporters feeling the impact.",
+    "tag_1": "#ICEraids",
+    "tag_2": "#Economy",
+    "content_html": "<p>Economists are beginning to quantify the economic toll of the Trump administration's immigration enforcement, according to an NPR report published Tuesday. The analysis notes that even voters who backed President Trump say they are feeling the effects of the crackdown, which has included high-profile ICE raids across the country.</p><p>The NPR feed description states that economists are \"getting a clearer picture of the cost\" of what it calls Trump's historic immigration crackdown. The report does not provide specific figures or identify the voters or economists interviewed in the feed summary. The full article, linked below, is expected to offer more detail on the scope and nature of those costs.</p><p>For Fayetteville and other communities with significant immigrant populations, the economic ripple effects of enforcement actions can touch local businesses, agriculture, and service industries. This story is developing, and The People's Voice will continue to monitor verified reporting on the local impact.</p><h3>Sources</h3><ul><li><a href=\"https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs\">NPR: Even Trump voters say they are feeling it: the economic toll of ICE raids</a></li></ul>",
+    "fact_check_notes": "Confirmed from source: NPR published the article on 2026-12-01; the feed description states economists are getting a clearer picture of the cost of Trump's immigration crackdown and that even Trump voters say they are feeling it. No specific statistics, names, or quotes were provided in the source material; the article avoids inventing any. Context about Fayetteville's economy is general and not sourced to the NPR piece.",
+    "_url": "source-0dadcb97c82e55bc2ffb208d676cf69554246c82"
+  }
+}

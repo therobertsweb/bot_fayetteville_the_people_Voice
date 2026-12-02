@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-19T07:16:20.927473+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "appearances": 8,
+    "change": 64,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-19T07:14:18.843038+00:00",
+    "links": {
+      "article": "https://www.foxnews.com/video/6408571164112",
+      "bing": "https://www.bing.com/search?q=Michael+Ray+returns+to+CMA+Awards+after+taking+a+break+to+record+new+music&cc=US",
+      "news": "https://www.bing.com/news/search?q=Michael+Ray+returns+to+CMA+Awards+after+taking+a+break+to+record+new+music&cc=US"
+    },
+    "publisher": "Fox News",
+    "query": "Michael Ray returns to CMA Awards after taking a break to record new music",
+    "score": 64
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Michael+Ray+returns+to+CMA+Awards+after+taking+a+break+to+record+new+music&geo=US",
+  "sources": [
+    {
+      "url": "https://www.foxnews.com/video/6408571164112",
+      "title": "Michael Ray returns to CMA Awards after taking a break to record new music | Fox News Video",
+      "image_url": "news-image:dcf395ef9e74a978ebf880b8625570c0e89d7cbd6049d4f2aff297f665b201ff",
+      "text": "Log in to comment on videos and join in on the fun. Watch the live stream of Fox News and full episodes. Reduce eye strain and focus on the content that matters. Country singer Michael Ray told Fox News Digital on the 2026 CMA Awards red carpet that he's excited to be back after stepping away to hit the studio and reveals what he's most looking forward to during country music's biggest night. Country singer Michael Ray told Fox News Digital on the 2026 CMA Awards red carpet that he's excited to be back after stepping away to hit the studio and reveals what he's most looking forward to during country music's biggest night, including tributes to Dolly Parton and Brooks & Dunn."
+    }
+  ],
+  "draft": {
+    "title": "Michael Ray Returns to CMA Awards After Taking a Break to Record New Music",
+    "title_2": "Michael Ray Makes CMA Awards Comeback After Studio Hiatus",
+    "subtitle": "Country singer Michael Ray expresses excitement about returning to the CMA Awards after a break for new music, highlighting anticipated tributes during the event.",
+    "tag_1": "#CMAAwards",
+    "tag_2": "#MichaelRay",
+    "content_html": "<p>Michael Ray has made a notable return to the CMA Awards after taking time off to focus on recording new music. Speaking on the red carpet, he shared his enthusiasm about being back at one of country music's most significant events.</p><p>During the awards ceremony, Ray expressed his anticipation for the tributes planned for iconic artists such as Dolly Parton and Brooks & Dunn, indicating a night filled with celebration and recognition of country music's rich heritage.</p><p>His return marks a significant moment not only for Ray but also for fans who have been eager to see what he has been working on during his time away from the spotlight.</p>",
+    "fact_check_notes": "Michael Ray attended the 2026 CMA Awards after a break to record new music, expressing excitement about the event and upcoming tributes.",
+    "_url": "source-dcf395ef9e74a978ebf880b8625570c0e89d7cbd"
+  }
+}

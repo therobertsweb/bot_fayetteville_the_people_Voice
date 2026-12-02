@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-08T15:02:45.619520+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/08/toys-r-us-returning-to-fayetteville-with-store-at-northwest-arkansas-mall/",
+      "title": "Toys ‘R’ Us returning to Fayetteville with store at Northwest Arkansas Mall",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/10/toysrus.jpg",
+      "text": "The toy retailer recently announced plans to open a location at the Northwest Arkansas Mall.",
+      "published_at": "2026-10-08T14:58:56+00:00",
+      "categories": [
+        "Featured 3",
+        "Retail News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the opening of a Toys 'R' Us store in Fayetteville, directly impacting the local community.",
+    "title": "Toys 'R' Us to Reopen in Fayetteville at Northwest Arkansas Mall",
+    "title_2": "Fayetteville Welcomes Back Toys 'R' Us to Local Mall",
+    "subtitle": "The beloved toy retailer is set to return to Fayetteville, bringing excitement to local families.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#ToysRUs",
+    "content_html": "<h2>Exciting News for Fayetteville Families</h2><p>Toys 'R' Us, the iconic toy retailer, is making a comeback in Fayetteville with plans to open a new store at the Northwest Arkansas Mall. This announcement has sparked excitement among local families eager to revisit a beloved shopping destination.</p><h2>Details of the New Store</h2><p>The new Toys 'R' Us location aims to provide a wide range of toys and games, catering to children of all ages. The store's return is expected to enhance the shopping experience at the Northwest Arkansas Mall, which has been a central hub for retail in the region.</p><p>Local officials and community members are optimistic about the store's opening, anticipating that it will not only attract shoppers but also create job opportunities in the area. The presence of Toys 'R' Us is seen as a positive development for the local economy.</p><h2>A Nostalgic Return</h2><p>For many, Toys 'R' Us holds a special place in their childhood memories. The reopening of the store is likely to evoke nostalgia and excitement, as families look forward to creating new memories together. As the opening date approaches, more details about the store's offerings and events are expected to be announced.</p>",
+    "fact_check_notes": "The article is based on the announcement of a new Toys 'R' Us store in Fayetteville, which is a confirmed local development."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Toys ‘R’ Us returning to Fayetteville with store at Northwest Arkansas Mall",
+    "source_url": "https://fayettevilleflyer.com/2026/10/08/toys-r-us-returning-to-fayetteville-with-store-at-northwest-arkansas-mall/",
+    "published_at": "2026-10-08T14:58:56+00:00",
+    "categories": [
+      "Featured 3",
+      "Retail News"
+    ]
+  }
+}

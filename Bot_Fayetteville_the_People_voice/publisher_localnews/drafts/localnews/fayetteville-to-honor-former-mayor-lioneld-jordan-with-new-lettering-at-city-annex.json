@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-11T19:20:46.488381+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/11/fayetteville-to-unveil-lettering-honoring-former-mayor-lioneld-jordan-at-city-annex/",
+      "title": "Fayetteville to unveil lettering honoring former Mayor Lioneld Jordan at city annex",
+      "image_url": "https://fayettevillethepeoplevoice.com/static/assets/img/180x180.png",
+      "text": "The city will soon unveil new lettering honoring former Mayor Lioneld Jordan at the municipal annex named for him.",
+      "published_at": "2026-10-11T15:27:17+00:00",
+      "categories": [
+        "City Hall",
+        "Featured",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses an event in Fayetteville honoring a former mayor.",
+    "title": "Fayetteville to Honor Former Mayor Lioneld Jordan with New Lettering at City Annex",
+    "title_2": "New Lettering to Celebrate Lioneld Jordan's Legacy",
+    "subtitle": "The city of Fayetteville will unveil new lettering at the municipal annex named after former Mayor Lioneld Jordan.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#LocalNews",
+    "content_html": "<h2>Celebrating Leadership</h2><p>The city of Fayetteville is set to honor former Mayor Lioneld Jordan with the unveiling of new lettering at the municipal annex that bears his name. This event is a tribute to Jordan's contributions to the community during his time in office.</p><h2>A Lasting Legacy</h2><p>Jordan served as mayor for over a decade, during which he was instrumental in various initiatives aimed at improving the quality of life for Fayetteville residents. The new lettering will serve as a permanent reminder of his dedication and service to the city.</p><p>The unveiling ceremony is expected to draw community members and local officials, celebrating not only Jordan's legacy but also the ongoing commitment of Fayetteville to honor its leaders. Details regarding the date and time of the event will be announced soon, inviting all residents to participate in this momentous occasion.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about the unveiling event honoring Lioneld Jordan."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville to unveil lettering honoring former Mayor Lioneld Jordan at city annex",
+    "source_url": "https://fayettevilleflyer.com/2026/10/11/fayetteville-to-unveil-lettering-honoring-former-mayor-lioneld-jordan-at-city-annex/",
+    "published_at": "2026-10-11T15:27:17+00:00",
+    "categories": [
+      "City Hall",
+      "Featured",
+      "Featured 3"
+    ]
+  }
+}

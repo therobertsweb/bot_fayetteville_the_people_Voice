@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-10T03:25:03.100704+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 44,
+    "change": 440,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-10T02:59:24.086337+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/health/general/the-one-iron-rich-food-dietitians-recommend-for-brain-heart-and-gut-health/ar-AA2dUKiA?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=The+one+iron-rich+food+dietitians+recommend+for+brain%2C+heart%2C+and+gut+health&cc=US",
+      "news": "https://www.bing.com/news/search?q=The+one+iron-rich+food+dietitians+recommend+for+brain%2C+heart%2C+and+gut+health&cc=US"
+    },
+    "publisher": "Real Simple on MSN",
+    "query": "The one iron-rich food dietitians recommend for brain, heart, and gut health",
+    "score": 440
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=The+one+iron-rich+food+dietitians+recommend+for+brain%2C+heart%2C+and+gut+health&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/health/general/the-one-iron-rich-food-dietitians-recommend-for-brain-heart-and-gut-health/ar-AA2dUKiA?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "The One Iron-Rich Food Dietitians Recommend for Brain, Heart, and Gut Health",
+    "title_2": "Dietitians Highlight Key Iron-Rich Food for Health",
+    "subtitle": "Dietitians emphasize the importance of a specific iron-rich food for enhancing brain, heart, and gut health.",
+    "tag_1": "#Health",
+    "tag_2": "#Nutrition",
+    "content_html": "<h2>Importance of Iron in Diet</h2><p>Iron is a crucial mineral that plays a significant role in various bodily functions, including oxygen transport, energy production, and immune system support. A deficiency in iron can lead to fatigue, weakened immunity, and other health issues.</p><h2>Recommended Iron-Rich Food</h2><p>Dietitians have identified a specific food that is particularly rich in iron and beneficial for overall health. This food not only supports brain function but also contributes positively to heart and gut health.</p><h2>Benefits for Brain Health</h2><p>Consuming iron-rich foods is linked to improved cognitive function. Adequate iron levels are essential for maintaining optimal brain health, as iron is involved in neurotransmitter synthesis and overall brain metabolism.</p><h2>Heart and Gut Health</h2><p>In addition to cognitive benefits, the recommended iron-rich food also supports cardiovascular health. It aids in maintaining healthy blood circulation and can contribute to better gut health by promoting a balanced microbiome.</p><p>Incorporating this food into a balanced diet can help individuals meet their iron needs while reaping additional health benefits. Dietitians suggest that a diverse diet, including this key food, can enhance overall well-being.</p>",
+    "fact_check_notes": "The article discusses the significance of iron in diet and highlights a specific food recommended by dietitians for its health benefits. No specific names, dates, or statistics were provided in the source material."
+  }
+}

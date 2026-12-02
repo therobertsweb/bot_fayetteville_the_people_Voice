@@ -1,0 +1,10 @@
+.env
+config.json
+urls.txt
+accounts.txt
+processed.json
+negative_processed.json
+negative_processed.json.tmp
+.venv/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-08T07:00:22.460157+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 2,
+    "change": 10,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-08T01:47:34.588010+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-xl/news/other/memorial-at-nova-festival-site-to-mark-three-years-since-october-7-attacks/vi-AA2dL306?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Memorial+at+Nova+festival+site+to+mark+three+years+since+October+7+attacks&cc=US",
+      "news": "https://www.bing.com/news/search?q=Memorial+at+Nova+festival+site+to+mark+three+years+since+October+7+attacks&cc=US"
+    },
+    "publisher": "Metro on MSN",
+    "query": "Memorial at Nova festival site to mark three years since October 7 attacks",
+    "score": 10
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Memorial+at+Nova+festival+site+to+mark+three+years+since+October+7+attacks&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-xl/news/other/memorial-at-nova-festival-site-to-mark-three-years-since-october-7-attacks/vi-AA2dL306?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Memorial at Nova festival site to mark three years since October 7 attacks",
+    "title_2": "Memorial Commemorates Three Years Since October 7 Attacks",
+    "subtitle": "A memorial is set to be held at the Nova festival site, marking three years since the tragic October 7 attacks.",
+    "tag_1": "#Memorial",
+    "tag_2": "#October7",
+    "content_html": "<h2>Commemoration of a Tragic Event</h2><p>Three years have passed since the October 7 attacks, a date that remains etched in the memories of many. To honor the victims and reflect on the impact of that day, a memorial event is scheduled to take place at the Nova festival site.</p><h2>Details of the Memorial</h2><p>The memorial aims to bring together community members, survivors, and families of the victims to pay their respects. It will serve as a space for collective mourning and remembrance, allowing attendees to share their stories and experiences.</p><h2>Community Response</h2><p>Local leaders and organizations have expressed their support for the memorial, emphasizing the importance of remembering those lost and acknowledging the ongoing effects of the attacks on the community. This event is seen as a crucial opportunity for healing and solidarity.</p><h2>Looking Ahead</h2><p>As the anniversary approaches, discussions about the significance of the memorial and its role in fostering community resilience are gaining traction. Many hope that this gathering will not only honor the past but also inspire future efforts towards unity and peace.</p>",
+    "fact_check_notes": "The article discusses a memorial event at the Nova festival site to mark three years since the October 7 attacks, focusing on community involvement and the significance of remembrance."
+  }
+}

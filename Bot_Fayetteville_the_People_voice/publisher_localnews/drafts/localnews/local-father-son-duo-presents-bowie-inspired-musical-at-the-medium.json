@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-30T18:28:41.188247+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/29/father-son-team-brings-bowie-inspired-musical-to-the-medium-oct-2-4/",
+      "title": "Father-son team brings Bowie-inspired musical to The Medium Oct. 2-4",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/hl.jpg",
+      "text": "The show was created by local father-and-son team Gary and Jeremy Loss, who describe it as 'a concert inside a play.'",
+      "published_at": "2026-09-29T14:56:16+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a local event in Fayetteville involving a musical created by residents.",
+    "title": "Local Father-Son Duo Presents Bowie-Inspired Musical at The Medium",
+    "title_2": "Bowie-Inspired Musical to Debut in Fayetteville",
+    "subtitle": "Gary and Jeremy Loss will showcase their unique production from October 2 to 4.",
+    "tag_1": "#FayettevilleArts",
+    "tag_2": "#LocalEvents",
+    "content_html": "<h2>Exciting New Production</h2><p>A unique musical experience is set to take the stage in Fayetteville as local father-son duo Gary and Jeremy Loss present their Bowie-inspired show at The Medium from October 2 to 4. This innovative production promises to blend the elements of a concert with the narrative depth of a play, offering audiences a fresh take on the legendary music of David Bowie.</p><h2>A Collaborative Effort</h2><p>The Losses have worked closely together to create a performance that not only pays homage to Bowie’s iconic songs but also weaves them into a compelling storyline. Their collaboration reflects a shared passion for music and theater, aiming to engage the local community through this artistic endeavor.</p><h2>Community Engagement</h2><p>As Fayetteville continues to foster a vibrant arts scene, this musical event highlights the importance of local talent and creativity. Residents are encouraged to attend and support this father-son project, which showcases the rich cultural fabric of the area. Tickets are available for those interested in experiencing this unique blend of music and theater.</p>",
+    "fact_check_notes": "The article is based on the provided metadata, which includes specific details about the event and its creators."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Father-son team brings Bowie-inspired musical to The Medium Oct. 2-4",
+    "source_url": "https://fayettevilleflyer.com/2026/09/29/father-son-team-brings-bowie-inspired-musical-to-the-medium-oct-2-4/",
+    "published_at": "2026-09-29T14:56:16+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

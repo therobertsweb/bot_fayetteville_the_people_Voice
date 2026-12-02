@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-30T18:32:35.815115+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/28/fayetteville-public-meetings-sept-28-oct-2-2026/",
+      "title": "Fayetteville public meetings: Sept. 28-Oct. 2, 2026",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2016/05/cityhall.jpg",
+      "text": "City Council agenda-setting session, Advertising and Promotion Commission, Planning Commission, and more.",
+      "published_at": "2026-09-28T13:59:05+00:00",
+      "categories": [
+        "Featured 3",
+        "Public Meetings"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses upcoming public meetings in Fayetteville, which directly affects local governance and community engagement.",
+    "title": "Upcoming Public Meetings in Fayetteville: What You Need to Know",
+    "title_2": "Fayetteville's Public Meetings Scheduled for Late September",
+    "subtitle": "Residents are encouraged to participate in several important public meetings this week, including city council sessions and planning discussions.",
+    "tag_1": "#FayettevilleMeetings",
+    "tag_2": "#CommunityEngagement",
+    "content_html": "<h2>City Council Agenda-Setting Session</h2><p>This week, Fayetteville's City Council will hold an agenda-setting session where local officials will discuss key issues affecting the community. Residents are invited to attend and provide input on matters that impact their neighborhoods.</p><h2>Advertising and Promotion Commission</h2><p>The Advertising and Promotion Commission will also meet to review proposals aimed at enhancing Fayetteville's visibility and tourism. This is an opportunity for community members to learn about upcoming events and initiatives designed to promote local businesses.</p><h2>Planning Commission Discussions</h2><p>Additionally, the Planning Commission will convene to address various development projects within the city. Stakeholders and residents are encouraged to participate in these discussions to voice their opinions on future growth and zoning regulations.</p><p>These meetings are crucial for fostering transparency and collaboration between city officials and the Fayetteville community. Participation from residents can lead to more informed decision-making and a stronger local government.</p>",
+    "fact_check_notes": "The article is based on the scheduled public meetings in Fayetteville as mentioned in the RSS feed."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville public meetings: Sept. 28-Oct. 2, 2026",
+    "source_url": "https://fayettevilleflyer.com/2026/09/28/fayetteville-public-meetings-sept-28-oct-2-2026/",
+    "published_at": "2026-09-28T13:59:05+00:00",
+    "categories": [
+      "Featured 3",
+      "Public Meetings"
+    ]
+  }
+}

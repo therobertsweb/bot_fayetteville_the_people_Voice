@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-03T22:11:24.312066+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Drone photo award winners: Far-out landscapes. Ship recycling. Rugs, rugs, rugs!",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/31/g-s1-150698/drone-photo-award-winners"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/31/g-s1-150698/drone-photo-award-winners",
+      "title": "Drone photo award winners: Far-out landscapes. Ship recycling. Rugs, rugs, rugs!",
+      "text": "Published: 2026-10-31T07:56:10-04:00. Feed description: The Siena Drone Photo Awards for 2026 offer breathtaking bird's-eye views of our planet, revealing landscapes, livelihoods and human stories often invisible from the ground.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Drone+photo+award+winners%3A+Far-out+landscapes.+Ship+recycling.+Rugs%2C+rugs%2C+rugs%21&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/31/g-s1-150698/drone-photo-award-winners",
+      "title": "Drone photo award winners: Far-out landscapes. Ship recycling. Rugs, rugs, rugs!",
+      "text": "Published: 2026-10-31T07:56:10-04:00. Feed description: The Siena Drone Photo Awards for 2026 offer breathtaking bird's-eye views of our planet, revealing landscapes, livelihoods and human stories often invisible from the ground.",
+      "image_url": "news-image:569cc550f0d14c0f2f9ddc5bc7dabd68c528465027750f8be34b21a8a3c6d6d6"
+    }
+  ],
+  "draft": {
+    "title": "Drone Photo Award Winners: Far-out Landscapes. Ship Recycling. Rugs, Rugs, Rugs!",
+    "title_2": "2026 Drone Photo Awards Showcase Stunning Aerial Perspectives",
+    "subtitle": "The Siena Drone Photo Awards for 2026 highlight extraordinary aerial views of landscapes and human activities, showcasing stories often overlooked from the ground.",
+    "tag_1": "#DronePhotography",
+    "tag_2": "#SienaAwards",
+    "content_html": "<p>The Siena Drone Photo Awards for 2026 have unveiled a collection of remarkable aerial photographs that capture the beauty and complexity of our planet. These images provide unique perspectives on various landscapes, including stunning natural vistas and human activities, such as ship recycling and intricate rug designs.</p><p>These award-winning photographs not only celebrate the artistry of drone photography but also emphasize the importance of viewing our world from different angles. By highlighting aspects of life that are often hidden from ground level, the awards encourage a deeper appreciation for both nature and human ingenuity.</p><p>For more details, visit the full article on NPR.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed details from the NPR article regarding the Siena Drone Photo Awards and their focus on aerial photography.",
+    "_url": "source-569cc550f0d14c0f2f9ddc5bc7dabd68c5284650"
+  }
+}

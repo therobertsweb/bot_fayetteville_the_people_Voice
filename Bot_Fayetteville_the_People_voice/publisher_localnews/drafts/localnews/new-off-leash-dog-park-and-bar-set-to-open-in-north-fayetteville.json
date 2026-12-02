@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-11-03T22:00:25.788788+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/03/off-leash-dog-park-and-bar-planned-for-north-fayetteville/",
+      "title": "Off-leash dog park and bar planned for north Fayetteville",
+      "image_url": "news-image:79ba7bceb855f43728b0120dce87223700af5335fac5e1bd4356bc1b5b287231",
+      "text": "A new business combining an off-leash dog park with a bar is planned for a trailside property along North College Avenue.",
+      "published_at": "2026-11-03T19:25:46+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a new business in north Fayetteville that combines an off-leash dog park with a bar.",
+    "title": "New Off-Leash Dog Park and Bar Set to Open in North Fayetteville",
+    "title_2": "Exciting New Venue for Dog Lovers Coming to North Fayetteville",
+    "subtitle": "A unique business featuring an off-leash dog park and bar is in the works along North College Avenue.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#DogPark",
+    "content_html": "<h2>Innovative Concept for Dog Owners</h2><p>A new venture is on the horizon for dog lovers in Fayetteville, as plans for an off-leash dog park combined with a bar have been announced. This exciting development will be located on a trailside property along North College Avenue, providing a welcoming space for both pets and their owners.</p><p>The concept aims to create a community hub where dog owners can enjoy a drink while their pets play freely in a safe environment. This dual-purpose venue is expected to attract not only local residents but also visitors looking for a unique experience in the area.</p><h2>Enhancing the Fayetteville Experience</h2><p>With the growing popularity of pet-friendly spaces, this new establishment is poised to enhance Fayetteville's reputation as a dog-friendly city. The combination of a bar and an off-leash park is a first for the region, promising to offer a fresh take on leisure activities for dog owners.</p><p>As the project moves forward, community members are eager to see how this innovative space will contribute to the local culture and provide a new gathering spot for pet enthusiasts. Further details about the opening timeline and specific offerings are expected to be released in the coming months.</p>",
+    "fact_check_notes": "The article is based on the announcement of a new business in Fayetteville, focusing on a dog park and bar."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Off-leash dog park and bar planned for north Fayetteville",
+    "source_url": "https://fayettevilleflyer.com/2026/11/03/off-leash-dog-park-and-bar-planned-for-north-fayetteville/",
+    "published_at": "2026-11-03T19:25:46+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

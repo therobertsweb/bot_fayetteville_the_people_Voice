@@ -1,0 +1,16 @@
+{
+  "checked_at": "2026-10-01T04:41:50.057785+00:00",
+  "base_url": "https://fayettevillethepeoplevoice.com",
+  "accounts_authenticated": 7,
+  "accounts_read_verified": 6,
+  "accounts_read_timeout": 1,
+  "article_count": 640,
+  "sample_post_id": 672,
+  "sample_comments_count": 7,
+  "openai_generation_verified": true,
+  "local_tests_passed": 7,
+  "token_refresh_implemented": true,
+  "published_during_review": false,
+  "production_publication_verified": false,
+  "check_exit_code": 1
+}

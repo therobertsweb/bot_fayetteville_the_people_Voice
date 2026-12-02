@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-15T19:24:08.241792+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/15/symphony-of-northwest-arkansas-announces-lineup-for-sona-beyond-series/",
+      "title": "Symphony of Northwest Arkansas announces lineup for ‘SoNA Beyond’ series",
+      "image_url": "news-image:d232e482ad760c4661966eea818cc865837fad5d9628efe3805f06cef8f8474a",
+      "text": "A series of free or low-cost performances in sometimes unexpected places by Symphony of Northwest Arkansas has been released.",
+      "published_at": "2026-10-15T19:20:47+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The Symphony of Northwest Arkansas's performances will directly involve Fayetteville residents.",
+    "title": "Symphony of Northwest Arkansas Unveils Exciting 'SoNA Beyond' Series for Fayetteville",
+    "title_2": "SoNA Beyond Series Brings Music to Fayetteville's Unique Venues",
+    "subtitle": "The Symphony of Northwest Arkansas is set to host a series of affordable performances in Fayetteville and surrounding areas.",
+    "tag_1": "#FayettevilleArts",
+    "tag_2": "#SoNABeyond",
+    "content_html": "<h2>Innovative Performances Across Fayetteville</h2><p>The Symphony of Northwest Arkansas (SoNA) has announced an engaging lineup for its 'SoNA Beyond' series, which aims to bring music to unexpected venues throughout Fayetteville. This initiative is designed to make symphonic music more accessible to the community, offering free or low-cost performances that encourage participation from residents of all ages.</p><h2>Connecting with the Community</h2><p>By choosing unconventional locations for these performances, SoNA hopes to foster a deeper connection between the symphony and the local community. The series will feature a variety of musical styles, ensuring that there is something for everyone to enjoy. This approach not only highlights the versatility of the symphony but also showcases the unique spaces within Fayetteville.</p><p>As the series unfolds, residents can look forward to discovering new musical experiences right in their own neighborhoods. The Symphony of Northwest Arkansas is committed to enriching the cultural landscape of Fayetteville, and the 'SoNA Beyond' series is a testament to that dedication.</p><h2>Mark Your Calendars</h2><p>Details regarding specific dates and venues for the performances will be released soon, so residents are encouraged to stay tuned for updates. This initiative promises to be a wonderful opportunity for Fayetteville to come together and celebrate the joy of live music.</p>",
+    "fact_check_notes": "The article is based on the announcement of the SoNA Beyond series, which is relevant to Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Symphony of Northwest Arkansas announces lineup for ‘SoNA Beyond’ series",
+    "source_url": "https://fayettevilleflyer.com/2026/10/15/symphony-of-northwest-arkansas-announces-lineup-for-sona-beyond-series/",
+    "published_at": "2026-10-15T19:20:47+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

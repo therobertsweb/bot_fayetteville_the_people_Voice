@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-10-14T23:13:36.391071+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 45,
+    "change": 450,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-14T13:56:34.147123+00:00",
+    "links": {
+      "article": "https://www.businessinsider.com/walmart-adding-new-health-care-benefits-for-us-workers-2026-10",
+      "bing": "https://www.bing.com/search?q=Walmart+US+workers+are+getting+some+new+health+care+benefits+in+the+new+year&cc=US",
+      "news": "https://www.bing.com/news/search?q=Walmart+US+workers+are+getting+some+new+health+care+benefits+in+the+new+year&cc=US"
+    },
+    "publisher": "Insider",
+    "query": "Walmart US workers are getting some new health care benefits in the new year",
+    "score": 450
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Walmart+US+workers+are+getting+some+new+health+care+benefits+in+the+new+year&geo=US",
+  "sources": [
+    {
+      "url": "https://www.businessinsider.com/walmart-adding-new-health-care-benefits-for-us-workers-2026-10",
+      "title": "Walmart US workers are getting some new health care benefits in the new year",
+      "image_url": "news-image:b23d9ae1e074a6e95fc47605ab6d5b11c162fba1d8a65ae7924bad67619c4aad",
+      "text": "Walmart, America's largest private employer, said it will expand the health benefit options for its 1.6 million-strong workforce . The retail giant said Tuesday that health plan participants will have several new benefits starting in 2027, including about 250 prescription drugs at no cost, including some insulin and inhalers. A spokesperson also told Business Insider that associates with type 2 diabetes and new prior authorization will have coverage for GLP-1 medications . That policy is similar to Starbucks, which recently cut back its coverage of the medications when they are prescribed for weight loss, though they may still be covered for other conditions. GLP-1 drugs have become highly sought-after treatments for obesity , but soaring costs are prompting some employers to limit eligibility. Walmart's list of covered drugs also includes hemophilia medications and a multiple sclerosis drug, each of which can cost thousands of dollars per month, the spokesperson said. In addition to the prescription benefits, Walmart is expanding its coverage of rare conditions to include no-cost access to specialists for evaluation and treatment review of multiple sclerosis, Parkinson's disease, and amyotrophic lateral sclerosis (ALS). And starting next month, Walmart employees will have up to 12 weeks of paid leave if their newborn needs admission to a neonatal intensive care unit. That NICU leave can be combined with up to 16 weeks of existing paid maternity and parental leave available to frontline workers. Walmart's 2027 health plans start at $39.80 per pay period, a $1.50 increase from 2026, the spokesperson said. Full-time and part-time workers who average more than 30 hours per week are eligible to enroll. No comments right now, check back later. Comments are unavailable right now. Jump to"
+    }
+  ],
+  "draft": {
+    "title": "Walmart US Workers Are Getting Some New Health Care Benefits in the New Year",
+    "title_2": "Walmart Expands Health Benefits for Employees in 2027",
+    "subtitle": "Walmart announces new health benefits for its workforce, including free prescription drugs and expanded leave policies starting in 2027.",
+    "tag_1": "#WalmartHealthBenefits",
+    "tag_2": "#EmployeeWellness",
+    "content_html": "<p>Walmart, the largest private employer in the United States, is set to enhance health care benefits for its 1.6 million employees beginning in 2027. The company will introduce several new options, including coverage for approximately 250 prescription medications at no cost, which will encompass essential drugs such as insulin and inhalers.</p><p>Additionally, employees diagnosed with type 2 diabetes will have access to GLP-1 medications under a new prior authorization policy. This move aligns with recent trends among large employers, although some, like Starbucks, have restricted coverage for these medications when prescribed for weight loss. Walmart's expanded drug list will also include treatments for hemophilia and multiple sclerosis, which can be prohibitively expensive.</p><p>Beyond prescription benefits, Walmart is also increasing support for employees dealing with rare conditions by providing no-cost access to specialists for conditions like multiple sclerosis, Parkinson's disease, and amyotrophic lateral sclerosis (ALS). Furthermore, starting next month, employees will be entitled to up to 12 weeks of paid leave if their newborn requires admission to a neonatal intensive care unit, which can be combined with existing parental leave policies.</p><p>Walmart's health plans for 2027 will start at $39.80 per pay period, reflecting a modest increase from the previous year. Eligibility for enrollment extends to full-time and part-time workers averaging over 30 hours weekly.</p>",
+    "fact_check_notes": "The information is based on Walmart's official announcement regarding health benefits for 2027, as reported by Business Insider.",
+    "_url": "source-b23d9ae1e074a6e95fc47605ab6d5b11c162fba1"
+  }
+}

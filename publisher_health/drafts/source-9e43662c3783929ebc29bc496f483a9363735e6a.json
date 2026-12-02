@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-04T14:58:55.771881+00:00",
+  "category": "health",
+  "trend": {
+    "query": "This woman defied lethal cancer. Can mRNA vaccines make that possible for others?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/02/nx-s1-6009085/mrna-cancer-vaccine-pancreatic-skin"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/02/nx-s1-6009085/mrna-cancer-vaccine-pancreatic-skin",
+      "title": "This woman defied lethal cancer. Can mRNA vaccines make that possible for others?",
+      "text": "Published: 2026-11-02T16:31:10-05:00. Feed description: Researchers have been chasing the dream of a cancer vaccine for decades. Some recent successes with mRNA technology are garnering excitement from patients, doctors, government and investors.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=This+woman+defied+lethal+cancer.+Can+mRNA+vaccines+make+that+possible+for+others%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/02/nx-s1-6009085/mrna-cancer-vaccine-pancreatic-skin",
+      "title": "This woman defied lethal cancer. Can mRNA vaccines make that possible for others?",
+      "text": "Published: 2026-11-02T16:31:10-05:00. Feed description: Researchers have been chasing the dream of a cancer vaccine for decades. Some recent successes with mRNA technology are garnering excitement from patients, doctors, government and investors.",
+      "image_url": "news-image:9e43662c3783929ebc29bc496f483a9363735e6a6c17e5e9b11a4fc372948319"
+    }
+  ],
+  "draft": {
+    "title": "This woman defied lethal cancer. Can mRNA vaccines make that possible for others?",
+    "title_2": "Exploring mRNA Vaccines in Cancer Treatment",
+    "subtitle": "Recent advancements in mRNA technology raise hopes for cancer vaccines, following a woman's remarkable recovery from lethal cancer.",
+    "tag_1": "#Health",
+    "tag_2": "#CancerResearch",
+    "content_html": "<p>Recent developments in mRNA technology are sparking renewed hope in the fight against cancer. A woman’s extraordinary recovery from a lethal form of cancer has drawn attention to the potential of mRNA vaccines. Researchers have long pursued the idea of a cancer vaccine, and the success of mRNA technology in other areas has led to increased interest from patients, healthcare professionals, and investors alike.</p><p>The excitement surrounding mRNA vaccines stems from their ability to instruct the body’s cells to produce proteins that can trigger an immune response against cancer cells. This innovative approach could pave the way for more effective treatments, particularly for aggressive cancers such as pancreatic and skin cancer.</p>",
+    "fact_check_notes": "The article discusses the potential of mRNA vaccines in cancer treatment, highlighting a woman's recovery as a significant case. It notes the interest from various stakeholders in the medical community regarding these advancements.",
+    "_url": "source-9e43662c3783929ebc29bc496f483a9363735e6a"
+  }
+}

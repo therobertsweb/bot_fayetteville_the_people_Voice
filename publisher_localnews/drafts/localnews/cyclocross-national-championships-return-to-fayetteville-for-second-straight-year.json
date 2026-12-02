@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-12-02T02:32:13.350047+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/12/01/cyclocross-national-championships-return-to-fayetteville-dec-10-13/",
+      "title": "Cyclocross national championships return to Fayetteville Dec. 10-13",
+      "image_url": "news-image:b21439230a9cff15e7fb669897f4792fb9a8e8d23db09de85d8d17fc16f118ad",
+      "text": "The USA Cycling Cyclocross National Championships will return to town next week for the second consecutive year.",
+      "published_at": "2026-12-01T16:32:45+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The story is directly about Fayetteville hosting the USA Cycling Cyclocross National Championships, a concrete local event.",
+    "title": "Cyclocross National Championships Return to Fayetteville for Second Straight Year",
+    "title_2": "Cyclocross nationals back in Fayetteville Dec. 10-13",
+    "subtitle": "USA Cycling's Cyclocross National Championships will take place in Fayetteville from Dec. 10-13, marking the second consecutive year the event is held in the city.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#Cyclocross",
+    "content_html": "<h2>National cycling event returns to Fayetteville</h2>\n<p>For the second year in a row, Fayetteville will host the USA Cycling Cyclocross National Championships. The event is scheduled for Dec. 10-13, according to the Fayetteville Flyer. The return of the championships follows last year's event, which was also held in the city.</p>\n<p>Cyclocross is a form of bicycle racing that typically takes place on a closed circuit featuring pavement, wooded trails, grass, steep hills, and obstacles. The national championships bring together top cyclists from across the country to compete for titles in various categories.</p>\n<h2>Local impact and schedule</h2>\n<p>The event is expected to draw participants and spectators to Fayetteville, though specific details about the course, schedule, and attendance were not included in the initial announcement. The championships are part of a growing list of cycling events that have chosen Fayetteville as a host city in recent years.</p>\n<p>Local officials and organizers have not yet released additional information about the 2026 edition. The Fayetteville Flyer will provide updates as more details become available.</p>",
+    "fact_check_notes": "Verified facts from RSS: event name (USA Cycling Cyclocross National Championships), location (Fayetteville), dates (Dec. 10-13), and that it is the second consecutive year. No other details were added; general description of cyclocross is common knowledge and not attributed to the source."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Cyclocross national championships return to Fayetteville Dec. 10-13",
+    "source_url": "https://fayettevilleflyer.com/2026/12/01/cyclocross-national-championships-return-to-fayetteville-dec-10-13/",
+    "published_at": "2026-12-01T16:32:45+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

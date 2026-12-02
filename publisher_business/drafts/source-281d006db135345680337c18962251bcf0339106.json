@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-25T13:11:23.594376+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Netflix lays off 6% of workforce amidst slowing growth",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/25/nx-s1-6009274/netflix-lays-off-6-of-workforce-amidst-slowing-growth"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/25/nx-s1-6009274/netflix-lays-off-6-of-workforce-amidst-slowing-growth",
+      "title": "Netflix lays off 6% of workforce amidst slowing growth",
+      "text": "Published: 2026-10-25T08:25:29-04:00. Feed description: Netflix is regrouping after the release of its latest quarterly earnings this week. Revenue growth at the streaming giant has slowed as the company works to overhaul its programming unit.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Netflix+lays+off+6%25+of+workforce+amidst+slowing+growth&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/25/nx-s1-6009274/netflix-lays-off-6-of-workforce-amidst-slowing-growth",
+      "title": "Netflix lays off 6% of workforce amidst slowing growth",
+      "text": "Published: 2026-10-25T08:25:29-04:00. Feed description: Netflix is regrouping after the release of its latest quarterly earnings this week. Revenue growth at the streaming giant has slowed as the company works to overhaul its programming unit.",
+      "image_url": "news-image:281d006db135345680337c18962251bcf03391060558686d9986bdcb87e6b13c"
+    }
+  ],
+  "draft": {
+    "title": "Netflix Lays Off 6% of Workforce Amidst Slowing Growth",
+    "title_2": "Netflix Cuts 6% of Staff as Growth Slows",
+    "subtitle": "In response to slowing revenue growth, Netflix has announced a 6% reduction in its workforce as part of a broader strategy to revamp its programming.",
+    "tag_1": "#Netflix",
+    "tag_2": "#BusinessNews",
+    "content_html": "<p>Netflix is making significant changes to its workforce, laying off 6% of its employees following a recent quarterly earnings report that revealed a slowdown in revenue growth. This decision comes as the streaming service seeks to restructure its programming unit to adapt to changing market conditions.</p><p>The layoffs reflect the company's ongoing challenges in maintaining its subscriber base and revenue streams. As Netflix navigates this transitional phase, it aims to enhance its content offerings and improve overall performance in a competitive streaming landscape.</p><p>For more details, visit the source: <a href=\"https://www.npr.org/2026/10/25/nx-s1-6009274/netflix-lays-off-6-of-workforce-amidst-slowing-growth\">NPR</a>.</p>",
+    "fact_check_notes": "The article confirms Netflix's layoff of 6% of its workforce due to slowing revenue growth, as stated in the source.",
+    "_url": "source-281d006db135345680337c18962251bcf0339106"
+  }
+}

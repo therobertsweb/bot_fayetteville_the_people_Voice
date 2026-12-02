@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-29T15:33:40.176175+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/29/wildlife-conservationist-maya-higa-to-speak-at-ua-nov-5/",
+      "title": "Wildlife conservationist Maya Higa to speak at UA Nov. 5",
+      "image_url": "news-image:01cdfa51da8903b83e860866690c9e6d31b92c801a1caf9c8ab425136371b129",
+      "text": "Conservationist and creator Maya Higa will speak in Fayetteville next week.",
+      "published_at": "2026-10-29T15:27:05+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "Maya Higa's speaking engagement directly involves Fayetteville.",
+    "title": "Wildlife Conservationist Maya Higa to Address UA Audience on November 5",
+    "title_2": "Maya Higa to Speak at UA on Wildlife Conservation",
+    "subtitle": "Maya Higa, a prominent conservationist and content creator, will deliver a talk at the University of Arkansas on November 5.",
+    "tag_1": "#WildlifeConservation",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>Engaging the Community on Conservation</h2><p>Maya Higa, known for her impactful work in wildlife conservation and her engaging online presence, is set to speak at the University of Arkansas in Fayetteville on November 5. Higa has gained recognition for her efforts to raise awareness about environmental issues and promote conservation initiatives.</p><p>As a passionate advocate for wildlife, Higa's talk is expected to inspire attendees to take action in their own communities. Her unique blend of education and entertainment has resonated with a wide audience, making her a sought-after speaker on topics related to conservation and sustainability.</p><h2>Event Details</h2><p>The event will take place on the university campus, providing an opportunity for students, faculty, and community members to engage with Higa's message. Attendees can look forward to an informative session that highlights the importance of protecting wildlife and natural habitats.</p><p>Higa's visit aligns with ongoing efforts in Fayetteville to promote environmental awareness and sustainability practices. Local organizations and residents are encouraged to participate in this event to learn more about how they can contribute to conservation efforts.</p>",
+    "fact_check_notes": "The article is based on the provided metadata regarding Maya Higa's speaking engagement in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Wildlife conservationist Maya Higa to speak at UA Nov. 5",
+    "source_url": "https://fayettevilleflyer.com/2026/10/29/wildlife-conservationist-maya-higa-to-speak-at-ua-nov-5/",
+    "published_at": "2026-10-29T15:27:05+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

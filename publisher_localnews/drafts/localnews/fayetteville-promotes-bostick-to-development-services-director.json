@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-12-02T02:35:52.193631+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/30/fayetteville-names-britin-bostick-development-services-director/",
+      "title": "Fayetteville names Bostick development services director",
+      "image_url": "news-image:8f08b83bfd908b78f0ce223b5dc291497fd18d4913e92245d3b2c48a32aec0d1",
+      "text": "Bostick has served as the city's long-range planning and special projects manager since early 2022 and as interim development services director since the beginning of September.",
+      "published_at": "2026-11-30T20:18:26+00:00",
+      "categories": [
+        "City Hall",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The item is directly about a Fayetteville city government appointment and names a local official, establishing a concrete local connection.",
+    "title": "Fayetteville promotes Bostick to development services director",
+    "title_2": "Bostick named Fayetteville development services director",
+    "subtitle": "Bostick has been interim development services director since September and long-range planning manager since early 2022.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#CityHall",
+    "content_html": "<p>Fayetteville has appointed Bostick as its development services director, the city announced. Bostick had been serving as interim development services director since the beginning of September.</p>\n<h2>Background in planning</h2>\n<p>Before taking the interim role, Bostick was the city's long-range planning and special projects manager, a position held since early 2022. That work involved overseeing planning initiatives and special projects for Fayetteville.</p>\n<h2>Transition to permanent role</h2>\n<p>The move to permanent director follows a period as interim head of the department. The city did not release further details about the appointment or the responsibilities of the position.</p>\n<p>The development services director oversees a department that handles planning and development-related functions for the city. Bostick's experience in long-range planning and special projects is expected to inform the role.</p>",
+    "fact_check_notes": "Verified from RSS metadata: Bostick appointed development services director; served as long-range planning and special projects manager since early 2022; interim development services director since beginning of September. No other facts added."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville names Bostick development services director",
+    "source_url": "https://fayettevilleflyer.com/2026/11/30/fayetteville-names-britin-bostick-development-services-director/",
+    "published_at": "2026-11-30T20:18:26+00:00",
+    "categories": [
+      "City Hall",
+      "Featured 3"
+    ]
+  }
+}

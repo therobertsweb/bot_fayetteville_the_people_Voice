@@ -1,0 +1,27 @@
+{
+  "created_at": "2026-09-24T17:46:30+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Test article complete fields",
+    "publisher": "local-validation",
+    "engine": "test"
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Test+article+complete+fields&geo=US",
+  "sources": [
+    {
+      "url": "https://example.com/test-source",
+      "title": "Synthetic validation source",
+      "image_url": "https://example.com/test-image.jpg",
+      "text": "This is synthetic validation data and is not intended for publication."
+    }
+  ],
+  "draft": {
+    "title": "Test Article: Complete Health Fields",
+    "title_2": "Complete Health Fields Test",
+    "subtitle": "This synthetic article verifies that the required headline, short headline, subtitle, tags, and HTML content are preserved in a draft.",
+    "tag_1": "#health",
+    "tag_2": "#validation",
+    "content_html": "<h2>Purpose of This Test</h2><p>This synthetic article verifies the local draft structure used by the article creator.</p><h2>Fields Included</h2><p>The draft includes the main title, short title, subtitle, tags, HTML content, source information, category, image reference, and verification notes.</p><h2>Publication Safety</h2><p>This file is only a local validation artifact. It was not sent to the publication API and cannot appear on the live website.</p>",
+    "fact_check_notes": "Synthetic validation content. No factual claims are intended for publication."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-19T23:32:18.658931+00:00",
+  "category": "health",
+  "trend": {
+    "query": "The Ebola crisis is far outpacing the response, Congo's IRC director says",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/19/nx-s1-6005499/the-ebola-crisis-is-far-outpacing-the-response-congos-irc-director-says"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/19/nx-s1-6005499/the-ebola-crisis-is-far-outpacing-the-response-congos-irc-director-says",
+      "title": "The Ebola crisis is far outpacing the response, Congo's IRC director says",
+      "text": "Published: 2026-10-19T18:38:29-04:00. Feed description: Health workers battling the ongoing Ebola outbreak in Congo are hindered by lack of data, budget cuts and a fearful community.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=The+Ebola+crisis+is+far+outpacing+the+response%2C+Congo%27s+IRC+director+says&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/19/nx-s1-6005499/the-ebola-crisis-is-far-outpacing-the-response-congos-irc-director-says",
+      "title": "The Ebola crisis is far outpacing the response, Congo's IRC director says",
+      "text": "Published: 2026-10-19T18:38:29-04:00. Feed description: Health workers battling the ongoing Ebola outbreak in Congo are hindered by lack of data, budget cuts and a fearful community.",
+      "image_url": "news-image:15aa4e9c55f3b3cc2a362b21a1b0831ceb06e02916e4d58b747b73c22d2389de"
+    }
+  ],
+  "draft": {
+    "title": "The Ebola Crisis is Far Outpacing the Response, Congo's IRC Director Says",
+    "title_2": "Ebola Crisis in Congo Exceeds Response Efforts",
+    "subtitle": "Health workers in Congo face significant challenges in combating the Ebola outbreak due to insufficient data, budget constraints, and community fear.",
+    "tag_1": "#EbolaCrisis",
+    "tag_2": "#PublicHealth",
+    "content_html": "<p>The ongoing Ebola outbreak in the Democratic Republic of Congo is escalating rapidly, according to the director of the International Rescue Committee (IRC) in the region. Health workers are struggling to manage the crisis effectively due to several compounding factors.</p><p>One of the primary challenges is the lack of reliable data, which hampers the ability to respond adequately to the outbreak. Additionally, budget cuts have further strained resources, making it difficult for health workers to carry out their duties. The situation is exacerbated by a community that is fearful and hesitant to engage with health initiatives, complicating efforts to contain the virus.</p><p>As the crisis continues to unfold, the IRC emphasizes the urgent need for improved support and resources to address the growing threat posed by Ebola.</p>",
+    "fact_check_notes": "The analysis is based on the report from NPR regarding the Ebola crisis in Congo, highlighting the challenges faced by health workers.",
+    "_url": "source-15aa4e9c55f3b3cc2a362b21a1b0831ceb06e029"
+  }
+}

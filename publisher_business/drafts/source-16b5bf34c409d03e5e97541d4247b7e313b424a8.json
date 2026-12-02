@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-19T14:13:31.365006+00:00",
+  "category": "business",
+  "trend": {
+    "query": "VIDEO: The skincare sample is free. What happens next can cost thousands",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/14/nx-s1-6000621/mazal-group-investigation-documentary"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/14/nx-s1-6000621/mazal-group-investigation-documentary",
+      "title": "VIDEO: The skincare sample is free. What happens next can cost thousands",
+      "text": "Published: 2026-10-14T05:00:00-04:00. Feed description: For years, customers have complained of aggressive sales tactics and charges at mall skincare stores. NPR investigated the business that connects many of them.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=VIDEO%3A+The+skincare+sample+is+free.+What+happens+next+can+cost+thousands&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/14/nx-s1-6000621/mazal-group-investigation-documentary",
+      "title": "VIDEO: The skincare sample is free. What happens next can cost thousands",
+      "text": "Published: 2026-10-14T05:00:00-04:00. Feed description: For years, customers have complained of aggressive sales tactics and charges at mall skincare stores. NPR investigated the business that connects many of them.",
+      "image_url": "news-image:16b5bf34c409d03e5e97541d4247b7e313b424a87970a35a77180b237d0281a0"
+    }
+  ],
+  "draft": {
+    "title": "The skincare sample is free. What happens next can cost thousands",
+    "title_2": "Investigation into Aggressive Skincare Sales Tactics",
+    "subtitle": "An NPR investigation reveals complaints about aggressive sales tactics and hidden charges at skincare stores, raising concerns for consumers.",
+    "tag_1": "#Skincare",
+    "tag_2": "#ConsumerRights",
+    "content_html": "<p>An NPR investigation has shed light on the controversial practices of skincare retailers, particularly those located in malls. Customers have reported experiencing aggressive sales tactics that often lead to unexpected charges after receiving free samples. This trend has raised significant concerns regarding consumer rights and transparency in the beauty industry.</p><p>Many individuals who visit these stores are initially attracted by the offer of complimentary skincare samples. However, the follow-up sales strategies employed by these retailers can result in substantial financial commitments, sometimes amounting to thousands of dollars. The investigation highlights the need for greater awareness among consumers about the potential pitfalls of such promotions.</p>",
+    "fact_check_notes": "The article is based on an NPR investigation into skincare sales practices, focusing on customer complaints about aggressive tactics and unexpected charges.",
+    "_url": "source-16b5bf34c409d03e5e97541d4247b7e313b424a8"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "base_url": "https://fayettevillethepeoplevoice.com",
+  "article_urls": [],
+  "max_articles": 5,
+  "interval_seconds": 30,
+  "max_replies_per_run": 2,
+  "database": "bot.sqlite3",
+  "reply_templates": [
+    "Automated integration test authorized by the site administrator. This reply checks that responses attach to the correct comment.",
+    "Automated integration test authorized by the site administrator. This reply checks account rotation across different articles."
+  ],
+  "accounts_file": "accounts.txt"
+}

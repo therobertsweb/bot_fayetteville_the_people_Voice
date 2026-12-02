@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-05T09:22:23.920646+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 5,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-05T06:54:22.616220+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-xl/news/other/residents-seek-completion-of-abandoned-lagos-health-centre/ar-AA2dzrmG?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Residents+seek+completion+of+abandoned+Lagos+health+centre&cc=US",
+      "news": "https://www.bing.com/news/search?q=Residents+seek+completion+of+abandoned+Lagos+health+centre&cc=US"
+    },
+    "publisher": "The Punch on MSN",
+    "query": "Residents seek completion of abandoned Lagos health centre",
+    "score": 5
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Residents+seek+completion+of+abandoned+Lagos+health+centre&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-xl/news/other/residents-seek-completion-of-abandoned-lagos-health-centre/ar-AA2dzrmG?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Residents Seek Completion of Abandoned Lagos Health Centre",
+    "title_2": "Calls for Action on Lagos Health Centre",
+    "subtitle": "Local residents are urging authorities to finish the construction of a health centre in Lagos that has remained incomplete for years, impacting community health services.",
+    "tag_1": "#HealthCare",
+    "tag_2": "#CommunityAction",
+    "content_html": "<h2>Background on the Health Centre</h2><p>In Lagos, a health centre that has been under construction for an extended period remains unfinished, leading to growing concerns among local residents. The facility was intended to enhance healthcare access for the community, which has been facing challenges in obtaining adequate medical services.</p><h2>Community Concerns</h2><p>Residents have expressed frustration over the delays in the completion of the health centre. They argue that the lack of accessible healthcare facilities has adversely affected their well-being and that of their families. Many have called on local authorities to prioritize the project and ensure its swift completion.</p><h2>Impact on Local Health Services</h2><p>The unfinished health centre has left a significant gap in healthcare provision in the area. Residents report that they often have to travel long distances to access basic medical services, which can be particularly challenging for those with urgent health needs. The community is advocating for immediate action to address this issue.</p><h2>Calls for Government Action</h2><p>Local leaders and residents are urging government officials to take responsibility for the stalled project. They emphasize that completing the health centre is crucial for improving health outcomes in the community. The residents are hopeful that their voices will lead to a renewed commitment from authorities to finish the construction.</p><p>As the situation continues to develop, the community remains vigilant, seeking updates and accountability from those in charge of the health centre's completion. The residents' determination highlights the importance of accessible healthcare in fostering a healthy community.</p>",
+    "fact_check_notes": "The article discusses the concerns of residents regarding an abandoned health centre in Lagos, emphasizing the need for completion to improve local healthcare access."
+  }
+}

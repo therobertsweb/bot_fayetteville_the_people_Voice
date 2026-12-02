@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-03T22:01:07.769758+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/02/weekly-deals-more-smoked-turkeys-fall-flowers-holiday-party-places-and-more/",
+      "title": "Weekly deals & more: Smoked turkeys, fall flowers, holiday party places, and more",
+      "image_url": "news-image:1ef5617d22044cc1c18edfe0ab183b44bdd62d25ce2872a9fae1c0b355aef4b9",
+      "text": "Sales, specials, deals, discounts, and more from the local places that keep the Flyer alive.",
+      "published_at": "2026-11-02T20:29:36+00:00",
+      "categories": [
+        "Featured 3",
+        "Weekly Deals"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses local deals and specials relevant to Fayetteville residents.",
+    "title": "Explore Local Deals: Smoked Turkeys, Fall Flowers, and Holiday Party Venues in Fayetteville",
+    "title_2": "Weekly Deals in Fayetteville: Turkeys, Flowers, and Party Venues",
+    "subtitle": "Fayetteville businesses offer a variety of deals this season, from holiday meals to festive decorations.",
+    "tag_1": "#FayettevilleDeals",
+    "tag_2": "#LocalShopping",
+    "content_html": "<h2>Seasonal Offerings from Local Businesses</h2><p>As the holiday season approaches, Fayetteville residents can take advantage of a range of local deals and specials. From smoked turkeys perfect for Thanksgiving feasts to vibrant fall flowers that brighten up any home, local businesses are gearing up to meet community needs.</p><h2>Smoked Turkeys and Festive Flowers</h2><p>Local markets and butchers are promoting their smoked turkey options, ensuring that families can enjoy a delicious centerpiece for their holiday gatherings. Additionally, florists are showcasing seasonal arrangements that capture the essence of fall, making it easy for residents to decorate their homes or send gifts to loved ones.</p><h2>Venues for Holiday Parties</h2><p>For those planning holiday celebrations, several venues in Fayetteville are offering special packages and discounts. Whether it's a cozy gathering or a larger event, local establishments are ready to provide the perfect setting for memorable occasions. Residents are encouraged to explore these options early to secure their preferred dates.</p><p>These deals not only support local businesses but also enhance the festive spirit in Fayetteville as the community prepares for the upcoming holidays.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about local deals and specials in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekly deals & more: Smoked turkeys, fall flowers, holiday party places, and more",
+    "source_url": "https://fayettevilleflyer.com/2026/11/02/weekly-deals-more-smoked-turkeys-fall-flowers-holiday-party-places-and-more/",
+    "published_at": "2026-11-02T20:29:36+00:00",
+    "categories": [
+      "Featured 3",
+      "Weekly Deals"
+    ]
+  }
+}

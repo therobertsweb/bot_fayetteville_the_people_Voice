@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-30T12:19:08.577753+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Binance flags 'potential security issue,' says approximately $6.3 billion impacted",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/30/nx-s1-6023109/binance-security-issue"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/30/nx-s1-6023109/binance-security-issue",
+      "title": "Binance flags 'potential security issue,' says approximately $6.3 billion impacted",
+      "text": "Published: 2026-10-30T07:21:56-04:00. Feed description: It wasn't immediately clear the extent of the damage hackers might have been able to cause, and Binance had not explicitly confirmed that funds had been pilfered. The company said its teams are \"working around the clock\" to resolve the issue.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Binance+flags+%27potential+security+issue%2C%27+says+approximately+%246.3+billion+impacted&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/30/nx-s1-6023109/binance-security-issue",
+      "title": "Binance flags 'potential security issue,' says approximately $6.3 billion impacted",
+      "text": "Published: 2026-10-30T07:21:56-04:00. Feed description: It wasn't immediately clear the extent of the damage hackers might have been able to cause, and Binance had not explicitly confirmed that funds had been pilfered. The company said its teams are \"working around the clock\" to resolve the issue.",
+      "image_url": "news-image:ff37186058394944f0c56bb6c9d865c3589e215108a08d191ac2906b346a67f3"
+    }
+  ],
+  "draft": {
+    "title": "Binance flags 'potential security issue,' says approximately $6.3 billion impacted",
+    "title_2": "Binance Reports Potential Security Issue Affecting $6.3 Billion",
+    "subtitle": "Binance has identified a potential security issue that may impact around $6.3 billion, though the extent of any damage remains unclear.",
+    "tag_1": "#Binance",
+    "tag_2": "#Cryptocurrency",
+    "content_html": "<p>Binance, a leading cryptocurrency exchange, has raised alarms about a potential security issue that could affect approximately $6.3 billion. While the company has acknowledged the situation, it has not confirmed whether any funds have been stolen. The details surrounding the incident remain vague, leaving users and investors concerned about the safety of their assets.</p><p>In response to the situation, Binance stated that its teams are working diligently to address the issue. The company has not provided specific information regarding the nature of the security threat or the timeline for resolution. As the situation develops, stakeholders are advised to stay informed and exercise caution.</p><p>For more information, visit the source: <a href=\"https://www.npr.org/2026/10/30/nx-s1-6023109/binance-security-issue\">NPR</a>.</p>",
+    "fact_check_notes": "The report indicates a potential security issue at Binance affecting $6.3 billion, but does not confirm any theft of funds.",
+    "_url": "source-ff37186058394944f0c56bb6c9d865c3589e2151"
+  }
+}

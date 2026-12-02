@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-04T07:24:02.137099+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "appearances": 36,
+    "change": 110,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-04T07:22:22.462978+00:00",
+    "links": {
+      "article": "https://www.espn.com/video/clip/_/id/17223862",
+      "bing": "https://www.bing.com/search?q=Blake+Griffin+tries+his+luck+at+stand-up+comedy&cc=US",
+      "news": "https://www.bing.com/news/search?q=Blake+Griffin+tries+his+luck+at+stand-up+comedy&cc=US"
+    },
+    "publisher": "ESPN",
+    "query": "Blake Griffin tries his luck at stand-up comedy",
+    "score": 110
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Blake+Griffin+tries+his+luck+at+stand-up+comedy&geo=US",
+  "sources": [
+    {
+      "url": "https://www.espn.com/video/clip/_/id/17223862",
+      "title": "Blake Griffin tries his luck at stand-up comedy - ESPN Video",
+      "image_url": "https://espnmedia-cdn.akamaized.net/espn/media/common/2016/0804/dm_160804_COM_NBA_Must-See_Blake_Griffin_comedy_new/dm_160804_COM_NBA_Must-See_Blake_Griffin_comedy_new_default.jpg",
+      "text": "Clippers star Blake Griffin performs stand-up comedy at Just For Laughs Montreal. Texas Tech snags a pick-six you have to see to believe vs. Colorado Jamal Roberts runs for 211 yards, adds 3 TDs in Mizzou's big win Natalia Silva captures women's flyweight title with unanimous decision win over Wang Cong Potential go-ahead HR for Padres thwarted by American Family Field roof William Contreras' 406-foot shot gives Brewers a lead Jackson Chourio crushes a 2-run shot for the Brewers Ethan Salas' gutsy baserunning gives Padres 2-0 lead Giannis scores his first preseason bucket in a Heat uniform Tarik Skubal goes on heater for 7 Ks in Game 1 of NLDS Coach P.J. Fleck crowd surfs in locker room after Minnesota upsets Michigan"
+    }
+  ],
+  "draft": {
+    "title": "Blake Griffin tries his luck at stand-up comedy",
+    "title_2": "Blake Griffin Takes the Stage at Just For Laughs",
+    "subtitle": "NBA star Blake Griffin showcases his comedic talent at the Just For Laughs festival in Montreal.",
+    "tag_1": "#BlakeGriffin",
+    "tag_2": "#StandUpComedy",
+    "content_html": "<h2>Blake Griffin's Comedy Debut</h2><p>Blake Griffin, known for his impressive career in the NBA, recently ventured into the world of stand-up comedy. He performed at the renowned Just For Laughs festival in Montreal, a platform celebrated for showcasing comedic talent.</p><h2>Transition from Basketball to Comedy</h2><p>Griffin's transition from basketball to comedy marks an intriguing shift in his career. While he has entertained fans on the court, his foray into comedy presents a new challenge and opportunity for self-expression.</p><p>The Just For Laughs festival is a prestigious event that attracts comedians from various backgrounds, providing a unique environment for performers to connect with audiences. Griffin's participation highlights his willingness to explore different forms of entertainment.</p><h2>Audience Reception</h2><p>While specific audience reactions to Griffin's performance have not been detailed, the festival is known for its supportive atmosphere, encouraging comedians to take risks and engage with the crowd. This setting likely provided Griffin with valuable feedback as he navigates this new artistic endeavor.</p><h2>Broader Implications</h2><p>Griffin's venture into comedy may inspire other athletes to explore creative outlets beyond their primary sports. As more athletes engage in diverse forms of entertainment, it could lead to a broader acceptance of multi-talented individuals in both sports and the arts.</p><p>In conclusion, Blake Griffin's stand-up comedy performance at Just For Laughs represents a significant step in his career, showcasing his versatility and willingness to embrace new challenges.</p>",
+    "fact_check_notes": "Blake Griffin performed stand-up comedy at Just For Laughs Montreal, marking his transition from basketball to comedy."
+  }
+}

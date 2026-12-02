@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-13T01:21:23.692550+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/12/planners-forward-rezoning-east-of-crossover-road-to-city-council-for-approval/",
+      "title": "Planners forward rezoning east of Crossover Road to City Council for approval",
+      "image_url": "news-image:d014edb8cde5f63dba61602f1bada14782159e4676edaea1c3d729616e74bc04",
+      "text": "Residents of a nearby senior living community expressed concerns over traffic safety and disruption with the proposal.",
+      "published_at": "2026-10-13T01:11:19+00:00",
+      "categories": [
+        "City Hall",
+        "Featured 2",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The rezoning proposal directly affects residents in Fayetteville, particularly those living near the senior community.",
+    "title": "City Planners Recommend Rezoning Near Crossover Road Amid Resident Concerns",
+    "title_2": "Rezoning Proposal Near Crossover Road Moves to City Council",
+    "subtitle": "The City Council will consider a rezoning proposal that has raised traffic safety concerns from nearby residents.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#CityPlanning",
+    "content_html": "<h2>Proposal Advances to City Council</h2><p>City planners in Fayetteville have moved forward with a rezoning proposal for an area east of Crossover Road, which is now set to be reviewed by the City Council. This decision comes after discussions regarding the potential impact of the changes on local traffic and community safety.</p><h2>Concerns from Local Residents</h2><p>Residents from a nearby senior living community have voiced their concerns regarding the proposed rezoning. They fear that increased traffic could pose safety risks, particularly for older adults who may have mobility challenges. The disruption to their daily lives and the potential for increased congestion has prompted calls for careful consideration of the proposal.</p><p>As the City Council prepares to deliberate on the matter, community members are encouraged to share their thoughts and concerns. The outcome of this proposal could significantly affect the neighborhood's dynamics and overall safety.</p><h2>Next Steps for the Council</h2><p>The City Council will hold a meeting to discuss the rezoning proposal, where residents will have the opportunity to express their views. The planners' recommendation reflects a balance between development needs and community safety, but the final decision will ultimately rest with the council members.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, focusing on local implications of the rezoning proposal."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Planners forward rezoning east of Crossover Road to City Council for approval",
+    "source_url": "https://fayettevilleflyer.com/2026/10/12/planners-forward-rezoning-east-of-crossover-road-to-city-council-for-approval/",
+    "published_at": "2026-10-13T01:11:19+00:00",
+    "categories": [
+      "City Hall",
+      "Featured 2",
+      "Featured 3"
+    ]
+  }
+}

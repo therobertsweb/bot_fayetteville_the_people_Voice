@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-21T19:29:19.236196+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/21/frost-fest-winter-beer-festival-to-return-feb-6/",
+      "title": "Frost Fest winter beer festival to return Feb. 6",
+      "image_url": "news-image:e07b905b9b598fed0ea50da9f6f9af5f9e591f89e0e207e33121582119f04b46",
+      "text": "Mark your calendar for a beer festival. Frost Fest, an annual winter beer festival organized by Fossil Cove Brewing Co., will take place on Saturday, Feb. 6, 2027, outside the Washington County Fairgrounds in Fayetteville. The event will feature craft beer selections from over 60 regional breweries, according to organizers, along with live music, food",
+      "published_at": "2026-10-21T19:28:34+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is organized by a local brewery and takes place in Fayetteville.",
+    "title": "Frost Fest Winter Beer Festival Set for February 6 in Fayetteville",
+    "title_2": "Mark Your Calendars for Frost Fest 2027",
+    "subtitle": "Fossil Cove Brewing Co. will host the annual Frost Fest beer festival featuring over 60 breweries.",
+    "tag_1": "#FrostFest",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>Annual Celebration of Craft Beer</h2><p>Fayetteville is gearing up for the return of Frost Fest, an annual winter beer festival organized by Fossil Cove Brewing Co. This popular event will take place on Saturday, February 6, 2027, outside the Washington County Fairgrounds, promising a day filled with craft beer, live music, and delicious food.</p><p>Attendees can look forward to sampling a wide variety of craft beers from over 60 regional breweries. This festival not only showcases local talent but also highlights the vibrant craft beer scene in Northwest Arkansas.</p><h2>Live Music and Local Food</h2><p>In addition to the extensive beer offerings, Frost Fest will feature live music, creating a festive atmosphere for all attendees. Local food vendors will also be on-site, providing a range of culinary options to complement the beer selections.</p><p>As the event date approaches, organizers encourage residents and visitors alike to mark their calendars for this exciting celebration of community and craft brewing. Frost Fest is expected to draw beer enthusiasts from across the region, making it a highlight of Fayetteville's winter events.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata regarding the Frost Fest event."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Frost Fest winter beer festival to return Feb. 6",
+    "source_url": "https://fayettevilleflyer.com/2026/10/21/frost-fest-winter-beer-festival-to-return-feb-6/",
+    "published_at": "2026-10-21T19:28:34+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-21T22:47:19.204585+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "appearances": 29,
+    "change": 183,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-21T22:43:07.779543+00:00",
+    "links": {
+      "article": "https://www.consumerreports.org/issue/food-safety",
+      "bing": "https://www.bing.com/search?q=Safer%2C+Healthier+Food&cc=US",
+      "news": "https://www.bing.com/news/search?q=Safer%2C+Healthier+Food&cc=US"
+    },
+    "publisher": "Consumer Reports",
+    "query": "Safer, Healthier Food",
+    "score": 183
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Safer%2C+Healthier+Food&geo=US",
+  "sources": [
+    {
+      "url": "https://www.consumerreports.org/issue/food-safety",
+      "title": "Food Safety - Consumer Reports",
+      "image_url": "news-image:e6b0697920588104ff61c89af6ed2e6ad0d8f2fe0f6369701ed83b819b5382c8",
+      "text": "Suggested Searches Recent Searches Suggested Searches Product Ratings Resources Chat With AskCR Resources The payment for your account couldn't be processed or you've canceled your account with us. We don’t recognize that sign in. Your username maybe be your email address. Passwords are 6-20\n                characters with at least one number and letter. We still don’t recognize that sign in. Retrieve your username. Reset your password. *Required *Required Forgot username or password ? or We couldn't sign you in with {provider}. Please try again, or use your email and password. Connect using Google or Apple. Your email must match the one on your CR account. By using Apple or Google sign-in I agree to Consumer Reports' Privacy Policy and User Agreement . Take Advantage of CR's Bill Negotiator Stop overpaying on your monthly expenses. Consumer Reports is helping to make sure that the food you eat is safe and healthy, and that you have the information you need to make the best food choices. Free from health risks due to contaminants, such as salmonella and heavy metals. Grown, raised, and processed in ways that are safe, healthy, and transparent. Clearly, accurately, and meaningfully labeled, so you know what you are eating. Subject to clear rules and standards that are enforced by regulators looking out for our best interests. Free from health risks due to contaminants, such as salmonella and heavy metals. Grown, raised, and processed in ways that are safe, healthy, and transparent. Clearly, accurately, and meaningfully labeled, so you know what you are eating. Subject to clear rules and standards that are enforced by regulators looking out for our best interests. Retrieving Content... Retrieving Content..."
+    }
+  ],
+  "draft": {
+    "title": "Consumer Reports Advocates for Safer, Healthier Food Choices",
+    "title_2": "Consumer Reports Pushes for Food Safety Standards",
+    "subtitle": "Consumer Reports emphasizes the importance of safe food practices and transparent labeling to protect public health.",
+    "tag_1": "#FoodSafety",
+    "tag_2": "#HealthyEating",
+    "content_html": "<p>Consumer Reports is actively working to ensure that the food available to consumers is safe and healthy. The organization highlights the need for food to be free from harmful contaminants, such as salmonella and heavy metals, which pose significant health risks.</p><p>Moreover, Consumer Reports advocates for food that is grown, raised, and processed in ways that prioritize safety and transparency. This includes the necessity for clear and accurate labeling, allowing consumers to make informed choices about what they eat. The organization also calls for strict enforcement of regulations to protect public interests.</p><p>For more information on food safety and healthy eating practices, visit Consumer Reports.</p>",
+    "fact_check_notes": "The analysis is based on the information provided by Consumer Reports regarding food safety and health standards.",
+    "_url": "source-e6b0697920588104ff61c89af6ed2e6ad0d8f2fe"
+  }
+}

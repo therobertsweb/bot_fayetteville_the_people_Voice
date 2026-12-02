@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-14T22:11:59.322542+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/14/30-mile-trek-to-bolster-awareness-donations-for-nonprofit-to-combat-homelessness/",
+      "title": "30-mile trek to bolster awareness, donations for nonprofit to combat homelessness",
+      "image_url": "news-image:105af50e7dd942f85d558e7a124f9b41c9571e36e87762641491c5813139a45e",
+      "text": "FAYETTEVILLE — Community members will embark on a more than 30-mile journey on foot to help promote awareness and fundraising for a local nonprofit combating homelessness. New Beginnings, with its microshelter campus on 19th Street serving residents who have experienced chronic homelessness, will hold its second annual pilgrimage from Bentonville to Fayetteville starting Thursday (Oct.",
+      "published_at": "2026-10-14T22:09:39+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event directly involves Fayetteville residents and a local nonprofit addressing homelessness.",
+    "title": "Fayetteville Community to Walk 30 Miles for Homelessness Awareness",
+    "title_2": "Local Pilgrimage Aims to Support New Beginnings Nonprofit",
+    "subtitle": "A 30-mile walk from Bentonville to Fayetteville will raise funds and awareness for New Beginnings, a nonprofit dedicated to combating homelessness.",
+    "tag_1": "#HomelessnessAwareness",
+    "tag_2": "#NewBeginnings",
+    "content_html": "<h2>Community Walk to Support Local Nonprofit</h2><p>Fayetteville residents are gearing up for a significant event aimed at raising awareness and funds for homelessness. This Thursday, community members will set out on a 30-mile trek from Bentonville to Fayetteville, supporting New Beginnings, a nonprofit organization dedicated to helping those experiencing chronic homelessness.</p><p>The walk, now in its second year, is designed to draw attention to the ongoing challenges faced by individuals without stable housing. Participants will make their way to New Beginnings' microshelter campus located on 19th Street in Fayetteville, which provides essential services and support to residents in need.</p><h2>Details of the Pilgrimage</h2><p>The pilgrimage will kick off on Thursday morning, with walkers encouraged to join at various points along the route. Organizers hope to engage the community not only in fundraising but also in conversations about homelessness and the resources available to those affected.</p><p>New Beginnings has been a vital resource in the area, offering shelter and support services that help individuals transition out of homelessness. The funds raised during this event will directly support their programs and initiatives, making a tangible difference in the lives of many.</p><p>As the event approaches, community members are invited to participate, whether by walking the full distance or joining for a portion of the journey. The goal is to foster a sense of solidarity and commitment to addressing homelessness in Fayetteville.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which includes verified details about the event and its purpose."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "30-mile trek to bolster awareness, donations for nonprofit to combat homelessness",
+    "source_url": "https://fayettevilleflyer.com/2026/10/14/30-mile-trek-to-bolster-awareness-donations-for-nonprofit-to-combat-homelessness/",
+    "published_at": "2026-10-14T22:09:39+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

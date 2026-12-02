@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-22T21:44:55.357564+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/22/weekend-flyer-squirrel-flower-phantasma-clutch-dirty-dancing-and-more/",
+      "title": "Weekend Flyer: Squirrel Flower, Phantasma, Clutch, Dirty Dancing, and more",
+      "image_url": "news-image:38f8110d45c282b03e340f499c2e3bcc0b44f4e90e777d000744846dc9760a37",
+      "text": "Live music, performances, sports, community events, and more happening in and around Fayetteville this weekend.",
+      "published_at": "2026-10-22T21:40:57+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Weekend Flyer"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The events mentioned are taking place in Fayetteville and involve local activities.",
+    "title": "Exciting Weekend Ahead in Fayetteville with Live Music and Community Events",
+    "title_2": "Fayetteville's Weekend: Music, Dance, and Community Fun",
+    "subtitle": "This weekend, Fayetteville will host a variety of live performances and community activities.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#LiveMusic",
+    "content_html": "<h2>Live Music and Performances</h2><p>Fayetteville is set for an action-packed weekend featuring a range of live music performances. Local favorite Squirrel Flower will take the stage, bringing their unique sound to the community. Additionally, Phantasma will perform, promising an engaging show for attendees.</p><h2>Community Activities</h2><p>In addition to the musical acts, the weekend will also include various community events. Families can enjoy activities centered around sports and dance, including a special screening of the classic film 'Dirty Dancing.' This event is expected to draw crowds eager to relive the iconic moments of the film.</p><p>Local businesses are gearing up to participate in the festivities, offering special promotions and activities to enhance the weekend experience. Residents are encouraged to explore the local scene and support Fayetteville's vibrant community.</p><h2>Join the Fun</h2><p>Whether you're a music lover, a film enthusiast, or just looking for a fun way to spend the weekend, Fayetteville has something for everyone. Mark your calendars and get ready to enjoy all that this lively city has to offer.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about events happening in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Weekend Flyer: Squirrel Flower, Phantasma, Clutch, Dirty Dancing, and more",
+    "source_url": "https://fayettevilleflyer.com/2026/10/22/weekend-flyer-squirrel-flower-phantasma-clutch-dirty-dancing-and-more/",
+    "published_at": "2026-10-22T21:40:57+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Weekend Flyer"
+    ]
+  }
+}

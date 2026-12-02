@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-20T09:35:02.995345+00:00",
+  "category": "business",
+  "trend": {
+    "query": "TikTok staff raised child safety alarms. Court records show executives failed to act",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/20/nx-s1-6005809/tiktok-child-safety-money-laundering"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/20/nx-s1-6005809/tiktok-child-safety-money-laundering",
+      "title": "TikTok staff raised child safety alarms. Court records show executives failed to act",
+      "text": "Published: 2026-10-20T05:00:00-04:00. Feed description: The warnings surfaced in a trove of unreported court records. \"I have been fighting about fixing this for months with people who didn't think the harms are severe enough,\" wrote one executive.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=TikTok+staff+raised+child+safety+alarms.+Court+records+show+executives+failed+to+act&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/20/nx-s1-6005809/tiktok-child-safety-money-laundering",
+      "title": "TikTok staff raised child safety alarms. Court records show executives failed to act",
+      "text": "Published: 2026-10-20T05:00:00-04:00. Feed description: The warnings surfaced in a trove of unreported court records. \"I have been fighting about fixing this for months with people who didn't think the harms are severe enough,\" wrote one executive.",
+      "image_url": "news-image:720b42ad4da2fa015cfbc1e628c5b63104814dd8239daec7683fe7633f81c6fe"
+    }
+  ],
+  "draft": {
+    "title": "TikTok staff raised child safety alarms. Court records show executives failed to act",
+    "title_2": "TikTok Executives Ignored Child Safety Concerns, Court Records Reveal",
+    "subtitle": "Internal warnings from TikTok staff about child safety were overlooked by executives, according to newly uncovered court documents.",
+    "tag_1": "#ChildSafety",
+    "tag_2": "#TikTok",
+    "content_html": "<p>Recent court records have revealed that TikTok employees raised significant concerns regarding child safety on the platform. Despite these warnings, executives reportedly did not take adequate action to address the issues. One executive expressed frustration, stating they had been advocating for changes for months, but others did not perceive the risks as serious enough.</p><p>This situation highlights ongoing challenges in ensuring the safety of young users on social media platforms. The lack of response from leadership raises questions about the prioritization of user safety versus business interests.</p><p>For more information, visit <a href=\"https://www.npr.org/2026/10/20/nx-s1-6005809/tiktok-child-safety-money-laundering\">NPR</a>.</p>",
+    "fact_check_notes": "The analysis is based on court records and statements from TikTok executives regarding child safety concerns.",
+    "_url": "source-720b42ad4da2fa015cfbc1e628c5b63104814dd8"
+  }
+}

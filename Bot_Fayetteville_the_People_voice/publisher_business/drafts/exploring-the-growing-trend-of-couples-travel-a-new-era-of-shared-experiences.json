@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-03T07:36:07.726818+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "appearances": 18,
+    "change": 135,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-03T07:31:45.468577+00:00",
+    "links": {
+      "article": "https://www.cntraveler.com/inspiration/couples-travel",
+      "bing": "https://www.bing.com/search?q=Couples+Travel&cc=US",
+      "news": "https://www.bing.com/news/search?q=Couples+Travel&cc=US"
+    },
+    "publisher": "Condé Nast Traveler",
+    "query": "Couples Travel",
+    "score": 135
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Couples+Travel&geo=US",
+  "sources": [
+    {
+      "url": "https://www.cntraveler.com/inspiration/couples-travel",
+      "title": "Couples Travel",
+      "image_url": "https://media.cntraveler.com/photos/54be7342f026e0d339fb6a3d/16:9/w_1280,c_limit/once-upon-a-honeymoon-film.jpg",
+      "text": "Will be used in accordance with our Privacy Policy ."
+    }
+  ],
+  "draft": {
+    "title": "Exploring the Growing Trend of Couples Travel: A New Era of Shared Experiences",
+    "title_2": "The Rise of Couples Travel: Shared Adventures and Experiences",
+    "subtitle": "Couples travel is becoming increasingly popular as partners seek shared experiences and adventures.",
+    "tag_1": "#CouplesTravel",
+    "tag_2": "#TravelTrends",
+    "content_html": "<h2>The Popularity of Couples Travel</h2><p>In recent years, the trend of couples travel has gained significant traction. More partners are choosing to embark on journeys together, seeking to strengthen their relationships through shared experiences.</p><h2>Reasons Behind the Trend</h2><p>Several factors contribute to the rise of couples travel. Many couples are looking for ways to escape their daily routines and create lasting memories together. Travel provides a unique opportunity for partners to bond and explore new environments.</p><p>Additionally, the desire for adventure and exploration is a driving force. Couples are increasingly interested in discovering new cultures, cuisines, and landscapes, which can enhance their connection and understanding of each other.</p><h2>Types of Travel Experiences</h2><p>Couples are engaging in a variety of travel experiences, from romantic getaways to adventurous excursions. Popular destinations often include serene beach resorts, vibrant cities, and scenic nature spots that offer both relaxation and exploration.</p><p>Moreover, many couples are opting for activities that promote teamwork and collaboration, such as hiking, cooking classes, or even volunteering together. These experiences not only create memories but also foster deeper connections.</p><h2>Impact on Relationships</h2><p>Traveling as a couple can have a profound impact on relationships. It allows partners to communicate more effectively, resolve conflicts, and appreciate each other’s company in new settings. The shared challenges and joys of travel can strengthen their bond.</p><p>As couples continue to prioritize travel in their lives, it is clear that this trend reflects a broader desire for connection and adventure in relationships.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed trend of couples travel and its implications for relationships, without specific names, dates, or statistics."
+  }
+}

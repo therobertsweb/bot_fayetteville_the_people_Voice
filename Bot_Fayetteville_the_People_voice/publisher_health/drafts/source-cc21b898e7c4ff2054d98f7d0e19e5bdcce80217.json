@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-14T10:02:07.955856+00:00",
+  "category": "health",
+  "trend": {
+    "query": "These workers help train robots who could one day steal their jobs",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/14/g-s1-146907/these-workers-help-train-robots-who-could-one-day-steal-their-jobs"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/14/g-s1-146907/these-workers-help-train-robots-who-could-one-day-steal-their-jobs",
+      "title": "These workers help train robots who could one day steal their jobs",
+      "text": "Published: 2026-10-14T05:28:47-04:00. Feed description: Factory workers in India are being asked to wear GoPros to record the way they do their jobs. The ultimate goal is to train robots to take over. Will it work?",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=These+workers+help+train+robots+who+could+one+day+steal+their+jobs&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/14/g-s1-146907/these-workers-help-train-robots-who-could-one-day-steal-their-jobs",
+      "title": "These workers help train robots who could one day steal their jobs",
+      "text": "Published: 2026-10-14T05:28:47-04:00. Feed description: Factory workers in India are being asked to wear GoPros to record the way they do their jobs. The ultimate goal is to train robots to take over. Will it work?",
+      "image_url": "news-image:cc21b898e7c4ff2054d98f7d0e19e5bdcce802175d83a688c152bcb8d2576c86"
+    }
+  ],
+  "draft": {
+    "title": "These workers help train robots who could one day steal their jobs",
+    "title_2": "Workers Train Robots That May Replace Them",
+    "subtitle": "Factory workers in India are using GoPros to document their tasks, aiming to train robots for future automation.",
+    "tag_1": "#Automation",
+    "tag_2": "#JobSecurity",
+    "content_html": "<p>In a significant shift towards automation, factory workers in India are being equipped with GoPro cameras to record their work processes. This initiative is part of a broader effort to develop robots capable of performing these tasks independently. The implications of this technology raise concerns about job security for these workers, as the ultimate goal is to create machines that can take over their roles.</p><p>The use of wearable cameras allows for detailed analysis of human work patterns, which can then be translated into programming for robotic systems. While this approach aims to enhance efficiency and productivity, it also poses questions about the future of employment in industries heavily reliant on manual labor.</p><p>As automation continues to advance, the balance between technological progress and job preservation remains a critical topic for discussion among workers, employers, and policymakers alike.</p>",
+    "fact_check_notes": "The article discusses the use of GoPros by factory workers in India for training robots, highlighting concerns about job displacement due to automation.",
+    "_url": "source-cc21b898e7c4ff2054d98f7d0e19e5bdcce80217"
+  }
+}

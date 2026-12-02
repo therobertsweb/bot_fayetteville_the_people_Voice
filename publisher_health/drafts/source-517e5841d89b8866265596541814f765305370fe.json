@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-18T23:12:31.359500+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 14,
+    "change": 140,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-18T22:55:10.703942+00:00",
+    "links": {
+      "article": "https://www.zdnet.com/health/apple-health-ios-27-3-ai-features-compatible-iphones/",
+      "bing": "https://www.bing.com/search?q=5+new+Apple+Health+AI+features+to+try+in+iOS+27.3+%E2%80%93+if+your+iPhone+qualifies&cc=US",
+      "news": "https://www.bing.com/news/search?q=5+new+Apple+Health+AI+features+to+try+in+iOS+27.3+%E2%80%93+if+your+iPhone+qualifies&cc=US"
+    },
+    "publisher": "ZDNET",
+    "query": "5 new Apple Health AI features to try in iOS 27.3 – if your iPhone qualifies",
+    "score": 140
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=5+new+Apple+Health+AI+features+to+try+in+iOS+27.3+%E2%80%93+if+your+iPhone+qualifies&geo=US",
+  "sources": [
+    {
+      "url": "https://www.zdnet.com/health/apple-health-ios-27-3-ai-features-compatible-iphones/",
+      "title": "5 new Apple Health features you should try in iOS 27.3 - if your phone qualifies - ZDNET",
+      "image_url": "news-image:517e5841d89b8866265596541814f765305370fe8da060c20fca6e04b5d3d57d",
+      "text": "/ trending today Our gifting experts are obsessively searching for holiday gifts that are unique, thoughtful and suitable for any budget. Apple's redesigned Health app arrives in December with some major upgrades, but not every iPhone will get the full experience. November 18, 2026, 1:00 pm ET Apple is kicking off a new and improved Health app next month with the release of iOS 27.3. Instead of just recording and displaying your health-related stats, the app will tap into Apple Intelligence to analyze the data and dispense advice on how to improve your health and fitness. But that reliance on AI means you’ll need the right type of iPhone to enjoy all the benefits. Also: Apple could build its AI health chatbot from this study – how to enroll Here are five helpful new features built into the app, along with what you’ll need to access them. More from ZDNET First up, the app will offer suggestions based on data from different sources. For example, it might advise you to go for a walk at a nearby park if it detects that you’re not getting enough exercise. It may show you articles and videos about sleep if it finds that you’re not well-rested. It could also highlight possible conditions based on your lab and test results. You can easily view these recommendations from the Insights screen. Also: Health is Tim Cook’s defining legacy – and your Apple Watch proves it A new feature called Health Age compares your physical health to your actual age to show how you’re doing. The analysis draws on certain stats and lab data, such as your resting heart rate, sleep, heart rate variability (HRV), cholesterol, and A1C (average blood glucose levels), to deliver a health age, which may differ from your chronological age. The results can show you areas that may be of concern or that you need to focus on. Also: Apple Watch Series 12 review: Finally, the health tracker I’ve been waiting for With a new feature called Movement Evaluations and an iPhone and Apple Watch, the Health app can assess your flexibility, strength, balance, VO2 max (maximum oxygen absorption), and overall movement. You perform a physical routine while your iPhone “watches” you via the camera. Using built-in AI, the app will provide audio and visual feedback in real-time to tell you how you’re faring. Apple promises that the analysis is performed on your device without recording, storing, or sharing the video. The new app will be able to correlate your test results with data collected by your iPhone and Apple Watch to give you a more comprehensive picture of your health. Plus, Apple and Quest Diagnostics have teamed up to offer people in the US an optional $119 bloodwork panel that covers more than 50 biomarkers to scan for different health and medical conditions. Also: I tested the Apple Watch Series 12 heart-rate claims against my gold-standard Polar strap Normally, you need an Apple Fitness+ subscription to fire up workout videos to help you exercise. But the new Health app will come with its own comprehensive set of training videos. Available from the Insights section, a series of strength exercise videos are designed to help you build your body strength. The videos cover all the key areas of your body to give you a full workout. Some of the new features, such as the strength videos, will be available to all iPhone users. But the ones that rely on AI will run only on phones that support Apple Intelligence. That means you’ll need an iPhone 15 Pro or Pro Max, any iPhone 16 or 17, an iPhone 18 Pro or Pro Max, an iPhone Air, or an iPhone Duo. Please accept cookies to view the comments powered by Disqus."
+    }
+  ],
+  "draft": {
+    "title": "5 New Apple Health Features to Try in iOS 27.3 – If Your iPhone Qualifies",
+    "title_2": "New Apple Health Features in iOS 27.3 Require Compatible iPhones",
+    "subtitle": "Apple's upcoming Health app update in iOS 27.3 introduces AI-driven features, but compatibility is limited to newer iPhone models.",
+    "tag_1": "#AppleHealth",
+    "tag_2": "#iOS273",
+    "content_html": "<p>Apple is set to launch a redesigned Health app with iOS 27.3, featuring five new AI-driven functionalities aimed at enhancing user health and fitness. However, not all iPhones will support these advanced features, which rely on Apple Intelligence.</p><p>Among the new offerings, the app will provide personalized suggestions based on user data, such as recommending outdoor activities if exercise levels are low. Another feature, Health Age, will compare users' physical health metrics with their chronological age, highlighting areas for improvement. Additionally, Movement Evaluations will assess physical capabilities through a routine monitored by the iPhone camera, providing real-time feedback without storing video data.</p><p>Furthermore, Apple has partnered with Quest Diagnostics to offer a bloodwork panel for $119, analyzing over 50 health biomarkers. While some features, like strength training videos, will be accessible to all iPhone users, AI-dependent functionalities will only be available on select models, including the iPhone 15 Pro and newer versions.</p><p>For more details, visit the source: <a href=\"https://www.zdnet.com/health/apple-health-ios-27-3-ai-features-compatible-iphones/\">ZDNET</a>.</p>",
+    "fact_check_notes": "The article accurately summarizes the new features of the Apple Health app in iOS 27.3, including their functionalities and compatibility requirements.",
+    "_url": "source-517e5841d89b8866265596541814f765305370fe"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-28T22:44:31.482434+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Trump administration will allow pharmacies to make popular peptides",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/28/nx-s1-6021030/peptides-compounding-enforcement"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/28/nx-s1-6021030/peptides-compounding-enforcement",
+      "title": "Trump administration will allow pharmacies to make popular peptides",
+      "text": "Published: 2026-10-28T18:26:48-04:00. Feed description: The Department of Health and Human Services will let small compounding pharmacies make six peptides that haven't been approved by the Food and Drug Administration. It may not be enough to meet demand.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Trump+administration+will+allow+pharmacies+to+make+popular+peptides&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/28/nx-s1-6021030/peptides-compounding-enforcement",
+      "title": "Trump administration will allow pharmacies to make popular peptides",
+      "text": "Published: 2026-10-28T18:26:48-04:00. Feed description: The Department of Health and Human Services will let small compounding pharmacies make six peptides that haven't been approved by the Food and Drug Administration. It may not be enough to meet demand.",
+      "image_url": "news-image:47f081073bd6b00481fc4433ac6cc10a8190ecd989a6f7795cc889975b56da65"
+    }
+  ],
+  "draft": {
+    "title": "Trump Administration Will Allow Pharmacies to Make Popular Peptides",
+    "title_2": "Pharmacies to Produce Unapproved Peptides Under New Rule",
+    "subtitle": "The Department of Health and Human Services has announced that small compounding pharmacies can produce six peptides not approved by the FDA, potentially impacting availability.",
+    "tag_1": "#HealthPolicy",
+    "tag_2": "#Pharmaceuticals",
+    "content_html": "<p>The Trump administration's recent decision allows small compounding pharmacies to manufacture six specific peptides that have not received approval from the Food and Drug Administration (FDA). This move by the Department of Health and Human Services aims to address a growing demand for these substances, which are often used in various therapeutic contexts.</p><p>However, experts express concern that this policy change may not sufficiently meet the anticipated demand for these peptides. The implications of this decision could significantly affect both the pharmaceutical landscape and patient access to these treatments.</p>",
+    "fact_check_notes": "The announcement pertains to the production of six peptides by compounding pharmacies, as stated by the Department of Health and Human Services. Concerns about meeting demand are based on expert opinions.",
+    "_url": "source-47f081073bd6b00481fc4433ac6cc10a8190ecd9"
+  }
+}

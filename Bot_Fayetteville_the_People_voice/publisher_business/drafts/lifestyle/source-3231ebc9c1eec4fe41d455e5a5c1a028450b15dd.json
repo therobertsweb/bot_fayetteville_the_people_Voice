@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-15T15:20:05.171072+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "Inside a Chicago home, a photographer documents the life her family built",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/sections/the-picture-show/2026/10/15/nx-s1-6000095/chicago-family-immigrant-life-documentary-photography"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/sections/the-picture-show/2026/10/15/nx-s1-6000095/chicago-family-immigrant-life-documentary-photography",
+      "title": "Inside a Chicago home, a photographer documents the life her family built",
+      "text": "Published: 2026-10-15T11:00:15-04:00. Feed description: For eight years, photographer Jennifer Teresa Villanueva has documented her Mexican American family's everyday life in Chicago, capturing intimate moments of love, labor and sacrifice.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Inside+a+Chicago+home%2C+a+photographer+documents+the+life+her+family+built&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/sections/the-picture-show/2026/10/15/nx-s1-6000095/chicago-family-immigrant-life-documentary-photography",
+      "title": "Inside a Chicago home, a photographer documents the life her family built",
+      "text": "Published: 2026-10-15T11:00:15-04:00. Feed description: For eight years, photographer Jennifer Teresa Villanueva has documented her Mexican American family's everyday life in Chicago, capturing intimate moments of love, labor and sacrifice.",
+      "image_url": "news-image:3231ebc9c1eec4fe41d455e5a5c1a028450b15dd350cc5731710c71a299decc9"
+    }
+  ],
+  "draft": {
+    "title": "Inside a Chicago home, a photographer documents the life her family built",
+    "title_2": "Photographer Captures Family Life in Chicago",
+    "subtitle": "For eight years, Jennifer Teresa Villanueva has documented her Mexican American family's daily experiences in Chicago, highlighting love, labor, and sacrifice.",
+    "tag_1": "#Photography",
+    "tag_2": "#FamilyLife",
+    "content_html": "<p>Photographer Jennifer Teresa Villanueva has spent the last eight years capturing the essence of her Mexican American family's life in Chicago. Through her lens, she reveals the intimate moments that define their everyday experiences, showcasing themes of love, labor, and sacrifice.</p><p>Villanueva's work not only documents her family's journey but also reflects the broader immigrant experience in the United States. Her photographs serve as a testament to the resilience and strength of families navigating life in a new country.</p><p>By focusing on personal narratives, Villanueva invites viewers to connect with the universal themes of family and community, making her work both relatable and poignant.</p>",
+    "fact_check_notes": "The article is based on the work of photographer Jennifer Teresa Villanueva, who has documented her family's life in Chicago for eight years. The themes of love, labor, and sacrifice are central to her photography.",
+    "_url": "source-3231ebc9c1eec4fe41d455e5a5c1a028450b15dd"
+  }
+}

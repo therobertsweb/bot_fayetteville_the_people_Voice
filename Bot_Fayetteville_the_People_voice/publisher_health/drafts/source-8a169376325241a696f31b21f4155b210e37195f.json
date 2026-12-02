@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-21T09:41:46.891867+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Actor Christina Applegate says she was misdiagnosed with multiple sclerosis",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/21/nx-s1-6009382/actor-christina-applegate-says-she-was-misdiagnosed-with-multiple-sclerosis"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/21/nx-s1-6009382/actor-christina-applegate-says-she-was-misdiagnosed-with-multiple-sclerosis",
+      "title": "Actor Christina Applegate says she was misdiagnosed with multiple sclerosis",
+      "text": "Published: 2026-10-21T04:42:30-04:00. Feed description: Actor Christina Applegate revealed she was misdiagnosed with multiple sclerosis. NPR's A Martínez speaks with neurologist Michael Kornberg about how MS can be misdiagnosed.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Actor+Christina+Applegate+says+she+was+misdiagnosed+with+multiple+sclerosis&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/21/nx-s1-6009382/actor-christina-applegate-says-she-was-misdiagnosed-with-multiple-sclerosis",
+      "title": "Actor Christina Applegate says she was misdiagnosed with multiple sclerosis",
+      "text": "Published: 2026-10-21T04:42:30-04:00. Feed description: Actor Christina Applegate revealed she was misdiagnosed with multiple sclerosis. NPR's A Martínez speaks with neurologist Michael Kornberg about how MS can be misdiagnosed.",
+      "image_url": "news-image:8a169376325241a696f31b21f4155b210e37195f78f4458579f3e0c9aaf4fb09"
+    }
+  ],
+  "draft": {
+    "title": "Actor Christina Applegate says she was misdiagnosed with multiple sclerosis",
+    "title_2": "Christina Applegate reveals misdiagnosis of multiple sclerosis",
+    "subtitle": "Christina Applegate disclosed that she was previously misdiagnosed with multiple sclerosis, prompting discussions about the complexities of MS diagnosis.",
+    "tag_1": "#Health",
+    "tag_2": "#MultipleSclerosis",
+    "content_html": "<p>Actor Christina Applegate recently shared that she had been misdiagnosed with multiple sclerosis (MS). This revelation has sparked conversations about the challenges and complexities involved in diagnosing MS, a condition that can often mimic other illnesses.</p><p>In an interview, neurologist Michael Kornberg discussed the nuances of MS diagnosis, emphasizing that symptoms can overlap with various other conditions, leading to potential misdiagnoses. Applegate's experience highlights the importance of thorough medical evaluations and second opinions in the diagnostic process.</p><p>As awareness grows around such misdiagnoses, it underscores the need for continued education and research in neurology to improve diagnostic accuracy for patients.</p>",
+    "fact_check_notes": "Christina Applegate's misdiagnosis of multiple sclerosis is confirmed, along with expert commentary on the complexities of MS diagnosis.",
+    "_url": "source-8a169376325241a696f31b21f4155b210e37195f"
+  }
+}

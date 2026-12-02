@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-02T11:00:55.549860+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 2,
+    "change": 16,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-02T09:59:40.723424+00:00",
+    "links": {
+      "article": "https://www.sun-sentinel.com/2026/09/29/netherlands-shinyhunters/",
+      "bing": "https://www.bing.com/search?q=Dutch+police+arrest+suspected+member+of+ShinyHunters%2C+hacking+group+that+claimed+to+breach+FBI+jobs+site&cc=US",
+      "news": "https://www.bing.com/news/search?q=Dutch+police+arrest+suspected+member+of+ShinyHunters%2C+hacking+group+that+claimed+to+breach+FBI+jobs+site&cc=US"
+    },
+    "publisher": "Sun Sentinel",
+    "query": "Dutch police arrest suspected member of ShinyHunters, hacking group that claimed to breach FBI jobs site",
+    "score": 16
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Dutch+police+arrest+suspected+member+of+ShinyHunters%2C+hacking+group+that+claimed+to+breach+FBI+jobs+site&geo=US",
+  "sources": [
+    {
+      "url": "https://www.sun-sentinel.com/2026/09/29/netherlands-shinyhunters/",
+      "title": "Dutch police arrest suspected member of ShinyHunters, hacking group that claimed to breach FBI jobs site",
+      "image_url": "https://www.sun-sentinel.com/wp-content/uploads/2026/09/FBI_Director_Congress_37794_f74338.jpg?w=2000&h=1333",
+      "text": "Daily e-Edition Evening e-Edition Trending: By MIKE CORDER THE HAGUE, Netherlands (AP) — Dutch police said Tuesday that they have arrested a suspected member of the ShinyHunters hacker group that has been held responsible for a string of serious data breaches, and accused the man of trying to arrange two murders. Police said they arrested a 24-year-old man from Amsterdam on Sept. 15 who is “suspected of playing a role in the hacker group ShinyHunters. The man is also suspected of attempted solicitation of two murders.” Police said the suspicion of trying to arrange two murders was linked to information found on the suspect’s laptop but “is not related to the investigation into ShinyHunters.” ShinyHunters last week claimed to have breached the FBI’s jobs website . The hacker group said it had stolen “very sensitive data” belonging to thousands of agents and applicants and that it had compromised the bureau’s jobs website. FBI Director Kash Patel took to X to highlight the arrest in the Netherlands. “This morning @FBI and our partners the Dutch National Police are announcing the arrest of one of the alleged leaders of ShinyHunters – a global cybercrime and threat actor group linked to cyberattacks in the United States, the Netherlands, and around the world,” he said. “In coordination with FBI investigators the Dutch High-Tech Crime Unit arrested the suspect under Dutch law,” he added. “As we speak FBI teams are actively working with partners to obtain and execute more leads in the ongoing investigation based on this arrest.” The Dutch police statement announcing the arrest did not mention the FBI hack or coordination with American law enforcement. Dutch detectives seized data storage devices during their probe and were investigating their contents and said they did not rule out more arrests. “Arresting cybercrime suspects is a key intervention in our broad-based fight against this type of crime,” said Stan Duijf, the Dutch police official responsible for tackling cybercrime. “The ShinyHunters group is responsible for a large number of victims, both in the Netherlands and abroad. It is gratifying that we have been able to arrest a suspect in the investigation into this group.” A court in Rotterdam on Tuesday ordered the suspect held for a further 90 days. Last Wednesday, the FBI said it was “actively and aggressively investigating” a claimed hack of the FBIJobs.gov portal. A message that circulated online from ShinyHunters claimed responsibility. “We have compromised the FBI. We hold very sensitive data on almost ALL FBI Agents and individuals who filed an application with the FBI for a job,” said the ShinyHunters message, which was directed to Patel and Brett Leatherman, the assistant director in charge of the bureau’s cyber division. The claims could not immediately be verified. In its message, ShinyHunters said it would give the bureau one week to correct or remove what it said were false allegations contained in an FBI public advisory from May that described the organization as a “cyber criminal group specializing in large-scale data breaches and extortion.”"
+    }
+  ],
+  "draft": {
+    "title": "Dutch police arrest suspected member of ShinyHunters, hacking group that claimed to breach FBI jobs site",
+    "title_2": "Arrest of ShinyHunters Suspect Highlights Ongoing Cybercrime Challenges",
+    "subtitle": "A 24-year-old man from Amsterdam has been arrested for alleged involvement with the ShinyHunters hacking group, which recently claimed a breach of the FBI's jobs website.",
+    "tag_1": "#Cybercrime",
+    "tag_2": "#DataSecurity",
+    "content_html": "<h2>Arrest of Suspected Hacker</h2><p>On September 15, Dutch police arrested a 24-year-old man from Amsterdam, believed to be associated with the ShinyHunters hacking group. This group has been linked to numerous significant data breaches globally.</p><p>The arrest was part of a broader investigation into cybercrime, with authorities emphasizing the importance of apprehending individuals involved in such activities. The suspect is also accused of attempting to arrange two murders, a claim that arose from evidence found on his laptop, although this aspect is not directly related to the ShinyHunters investigation.</p><h2>Claims of FBI Breach</h2><p>ShinyHunters recently asserted that they had breached the FBI's jobs website, claiming to have obtained sensitive information about numerous FBI agents and job applicants. This assertion has raised alarms about the security of federal job application processes.</p><p>FBI Director Kash Patel acknowledged the arrest, indicating that it was part of a coordinated effort between the FBI and the Dutch National Police. He noted that the FBI is actively pursuing further leads in connection with this case.</p><h2>Ongoing Investigations</h2><p>Following the arrest, Dutch authorities seized data storage devices for further examination, suggesting that additional arrests could occur as the investigation unfolds. The Dutch police have underscored the significance of tackling cybercrime, which poses risks to both national and international security.</p><p>While the claims made by ShinyHunters regarding the FBI breach remain unverified, the situation underscores the persistent threat posed by cybercriminal organizations. The FBI has stated that it is aggressively investigating the alleged hack, reflecting the urgency of addressing such security breaches.</p>",
+    "fact_check_notes": "The article reports on the arrest of a suspect linked to ShinyHunters and their claims of breaching the FBI jobs site. The context includes the suspect's additional allegations and the ongoing investigation by both Dutch and American authorities."
+  }
+}

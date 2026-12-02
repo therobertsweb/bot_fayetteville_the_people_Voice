@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-17T22:07:51.530220+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "query": "Friends reconnect through YouTube reaction videos",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/17/nx-s1-6006269/friends-reconnect-through-youtube-reaction-videos"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6006269/friends-reconnect-through-youtube-reaction-videos",
+      "title": "Friends reconnect through YouTube reaction videos",
+      "text": "Published: 2026-11-17T16:50:37-05:00. Feed description: Two friends reconnect through their love of music. One of them suffered a head trauma that affected his memory. So he's hearing every song for the first time all over again. And it's all on YouTube.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Friends+reconnect+through+YouTube+reaction+videos&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6006269/friends-reconnect-through-youtube-reaction-videos",
+      "title": "Friends reconnect through YouTube reaction videos",
+      "text": "Published: 2026-11-17T16:50:37-05:00. Feed description: Two friends reconnect through their love of music. One of them suffered a head trauma that affected his memory. So he's hearing every song for the first time all over again. And it's all on YouTube.",
+      "image_url": "news-image:7e42ab0c7449d3d50515c6d45fbc36f6d7caa33994eaf397b017e4ac62bdd606"
+    }
+  ],
+  "draft": {
+    "title": "Friends reconnect through YouTube reaction videos",
+    "title_2": "Friends Reunite via YouTube Music Reactions",
+    "subtitle": "Two friends bond over music on YouTube, with one rediscovering songs after a head injury.",
+    "tag_1": "#YouTube",
+    "tag_2": "#MusicReactions",
+    "content_html": "<p>In a heartwarming story, two friends have found a unique way to reconnect through YouTube reaction videos centered on music. One of the friends, who experienced a head trauma, is rediscovering songs as if he is hearing them for the first time. This shared experience not only strengthens their friendship but also highlights the power of music in healing and connection.</p><p>The videos showcase their reactions and discussions, allowing viewers to witness the joy of rediscovery and the emotional impact of music. This trend of using social media platforms for personal connections underscores how technology can foster relationships, even in challenging circumstances.</p><p>For more details, visit the full article on NPR.</p>",
+    "fact_check_notes": "The analysis is based on the NPR article detailing how two friends use YouTube to reconnect through music, particularly focusing on one friend's experience with memory loss due to a head injury.",
+    "_url": "source-7e42ab0c7449d3d50515c6d45fbc36f6d7caa339"
+  }
+}

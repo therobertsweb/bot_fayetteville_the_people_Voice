@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-10-29T21:15:05.759576+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/29/zelli-pasta-plans-sandwich-shop-market-near-gulley-park/",
+      "title": "Zelli Pasta plans sandwich shop, market near Gulley Park",
+      "image_url": "news-image:77191553243bc513976a17980309799ccd24f480465596a52809c2310b75a962",
+      "text": "Springdale-based Zelli Pasta is planning to open a sandwich shop and specialty market in the former Township Baptist Church building near Gulley Park.",
+      "published_at": "2026-10-29T21:13:46+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Food & Drink"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The new sandwich shop and market will be located near Gulley Park, directly impacting Fayetteville residents.",
+    "title": "Zelli Pasta to Open Sandwich Shop and Market Near Gulley Park",
+    "title_2": "New Dining Option Coming to Gulley Park Area",
+    "subtitle": "Zelli Pasta, based in Springdale, is set to transform the former Township Baptist Church into a sandwich shop and specialty market.",
+    "tag_1": "#FayettevilleEats",
+    "tag_2": "#LocalBusiness",
+    "content_html": "<h2>New Venture in Fayetteville</h2><p>Zelli Pasta, a popular name in the local food scene, is expanding its offerings with plans to open a sandwich shop and specialty market in Fayetteville. The new establishment will be located in the former Township Baptist Church building, situated conveniently near Gulley Park.</p><p>This new venture aims to provide residents with a unique dining experience, focusing on fresh ingredients and artisanal sandwiches. The addition of a specialty market will also allow customers to purchase high-quality ingredients and products, enhancing the local food culture.</p><h2>Community Impact</h2><p>The location near Gulley Park is strategic, as it attracts both locals and visitors who frequent the park for recreational activities. Zelli Pasta's new shop is expected to become a popular spot for families and individuals looking for a quick bite or a leisurely meal.</p><p>As the project progresses, many in the community are eager to see how this new establishment will contribute to the vibrant atmosphere of the area. With its focus on quality and community engagement, Zelli Pasta is poised to make a significant impact in Fayetteville's dining landscape.</p>",
+    "fact_check_notes": "The article is based on the announcement of Zelli Pasta's new location, which is confirmed to be in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Zelli Pasta plans sandwich shop, market near Gulley Park",
+    "source_url": "https://fayettevilleflyer.com/2026/10/29/zelli-pasta-plans-sandwich-shop-market-near-gulley-park/",
+    "published_at": "2026-10-29T21:13:46+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Food & Drink"
+    ]
+  }
+}

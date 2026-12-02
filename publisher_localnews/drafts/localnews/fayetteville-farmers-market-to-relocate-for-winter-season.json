@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-25T21:08:20.949573+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/23/fayetteville-farmers-market-announces-new-home-for-winter-market/",
+      "title": "Fayetteville Farmers’ Market announces new home for winter market",
+      "image_url": "",
+      "text": "The Fayetteville Farmers' Market will have a new home for the holidays (and for the rest of the winter months) this year.",
+      "published_at": "2026-09-23T19:49:57+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the Fayetteville Farmers' Market, which directly impacts the local community.",
+    "title": "Fayetteville Farmers' Market to Relocate for Winter Season",
+    "title_2": "New Venue for Fayetteville Farmers' Market Winter Market",
+    "subtitle": "This winter, the Fayetteville Farmers' Market will move to a new location to accommodate holiday shoppers and vendors.",
+    "tag_1": "#FayettevilleFarmersMarket",
+    "tag_2": "#LocalEvents",
+    "content_html": "<h2>New Location for Winter Market</h2><p>The Fayetteville Farmers' Market is set to relocate for the upcoming winter season, providing a fresh venue for both vendors and shoppers. This change aims to enhance the shopping experience during the colder months, especially as the holiday season approaches.</p><h2>What to Expect</h2><p>Shoppers can look forward to a variety of local produce, handmade goods, and seasonal treats at the new location. The market will continue to support local farmers and artisans, ensuring that residents have access to fresh and unique products throughout the winter.</p><h2>Community Impact</h2><p>This move is expected to foster a stronger sense of community as residents gather to support local businesses during the winter months. The Fayetteville Farmers' Market has long been a staple in the community, and this new home will help maintain its vibrant atmosphere even as temperatures drop.</p>",
+    "fact_check_notes": "The article is based on the announcement of the Fayetteville Farmers' Market's new winter location, which is a relevant local news topic."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville Farmers’ Market announces new home for winter market",
+    "source_url": "https://fayettevilleflyer.com/2026/09/23/fayetteville-farmers-market-announces-new-home-for-winter-market/",
+    "published_at": "2026-09-23T19:49:57+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

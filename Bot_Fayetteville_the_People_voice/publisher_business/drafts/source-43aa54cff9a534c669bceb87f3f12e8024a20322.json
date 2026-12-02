@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-17T18:09:19.654079+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Huang says he'd be \"honored\" to return to Nvidia as he agrees to testify to Congress",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/17/nx-s1-6044213/jensen-huang-nvidia-congress"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6044213/jensen-huang-nvidia-congress",
+      "title": "Huang says he'd be \"honored\" to return to Nvidia as he agrees to testify to Congress",
+      "text": "Published: 2026-11-17T12:36:31-05:00. Feed description: The former Nvidia CEO's comments come as some in Silicon Valley have tried to argue that Huang was pushed out of the company too quickly amid a swirl of national security scandals.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Huang+says+he%27d+be+%22honored%22+to+return+to+Nvidia+as+he+agrees+to+testify+to+Congress&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/17/nx-s1-6044213/jensen-huang-nvidia-congress",
+      "title": "Huang says he'd be \"honored\" to return to Nvidia as he agrees to testify to Congress",
+      "text": "Published: 2026-11-17T12:36:31-05:00. Feed description: The former Nvidia CEO's comments come as some in Silicon Valley have tried to argue that Huang was pushed out of the company too quickly amid a swirl of national security scandals.",
+      "image_url": "news-image:43aa54cff9a534c669bceb87f3f12e8024a20322717bf9531f9fdadcaea2f831"
+    }
+  ],
+  "draft": {
+    "title": "Huang says he'd be \"honored\" to return to Nvidia as he agrees to testify to Congress",
+    "title_2": "Huang expresses willingness to return to Nvidia amid congressional testimony",
+    "subtitle": "Former Nvidia CEO Jensen Huang has agreed to testify before Congress, expressing his willingness to return to the company amid discussions of his abrupt departure.",
+    "tag_1": "#Nvidia",
+    "tag_2": "#Congress",
+    "content_html": "<p>Jensen Huang, the former CEO of Nvidia, has stated he would be \"honored\" to return to the company as he prepares to testify before Congress. His comments come at a time when discussions are ongoing regarding his departure from Nvidia, with some in Silicon Valley suggesting that he was removed too hastily amid various national security concerns.</p><p>Huang's testimony is expected to shed light on the circumstances surrounding his exit and the broader implications for the tech industry, particularly in relation to national security issues that have recently come under scrutiny.</p>",
+    "fact_check_notes": "Huang's willingness to testify and comments about returning to Nvidia are confirmed. The context of his departure and the surrounding national security issues are noted but not detailed.",
+    "_url": "source-43aa54cff9a534c669bceb87f3f12e8024a20322"
+  }
+}

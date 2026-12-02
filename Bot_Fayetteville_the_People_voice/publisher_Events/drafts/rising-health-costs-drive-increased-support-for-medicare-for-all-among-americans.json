@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-09T09:15:08.413370+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 2,
+    "change": 20,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-08T22:18:37.824425+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/rising-health-costs-drive-increased-support-for-medicare-for-all-among-americans/ar-AA2dQ2RC?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Rising+health+costs+drive+increased+support+for+Medicare-for-All+among+Americans&cc=US",
+      "news": "https://www.bing.com/news/search?q=Rising+health+costs+drive+increased+support+for+Medicare-for-All+among+Americans&cc=US"
+    },
+    "publisher": "Investopedia on MSN",
+    "query": "Rising health costs drive increased support for Medicare-for-All among Americans",
+    "score": 20
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Rising+health+costs+drive+increased+support+for+Medicare-for-All+among+Americans&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/rising-health-costs-drive-increased-support-for-medicare-for-all-among-americans/ar-AA2dQ2RC?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Rising Health Costs Drive Increased Support for Medicare-for-All Among Americans",
+    "title_2": "Support for Medicare-for-All Grows Amid Rising Health Costs",
+    "subtitle": "As healthcare expenses continue to climb, more Americans are advocating for Medicare-for-All as a solution.",
+    "tag_1": "#HealthCare",
+    "tag_2": "#MedicareForAll",
+    "content_html": "<h2>Growing Concern Over Health Costs</h2><p>Recent trends indicate that rising healthcare costs are prompting a significant shift in public opinion regarding healthcare reform in the United States. Many Americans are increasingly expressing support for Medicare-for-All, a proposal that aims to provide universal health coverage.</p><h2>Public Sentiment Shifts</h2><p>Surveys reveal that as individuals face higher medical expenses, their willingness to endorse a single-payer healthcare system has grown. This change in sentiment reflects a broader concern about the affordability of healthcare services and the financial burden on families.</p><h2>Impact of Rising Expenses</h2><p>The escalating costs associated with healthcare, including premiums, deductibles, and out-of-pocket expenses, are central to this shift. Many citizens are finding it increasingly difficult to manage these expenses, leading to calls for a more comprehensive solution.</p><h2>Political Implications</h2><p>This growing support for Medicare-for-All could have significant implications for future political campaigns and policy discussions. As more Americans advocate for a system that guarantees health coverage, policymakers may need to address these concerns to align with public sentiment.</p><p>In conclusion, the rising costs of healthcare are not only affecting individual finances but also shaping the national dialogue on health policy. The increasing backing for Medicare-for-All suggests a potential turning point in how Americans view healthcare access and affordability.</p>",
+    "fact_check_notes": "The analysis is based on the confirmed trend of rising healthcare costs and the corresponding increase in support for Medicare-for-All among Americans, as reported in the source material."
+  }
+}

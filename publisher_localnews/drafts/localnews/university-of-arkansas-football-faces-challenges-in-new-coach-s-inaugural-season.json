@@ -1,0 +1,41 @@
+{
+  "created_at": "2026-09-30T08:27:11.999645+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/29/hogs-face-uphill-climb-in-silverfields-first-season/",
+      "title": "Hogs face uphill climb in Silverfield’s first season",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/hogfans-arkraz.jpg",
+      "text": "It’s clear now there was not going to be a quick turnaround at Arkansas no matter who accepted the job last fall because of the NIL situation.",
+      "published_at": "2026-09-29T13:29:11+00:00",
+      "categories": [
+        "Featured 2",
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the University of Arkansas football team's challenges, which directly impacts Fayetteville residents and the local sports community.",
+    "title": "University of Arkansas Football Faces Challenges in New Coach's Inaugural Season",
+    "title_2": "Hogs Struggle in Coach Silverfield's First Year",
+    "subtitle": "The Arkansas Razorbacks are navigating a difficult season amid ongoing NIL challenges.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#CollegeFootball",
+    "content_html": "<h2>Struggles on the Field</h2><p>The University of Arkansas football team, known as the Razorbacks, is currently facing significant challenges in the first season under head coach Silverfield. As the team attempts to build momentum, it has become evident that a quick turnaround is unlikely, primarily due to the complexities surrounding Name, Image, and Likeness (NIL) agreements.</p><h2>NIL Impact on Recruitment</h2><p>The NIL landscape has transformed college athletics, and the Razorbacks are feeling the effects. The recruitment process has become more competitive, with many programs leveraging NIL deals to attract top talent. This situation has made it difficult for Arkansas to secure the recruits needed to enhance their performance on the field.</p><h2>Community Support</h2><p>Despite the hurdles, the Fayetteville community continues to rally behind the Razorbacks. Local fans remain hopeful that with time, Coach Silverfield can implement his vision and lead the team to success. The support from the community is crucial as the team navigates this challenging season.</p>",
+    "fact_check_notes": "The article is based on the challenges faced by the University of Arkansas football team, which is relevant to Fayetteville as it is the home of the university and its sports programs."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Hogs face uphill climb in Silverfield’s first season",
+    "source_url": "https://fayettevilleflyer.com/2026/09/29/hogs-face-uphill-climb-in-silverfields-first-season/",
+    "published_at": "2026-09-29T13:29:11+00:00",
+    "categories": [
+      "Featured 2",
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

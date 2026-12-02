@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-08T10:01:47.828234+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 2,
+    "change": 20,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-08T08:42:38.983870+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/sports/general/wwe-reportedly-puts-hold-on-the-site-of-wrestlemania-45-in-2029/ar-AA2dMtFo?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=WWE+reportedly+puts+hold+on+the+site+of+WrestleMania+45+in+2029&cc=US",
+      "news": "https://www.bing.com/news/search?q=WWE+reportedly+puts+hold+on+the+site+of+WrestleMania+45+in+2029&cc=US"
+    },
+    "publisher": "Sports Illustrated on MSN",
+    "query": "WWE reportedly puts hold on the site of WrestleMania 45 in 2029",
+    "score": 20
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=WWE+reportedly+puts+hold+on+the+site+of+WrestleMania+45+in+2029&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/sports/general/wwe-reportedly-puts-hold-on-the-site-of-wrestlemania-45-in-2029/ar-AA2dMtFo?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "WWE reportedly puts hold on the site of WrestleMania 45 in 2029",
+    "title_2": "WWE Secures Venue for WrestleMania 45",
+    "subtitle": "WWE has reportedly placed a hold on a venue for WrestleMania 45, scheduled for 2029, indicating early planning for the event.",
+    "tag_1": "#WrestleMania",
+    "tag_2": "#WWE",
+    "content_html": "<h2>WWE's Strategic Planning for WrestleMania 45</h2><p>World Wrestling Entertainment (WWE) has taken a significant step in its event planning by reportedly placing a hold on a venue for WrestleMania 45, which is set to take place in 2029. This move reflects WWE's long-term vision for one of its flagship events.</p><h2>Implications of Venue Selection</h2><p>The choice of venue is crucial for WrestleMania, as it not only impacts ticket sales but also the overall experience for fans. WWE typically selects locations that can accommodate large crowds and provide a memorable atmosphere.</p><p>By securing a venue years in advance, WWE aims to ensure that all logistical aspects are meticulously planned. This includes considerations for seating capacity, accessibility, and local amenities, which are vital for hosting such a large-scale event.</p><h2>Fan Engagement and Expectations</h2><p>Fans of WWE often look forward to WrestleMania as a highlight of the wrestling calendar. The early announcement of the venue may generate excitement and anticipation among the fanbase, encouraging them to plan their attendance well in advance.</p><p>As the event date approaches, WWE is likely to ramp up promotional activities, further engaging fans through various channels. This strategy not only boosts ticket sales but also enhances the overall brand presence of WWE.</p><h2>Conclusion</h2><p>WWE's decision to hold a venue for WrestleMania 45 underscores the organization's commitment to delivering a high-quality event. As details emerge in the coming years, fans can expect a well-organized and thrilling experience in 2029.</p>",
+    "fact_check_notes": "The article confirms WWE's hold on a venue for WrestleMania 45 in 2029 but does not specify the location or further details about the event."
+  }
+}

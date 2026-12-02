@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-19T01:14:20.928428+00:00",
+  "category": "business",
+  "trend": {
+    "appearances": 30,
+    "change": 148,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-11-19T01:13:19.980839+00:00",
+    "links": {
+      "article": "https://seekingalpha.com/article/4967573-blue-owl-technology-finance-dividend-cut-more-than-priced-in",
+      "bing": "https://www.bing.com/search?q=Blue+Owl+Technology+Finance%3A+Dividend+Cut+More+Than+Priced+In&cc=US",
+      "news": "https://www.bing.com/news/search?q=Blue+Owl+Technology+Finance%3A+Dividend+Cut+More+Than+Priced+In&cc=US"
+    },
+    "publisher": "Seeking Alpha",
+    "query": "Blue Owl Technology Finance: Dividend Cut More Than Priced In",
+    "score": 148
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Blue+Owl+Technology+Finance%3A+Dividend+Cut+More+Than+Priced+In&geo=US",
+  "sources": [
+    {
+      "url": "https://seekingalpha.com/article/4967573-blue-owl-technology-finance-dividend-cut-more-than-priced-in",
+      "title": "Blue Owl Technology Finance: Dividend Cut More Than Priced In",
+      "image_url": "news-image:524ee51b9a3a0a8d1207db729adc36aab42b75537a6e1d84b09ea34cf23df0e0",
+      "text": "ryasick/E+ via Getty Images ryasick/E+ via Getty Images Investment firm Blue Owl Technology Finance ( OTF ) remains as undervalued as ever, despite the BDC seeing a material sequential increase in its non-accrual percentage in the third-quarter. Blue Owl Technology Finance is a private credit platform with This article was written by Analystâs Disclosure: I/we have a beneficial long position in the shares of OTF, HTGC, TRIN either through stock ownership, options, or other derivatives. I wrote this article myself, and it expresses my own opinions. I am not receiving compensation for it (other than from Seeking Alpha). I have no business relationship with any company whose stock is mentioned in this article. Seeking Alpha's Disclosure: Past performance is no guarantee of future results. No recommendation or advice is being given as to whether any investment is suitable for a particular investor. Any views or opinions expressed above may not reflect those of Seeking Alpha as a whole. Seeking Alpha is not a licensed securities dealer, broker or US investment adviser or investment bank. Our analysts are third party authors that include both professional investors and individual investors who may not be licensed or certified by any institute or regulatory body."
+    }
+  ],
+  "draft": {
+    "title": "Blue Owl Technology Finance: Dividend Cut More Than Priced In",
+    "title_2": "Blue Owl Technology Finance Faces Dividend Cut Concerns",
+    "subtitle": "Despite a recent increase in non-accruals, Blue Owl Technology Finance remains undervalued, with analysts suggesting the dividend cut is already reflected in the stock price.",
+    "tag_1": "#Finance",
+    "tag_2": "#Investing",
+    "content_html": "<p>Blue Owl Technology Finance, a private credit platform, is currently facing scrutiny following a significant rise in its non-accrual percentage during the third quarter. This increase raises concerns about the company's financial health and its ability to maintain dividend payouts.</p><p>Analysts believe that the anticipated dividend cut has already been factored into the stock's current valuation, suggesting that the market may have overreacted to the news. As a result, some investors view the stock as undervalued, presenting potential buying opportunities for those willing to take on the associated risks.</p><p>For more detailed insights, visit the full article on Seeking Alpha.</p>",
+    "fact_check_notes": "The analysis is based on the recent performance and market perception of Blue Owl Technology Finance, as reported by Seeking Alpha.",
+    "_url": "source-524ee51b9a3a0a8d1207db729adc36aab42b7553"
+  }
+}

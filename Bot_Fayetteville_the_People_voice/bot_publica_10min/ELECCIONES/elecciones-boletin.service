@@ -1,0 +1,16 @@
+[Unit]
+Description=Arkansas Election Desk - boletin (English)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/Desktop/bot_control_panel
+ExecStart=/usr/bin/python3 -u %h/Desktop/bot_control_panel/run_collector_service.py elecciones_boletin
+Restart=on-failure
+RestartSec=300
+UMask=0077
+NoNewPrivileges=true
+
+[Install]
+WantedBy=default.target

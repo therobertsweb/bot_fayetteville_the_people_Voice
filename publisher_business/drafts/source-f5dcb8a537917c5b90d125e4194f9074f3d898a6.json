@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-29T16:14:36.242981+00:00",
+  "category": "business",
+  "trend": {
+    "query": "After a year of uncertainty, Job Corps is making a comeback",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/23/nx-s1-6000392/after-a-year-of-uncertainty-job-corps-is-making-a-comeback"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/23/nx-s1-6000392/after-a-year-of-uncertainty-job-corps-is-making-a-comeback",
+      "title": "After a year of uncertainty, Job Corps is making a comeback",
+      "text": "Published: 2026-10-27T16:19:39-04:00. Feed description: Last year, President Trump ordered more than 100 Job Corps training programs to close to save federal funds. A lawsuit stopped that, and now enrollment is up for \"AI-proof\" trade career training.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=After+a+year+of+uncertainty%2C+Job+Corps+is+making+a+comeback&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/23/nx-s1-6000392/after-a-year-of-uncertainty-job-corps-is-making-a-comeback",
+      "title": "After a year of uncertainty, Job Corps is making a comeback",
+      "text": "Published: 2026-10-27T16:19:39-04:00. Feed description: Last year, President Trump ordered more than 100 Job Corps training programs to close to save federal funds. A lawsuit stopped that, and now enrollment is up for \"AI-proof\" trade career training.",
+      "image_url": "news-image:f5dcb8a537917c5b90d125e4194f9074f3d898a62ddd401c19f82c84190c3e19"
+    }
+  ],
+  "draft": {
+    "title": "After a year of uncertainty, Job Corps is making a comeback",
+    "title_2": "Job Corps sees resurgence in enrollment after closures",
+    "subtitle": "Following a tumultuous year marked by program closures, Job Corps is experiencing a revival in enrollment for trade career training deemed resilient against automation.",
+    "tag_1": "#JobCorps",
+    "tag_2": "#TradeTraining",
+    "content_html": "<p>Job Corps, a federal program aimed at providing vocational training to young people, is witnessing a resurgence after a challenging year. In 2025, over 100 Job Corps training programs were ordered to close by the Trump administration as part of budget cuts. However, a subsequent lawsuit halted these closures, allowing the program to continue.</p><p>As a result, enrollment numbers have begun to rise, particularly in training areas considered 'AI-proof,' which are less likely to be affected by automation. This shift reflects a growing recognition of the importance of equipping young individuals with skills that will remain relevant in the evolving job market.</p>",
+    "fact_check_notes": "The information is based on a report from NPR detailing the recent developments in the Job Corps program and its impact on enrollment.",
+    "_url": "source-f5dcb8a537917c5b90d125e4194f9074f3d898a6"
+  }
+}

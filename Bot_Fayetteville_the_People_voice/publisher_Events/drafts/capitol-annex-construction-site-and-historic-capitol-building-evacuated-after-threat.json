@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-03T09:14:31.589285+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 9,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-03T01:09:29.588800+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/capitol-annex-construction-site-and-historic-capitol-building-evacuated-after-threat/ar-AA2dqOMa?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Capitol+Annex+construction+site+and+historic+Capitol+building+evacuated+after+threat&cc=US",
+      "news": "https://www.bing.com/news/search?q=Capitol+Annex+construction+site+and+historic+Capitol+building+evacuated+after+threat&cc=US"
+    },
+    "publisher": "KCRA Channel 3 on MSN",
+    "query": "Capitol Annex construction site and historic Capitol building evacuated after threat",
+    "score": 9
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Capitol+Annex+construction+site+and+historic+Capitol+building+evacuated+after+threat&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/capitol-annex-construction-site-and-historic-capitol-building-evacuated-after-threat/ar-AA2dqOMa?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Capitol Annex Construction Site and Historic Capitol Building Evacuated After Threat",
+    "title_2": "Evacuation at Capitol Due to Threat",
+    "subtitle": "Authorities evacuated the Capitol Annex and historic Capitol building following a reported threat, ensuring the safety of personnel and visitors.",
+    "tag_1": "#CapitolEvacuation",
+    "tag_2": "#PublicSafety",
+    "content_html": "<h2>Evacuation Protocols Activated</h2><p>On a recent day, the Capitol Annex construction site and the historic Capitol building were evacuated as a precautionary measure following a reported threat. This decision was made to prioritize the safety of all individuals present in the area.</p><h2>Response from Authorities</h2><p>Law enforcement and emergency services responded promptly to the situation. They assessed the threat and implemented necessary safety protocols to ensure that personnel and visitors were evacuated efficiently and safely.</p><h2>Impact on Operations</h2><p>The evacuation disrupted normal operations within the Capitol complex. Staff and visitors were temporarily relocated while authorities conducted their investigation. The swift action taken by officials highlights the importance of preparedness in the face of potential threats.</p><h2>Community Reactions</h2><p>Community members expressed concern over the incident, emphasizing the need for vigilance in public spaces. The evacuation served as a reminder of the ongoing challenges related to security in government buildings.</p><h2>Conclusion</h2><p>As investigations continue, officials are expected to provide updates regarding the nature of the threat and any further actions that may be necessary. The safety of the public remains a top priority for local authorities.</p>",
+    "fact_check_notes": "The article discusses the evacuation of the Capitol Annex and historic Capitol building due to a reported threat, emphasizing safety protocols and community reactions."
+  }
+}

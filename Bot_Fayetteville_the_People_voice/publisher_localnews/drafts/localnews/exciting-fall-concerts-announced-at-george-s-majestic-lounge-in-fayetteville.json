@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-25T21:08:10.908973+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/24/georges-fall-lineup-includes-deerhoof-jude-brothers-big-smith-squirrel-flower-kurt-vile-floozies-and-more/",
+      "title": "George’s fall lineup includes Deerhoof, Jude Brothers, Big Smith, Squirrel Flower, Kurt Vile, Floozies and more",
+      "image_url": "",
+      "text": "Here's what's on tap for this fall at George's Majestic Lounge.",
+      "published_at": "2026-09-24T15:47:55+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses events at George's Majestic Lounge, a prominent venue in Fayetteville.",
+    "title": "Exciting Fall Concerts Announced at George's Majestic Lounge in Fayetteville",
+    "title_2": "Fall Concert Lineup at George's Majestic Lounge",
+    "subtitle": "George's Majestic Lounge reveals an impressive lineup of artists for the upcoming fall season.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#LiveMusic",
+    "content_html": "<h2>Fall Concert Series Kicks Off</h2><p>This fall, George's Majestic Lounge in Fayetteville is set to host a diverse array of musical talent, promising an exciting season for local music lovers. The venue has announced performances from a variety of artists, ensuring there is something for everyone.</p><h2>Featured Artists</h2><p>Among the acts scheduled to perform are the experimental rock band Deerhoof, the folk duo Jude Brothers, and the local favorites Big Smith. Additionally, Squirrel Flower and Kurt Vile are also on the lineup, bringing their unique sounds to the stage. The Floozies will add a lively electronic vibe to the mix, making this fall a memorable one for attendees.</p><h2>Community Engagement</h2><p>George's Majestic Lounge continues to be a cornerstone of Fayetteville's vibrant music scene, attracting both local residents and visitors. The venue's commitment to showcasing a variety of genres supports local artists while also bringing in nationally recognized talent. As the fall season approaches, music enthusiasts are encouraged to check the venue's schedule and secure their tickets early.</p>",
+    "fact_check_notes": "The article is based on the announced fall lineup at George's Majestic Lounge, a key venue in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "George’s fall lineup includes Deerhoof, Jude Brothers, Big Smith, Squirrel Flower, Kurt Vile, Floozies and more",
+    "source_url": "https://fayettevilleflyer.com/2026/09/24/georges-fall-lineup-includes-deerhoof-jude-brothers-big-smith-squirrel-flower-kurt-vile-floozies-and-more/",
+    "published_at": "2026-09-24T15:47:55+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

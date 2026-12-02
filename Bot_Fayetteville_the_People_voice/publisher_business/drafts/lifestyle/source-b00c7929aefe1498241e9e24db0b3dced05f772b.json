@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-18T13:55:03.928038+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "The new Elizabeth Holmes film blends fact, fiction and fraud",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/16/nx-s1-6001834/elizabeth-holmes-nathan-fielder-you-can-see-everything"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/16/nx-s1-6001834/elizabeth-holmes-nathan-fielder-you-can-see-everything",
+      "title": "The new Elizabeth Holmes film blends fact, fiction and fraud",
+      "text": "Published: 2026-10-16T13:05:49-04:00. Feed description: Nathan Fielder's new film about Theranos founder Elizabeth Holmes blurs the lines between reality and fiction. The film can be genuinely gripping — but the truth might not be so ambiguous.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=The+new+Elizabeth+Holmes+film+blends+fact%2C+fiction+and+fraud&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/16/nx-s1-6001834/elizabeth-holmes-nathan-fielder-you-can-see-everything",
+      "title": "The new Elizabeth Holmes film blends fact, fiction and fraud",
+      "text": "Published: 2026-10-16T13:05:49-04:00. Feed description: Nathan Fielder's new film about Theranos founder Elizabeth Holmes blurs the lines between reality and fiction. The film can be genuinely gripping — but the truth might not be so ambiguous.",
+      "image_url": "news-image:b00c7929aefe1498241e9e24db0b3dced05f772b4eab0ed485705ee4f099eb6f"
+    }
+  ],
+  "draft": {
+    "title": "The New Elizabeth Holmes Film Blends Fact, Fiction and Fraud",
+    "title_2": "Elizabeth Holmes Film: A Mix of Reality and Fiction",
+    "subtitle": "Nathan Fielder's film about Theranos founder Elizabeth Holmes intertwines reality and fiction, creating a gripping narrative that raises questions about the truth behind the story.",
+    "tag_1": "#ElizabethHolmes",
+    "tag_2": "#Theranos",
+    "content_html": "<p>Nathan Fielder's latest film explores the controversial figure of Elizabeth Holmes, the founder of Theranos, a company that claimed to revolutionize blood testing. The film is noted for its ability to weave together elements of fact and fiction, creating a narrative that captivates audiences while prompting them to question the veracity of the events depicted.</p><p>As viewers engage with the film, they may find themselves grappling with the complexities of Holmes' story, which is marked by ambition, deception, and the pursuit of innovation. The film's gripping portrayal raises important discussions about the nature of truth in storytelling, particularly in the context of high-stakes business ventures.</p><p>For those interested in the intersection of media and reality, this film serves as a compelling case study on how narratives can be shaped and reshaped, leaving audiences to ponder what is real and what is dramatized.</p>",
+    "fact_check_notes": "The film is directed by Nathan Fielder and focuses on Elizabeth Holmes and Theranos. It blends factual elements with fictional storytelling, prompting discussions about truth in media.",
+    "_url": "source-b00c7929aefe1498241e9e24db0b3dced05f772b"
+  }
+}

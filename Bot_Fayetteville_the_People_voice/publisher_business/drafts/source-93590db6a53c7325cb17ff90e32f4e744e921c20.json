@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-20T10:35:21.056640+00:00",
+  "category": "business",
+  "trend": {
+    "query": "What if an AI bubble bursts — and that accelerates AI job losses?",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/sections/planet-money/2026/10/20/g-s1-148305/what-if-an-ai-bubble-bursts-and-that-accelerates-ai-job-losses"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/sections/planet-money/2026/10/20/g-s1-148305/what-if-an-ai-bubble-bursts-and-that-accelerates-ai-job-losses",
+      "title": "What if an AI bubble bursts — and that accelerates AI job losses?",
+      "text": "Published: 2026-10-20T06:30:00-04:00. Feed description: Research on past recessions suggests downturns can accelerate automation. That raises the specter of a double whammy for workers.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=What+if+an+AI+bubble+bursts+%E2%80%94+and+that+accelerates+AI+job+losses%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/sections/planet-money/2026/10/20/g-s1-148305/what-if-an-ai-bubble-bursts-and-that-accelerates-ai-job-losses",
+      "title": "What if an AI bubble bursts — and that accelerates AI job losses?",
+      "text": "Published: 2026-10-20T06:30:00-04:00. Feed description: Research on past recessions suggests downturns can accelerate automation. That raises the specter of a double whammy for workers.",
+      "image_url": "news-image:93590db6a53c7325cb17ff90e32f4e744e921c2074e87c6927aef983733c529d"
+    }
+  ],
+  "draft": {
+    "title": "What if an AI bubble bursts — and that accelerates AI job losses?",
+    "title_2": "AI Bubble Burst Could Intensify Job Losses",
+    "subtitle": "Research indicates that economic downturns may speed up automation, posing risks for workers amid potential AI bubble collapse.",
+    "tag_1": "#AIJobLosses",
+    "tag_2": "#AutomationImpact",
+    "content_html": "<p>Recent analysis suggests that a potential collapse of the artificial intelligence (AI) sector could lead to significant job losses, particularly as historical data indicates that economic downturns often accelerate the adoption of automation technologies. This phenomenon raises concerns about a dual impact on the workforce, where both a recession and an AI bubble burst could exacerbate unemployment rates.</p><p>As businesses seek to cut costs during economic hardships, they may increasingly turn to automated solutions, further displacing workers. The implications of such a scenario are profound, as it highlights the vulnerability of jobs in sectors susceptible to automation, especially in times of financial instability.</p><p>Understanding the dynamics of past recessions can provide insight into how current trends in AI might unfold, emphasizing the need for proactive measures to support workers facing potential displacement.</p>",
+    "fact_check_notes": "The analysis is based on research regarding past recessions and their impact on automation, as reported by NPR.",
+    "_url": "source-93590db6a53c7325cb17ff90e32f4e744e921c20"
+  }
+}

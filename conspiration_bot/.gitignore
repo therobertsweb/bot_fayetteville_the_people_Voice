@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+publisher_account.txt
+__pycache__/
+*.pyc
+myproject/
+.venv/
+venv/
+drafts/
+creator_state.json
+*.tmp

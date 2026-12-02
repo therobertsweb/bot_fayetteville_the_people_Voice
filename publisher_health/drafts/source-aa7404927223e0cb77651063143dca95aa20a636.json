@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-10-14T23:13:43.465705+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 7,
+    "change": 70,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-14T19:51:53.054220+00:00",
+    "links": {
+      "article": "https://news.un.org/en/story/2026/10/1168594",
+      "bing": "https://www.bing.com/search?q=Health+workers+tackle+taboos+over+drinking+with+new+AI+tool&cc=US",
+      "news": "https://www.bing.com/news/search?q=Health+workers+tackle+taboos+over+drinking+with+new+AI+tool&cc=US"
+    },
+    "publisher": "UN News",
+    "query": "Health workers tackle taboos over drinking with new AI tool",
+    "score": 70
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Health+workers+tackle+taboos+over+drinking+with+new+AI+tool&geo=US",
+  "sources": [
+    {
+      "url": "https://news.un.org/en/story/2026/10/1168594",
+      "title": "Health workers tackle taboos over drinking with new AI tool",
+      "image_url": "news-image:aa7404927223e0cb77651063143dca95aa20a636bab975e28eaed6f408f8c62a",
+      "text": "Facebook Twitter Print Email A new AI-powered hub for health professionals aims to help identify alcohol-related risks and launch discussions with patients, including the link between drinking and cancer, the World Health Organization (WHO) announced on Wednesday. “Alcohol harm isn’t abstract,” said Dr. Carina Ferreira-Borges, the WHO Europe regional adviser on alcohol. “It can be heart and liver disease. It can be a baby exposed to alcohol before birth. It can be anxiety and depression. It can be a woman who develops breast cancer without ever being told alcohol was a risk.” The launch highlighted the widespread lack of awareness about alcohol-related health risks. “We know screening and brief interventions work, but only if health professionals feel able to use them” she continued. “A doctor or nurse with a few minutes between patients can now ask the hub’s AI assistant how to ask about alcohol consumption and get an answer based on WHO evidence. That makes conversations about alcohol a normal part of care, not an awkward extra.” Only 15 per cent of people surveyed in 14 European Union countries know that alcohol can cause breast cancer, WHO said, adding that it actually causes at least seven types of cancer as well as cardiovascular and liver disease. “Alcohol is so deeply embedded in our cultures and social lives that even doctors and nurses can feel uncomfortable asking patients about it, particularly when the patient has come in for something seemingly unrelated,” said Dr. Ferreira-Borges. “Add time pressures, limited training and uncertainty about how to approach the subject without sounding judgemental and you have a major missed opportunity for prevention.” To address this gap, WHO Europe has launched its new alcohol screening and brief interventions hub , which brings together evidence, guidance and practical tools to help health professionals discuss alcohol-related risks. Health workers can begin with a 10-question screening test to assess a patient’s alcohol-related risk then use the hub’s AI assistant to prepare for a conversation or find relevant guidance. “The science is evolving and keeping up with the evidence on alcohol and its links to more than 200 diseases and health conditions is not always straightforward,” Dr. Ferreira-Borges noted. Alcohol is among the least frequently discussed behavioural risk factors in healthcare, WHO noted, and is raised less often than smoking, physical activity or diet. Many health professionals have been trained to recognise the symptoms associated with heavy drinking, “but not necessarily to understand and communicate the risks associated with more routine consumption”, Dr. Ferreira-Borges continued. “Say they have a patient with high blood pressure or mental health issues, alcohol rarely comes up, even though it can play an important role.” Facebook Twitter Print Email"
+    }
+  ],
+  "draft": {
+    "title": "Health workers tackle taboos over drinking with new AI tool",
+    "title_2": "New AI Tool Helps Health Workers Address Alcohol-Related Risks",
+    "subtitle": "The World Health Organization has launched an AI hub to assist health professionals in discussing alcohol-related health risks with patients, aiming to normalize these critical conversations.",
+    "tag_1": "#Health",
+    "tag_2": "#AlcoholAwareness",
+    "content_html": "<p>The World Health Organization (WHO) has introduced an AI-powered hub designed to assist health professionals in identifying alcohol-related risks and facilitating discussions with patients. This initiative aims to address the significant gap in awareness regarding the health risks associated with alcohol consumption, including its links to various cancers and other serious health conditions.</p><p>Dr. Carina Ferreira-Borges, WHO's regional adviser on alcohol, emphasized the importance of integrating discussions about alcohol into routine healthcare. The AI hub provides health workers with tools, including a 10-question screening test, to assess patients' alcohol consumption and prepare for meaningful conversations. This approach seeks to make discussions about alcohol a standard part of patient care rather than an uncomfortable topic.</p><p>Despite the known risks, including the fact that alcohol can cause at least seven types of cancer, many health professionals feel hesitant to bring up the subject. The WHO's initiative aims to empower healthcare providers with the necessary resources and confidence to address alcohol consumption openly, thereby enhancing preventive care.</p>",
+    "fact_check_notes": "The article is based on a WHO announcement regarding the launch of an AI tool for health professionals to discuss alcohol-related risks. It cites specific statistics and expert opinions from Dr. Carina Ferreira-Borges.",
+    "_url": "source-aa7404927223e0cb77651063143dca95aa20a636"
+  }
+}

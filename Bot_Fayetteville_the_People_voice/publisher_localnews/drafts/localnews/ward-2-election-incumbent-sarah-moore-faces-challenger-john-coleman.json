@@ -1,0 +1,43 @@
+{
+  "created_at": "2026-10-19T12:25:03.175232+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/19/incumbent-moore-faces-coleman-in-bid-to-represent-downtown-fayetteville/",
+      "title": "Incumbent Moore faces Coleman in bid to represent downtown Fayetteville",
+      "image_url": "news-image:da4fb2f54c1bd5585888aa38d931e734a66dce90e344ea65de29d13bd6c9368b",
+      "text": "Sarah Moore, who has represented Ward 2 since 2022, is facing challenger John Coleman, a sustainability engineer.",
+      "published_at": "2026-10-19T12:21:17+00:00",
+      "categories": [
+        "City Hall",
+        "Featured",
+        "Featured 3",
+        "Vote 2026"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses the election for Ward 2 in Fayetteville, directly involving local candidates.",
+    "title": "Ward 2 Election: Incumbent Sarah Moore Faces Challenger John Coleman",
+    "title_2": "Moore and Coleman Compete for Fayetteville's Ward 2 Seat",
+    "subtitle": "Sarah Moore, the current representative for Ward 2, is up against sustainability engineer John Coleman in the upcoming election.",
+    "tag_1": "#FayettevilleElections",
+    "tag_2": "#Ward2",
+    "content_html": "<h2>Election Overview</h2><p>The upcoming election for Ward 2 in Fayetteville is drawing attention as incumbent Sarah Moore seeks to retain her seat against challenger John Coleman. Moore has been serving the ward since 2022 and is known for her active involvement in local issues.</p><h2>Meet the Candidates</h2><p>Sarah Moore has focused her term on community engagement and development initiatives that benefit downtown Fayetteville. Her opponent, John Coleman, brings a background in sustainability engineering, emphasizing environmental issues and sustainable practices in urban planning.</p><p>As the election approaches, both candidates are expected to outline their visions for the future of Ward 2, addressing key topics such as infrastructure, public safety, and community services. Voters will have the opportunity to hear from both candidates at upcoming forums and debates.</p><h2>Community Engagement</h2><p>Residents of Fayetteville are encouraged to participate in the electoral process by attending these events and making their voices heard. The outcome of this election will significantly impact the direction of local policies and initiatives in the ward.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about the candidates and the election context."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Incumbent Moore faces Coleman in bid to represent downtown Fayetteville",
+    "source_url": "https://fayettevilleflyer.com/2026/10/19/incumbent-moore-faces-coleman-in-bid-to-represent-downtown-fayetteville/",
+    "published_at": "2026-10-19T12:21:17+00:00",
+    "categories": [
+      "City Hall",
+      "Featured",
+      "Featured 3",
+      "Vote 2026"
+    ]
+  }
+}

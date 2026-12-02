@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-30T08:33:32.677199+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/29/riley-green-bringing-thats-just-me-tour-to-walmart-amp-in-may-2027/",
+      "title": "Riley Green bringing ‘That’s Just Me Tour’ to Walmart AMP in May 2027",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/rgreen.jpg",
+      "text": "Green is also partnering with schools in communities along the tour.",
+      "published_at": "2026-09-29T12:24:00+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event involves a concert at Walmart AMP, which is a local venue in Fayetteville.",
+    "title": "Riley Green to Perform at Walmart AMP in May 2027 as Part of Nationwide Tour",
+    "title_2": "Riley Green's Tour Stops in Fayetteville Next Year",
+    "subtitle": "Country music artist Riley Green will bring his 'That’s Just Me Tour' to Walmart AMP in May 2027, partnering with local schools along the way.",
+    "tag_1": "#RileyGreen",
+    "tag_2": "#WalmartAMP",
+    "content_html": "<h2>Exciting Concert Announcement for Fayetteville</h2><p>Fayetteville residents can look forward to an exciting performance by country music star Riley Green, who is set to bring his 'That’s Just Me Tour' to the Walmart AMP in May 2027. This highly anticipated concert is part of a larger nationwide tour that showcases Green's latest music and connects with fans across the country.</p><h2>Community Engagement Through Music</h2><p>In addition to his concert, Green is making a significant effort to engage with local communities by partnering with schools along his tour route. This initiative aims to foster a connection between the artist and students, promoting music education and appreciation in the area.</p><p>The Walmart AMP, known for hosting a variety of artists and events, will provide a vibrant setting for this concert, expected to draw a large crowd of country music enthusiasts from Fayetteville and surrounding areas. As details about ticket sales and specific dates are finalized, fans are encouraged to stay tuned for updates.</p><h2>Looking Ahead to May 2027</h2><p>As the date approaches, anticipation will surely build among local fans eager to see Riley Green perform live. This event not only highlights the rich cultural offerings in Fayetteville but also underscores the importance of community involvement in the arts.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about Riley Green's tour and its local connection to Fayetteville through the Walmart AMP venue."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Riley Green bringing ‘That’s Just Me Tour’ to Walmart AMP in May 2027",
+    "source_url": "https://fayettevilleflyer.com/2026/09/29/riley-green-bringing-thats-just-me-tour-to-walmart-amp-in-may-2027/",
+    "published_at": "2026-09-29T12:24:00+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

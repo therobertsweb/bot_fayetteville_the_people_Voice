@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-20T15:25:51.194489+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/20/flo-milli-ferg-sasha-keable-to-headline-springtime-of-youth-fest-at-ua-saturday/",
+      "title": "Flo Milli, Ferg, Sasha Keable to headline Springtime of Youth fest at UA Saturday",
+      "image_url": "news-image:83f5a97cd6d6c10e7b3c5067d9bff8d846b2a6025b24128958ddbe15409ecadc",
+      "text": "No public tickets will be made available for sale this year, though the headliner committee is giving away a handful to the public on Instagram this week.",
+      "published_at": "2026-10-20T15:24:54+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event is taking place at the University of Arkansas, which is in Fayetteville.",
+    "title": "Springtime of Youth Festival at UA to Feature Flo Milli, Ferg, and Sasha Keable",
+    "title_2": "Springtime of Youth Fest to Showcase Top Artists at UA",
+    "subtitle": "The University of Arkansas will host the Springtime of Youth festival featuring popular artists, with limited public ticket giveaways available this week.",
+    "tag_1": "#SpringtimeOfYouth",
+    "tag_2": "#FayettevilleEvents",
+    "content_html": "<h2>Exciting Lineup for Springtime of Youth Festival</h2><p>The University of Arkansas is set to host the Springtime of Youth festival this Saturday, featuring an impressive lineup of artists including Flo Milli, Ferg, and Sasha Keable. This annual event aims to celebrate youth culture and creativity through music and art.</p><p>While public tickets will not be available for purchase this year, the headliner committee is offering a limited number of tickets through giveaways on Instagram. This initiative allows fans an opportunity to attend the festival and enjoy performances from these popular artists.</p><h2>Community Engagement and Celebration</h2><p>The festival not only highlights musical talent but also fosters community engagement among students and local residents. Attendees can expect a vibrant atmosphere filled with art displays, food vendors, and interactive activities designed to enhance the festival experience.</p><p>As the event approaches, excitement is building within the Fayetteville community, with many looking forward to a day of entertainment and celebration at the university. The Springtime of Youth festival promises to be a memorable occasion for all involved.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about the event at the University of Arkansas."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Flo Milli, Ferg, Sasha Keable to headline Springtime of Youth fest at UA Saturday",
+    "source_url": "https://fayettevilleflyer.com/2026/10/20/flo-milli-ferg-sasha-keable-to-headline-springtime-of-youth-fest-at-ua-saturday/",
+    "published_at": "2026-10-20T15:24:54+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source": "Northwest Arkansas Democrat-Gazette",
+  "source_domain": "www.nwaonline.com",
+  "region_terms": ["fayetteville", "springdale", "bentonville", "rogers", "bella vista", "siloam springs", "prairie grove", "farmington", "eureka springs", "berryville", "huntsville", "northwest arkansas", "washington county", "benton county", "madison county", "carroll county"],
+  "lookback_days": 7,
+  "max_sentencing_drafts": 3,
+  "max_roundup_items": 8,
+  "roundup_enabled": true,
+  "send_to_drafts": true,
+  "draft_photo_link": "/static/assets/img/180x180.png"
+}

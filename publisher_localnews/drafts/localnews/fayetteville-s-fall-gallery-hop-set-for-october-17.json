@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-10-13T17:04:08.650611+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/10/13/fall-fayetteville-gallery-hop-to-visit-eight-local-galleries-oct-17/",
+      "title": "Fall Fayetteville Gallery Hop to visit eight local galleries Oct. 17",
+      "image_url": "news-image:81334eeaf7e2fb52a0681f2928b317a506d27ed4bc7b29b701e54859852e658e",
+      "text": "A self-guided tour visiting eight local art galleries is coming up in Fayetteville.",
+      "published_at": "2026-10-13T17:03:34+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The event directly involves local galleries and the Fayetteville community.",
+    "title": "Fayetteville's Fall Gallery Hop Set for October 17",
+    "title_2": "Explore Local Art at the Fall Gallery Hop",
+    "subtitle": "A self-guided tour of eight art galleries in Fayetteville is scheduled for October 17.",
+    "tag_1": "#FayettevilleArt",
+    "tag_2": "#GalleryHop",
+    "content_html": "<h2>Discover Local Talent</h2><p>Fayetteville residents and visitors are invited to participate in the Fall Fayetteville Gallery Hop on October 17. This self-guided tour will showcase eight local art galleries, providing a unique opportunity to explore the vibrant art scene in the city.</p><h2>Participating Galleries</h2><p>Each gallery will feature a variety of artworks from local artists, allowing attendees to appreciate diverse styles and mediums. This event not only highlights the creativity within the community but also supports local artists by encouraging art appreciation and sales.</p><h2>Plan Your Visit</h2><p>Participants can start their tour at any of the featured galleries, making it easy to tailor the experience to their interests. The Gallery Hop is a perfect way to spend an afternoon, whether you're an art enthusiast or simply looking to enjoy a cultural outing in Fayetteville.</p>",
+    "fact_check_notes": "The article is based on the upcoming Fall Gallery Hop event, which is confirmed to involve local galleries in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fall Fayetteville Gallery Hop to visit eight local galleries Oct. 17",
+    "source_url": "https://fayettevilleflyer.com/2026/10/13/fall-fayetteville-gallery-hop-to-visit-eight-local-galleries-oct-17/",
+    "published_at": "2026-10-13T17:03:34+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

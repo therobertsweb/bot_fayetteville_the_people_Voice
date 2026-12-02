@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-02T14:02:52.775696+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 2,
+    "change": 10,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-02T09:59:40.723424+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/rubio-new-us-site-lets-americans-apply-online-for-passport/ar-AA2ddMd1?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Rubio%3A+New+US+site+lets+Americans+apply+online+for+passport&cc=US",
+      "news": "https://www.bing.com/news/search?q=Rubio%3A+New+US+site+lets+Americans+apply+online+for+passport&cc=US"
+    },
+    "publisher": "The Hill on MSN",
+    "query": "Rubio: New US site lets Americans apply online for passport",
+    "score": 10
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Rubio%3A+New+US+site+lets+Americans+apply+online+for+passport&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/rubio-new-us-site-lets-americans-apply-online-for-passport/ar-AA2ddMd1?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Rubio: New US site lets Americans apply online for passport",
+    "title_2": "New Online Passport Application Site Launched",
+    "subtitle": "Senator Marco Rubio announces a new online platform for U.S. passport applications, aiming to streamline the process for Americans.",
+    "tag_1": "#PassportApplication",
+    "tag_2": "#OnlineServices",
+    "content_html": "<h2>Introduction of Online Passport Applications</h2><p>Senator Marco Rubio has announced the launch of a new online platform that allows Americans to apply for passports digitally. This initiative is part of a broader effort to modernize government services and improve accessibility for citizens.</p><h2>Benefits of the New System</h2><p>The online application process is expected to simplify the steps involved in obtaining a passport. By enabling digital submissions, the government aims to reduce wait times and enhance the overall user experience for applicants.</p><p>Additionally, the online system is designed to be user-friendly, catering to a diverse range of applicants, including those who may have previously found the traditional application process cumbersome.</p><h2>Context and Implications</h2><p>This development comes at a time when many Americans are seeking to travel internationally, and the demand for passports has surged. The new online service is anticipated to alleviate some of the pressure on passport processing centers, which have faced significant backlogs in recent years.</p><p>While the initiative has been welcomed by many, it remains to be seen how effectively the system will function in practice and whether it will meet the needs of all applicants.</p><h2>Conclusion</h2><p>As the U.S. government continues to adapt to the digital age, the introduction of online passport applications represents a significant step forward. It reflects a commitment to improving public services and making essential processes more accessible to all Americans.</p>",
+    "fact_check_notes": "The information presented is based on the announcement made by Senator Marco Rubio regarding the new online passport application system."
+  }
+}

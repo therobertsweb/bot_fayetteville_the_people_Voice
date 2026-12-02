@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-10-15T03:14:44.230652+00:00",
+  "category": "Entertainment",
+  "trend": {
+    "appearances": 40,
+    "change": 241,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-15T03:03:29.648498+00:00",
+    "links": {
+      "article": "https://www.bostonglobe.com/2026/10/14/arts/girls-reunion-lena-dunham/",
+      "bing": "https://www.bing.com/search?q=%E2%80%98Girls%E2%80%99+returns+to+a+different+world.+Can+it+be+the+voice+of+a+new+generation%3F&cc=US",
+      "news": "https://www.bing.com/news/search?q=%E2%80%98Girls%E2%80%99+returns+to+a+different+world.+Can+it+be+the+voice+of+a+new+generation%3F&cc=US"
+    },
+    "publisher": "The Boston Globe",
+    "query": "‘Girls’ returns to a different world. Can it be the voice of a new generation?",
+    "score": 241
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=%E2%80%98Girls%E2%80%99+returns+to+a+different+world.+Can+it+be+the+voice+of+a+new+generation%3F&geo=US",
+  "sources": [
+    {
+      "url": "https://www.bostonglobe.com/2026/10/14/arts/girls-reunion-lena-dunham/",
+      "title": "‘Girls’ returns to a different world. Can it be the voice of a new generation? - The Boston Globe",
+      "image_url": "news-image:655d981af53161b1e62835fe6e8cbabc669304ed3ecd745b7ce08826f945cd5c",
+      "text": "Fourteen years ago, the aspiring writer Hannah Horvath explained to her parents that she just might be the voice of her generation — or at least “a voice of a generation.” It’s still the most-often quoted line from “Girls,” resonant in its vague sense of diminished expectations. Now Hannah, her voice, her creator Lena Dunham, and her show are coming back. HBO announced that “Girls“ will return for a five-episode encore, with production commencing next year. That means further adventures with Hannah (Dunham), Marnie (Allison Williams), Jessa (Jemima Kirke), Shoshanna (Zosia Mamet), and Elijah (Andrew Rannells). The core cast filmed a teaser together announcing their return, with Dunham confirming everyone’s attendance (and arriving a bit later to her meeting than Williams did). Adam Driver went off and became a movie star, so he won’t be back; judging from what Dunham had to say about his on-set behavior in her memoir “Famesick,” it doesn’t sound like he’d be welcome anyway. The series last aired in 2017. “Girls” returns to a much different world than the one in which it arrived. The characters are now bona fide adult beings, no longer post-collegians. TV is now dominated by streaming, though HBO remains a behemoth. A bracingly candid portrait of young 21st-century women, “Girls” began years before #MeToo became a global movement, and before a presidential candidate was elected — twice — after bragging about grabbing women by their genitals. The challenge will be making the return of “Girls” feel like more than a mere reunion. It doesn’t have to be as fresh as the original, but it can’t be yesterday’s news. It has to be new — and speak to a new generation. Watch the teaser with the cast for the reunion series below. Chris Vognar can be reached at chris.vognar@globe.com . Follow him on Instagram at @chrisvognar and on Bluesky at chrisvognar.bsky.social."
+    }
+  ],
+  "draft": {
+    "title": "‘Girls’ returns to a different world. Can it be the voice of a new generation?",
+    "title_2": "‘Girls’ Set for Return Amid Changing Cultural Landscape",
+    "subtitle": "HBO's 'Girls' is making a comeback with a five-episode encore, bringing its characters into a transformed societal context since its last airing in 2017.",
+    "tag_1": "#GirlsReunion",
+    "tag_2": "#HBO",
+    "content_html": "<p>HBO has announced that the acclaimed series 'Girls' will return for a five-episode encore, with production set to begin next year. The original cast, including Lena Dunham, Allison Williams, Jemima Kirke, Zosia Mamet, and Andrew Rannells, will reprise their roles, while Adam Driver will not return due to his successful film career.</p><p>Since its last episode aired in 2017, the cultural landscape has shifted significantly. The characters, once navigating their post-college lives, are now established adults. The series, which initially provided a candid look at young women in the 21st century, faces the challenge of resonating with a new generation while reflecting contemporary issues that have emerged since its original run.</p><p>As 'Girls' prepares for its return, it must find a way to connect with audiences in a world that has changed dramatically, especially in light of movements like #MeToo and evolving societal norms.</p><p>For more details, watch the teaser featuring the cast's announcement of the reunion.</p>",
+    "fact_check_notes": "The article confirms the return of 'Girls' for a five-episode series, the involvement of the original cast, and the cultural context shift since its last airing. No speculative or unverifiable information was included.",
+    "_url": "source-655d981af53161b1e62835fe6e8cbabc669304ed"
+  }
+}

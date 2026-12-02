@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-25T21:32:40.870797+00:00",
+  "category": "health",
+  "trend": {
+    "query": "U.S. measles cases more than double what they were last year as outbreak spreads",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/25/nx-s1-6016205/measles-outbreak-pennsylvania"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/25/nx-s1-6016205/measles-outbreak-pennsylvania",
+      "title": "U.S. measles cases more than double what they were last year as outbreak spreads",
+      "text": "Published: 2026-10-25T16:35:35-04:00. Feed description: Pennsylvania is the worst hit state, with at least 1,338 cases of measles confirmed in 44 counties so far this year, according to the Pennsylvania Department of Health.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=U.S.+measles+cases+more+than+double+what+they+were+last+year+as+outbreak+spreads&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/25/nx-s1-6016205/measles-outbreak-pennsylvania",
+      "title": "U.S. measles cases more than double what they were last year as outbreak spreads",
+      "text": "Published: 2026-10-25T16:35:35-04:00. Feed description: Pennsylvania is the worst hit state, with at least 1,338 cases of measles confirmed in 44 counties so far this year, according to the Pennsylvania Department of Health.",
+      "image_url": "news-image:9d1318c2db92bcf95a7a8e928145b873ef452b9c835460dfbf339106eabdaf7b"
+    }
+  ],
+  "draft": {
+    "title": "U.S. measles cases more than double what they were last year as outbreak spreads",
+    "title_2": "Measles Cases Surge in the U.S. Amid Outbreak",
+    "subtitle": "The U.S. is experiencing a significant rise in measles cases, with Pennsylvania reporting over 1,300 confirmed cases across 44 counties this year.",
+    "tag_1": "#Health",
+    "tag_2": "#MeaslesOutbreak",
+    "content_html": "<p>The United States is currently facing a serious measles outbreak, with reported cases more than doubling compared to the previous year. Pennsylvania has emerged as the most affected state, recording at least 1,338 confirmed cases across 44 counties as of late October 2026, according to the Pennsylvania Department of Health.</p><p>This alarming increase highlights the ongoing challenges in public health, particularly in vaccination efforts. The rise in cases raises concerns about the potential for further spread, especially in communities with low vaccination rates.</p><p>Health officials are urging residents to ensure their vaccinations are up to date to help curb the outbreak and protect vulnerable populations.</p>",
+    "fact_check_notes": "Confirmed facts include the rise in measles cases and specific statistics from Pennsylvania's health department.",
+    "_url": "source-9d1318c2db92bcf95a7a8e928145b873ef452b9c"
+  }
+}

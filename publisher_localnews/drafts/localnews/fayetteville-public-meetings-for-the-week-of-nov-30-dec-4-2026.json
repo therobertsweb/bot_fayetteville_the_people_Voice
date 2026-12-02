@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-12-02T02:36:06.482478+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/30/fayetteville-public-meetings-nov-30-dec-4-2026/",
+      "title": "Fayetteville public meetings: Nov. 30-Dec. 4, 2026",
+      "image_url": "news-image:a62df6ab85f7139c71f3b6c66f2f46de8c5bd4ba4cd1e1f04da33b5f7700731b",
+      "text": "City Council, Special Advertising and Promotion Commission, Urban Forestry Advisory Board and more.",
+      "published_at": "2026-11-30T14:37:09+00:00",
+      "categories": [
+        "Featured 3",
+        "Public Meetings"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The item is a Fayetteville public meetings schedule, directly about Fayetteville city government and its boards and commissions.",
+    "title": "Fayetteville public meetings for the week of Nov. 30-Dec. 4, 2026",
+    "title_2": "Fayetteville public meetings: Nov. 30-Dec. 4, 2026",
+    "subtitle": "City Council, Special Advertising and Promotion Commission, Urban Forestry Advisory Board and other panels are scheduled to meet this week in Fayetteville.",
+    "tag_1": "#FayettevilleAR",
+    "tag_2": "#PublicMeetings",
+    "content_html": "<h2>City Council and commissions on the schedule</h2>\n<p>Fayetteville residents have several opportunities to observe or participate in local government this week. According to the city's public meetings schedule for Nov. 30 through Dec. 4, 2026, the City Council is set to meet, along with the Special Advertising and Promotion Commission and the Urban Forestry Advisory Board. Other panels are also listed on the calendar.</p>\n<p>The meetings cover a range of city business, from legislative matters before the City Council to promotional and forestry-related topics handled by the respective commissions and boards. Specific agendas and locations were not included in the initial schedule notice.</p>\n<h2>How to follow along</h2>\n<p>Residents who want details on start times, venues, or how to submit comments should check the city's official meeting calendar or contact the City Clerk's office. The schedule is subject to change, and additional meetings may be added or adjusted during the week.</p>\n<p>Public meetings are typically open to attendance, and many are streamed or recorded for later viewing. Those planning to speak or present should confirm procedures in advance with the relevant city department.</p>",
+    "fact_check_notes": "Verified from RSS metadata: headline and excerpt list City Council, Special Advertising and Promotion Commission, Urban Forestry Advisory Board, and other unspecified panels for the week of Nov. 30-Dec. 4, 2026. No specific meeting times, locations, agenda items, or outcomes were provided; article avoids inventing them. Statements about public access and streaming are general and not attributed to specific sources."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville public meetings: Nov. 30-Dec. 4, 2026",
+    "source_url": "https://fayettevilleflyer.com/2026/11/30/fayetteville-public-meetings-nov-30-dec-4-2026/",
+    "published_at": "2026-11-30T14:37:09+00:00",
+    "categories": [
+      "Featured 3",
+      "Public Meetings"
+    ]
+  }
+}

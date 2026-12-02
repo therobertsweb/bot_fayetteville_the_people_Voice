@@ -1,0 +1,18 @@
+[Unit]
+Description=Experience Fayetteville events to private article drafts
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=/home/parallels/Desktop/bot_eventsfayetteville/publisher_Experience
+ExecStart=/usr/bin/python3 /home/parallels/Desktop/bot_eventsfayetteville/publisher_Experience/event_bot.py --watch --interval-minutes 60 --event-days 90 --limit 10
+Restart=on-failure
+RestartSec=60
+TimeoutStopSec=150
+Environment=PYTHONUNBUFFERED=1
+UMask=0077
+
+[Install]
+WantedBy=default.target
+

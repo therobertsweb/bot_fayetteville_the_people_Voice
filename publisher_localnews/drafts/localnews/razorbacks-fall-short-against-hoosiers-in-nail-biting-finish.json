@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-18T15:18:39.154403+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/18/hoosiers-hit-big-3s-to-upend-hogs/",
+      "title": "Hoosiers hit big 3s to upend Hogs",
+      "image_url": "news-image:462f1bc18149f43d88f5ab1f695f60595976248c0b90dd45c4e5bbf4a34ea5b9",
+      "text": "The Hogs let the victory slip through their hands in the final moments.",
+      "published_at": "2026-11-18T15:17:07+00:00",
+      "categories": [
+        "Featured 3",
+        "Sports"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses a recent basketball game involving the University of Arkansas Razorbacks, which directly affects Fayetteville residents and fans.",
+    "title": "Razorbacks Fall Short Against Hoosiers in Nail-Biting Finish",
+    "title_2": "Hogs Lose Close Game to Indiana",
+    "subtitle": "In a thrilling matchup, the Razorbacks lost to the Hoosiers after a late-game surge.",
+    "tag_1": "#Razorbacks",
+    "tag_2": "#CollegeBasketball",
+    "content_html": "<h2>Late Game Drama</h2><p>The University of Arkansas Razorbacks faced a tough defeat against the Indiana Hoosiers in a closely contested basketball game. As the clock wound down, the Hogs were unable to maintain their lead, allowing the Hoosiers to capitalize on critical three-point shots.</p><h2>Turning Point</h2><p>Despite a strong performance throughout the game, the Razorbacks let the victory slip away in the final moments. Key turnovers and missed opportunities proved costly, as Indiana's sharpshooters found their rhythm just when it mattered most.</p><h2>Community Impact</h2><p>This loss resonates deeply with Fayetteville fans, who rallied behind the team in hopes of a win. The Razorbacks' performance continues to be a source of pride and passion for the local community, and supporters are eager to see how the team will bounce back in their upcoming games.</p>",
+    "fact_check_notes": "The article is based on a recent basketball game involving the Razorbacks, which is relevant to Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Hoosiers hit big 3s to upend Hogs",
+    "source_url": "https://fayettevilleflyer.com/2026/11/18/hoosiers-hit-big-3s-to-upend-hogs/",
+    "published_at": "2026-11-18T15:17:07+00:00",
+    "categories": [
+      "Featured 3",
+      "Sports"
+    ]
+  }
+}

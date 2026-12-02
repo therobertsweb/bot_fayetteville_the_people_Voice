@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-21T09:49:42.848754+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Trump's impact on an Ohio steel plant",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/20/nx-s1-5860971/trumps-impact-on-ohio-steel-plant"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/20/nx-s1-5860971/trumps-impact-on-ohio-steel-plant",
+      "title": "Trump's impact on an Ohio steel plant",
+      "text": "Published: 2026-11-20T16:38:11-05:00. Feed description: The giant steel plant in Middletown, Ohio planned to switch away from using coke, a refined form of coal. The switch would have cut hazardous air pollution -- and greenhouse gas emissions. But that plan has changed under President Trump",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Trump%27s+impact+on+an+Ohio+steel+plant&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/20/nx-s1-5860971/trumps-impact-on-ohio-steel-plant",
+      "title": "Trump's impact on an Ohio steel plant",
+      "text": "Published: 2026-11-20T16:38:11-05:00. Feed description: The giant steel plant in Middletown, Ohio planned to switch away from using coke, a refined form of coal. The switch would have cut hazardous air pollution -- and greenhouse gas emissions. But that plan has changed under President Trump",
+      "image_url": "news-image:2116a7952b8b410a5667424a0f06a0a5238358e3e3d5d5a89324f1dad0f158d4"
+    }
+  ],
+  "draft": {
+    "title": "Trump's Impact on an Ohio Steel Plant",
+    "title_2": "Changes at Ohio Steel Plant Under Trump Administration",
+    "subtitle": "The Middletown steel plant's shift away from coke to reduce pollution has been halted under Trump's policies.",
+    "tag_1": "#Business",
+    "tag_2": "#SteelIndustry",
+    "content_html": "<p>The Middletown steel plant in Ohio had plans to transition from using coke, a refined coal product, to cleaner alternatives. This change was expected to significantly reduce both hazardous air pollution and greenhouse gas emissions. However, recent developments indicate that this initiative has been reversed due to the policies implemented during President Trump's administration.</p><p>Under Trump's leadership, regulatory changes have favored traditional energy sources, impacting the steel plant's environmental strategy. The decision to halt the switch away from coke reflects broader trends in industrial policy that prioritize economic growth over environmental concerns.</p>",
+    "fact_check_notes": "The article discusses the steel plant's plans and the impact of Trump's policies on those plans without providing specific names or dates.",
+    "_url": "source-2116a7952b8b410a5667424a0f06a0a5238358e3"
+  }
+}

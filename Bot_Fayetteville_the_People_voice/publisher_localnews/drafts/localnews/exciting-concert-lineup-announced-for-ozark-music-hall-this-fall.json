@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-09-30T11:08:39.119031+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/09/29/houndmouth-ziggy-marley-trampled-by-turtles-clutch-wednesday-and-more-coming-to-ozark-music-hall-this-fall/",
+      "title": "Houndmouth, Ziggy Marley, Trampled by Turtles, Clutch Wednesday, and more coming to Ozark Music Hall this fall",
+      "image_url": "https://fayettevilleflyer.com/wp-content/uploads/2026/09/wednesday.jpg",
+      "text": "The lineup is packed over the next few months.",
+      "published_at": "2026-09-29T16:33:53+00:00",
+      "categories": [
+        "Arts & Events",
+        "Featured 3"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses upcoming concerts at a local venue in Fayetteville, which directly affects residents and music enthusiasts.",
+    "title": "Exciting Concert Lineup Announced for Ozark Music Hall This Fall",
+    "title_2": "Fall Concerts Set to Energize Ozark Music Hall",
+    "subtitle": "Ozark Music Hall in Fayetteville will host a variety of performances this fall, featuring popular artists and bands.",
+    "tag_1": "#FayettevilleEvents",
+    "tag_2": "#LiveMusic",
+    "content_html": "<h2>Fall Concert Series Kicks Off</h2><p>Fayetteville's Ozark Music Hall is gearing up for an exciting fall season, with a diverse lineup of musical acts set to take the stage. Music lovers can look forward to performances from well-known artists, ensuring that there is something for everyone.</p><h2>Featured Artists</h2><p>This fall, the venue will host a range of performances, including Houndmouth, Ziggy Marley, Trampled by Turtles, and Clutch. Each of these acts brings a unique sound and style, promising memorable nights for attendees.</p><h2>Community Engagement</h2><p>The concert series not only highlights the vibrant music scene in Fayetteville but also serves as a gathering point for the community. Local residents are encouraged to attend and support these events, which contribute to the cultural fabric of the area.</p>",
+    "fact_check_notes": "The article is based on the provided metadata about upcoming concerts at Ozark Music Hall, which is located in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Houndmouth, Ziggy Marley, Trampled by Turtles, Clutch Wednesday, and more coming to Ozark Music Hall this fall",
+    "source_url": "https://fayettevilleflyer.com/2026/09/29/houndmouth-ziggy-marley-trampled-by-turtles-clutch-wednesday-and-more-coming-to-ozark-music-hall-this-fall/",
+    "published_at": "2026-09-29T16:33:53+00:00",
+    "categories": [
+      "Arts & Events",
+      "Featured 3"
+    ]
+  }
+}

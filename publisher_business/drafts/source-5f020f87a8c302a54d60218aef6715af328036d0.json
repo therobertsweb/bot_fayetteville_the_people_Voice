@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-28T14:07:52.128791+00:00",
+  "category": "business",
+  "trend": {
+    "query": "How a lifelong Republican came to lead the data center battle in Ohio",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/28/nx-s1-6019276/data-centers-ai-midterms-ohio"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/28/nx-s1-6019276/data-centers-ai-midterms-ohio",
+      "title": "How a lifelong Republican came to lead the data center battle in Ohio",
+      "text": "Published: 2026-10-28T05:00:00-04:00. Feed description: In Ohio, many people are displeased with the state's rapid buildout of data centers. It's a hot issue in the midterms, as political candidates from both parties try to ease voter concerns.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+a+lifelong+Republican+came+to+lead+the+data+center+battle+in+Ohio&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/28/nx-s1-6019276/data-centers-ai-midterms-ohio",
+      "title": "How a lifelong Republican came to lead the data center battle in Ohio",
+      "text": "Published: 2026-10-28T05:00:00-04:00. Feed description: In Ohio, many people are displeased with the state's rapid buildout of data centers. It's a hot issue in the midterms, as political candidates from both parties try to ease voter concerns.",
+      "image_url": "news-image:5f020f87a8c302a54d60218aef6715af328036d0c33b29243ecb798160263732"
+    }
+  ],
+  "draft": {
+    "title": "How a Lifelong Republican Came to Lead the Data Center Battle in Ohio",
+    "title_2": "Republican Leader at Forefront of Ohio Data Center Debate",
+    "subtitle": "In Ohio, the rapid expansion of data centers has sparked significant voter concern, influencing midterm elections as candidates address the issue.",
+    "tag_1": "#DataCenters",
+    "tag_2": "#OhioPolitics",
+    "content_html": "<p>In Ohio, the swift development of data centers has become a contentious issue, drawing attention from voters and political candidates alike. As the midterm elections approach, concerns about the environmental and economic impacts of these facilities are at the forefront of discussions.</p><p>A notable figure in this debate is a lifelong Republican who has emerged as a leader in advocating for more scrutiny and regulation of data center projects. This shift in focus highlights the growing bipartisan recognition of the challenges posed by the rapid expansion of technology infrastructure in the state.</p><p>Candidates from both parties are now addressing these concerns, attempting to balance the benefits of technological advancement with the needs and worries of their constituents.</p>",
+    "fact_check_notes": "The article discusses the political implications of data center expansion in Ohio, focusing on a Republican leader's role in the debate and the responses from candidates in the upcoming midterm elections.",
+    "_url": "source-5f020f87a8c302a54d60218aef6715af328036d0"
+  }
+}

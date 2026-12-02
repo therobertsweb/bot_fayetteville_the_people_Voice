@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-16T20:47:13.510354+00:00",
+  "category": "business",
+  "trend": {
+    "query": "A negative Outlook: Microsoft scrambles to fix email outage",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/12/nx-s1-6039343/outlook-down-widespread-outage-microsoft-email"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/12/nx-s1-6039343/outlook-down-widespread-outage-microsoft-email",
+      "title": "A negative Outlook: Microsoft scrambles to fix email outage",
+      "text": "Published: 2026-11-12T20:26:24-05:00. Feed description: Early Friday, after Outlook had been down for more than 12 hours, Microsoft reported \"marginal success.\"",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=A+negative+Outlook%3A+Microsoft+scrambles+to+fix+email+outage&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/12/nx-s1-6039343/outlook-down-widespread-outage-microsoft-email",
+      "title": "A negative Outlook: Microsoft scrambles to fix email outage",
+      "text": "Published: 2026-11-12T20:26:24-05:00. Feed description: Early Friday, after Outlook had been down for more than 12 hours, Microsoft reported \"marginal success.\"",
+      "image_url": "news-image:10b77ca639d306b9b3dca16f9f056d7ae6eb004db41fd755542a4a5e27e56d1d"
+    }
+  ],
+  "draft": {
+    "title": "A negative Outlook: Microsoft scrambles to fix email outage",
+    "title_2": "Microsoft Faces Email Outage Challenges",
+    "subtitle": "Microsoft is working to resolve a significant email outage affecting Outlook users, which has persisted for over 12 hours.",
+    "tag_1": "#MicrosoftOutage",
+    "tag_2": "#Outlook",
+    "content_html": "<p>Microsoft is currently addressing a widespread email outage that has left many Outlook users unable to access their accounts. The disruption began early Friday and has lasted for more than 12 hours, prompting the company to announce that it has achieved only \"marginal success\" in restoring services.</p><p>The outage has raised concerns among users who rely on Outlook for both personal and professional communication. Microsoft has not provided a detailed explanation for the cause of the outage, but the company is actively working to resolve the issues as quickly as possible.</p><p>For ongoing updates, users are encouraged to monitor Microsoft's official channels.</p><p>Sources: <a href=\"https://www.npr.org/2026/11/12/nx-s1-6039343/outlook-down-widespread-outage-microsoft-email\">NPR</a></p>",
+    "fact_check_notes": "The article is based on a report from NPR detailing the ongoing email outage affecting Microsoft Outlook users.",
+    "_url": "source-10b77ca639d306b9b3dca16f9f056d7ae6eb004d"
+  }
+}

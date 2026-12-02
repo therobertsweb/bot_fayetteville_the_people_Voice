@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-21T09:49:28.164068+00:00",
+  "category": "business",
+  "trend": {
+    "query": "S&P 500 sinks 3.7% and the Nasdaq composite goes negative for the year",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/20/g-s1-154797/nasdaq-sp500-stock-market-ai-sink-negative"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/20/g-s1-154797/nasdaq-sp500-stock-market-ai-sink-negative",
+      "title": "S&P 500 sinks 3.7% and the Nasdaq composite goes negative for the year",
+      "text": "Published: 2026-11-20T17:11:29-05:00. Feed description: AI stocks have hefty market values and have a much bigger impact on the market's direction. They were responsible for Wall Street's big gains this year and are now behind the big slide for the market.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=S%26P+500+sinks+3.7%25+and+the+Nasdaq+composite+goes+negative+for+the+year&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/20/g-s1-154797/nasdaq-sp500-stock-market-ai-sink-negative",
+      "title": "S&P 500 sinks 3.7% and the Nasdaq composite goes negative for the year",
+      "text": "Published: 2026-11-20T17:11:29-05:00. Feed description: AI stocks have hefty market values and have a much bigger impact on the market's direction. They were responsible for Wall Street's big gains this year and are now behind the big slide for the market.",
+      "image_url": "news-image:8dcb0172596ba45932dbb435d3d78bfc9156a5b7563f543d56c221c5fb28bb31"
+    }
+  ],
+  "draft": {
+    "title": "S&P 500 sinks 3.7% and the Nasdaq composite goes negative for the year",
+    "title_2": "S&P 500 Drops 3.7%, Nasdaq Turns Negative for 2026",
+    "subtitle": "The S&P 500 fell by 3.7%, while the Nasdaq composite index has now turned negative for the year, largely due to the decline in AI stocks.",
+    "tag_1": "#StockMarket",
+    "tag_2": "#Finance",
+    "content_html": "<p>The S&P 500 experienced a significant decline of 3.7%, marking a notable downturn in the stock market. This drop has been largely attributed to the performance of AI stocks, which have previously driven substantial gains in the market.</p><p>As a result of this downturn, the Nasdaq composite index has also gone negative for the year. The heavy market values of AI stocks have a pronounced impact on overall market direction, underscoring their critical role in recent market fluctuations.</p><p>For investors, this shift signals a potential reevaluation of the tech sector's stability and growth prospects moving forward.</p><p>Sources: <a href=\"https://www.npr.org/2026/11/20/g-s1-154797/nasdaq-sp500-stock-market-ai-sink-negative\">NPR</a></p>",
+    "fact_check_notes": "The analysis is based on the reported decline of the S&P 500 and Nasdaq composite, specifically attributing the downturn to AI stocks without additional unverifiable details.",
+    "_url": "source-8dcb0172596ba45932dbb435d3d78bfc9156a5b7"
+  }
+}

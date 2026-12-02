@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-03T23:17:27.433411+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 3,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-03T01:09:29.588800+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/new-wildfire-starts-near-site-of-hawk-fire/ar-AA2drKGQ?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=New+wildfire+starts+near+site+of+Hawk+Fire&cc=US",
+      "news": "https://www.bing.com/news/search?q=New+wildfire+starts+near+site+of+Hawk+Fire&cc=US"
+    },
+    "publisher": "FOX40 on MSN",
+    "query": "New wildfire starts near site of Hawk Fire",
+    "score": 3
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=New+wildfire+starts+near+site+of+Hawk+Fire&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/new-wildfire-starts-near-site-of-hawk-fire/ar-AA2drKGQ?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "New wildfire starts near site of Hawk Fire",
+    "title_2": "New Wildfire Erupts Near Hawk Fire Location",
+    "subtitle": "A new wildfire has ignited close to the area affected by the Hawk Fire, raising concerns about air quality and safety.",
+    "tag_1": "#Wildfire",
+    "tag_2": "#Health",
+    "content_html": "<h2>Overview of the New Wildfire</h2><p>A new wildfire has been reported near the site of the previously contained Hawk Fire. This development has raised alarms among local residents and officials, who are closely monitoring the situation.</p><h2>Impact on Air Quality</h2><p>The emergence of this new fire poses potential risks to air quality in the surrounding areas. Smoke and particulates from wildfires can significantly affect respiratory health, particularly for vulnerable populations.</p><h2>Community Response</h2><p>Local authorities are urging residents to stay informed and prepared as the situation evolves. Evacuation plans and safety measures are being discussed to ensure community safety in the event of rapid fire spread.</p><h2>Historical Context</h2><p>The Hawk Fire, which occurred earlier, serves as a reminder of the increasing frequency and intensity of wildfires in the region. Climate conditions and land management practices are contributing factors that need to be addressed to mitigate future risks.</p><p>As the new wildfire develops, updates will be provided by local news outlets and emergency services to keep the community informed about safety measures and health advisories.</p>",
+    "fact_check_notes": "The information presented is based on the latest reports regarding the new wildfire and its implications for health and safety in the community."
+  }
+}

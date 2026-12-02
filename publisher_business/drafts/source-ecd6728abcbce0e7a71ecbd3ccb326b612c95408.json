@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-04T14:58:55.364218+00:00",
+  "category": "business",
+  "trend": {
+    "query": "Chicago entrepreneur turns empty downtown office space into vertical gardens",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/03/nx-s1-5944524-e1/chicago-entrepreneur-turns-empty-downtown-office-space-into-vertical-gardens"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/03/nx-s1-5944524-e1/chicago-entrepreneur-turns-empty-downtown-office-space-into-vertical-gardens",
+      "title": "Chicago entrepreneur turns empty downtown office space into vertical gardens",
+      "text": "Published: 2026-11-03T15:52:02-05:00. Feed description: The pandemic changed how and where the world works, leaving behind a lot of empty office space. One entrepreneur is starting to plant the seeds of a partial solution.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Chicago+entrepreneur+turns+empty+downtown+office+space+into+vertical+gardens&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/03/nx-s1-5944524-e1/chicago-entrepreneur-turns-empty-downtown-office-space-into-vertical-gardens",
+      "title": "Chicago entrepreneur turns empty downtown office space into vertical gardens",
+      "text": "Published: 2026-11-03T15:52:02-05:00. Feed description: The pandemic changed how and where the world works, leaving behind a lot of empty office space. One entrepreneur is starting to plant the seeds of a partial solution.",
+      "image_url": "news-image:ecd6728abcbce0e7a71ecbd3ccb326b612c9540851d0560baed6ecd6c7dd3583"
+    }
+  ],
+  "draft": {
+    "title": "Chicago Entrepreneur Turns Empty Downtown Office Space into Vertical Gardens",
+    "title_2": "Transforming Office Space into Vertical Gardens",
+    "subtitle": "In response to the pandemic's impact on office occupancy, a Chicago entrepreneur is repurposing vacant downtown spaces into vertical gardens, offering a creative solution to urban challenges.",
+    "tag_1": "#UrbanGardening",
+    "tag_2": "#BusinessInnovation",
+    "content_html": "<p>The COVID-19 pandemic has significantly altered the landscape of urban workspaces, leaving many office buildings underutilized. In Chicago, one entrepreneur is addressing this issue by transforming empty downtown office spaces into vertical gardens. This initiative not only revitalizes unused areas but also contributes to urban greening efforts.</p><p>The entrepreneur's approach highlights a growing trend of repurposing vacant commercial real estate for sustainable uses. By integrating greenery into urban environments, these vertical gardens can improve air quality, enhance aesthetics, and promote biodiversity. This innovative solution reflects a shift in how cities can adapt to changing work patterns while fostering a healthier environment.</p> <p>As cities continue to navigate the aftermath of the pandemic, such projects may serve as a model for other urban areas facing similar challenges.</p>",
+    "fact_check_notes": "The article discusses the transformation of office spaces into vertical gardens in Chicago, emphasizing the impact of the pandemic on office occupancy and the potential benefits of urban greening.",
+    "_url": "source-ecd6728abcbce0e7a71ecbd3ccb326b612c95408"
+  }
+}

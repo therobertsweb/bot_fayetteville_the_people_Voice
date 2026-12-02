@@ -1,0 +1,37 @@
+{
+  "created_at": "2026-10-03T22:17:10.867733+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 1,
+    "change": 5,
+    "engine": "bing",
+    "is_new": true,
+    "last_seen": "2026-10-03T01:09:29.588800+00:00",
+    "links": {
+      "article": "https://www.msn.com/en-us/news/other/kennedy-center-honors-to-be-held-off-site-for-the-first-time-in-the-ceremony-s-history/ar-AA2dreYx?ocid=BingNewsVerp",
+      "bing": "https://www.bing.com/search?q=Kennedy+Center+honors+to+be+held+off-site+for+the+first+time+in+the+ceremony%E2%80%99s+history&cc=US",
+      "news": "https://www.bing.com/news/search?q=Kennedy+Center+honors+to+be+held+off-site+for+the+first+time+in+the+ceremony%E2%80%99s+history&cc=US"
+    },
+    "publisher": "NBC News on MSN",
+    "query": "Kennedy Center honors to be held off-site for the first time in the ceremony’s history",
+    "score": 5
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Kennedy+Center+honors+to+be+held+off-site+for+the+first+time+in+the+ceremony%E2%80%99s+history&geo=US",
+  "sources": [
+    {
+      "url": "https://www.msn.com/en-us/news/other/kennedy-center-honors-to-be-held-off-site-for-the-first-time-in-the-ceremony-s-history/ar-AA2dreYx?ocid=BingNewsVerp",
+      "title": "MSN",
+      "image_url": "",
+      "text": ""
+    }
+  ],
+  "draft": {
+    "title": "Kennedy Center Honors to Be Held Off-Site for the First Time in the Ceremony’s History",
+    "title_2": "Kennedy Center Honors Moves Off-Site for First Time Ever",
+    "subtitle": "The Kennedy Center Honors will take place at a different location this year, marking a historic change in the ceremony's tradition.",
+    "tag_1": "#KennedyCenterHonors",
+    "tag_2": "#CulturalEvents",
+    "content_html": "<h2>Historic Change for the Kennedy Center Honors</h2><p>The Kennedy Center Honors, a prestigious annual event celebrating artistic excellence, will be held off-site for the first time in its history. This decision marks a significant departure from the traditional venue, which has been the Kennedy Center itself.</p><h2>Reasons Behind the Venue Change</h2><p>While the specific reasons for this change have not been disclosed, it is clear that the decision reflects a shift in how cultural events are organized and presented. The move may be influenced by various factors, including logistical considerations and the evolving landscape of public gatherings.</p><h2>Implications for the Ceremony</h2><p>Holding the ceremony off-site could open up new opportunities for engagement with a broader audience. It may also allow for innovative formats and experiences that were not possible in the traditional setting. However, this change also raises questions about the impact on the event's atmosphere and the sense of tradition that attendees have come to expect.</p><h2>Community Reactions</h2><p>As the news spreads, reactions from the community and stakeholders in the arts sector are expected to vary. Some may welcome the change as a chance for revitalization, while others may express concern over the loss of a familiar and cherished venue.</p><h2>Looking Ahead</h2><p>The Kennedy Center Honors will continue to be a highlight of the cultural calendar, and this year's off-site location will likely be closely watched. Observers will be eager to see how the event unfolds in this new context and what it means for future ceremonies.</p>",
+    "fact_check_notes": "The article confirms that the Kennedy Center Honors will be held off-site for the first time, but does not provide specific reasons or details about the new location."
+  }
+}

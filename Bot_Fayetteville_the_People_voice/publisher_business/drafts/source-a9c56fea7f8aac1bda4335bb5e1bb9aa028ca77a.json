@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-13T20:57:43.433903+00:00",
+  "category": "business",
+  "trend": {
+    "query": "How personal data is being used to control what customers see and pay",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/11/nx-s1-5995376/how-personal-data-is-being-used-to-control-what-customers-see-and-pay"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/11/nx-s1-5995376/how-personal-data-is-being-used-to-control-what-customers-see-and-pay",
+      "title": "How personal data is being used to control what customers see and pay",
+      "text": "Published: 2026-10-11T17:16:37-04:00. Feed description: NPR's Joel Rose speaks with Lindsay Owens, president of the economic think tank Groundwork Collaborative, about how companies using data to transform the products and prices customers see.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=How+personal+data+is+being+used+to+control+what+customers+see+and+pay&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/11/nx-s1-5995376/how-personal-data-is-being-used-to-control-what-customers-see-and-pay",
+      "title": "How personal data is being used to control what customers see and pay",
+      "text": "Published: 2026-10-11T17:16:37-04:00. Feed description: NPR's Joel Rose speaks with Lindsay Owens, president of the economic think tank Groundwork Collaborative, about how companies using data to transform the products and prices customers see.",
+      "image_url": "news-image:a9c56fea7f8aac1bda4335bb5e1bb9aa028ca77aa81744bbc684638eba6a44c1"
+    }
+  ],
+  "draft": {
+    "title": "How personal data is being used to control what customers see and pay",
+    "title_2": "The Impact of Personal Data on Consumer Pricing and Visibility",
+    "subtitle": "An analysis of how companies leverage personal data to influence consumer choices and pricing strategies.",
+    "tag_1": "#DataPrivacy",
+    "tag_2": "#ConsumerRights",
+    "content_html": "<p>In a recent discussion, Lindsay Owens, president of Groundwork Collaborative, highlighted the growing trend of companies utilizing personal data to shape the products and prices that consumers encounter. This practice raises significant questions about transparency and fairness in the marketplace.</p><p>Owens pointed out that the manipulation of data can lead to a tailored shopping experience, but it also risks creating disparities among consumers based on their online behavior and personal information. As businesses increasingly rely on data analytics, the implications for consumer rights and privacy become more pronounced.</p><p>This analysis sheds light on the balance between personalized marketing and the ethical considerations surrounding data usage, urging consumers to be aware of how their information is being utilized.</p>",
+    "fact_check_notes": "The analysis is based on the insights provided by Lindsay Owens and the discussion on data usage in consumer pricing.",
+    "_url": "source-a9c56fea7f8aac1bda4335bb5e1bb9aa028ca77a"
+  }
+}

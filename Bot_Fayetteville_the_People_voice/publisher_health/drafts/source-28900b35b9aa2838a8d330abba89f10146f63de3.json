@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-10-14T23:14:22.666375+00:00",
+  "category": "health",
+  "trend": {
+    "appearances": 117,
+    "change": -72,
+    "engine": "bing",
+    "is_new": false,
+    "last_seen": "2026-10-14T23:08:47.892751+00:00",
+    "links": {
+      "article": "https://www.macrumors.com/guide/ios-27-health-app-new-features/",
+      "bing": "https://www.bing.com/search?q=iOS+27+Apple+Health+App+Redesign%3A+Every+New+Feature+Coming+in+2026&cc=US",
+      "news": "https://www.bing.com/news/search?q=iOS+27+Apple+Health+App+Redesign%3A+Every+New+Feature+Coming+in+2026&cc=US"
+    },
+    "publisher": "MacRumors",
+    "query": "iOS 27 Apple Health App Redesign: Every New Feature Coming in 2026",
+    "score": 526
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=iOS+27+Apple+Health+App+Redesign%3A+Every+New+Feature+Coming+in+2026&geo=US",
+  "sources": [
+    {
+      "url": "https://www.macrumors.com/guide/ios-27-health-app-new-features/",
+      "title": "iOS 27 Apple Health App Redesign: Every New Feature Coming in 2026",
+      "image_url": "news-image:28900b35b9aa2838a8d330abba89f10146f63de3cb6e4c26d00704dd7b1db077",
+      "text": "Apple is planning a major redesign of the Health app on iPhone and iPad , with a long list of new features set to be added. Apple announced the Health app changes at yesterday's iPhone event. The Health app is getting an update because Apple overhauled the sensors in the Apple Watch Series 12 and Apple Watch Ultra 4 . There's a Health Sensing System with three main improvements: increased electrode surface area for better skin contact during ECG readings, redesigned photodiodes arranged in a ring to capture light more efficiently for optical sensing, and power-efficient green LEDs for capturing continuous heart rate data. The new watches take heart rate readings every five seconds throughout the day, and more frequently measure heart rate variability (HRV). All of the data collected is sent to the Health app on iPhone. Apple says in a head-to-head study against other wearables using an ECG chest strap as reference, the new Apple Watch had the most accurate heart rate sensing. The Health app will turn the data and metrics that it collects into personalized guidance thanks to Apple Intelligence integration. There are several new sections coming to the Health app. Health Age and Longevity can be more useful with lab results. Users can upload lab results manually or sync medical records. Apple has also partnered with Quest to offer U.S. users an option to buy a full bloodwork panel that covers more than 50 biomarkers. The test is priced at $119, and users will be able to buy it right in the Health app . It'll require a visit to a Quest lab location, and results are combined with data from the Apple Watch and analyzed on iPhone. Apple says users will get videos from clinical experts related to their results. According to Quest, the panel delivers preventive health insights and includes biomarkers for assessing cardiometabolic health and organ function. It also includes biometric readings that measure blood pressure, height, weight, and waist and hip circumferences. Since the test isn't available in the Health app yet, a full list of what's included isn't known. Apple competitor Oura offers a similar testing option through Quest. The $99 test checks more than 50 biomarkers, and Oura runs discounts. Quest has approximately 2,000 locations across the U.S. Results appear in the Health app shortly after testing. Apple is adding new at-home health assessments you can complete, such as a VO2 max test. The test uses the iPhone camera to track your movements as you follow moves and instructions from a trainer. The tests offer real-time audio and visual feedback. There are in-depth physical assessments for measuring flexibility, strength, balance, and movement mechanics in addition to VO2 max. Apple says the tests are useful to see how well your body is moving or to track your progress recovering from an injury. Tests run on device with no video recorded or stored, and users get an exercise plan after completing a test. Apple is adding perimenopause and menopause support to Cycle Tracking in the Health app. Apple Watch users with an Apple Intelligence-capable iPhone will get the updated Health app when it launches, but readiness, more frequent heart rate readings, and more frequent HRV readings require a Series 12 or Ultra 4. Apple says the new Health app is coming in late 2026, but the company did not give a specific launch date. Right now, the new Health app is being tested in iOS 27.2. The new app will be available in U.S. English at launch, with more languages to follow. Get weekly top MacRumors stories in your inbox. Our comprehensive guide highlighting every major new addition in iOS 27, plus how-tos that walk you through using the new features. New features and lesser-known changes to check out if you're upgrading. Time to upgrade? Here's all of the improvements you'll get if you're moving up from an iPhone 16 Pro. Whether you're upgrading from an older iPhone or completely new to Apple, this guide will help you get the most out your new device. Apple's first foldable iPhone, with a book-style design featuring a 5.4-inch outer display and a 7.6-inch inner display with a minimal crease down the middle. Squarish 7-inch screen for controlling smart home products, listening to music, making video calls, and more. Apple's cheapest flagship model won't get an update until early 2027. Upgrade to A17 or newer chip with Apple Intelligence support, plus Apple's new N1 wireless networking chip. 4 hours ago by Joe Rossignol 1 day ago by Joe Rossignol 1 day ago by Tim Hardwick 1 day ago by Tim Hardwick 4 days ago by Tim Hardwick"
+    }
+  ],
+  "draft": {
+    "title": "iOS 27 Apple Health App Redesign: Every New Feature Coming in 2026",
+    "title_2": "Apple Health App Set for Major Redesign in 2026",
+    "subtitle": "Apple is set to launch a redesigned Health app in late 2026, featuring new health assessments, lab result integrations, and enhanced heart rate monitoring.",
+    "tag_1": "#AppleHealth",
+    "tag_2": "#iOS27",
+    "content_html": "<p>Apple has announced a significant redesign of its Health app, scheduled for release in late 2026. This update comes alongside the launch of the Apple Watch Series 12 and Apple Watch Ultra 4, which feature improved sensors for more accurate health monitoring.</p><p>The new Health app will include a Health Sensing System that enhances ECG readings and heart rate monitoring. Users will benefit from personalized health guidance through Apple Intelligence integration, utilizing data collected from their devices.</p><p>New features will allow users to upload lab results or sync medical records, with a partnership with Quest enabling the purchase of comprehensive bloodwork panels directly through the app. Additional assessments, including VO2 max tests and support for tracking perimenopause and menopause, will also be introduced, enhancing the app's utility for users.</p><p>As the app is currently being tested in iOS 27.2, it will initially launch in U.S. English, with plans for broader language support in the future.</p>",
+    "fact_check_notes": "The article is based on information from MacRumors regarding Apple's upcoming Health app features and improvements.",
+    "_url": "source-28900b35b9aa2838a8d330abba89f10146f63de3"
+  }
+}

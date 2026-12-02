@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-11-18T18:19:12.629541+00:00",
+  "category": "local-news",
+  "source_type": "localnews",
+  "sources": [
+    {
+      "url": "https://fayettevilleflyer.com/2026/11/17/fayetteville-seeks-community-partners-for-winter-warming-centers-shelters/",
+      "title": "Fayetteville seeks community partners for winter warming centers, shelters",
+      "image_url": "news-image:1f9fcaca07408fbbb842a254dcc002032f6448563530d0f4363e52d687b0fb7d",
+      "text": "Community organizations are needed for warming spaces, overnight shelter, meals, transportation, volunteers and other assistance.",
+      "published_at": "2026-11-17T23:09:00+00:00",
+      "categories": [
+        "Featured 3",
+        "Local News"
+      ]
+    }
+  ],
+  "draft": {
+    "is_relevant": true,
+    "relevance_reason": "The article discusses Fayetteville's initiative to establish winter warming centers and shelters, directly involving local community organizations.",
+    "title": "Fayetteville Invites Community Organizations to Support Winter Warming Centers",
+    "title_2": "Community Partners Needed for Winter Shelters in Fayetteville",
+    "subtitle": "The city of Fayetteville is reaching out for community support to provide warming spaces and shelters this winter.",
+    "tag_1": "#Fayetteville",
+    "tag_2": "#WinterShelters",
+    "content_html": "<h2>Call for Community Involvement</h2><p>The city of Fayetteville is actively seeking partnerships with local organizations to establish winter warming centers and shelters. As temperatures drop, the need for safe and warm spaces for those in need becomes increasingly urgent.</p><h2>Areas of Assistance</h2><p>Community organizations are encouraged to contribute in various ways, including providing overnight shelter, meals, transportation, and volunteers. The city aims to create a network of support to ensure that vulnerable populations have access to essential services during the cold months.</p><h2>How to Get Involved</h2><p>Interested organizations can reach out to the city’s outreach program to discuss potential partnerships and contributions. Fayetteville officials emphasize the importance of community collaboration in addressing the challenges posed by winter weather.</p><p>By working together, Fayetteville can ensure that everyone has a safe place to stay warm this winter.</p>",
+    "fact_check_notes": "The article is based on the provided RSS metadata, which indicates a local initiative in Fayetteville."
+  },
+  "local_news": {
+    "publisher": "Fayetteville Flyer",
+    "title": "Fayetteville seeks community partners for winter warming centers, shelters",
+    "source_url": "https://fayettevilleflyer.com/2026/11/17/fayetteville-seeks-community-partners-for-winter-warming-centers-shelters/",
+    "published_at": "2026-11-17T23:09:00+00:00",
+    "categories": [
+      "Featured 3",
+      "Local News"
+    ]
+  }
+}

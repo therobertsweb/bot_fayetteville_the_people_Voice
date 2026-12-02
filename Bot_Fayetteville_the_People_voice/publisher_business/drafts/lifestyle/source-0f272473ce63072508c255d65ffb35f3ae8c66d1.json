@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-10-13T15:48:36.376804+00:00",
+  "category": "Lifestyle",
+  "trend": {
+    "query": "The Met puts a modern artist front and center (and there's some Jackson Pollock, too)",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/10/10/nx-s1-5920376/lee-krasner-jackson-pollock-met"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/10/10/nx-s1-5920376/lee-krasner-jackson-pollock-met",
+      "title": "The Met puts a modern artist front and center (and there's some Jackson Pollock, too)",
+      "text": "Published: 2026-10-10T05:00:00-04:00. Feed description: In a blockbuster show, The Metropolitan Museum of Art places the work of two major 20th century artists side by side: the married couple Lee Krasner and Jackson Pollock.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=The+Met+puts+a+modern+artist+front+and+center+%28and+there%27s+some+Jackson+Pollock%2C+too%29&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/10/10/nx-s1-5920376/lee-krasner-jackson-pollock-met",
+      "title": "The Met puts a modern artist front and center (and there's some Jackson Pollock, too)",
+      "text": "Published: 2026-10-10T05:00:00-04:00. Feed description: In a blockbuster show, The Metropolitan Museum of Art places the work of two major 20th century artists side by side: the married couple Lee Krasner and Jackson Pollock.",
+      "image_url": "news-image:0f272473ce63072508c255d65ffb35f3ae8c66d1c55914232041caabcc7b1c2b"
+    }
+  ],
+  "draft": {
+    "title": "The Met puts a modern artist front and center (and there's some Jackson Pollock, too)",
+    "title_2": "The Met Highlights Lee Krasner Alongside Jackson Pollock",
+    "subtitle": "The Metropolitan Museum of Art showcases the works of Lee Krasner and Jackson Pollock, emphasizing their contributions to modern art.",
+    "tag_1": "#ModernArt",
+    "tag_2": "#TheMet",
+    "content_html": "<p>The Metropolitan Museum of Art has launched a significant exhibition featuring the works of Lee Krasner and Jackson Pollock, two influential figures in 20th-century art. This show aims to highlight Krasner's contributions, often overshadowed by her husband's fame.</p><p>The exhibition presents a unique opportunity for visitors to explore the artistic dialogue between the couple, showcasing how their styles and techniques intersected. By placing Krasner's work front and center, the museum seeks to redefine her legacy and acknowledge her role in the evolution of modern art.</p>",
+    "fact_check_notes": "The exhibition focuses on Lee Krasner and Jackson Pollock, emphasizing their artistic relationship and contributions to modern art. The information is based on the NPR article published on October 10, 2026.",
+    "_url": "source-0f272473ce63072508c255d65ffb35f3ae8c66d1"
+  }
+}

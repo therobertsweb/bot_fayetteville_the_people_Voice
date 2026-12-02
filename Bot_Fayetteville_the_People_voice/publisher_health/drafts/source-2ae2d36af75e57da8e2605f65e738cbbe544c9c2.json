@@ -1,0 +1,36 @@
+{
+  "created_at": "2026-11-17T05:05:33.033594+00:00",
+  "category": "health",
+  "trend": {
+    "query": "Fed up with the healthcare industry, this red state capped insulin prices for patients",
+    "publisher": "NPR",
+    "links": {
+      "article": "https://www.npr.org/2026/11/13/nx-s1-6032717/diabetes-insurance-insulin-price"
+    },
+    "source_record": {
+      "url": "https://www.npr.org/2026/11/13/nx-s1-6032717/diabetes-insurance-insulin-price",
+      "title": "Fed up with the healthcare industry, this red state capped insulin prices for patients",
+      "text": "Published: 2026-11-13T05:00:00-05:00. Feed description: Republicans and Democrats in North Dakota worked together to limit what people with diabetes have to pay for insulin, joining a growing bipartisan push across the country to protect patients.",
+      "image_url": ""
+    }
+  },
+  "google_trends_url": "https://trends.google.com/trends/explore?q=Fed+up+with+the+healthcare+industry%2C+this+red+state+capped+insulin+prices+for+patients&geo=US",
+  "sources": [
+    {
+      "url": "https://www.npr.org/2026/11/13/nx-s1-6032717/diabetes-insurance-insulin-price",
+      "title": "Fed up with the healthcare industry, this red state capped insulin prices for patients",
+      "text": "Published: 2026-11-13T05:00:00-05:00. Feed description: Republicans and Democrats in North Dakota worked together to limit what people with diabetes have to pay for insulin, joining a growing bipartisan push across the country to protect patients.",
+      "image_url": "news-image:2ae2d36af75e57da8e2605f65e738cbbe544c9c27476ffbe5107964367336739"
+    }
+  ],
+  "draft": {
+    "title": "Fed up with the healthcare industry, this red state capped insulin prices for patients",
+    "title_2": "North Dakota Caps Insulin Prices Amid Bipartisan Support",
+    "subtitle": "North Dakota has enacted a cap on insulin prices, reflecting a bipartisan effort to alleviate the financial burden on diabetes patients.",
+    "tag_1": "#Healthcare",
+    "tag_2": "#InsulinPricing",
+    "content_html": "<p>In a significant move to address the rising costs of diabetes care, North Dakota has implemented a cap on insulin prices for patients. This decision comes as part of a broader bipartisan initiative aimed at making essential medications more affordable. Both Republican and Democratic lawmakers collaborated to create this legislation, highlighting a growing trend across the United States to protect patients from exorbitant healthcare costs.</p><p>The cap on insulin prices is expected to provide relief to many individuals struggling to manage their diabetes without facing financial hardship. This development is part of a nationwide conversation about healthcare reform and the need for more accessible treatment options for chronic conditions.</p><p>As states continue to grapple with the challenges posed by high prescription drug prices, North Dakota's actions may serve as a model for other regions considering similar measures.</p>",
+    "fact_check_notes": "The article confirms that North Dakota has capped insulin prices through bipartisan legislative efforts, reflecting a growing trend in the U.S. to address healthcare costs.",
+    "_url": "source-2ae2d36af75e57da8e2605f65e738cbbe544c9c2"
+  }
+}
