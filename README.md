@@ -24,8 +24,19 @@ los bots del panel. `cloudflared` solo se necesita para un enlace público.
 
 Edita **solo** el `.env` de esta raíz para las claves de API y el proveedor de
 texto. Los archivos `.env` de los bots enlazan a él. El proveedor principal
-actual es DeepSeek. No pegues claves en comandos, registros o mensajes. Si
+actual es NVIDIA. No pegues claves en comandos, registros o mensajes. Si
 cambias `.env`, reinicia los bots para que lean los valores nuevos.
+
+Los bots usan exclusivamente la API compatible con NVIDIA para generar artículos
+y comentarios. Configura `NVIDIA_API_KEY`, el modelo disponible y selecciona
+`TEXT_GENERATION_PROVIDER=nvidia`.
+
+```sh
+TEXT_GENERATION_PROVIDER=nvidia
+NVIDIA_API_KEY=...
+NVIDIA_MODEL=qwen/qwen4-35b-a3b
+NVIDIA_MAX_TOKENS=4096
+```
 
 Prueba opcional de DeepSeek, sin publicar artículos ni comentarios:
 
@@ -131,6 +142,93 @@ Desde la raíz del proyecto:
 Los bots ya activos se conservan sin reiniciarse. `stop NOMBRE` detiene solo el
 bot indicado. Usa los identificadores de la tabla; `status` los muestra todos.
 
+### Panel de control en terminal
+
+```sh
+.venv/bin/python botctl.py
+```
+
+Muestra una lista numerada con los bots ACTIVOS y DETENIDOS y acepta comandos
+(escribe `h` para la ayuda):
+
+| Comando | Acción |
+| --- | --- |
+| `Enter` | Actualizar el estado |
+| `s 3 5` o `s publisher_health` | Iniciar uno o varios bots |
+| `x 3 5` | Detener uno o varios bots |
+| `r 3` | Reiniciar |
+| `a` / `z` | Iniciar todos / detener todos (`z` pide confirmación) |
+| `q` | Salir (los bots siguen corriendo) |
+
+Los mismos controles existen sin menú: `bots.py status|start|stop|restart NOMBRE`,
+`bots.py start-all` y `bots.py stop-all`.
+
+### Despliegue en un servidor Ubuntu
+
+```sh
+sudo apt update && sudo apt install -y git tmux curl python3 python3-venv python3-pip
+git clone <URL-DEL-REPOSITORIO> bot_kali && cd bot_kali
+python3 -m venv .venv
+.venv/bin/pip install -r requirements.txt      # si hay requirements en cada bot, instálalos también
+cp .env.example .env && nano .env              # NVIDIA_API_KEY, NVIDIA_MODEL, TEXT_GENERATION_PROVIDER=nvidia
+chmod 600 .env
+.venv/bin/python bots.py start-all
+.venv/bin/python botctl.py
+```
+
+- Copia a mano los archivos privados que no están en Git (`publisher_account.txt`,
+  `users.txt`, configuraciones de cuentas); nunca los subas al repositorio.
+- Los bots corren en sesiones `tmux` privadas: sobreviven al cerrar SSH. Si el
+  servidor se reinicia, vuelve a ejecutar `bots.py start-all`. Para arrancar solos,
+  añade con `crontab -e`:
+  `@reboot sleep 30 && cd /RUTA/bot_kali && .venv/bin/python bots.py start-all`
+- Comprueba la salida a NVIDIA: `curl -s -o /dev/null -w "%{http_code}\n" https://integrate.api.nvidia.com/v1/models` (debe responder 200 o 401 con clave inválida, nunca error de conexión).
+- `bot_people` y `gazette` usan LaunchAgents de macOS (sección 4) y no se registran
+  en Ubuntu; si los necesitas, ejecútalos con cron llamando a su `bot.py`
+  según sus guías.
+- Actualizar: `git pull`, y reinicia los bots cambiados con `botctl.py` (`r N`).
+  Si editas un script, su hash en `bot_publica_10min/AUDITORIA/politica.json`
+  debe actualizarse tras la revisión, o el guard de derechos bloqueará la publicación.
+
+### Iniciar bots desde sus carpetas
+
+Todos los comandos parten de `/Users/newuser/Desktop/bot_kali`. El `.env` raíz
+debe contener las claves y `TEXT_GENERATION_PROVIDER=nvidia` con un
+`NVIDIA_MODEL` disponible. Para probar primero sin publicar, usa los modos por
+defecto:
+
+```sh
+# Comentarios: previsualizar sin publicar
+cd comment_botramdon
+../.venv/bin/python bot.py \
+  --base-url https://fayettevillethepeoplevoice.com \
+  --accounts accounts.txt
+
+# Publicador de salud: generar un borrador
+cd ../publisher_heallth
+../.venv/bin/python article_creator.py \
+  --engine bing --country US --region all \
+  --category health --trend-category health --period day \
+  --limit 1 --daily-limit 1
+```
+
+Para publicar, añade `--publish` y el archivo privado de la cuenta Publisher:
+
+```sh
+cd /Users/newuser/Desktop/bot_kali/publisher_heallth
+../.venv/bin/python article_creator.py \
+  --base-url https://fayettevillethepeoplevoice.com \
+  --publisher-account publisher_account.txt \
+  --publish --engine bing --country US --region all \
+  --category health --trend-category health --period day \
+  --limit 1 --daily-limit 1
+```
+
+Para publicar comentarios, añade `--publish` al comando del bot de comentarios.
+Usa `--limit 1` cuando esté disponible o un archivo `--urls` con una selección
+reducida para evitar publicaciones accidentales. Revisa siempre la salida y
+`bots.py status` después de iniciar o detener procesos.
+
 Para listar los identificadores guardados sin iniciar nada:
 
 ```sh
@@ -194,3 +292,4 @@ No compartas el enlace ni la contraseña del panel. Consulta el
 [manual del panel](bot_control_panel/README.md) para ajustes y solución de errores.
 # bot_fayetteville_the_people_Voice
 # bot_fayetteville_the_people_Voice
+# FTPV_NVIDIA_BOTS
